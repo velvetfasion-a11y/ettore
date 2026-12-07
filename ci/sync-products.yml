@@ -1,0 +1,54 @@
+# Move this file to .github/workflows/sync-products.yml to enable it.
+name: Sync products
+
+# Manual only. Add repo secrets first (Settings > Secrets and variables > Actions):
+#   PRINTIFY_API_TOKEN, PRINTIFY_SHOP_ID, CASPAR_APP_ID, CASPAR_SECRET_KEY
+on:
+  workflow_dispatch:
+    inputs:
+      sync_prices:
+        description: "Copy Printify retail prices to the site"
+        type: boolean
+        default: false
+      open_pr:
+        description: "Open a pull request instead of committing to main"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Sync from Printify / Caspar Create
+        env:
+          PRINTIFY_API_TOKEN: ${{ secrets.PRINTIFY_API_TOKEN }}
+          PRINTIFY_SHOP_ID: ${{ secrets.PRINTIFY_SHOP_ID }}
+          CASPAR_APP_ID: ${{ secrets.CASPAR_APP_ID }}
+          CASPAR_SECRET_KEY: ${{ secrets.CASPAR_SECRET_KEY }}
+          SYNC_PRICES: ${{ inputs.sync_prices }}
+        run: node scripts/sync-products.mjs
+      - name: Commit changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- products.json; then echo "No product changes"; exit 0; fi
+          git config user.name "ettore-sync"
+          git config user.email "ettore-sync@users.noreply.github.com"
+          if [ "${{ inputs.open_pr }}" = "true" ]; then
+            BR="sync/products-$(date +%Y%m%d-%H%M%S)"
+            git checkout -b "$BR"
+            git commit -am "Sync products from suppliers"
+            git push origin "$BR"
+            gh pr create --title "Sync products from suppliers" --body "Automated product sync. Review before merging." --base main --head "$BR"
+          else
+            git commit -am "Sync products from suppliers"
+            git push
+          fi
