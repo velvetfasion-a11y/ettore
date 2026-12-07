@@ -5,7 +5,7 @@
   const drawerRoot = document.getElementById("drawer-root");
   const SWATCH = {
     Brown: "#4A3226", Cocoa: "#4A3226", "Desert Dust": "#C5B5A3",
-    "Natural Raw": "#EFE8D8", Latte: "#D7A97C", "Heritage Brown": "#9A5440",
+    "Natural Raw": "#EFE8D8", Latte: "#D7A97C", "Heritage Brown": "#9A5440", Espresso: "#5A4C49",
     Coffee: "#5B4636", Ivory: "#F3EBD6", Natural: "#EDE4D0",
   };
   let DATA = null;
