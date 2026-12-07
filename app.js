@@ -92,9 +92,9 @@
       </div>
     </div></section>
     <section class="section"><div class="wrap values">
-      <div><img src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy"><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
-      <div><img src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy"><h3>A quiet palette</h3><p>Cream, ivory, oatmeal, sand, latte and espresso. Everything works together.</p></div>
-      <div><img src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy"><h3>Made to order</h3><p>Produced when you order, so nothing is made in excess.</p></div>
+      <div><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
+      <div><h3>A quiet palette</h3><p>Cream, ivory, oatmeal, sand, latte and espresso. Everything works together.</p></div>
+      <div><h3>Made to order</h3><p>Produced when you order, so nothing is made in excess.</p></div>
     </div></section>
     <section class="editorial">
       <img class="full" src="assets/catalog/fabric.jpg" alt="" loading="lazy">
@@ -104,15 +104,12 @@
         <div class="rule"></div>
       </div>
     </section>
-    <section class="house-split">
-      <img src="assets/catalog/seated.jpg" alt="Model wearing the sculpt shoulder top" loading="lazy">
-      <div class="house-copy" style="text-align:center;align-items:center">
+    <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
         <div class="eyebrow">The world of</div>
         <h2 style="font-size:clamp(40px,6vw,60px);letter-spacing:.12em;margin-top:12px">ETTORE</h2>
         <div class="rule"></div>
         <a class="btn btn-ghost" href="#/house">Discover the house</a>
-      </div>
-    </section>
+    </div></section>
     `;
   }
 
