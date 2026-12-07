@@ -203,7 +203,8 @@
         "assets/products/wordmark-tee-latte.jpg"
       ],
       "thumb": "assets/products/wordmark-tee-latte-sm.jpg",
-      "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
+      "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "stripe_test_link": "https://buy.stripe.com/test_cNi5kCaqhgl5bXOay98Vi04"
     },
     {
       "slug": "signature-sweatpants-latte",
