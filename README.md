@@ -2,7 +2,7 @@
 
 Static storefront for **ETTORE**, a quiet-luxury label for Sweden. Hosted on GitHub Pages.
 
-- `index.html`, `styles.css`, `app.js`: the site (hash routes: `#/`, `#/collection/<category>`, `#/product/<slug>`, `#/about`).
+- `index.html`, `styles.css`, `app.js`: the site (hash routes: `#/`, `#/collection/<category>`, `#/product/<slug>`, `#/house`, `#/care`, `#/thanks`, `#/about`).
 - `products.json`: the catalogue the site renders. Every product has `supplier` (`caspar` or `printify`) and `supplier_product_id`.
 - `assets/`: brand marks and cream-background product images (`tools/build_images.py` rebuilds them from the design files).
 - `scripts/sync-products.mjs`: refreshes `products.json` from the supplier APIs.
@@ -23,9 +23,20 @@ The live site never calls supplier APIs and holds no keys. To sync, add these **
 Notes:
 - Printify: product titles, mockup references and (if `sync_prices` is ticked) retail prices are pulled per product.
 - Caspar Create's public API (`https://casparcreate.com/api`, spec at `/api/openapi.yml`) currently covers **orders only**, so Caspar products are kept by hand in `products.json`; the script just verifies the credentials.
-- Prices are empty until real retail prices are set, so the site shows "Coming soon". There is no checkout yet.
 
 Never commit secrets.
+
+
+## Checkout (this branch only)
+
+The public site on `main` / GitHub Pages still has no checkout. This `stripe-checkout` branch wires **test-mode** Stripe Payment Links for the four priced pieces. Do not merge these test links to `main`, and do not point GitHub Pages at this branch.
+
+- Product pages use `stripe_link` when present (for later live links). Until then they fall back to `stripe_test_link` in `products.json`.
+- The Buy button opens the Stripe Payment Link. Size is collected on the product page and again on Stripe for apparel (the beanie is one size). After payment, Stripe redirects to `#/thanks`.
+- Test cards: use Stripe’s test numbers (for example `4242 4242 4242 4242`). No real payment is taken.
+- To go live later: complete Stripe onboarding, authorise live mode, create live Payment Links, put those URLs in `stripe_link`, and only then merge to `main`.
+
+Never commit Stripe secret keys.
 
 ## What this merge keeps
 
