@@ -236,6 +236,36 @@
       "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
     },
     {
+      "slug": "wordmark-cap-espresso",
+      "name": "ETTORE Wordmark Cap",
+      "colour": "Espresso",
+      "audience": "all",
+      "category": "accessories",
+      "price": 590,
+      "summary": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
+      "details": [
+        "Washed pigment-dyed cotton",
+        "Fine cream ETTORE wordmark centred on the front",
+        "Adjustable strap",
+        "One size"
+      ],
+      "supplier": "printify",
+      "supplier_product_id": null,
+      "base_garment": "Adams LP101 dad cap, Espresso",
+      "decoration": "Cream ETTORE wordmark centred on the front",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "images": [
+        "assets/products/wordmark-cap-espresso.jpg"
+      ],
+      "thumb": "assets/products/wordmark-cap-espresso-sm.jpg",
+      "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size."
+    },
+    {
       "slug": "signature-sweatpants-latte",
       "name": "Signature Sweatpants",
       "colour": "Latte",
