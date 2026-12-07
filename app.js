@@ -167,55 +167,193 @@
     }</div></section>`;
   }
 
+
   function colourSiblings(p) {
     return DATA.products.filter((x) => x.name === p.name);
+  }
+
+  function productSizes(p) {
+    if (p.sizes && p.sizes.length) return p.sizes;
+    return p.category === "accessories" ? ["One size"] : ["XS", "S", "M", "L", "XL"];
+  }
+
+  function isCover(p) {
+    return /arc-tee|ivory-set|cocoa-quarter-zip/.test(p.slug);
+  }
+
+  function savedSet() {
+    try { return new Set(JSON.parse(localStorage.getItem("ettore-saved") || "[]")); }
+    catch { return new Set(); }
+  }
+  function writeSaved(set) {
+    localStorage.setItem("ettore-saved", JSON.stringify([...set]));
+  }
+
+  function heartSvg() {
+    return `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`;
+  }
+  function chevron(dir) {
+    const d = dir === "left" ? "M15 18 9 12l6-6" : "M9 18l6-6-6-6";
+    return `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="${d}"/></svg>`;
+  }
+  function plusSvg() {
+    return `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M5 12h14M12 5v14"/></svg>`;
+  }
+  function appleMark() {
+    return `<svg viewBox="0 0 14 17" class="h-4 w-3.5" width="14" height="17" fill="currentColor" aria-hidden="true"><path d="M11.4 8.9c0-2 1.6-3 1.7-3.1-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7s-1.6-.7-2.6-.7c-1.4 0-2.6.8-3.3 2-1.4 2.5-.4 6.1 1 8.1.7 1 1.5 2 2.5 2 1 0 1.4-.7 2.6-.7s1.5.7 2.6.6c1.1 0 1.8-.9 2.4-1.8.8-1.1 1.1-2.1 1.1-2.2-.1 0-2.1-.8-2.1-3.3zM9.6 3.1c.5-.7.9-1.6.8-2.5-.8 0-1.7.5-2.3 1.2-.5.6-.9 1.5-.8 2.4.9.1 1.7-.4 2.3-1.1z"/></svg>`;
+  }
+
+  function alsoCard(p, saved) {
+    const cover = isCover(p) ? " cover" : "";
+    const on = saved.has(p.slug) ? "true" : "false";
+    return `
+      <article class="also-card">
+        <div class="ph">
+          <a href="#/product/${esc(p.slug)}">
+            <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="ETTORE ${esc(p.name)}" class="${cover.trim()}" width="600" height="800">
+          </a>
+          <span class="badge">New</span>
+          <button type="button" class="heart" data-save="${esc(p.slug)}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
+        </div>
+        <a class="meta" href="#/product/${esc(p.slug)}">
+          <h3>${esc(p.name)}</h3>
+          <p class="sum">${esc(priceText(p))}</p>
+        </a>
+      </article>`;
   }
 
   function product(slug) {
     const p = bySlug(slug);
     if (!p) return notFound();
+    const saved = savedSet();
     const siblings = colourSiblings(p);
-    const related = DATA.products.filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 4);
-    const more = related.length ? related : DATA.products.filter((x) => x.price && x.slug !== p.slug).slice(0, 4);
-    const sw = siblings.length > 1 ? `<div class="swatches">${siblings.map((s) =>
-      `<a class="sw ${s.slug === p.slug ? "on" : ""}" href="#/product/${esc(s.slug)}" title="${esc(s.colour)}" aria-label="${esc(s.colour)}" style="background:${SWATCH[s.colour] || "#E8DFD0"}"></a>`).join("")}</div>
-      <div class="sw-label">Colour: ${esc(p.colour)}</div>` : "";
-    const sizes = (p.sizes && p.sizes.length) ? `
-      <div class="size-label">Size</div>
-      <div class="sizes" role="group" aria-label="Size">
-        ${p.sizes.map((s) => {
-          const on = p.sizes.length === 1 || s === "M";
-          return `<button type="button" class="size" aria-pressed="${on ? "true" : "false"}">${esc(s)}</button>`;
-        }).join("")}
-      </div>` : "";
-    const facts = (p.details && p.details.length)
-      ? `<ul class="detail-list">${p.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>`
-      : `<dl class="details">
-          <div><dt>Detail</dt><dd>${esc(p.decoration || "")}</dd></div>
-          <div><dt>Colour</dt><dd>${esc(p.colour)}</dd></div>
-          <div><dt>Made</dt><dd>To order</dd></div>
-        </dl>`;
-    const blurb = p.summary || p.description || "";
+    const sizes = productSizes(p);
+    const oneSize = sizes.length === 1;
+    const images = p.images && p.images.length ? p.images : [p.thumb];
+    const rest = DATA.products.filter((x) => x.slug !== p.slug);
+    const look = [...rest.filter((x) => x.category === p.category), ...rest.filter((x) => x.category !== p.category)].slice(0, 5);
+    const audience = p.audience === "men" ? "men" : p.audience === "women" ? "women" : "accessories";
+    const audienceLabel = p.audience === "men" ? "Men" : p.audience === "women" ? "Women" : "Accessories";
+    const details = (p.details && p.details.length) ? p.details : [p.decoration, p.colour && `Colour: ${p.colour}`].filter(Boolean);
+    const summary = p.summary || p.description || "";
+    const swatches = siblings.length
+      ? siblings.map((s) => {
+          const href = s.slug === p.slug ? "" : `href="#/product/${esc(s.slug)}"`;
+          const tag = s.slug === p.slug ? "span" : "a";
+          return `<${tag} class="pdp-chip${s.slug === p.slug ? " on" : ""}" ${href} title="${esc(s.colour)}" aria-label="${esc(s.colour)}" style="background:${SWATCH[s.colour] || "#E8DFD0"}"></${tag}>`;
+        }).join("")
+      : `<span class="pdp-chip on" style="background:${SWATCH[p.colour] || "#E8DFD0"}" aria-hidden="true"></span>`;
+
+    const galleryBtns = images.length > 1 ? `
+      <button type="button" class="pdp-nav prev" data-step="-1" aria-label="Previous photo">${chevron("left")}</button>
+      <button type="button" class="pdp-nav next" data-step="1" aria-label="Next photo">${chevron("right")}</button>` : "";
+    const dots = images.length > 1 ? `<div class="pdp-dots" aria-hidden="true">${images.map((_, i) => `<button type="button" data-index="${i}" class="${i === 0 ? "on" : ""}" aria-label="Photo ${i + 1}"></button>`).join("")}</div>` : "";
+
+    const lookSlide = look[0] ? `
+      <section class="look" data-look>
+        <h2 class="gp-display">Shop the look</h2>
+        <p class="count"><span data-look-index>1</span> / ${look.length}</p>
+        <div class="look-frame">
+          <a data-look-link href="#/product/${esc(look[0].slug)}">
+            <img data-look-img src="${esc(look[0].images[0])}" alt="${esc(look[0].name)}" class="${isCover(look[0]) ? "cover" : ""}">
+          </a>
+          <button type="button" class="look-nav prev" data-look-step="-1" aria-label="Previous piece">${chevron("left")}</button>
+          <button type="button" class="look-nav next" data-look-step="1" aria-label="Next piece">${chevron("right")}</button>
+        </div>
+        <div class="look-meta">
+          <a data-look-name href="#/product/${esc(look[0].slug)}">${esc(look[0].name)}</a>
+          <button type="button" class="look-bag" disabled aria-label="Available soon">${`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`}</button>
+        </div>
+      </section>` : "";
+
     return `
-    <article class="pdp">
-      <div class="pdp-media"><img src="${esc(p.images[0])}" alt="ETTORE ${esc(p.name)} in ${esc(p.colour)}" width="1200" height="1500"></div>
-      <div class="pdp-info fade">
-        <div class="crumbs"><a href="#/collection">Collection</a> &nbsp;/&nbsp; <a href="${hrefFor("all", p.category)}">${esc(catLabel(p.category))}</a></div>
-        <h1>${esc(p.name)}</h1>
-        <div class="colour">${esc(p.colour)}</div>
-        ${sw}
-        <div class="${priced(p) ? "price" : "status"}">${esc(priceText(p))}</div>
-        <p class="desc">${esc(blurb)}</p>
-        ${sizes}
-        <button class="btn btn-dark" disabled>Available soon</button>
-        ${p.preview ? `<p class="preview-note">Design preview. Final placement may differ.</p>` : ""}
-        ${facts}
+    <div class="pdp-page" data-product data-images='${esc(JSON.stringify(images))}' data-look='${esc(JSON.stringify(look.map((x) => ({ slug: x.slug, name: x.name, image: x.images[0], cover: isCover(x) }))))}'>
+      <div class="pdp-shell">
+        <div class="pdp-gallery" data-gallery>
+          <img data-main-img src="${esc(images[0])}" alt="ETTORE ${esc(p.name)}" width="1200" height="1500">
+          <span class="pdp-new">New</span>
+          <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
+          ${galleryBtns}
+        </div>
+        <div class="pdp-info">
+          ${dots}
+          <h1>${esc(p.name)}</h1>
+          <p class="pdp-sum">${esc(priceText(p))}</p>
+          <div class="pdp-row">
+            <span>Colour</span>
+            <span class="pdp-swatches"><span>${esc(p.colour)}</span>${swatches}</span>
+          </div>
+          <div class="pdp-size${oneSize ? " open" : ""}" id="size-row">
+            <button type="button" class="pdp-size-toggle" aria-expanded="${oneSize ? "true" : "false"}">
+              <span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Select size"}</span>
+              ${chevron("right")}
+            </button>
+            <div class="pdp-sizes" role="group" aria-label="Size">
+              ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
+            </div>
+          </div>
+          <button type="button" class="pdp-cta" disabled>Available soon</button>
+          <div class="pdp-express">
+            <button type="button" class="pdp-paypal" disabled aria-disabled="true" tabindex="-1"><span class="pay">Pay</span><span class="pal">Pal</span></button>
+            <button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>
+          </div>
+          <p class="pdp-note">Available soon.</p>
+          <div class="pdp-acc">
+            <div class="pdp-acc-item open" data-acc="details">
+              <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
+              <div class="pdp-acc-body">
+                ${summary ? `<p>${esc(summary)}</p>` : ""}
+                <ul>${details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+                ${p.preview ? `<p style="margin-top:.75rem">Design preview. Final placement may differ.</p>` : ""}
+              </div>
+            </div>
+            <div class="pdp-acc-item" data-acc="shipping">
+              <button type="button" class="acc" aria-expanded="false">Packaging, shipping &amp; returns ${plusSvg()}</button>
+              <div class="pdp-acc-body">
+                <p>Complimentary shipping, worldwide, in signature packaging.</p>
+                <p class="mt-2" style="margin-top:.5rem">The atelier ships within three working days. Unworn pieces return within thirty days.</p>
+              </div>
+            </div>
+            <div class="pdp-acc-item" data-acc="contact">
+              <button type="button" class="acc" aria-expanded="false">Contact us ${plusSvg()}</button>
+              <div class="pdp-acc-body">
+                <p>Client care replies within two working days.</p>
+                <a href="#/care">Write to the house</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-    </article>
-    <section class="related"><div class="wrap">
-      <div class="section-head"><h2>You may also like</h2><div class="rule"></div></div>
-      <div class="grid">${more.map((x) => card(x)).join("")}</div>
-    </div></section>`;
+      ${lookSlide}
+      ${look.length ? `
+      <section class="also">
+        <h2>You may also like</h2>
+        <span class="rule"></span>
+        <div class="also-grid">${look.map((x) => alsoCard(x, saved)).join("")}</div>
+      </section>` : ""}
+      <nav class="pdp-crumbs" aria-label="Breadcrumb">
+        <a href="#/collection/${audience}">${esc(audienceLabel)}</a>
+        <span aria-hidden="true">|</span>
+        <a href="${hrefFor("all", p.category)}">${esc(catLabel(p.category))}</a>
+        <span aria-hidden="true">|</span>
+        <span class="here">${esc(p.name)}</span>
+      </nav>
+      <section class="join">
+        <p class="kicker">Join the house of Ettore</p>
+        <p class="lead">Sign up to stay up to date on the collection, and the next line.</p>
+        <form id="join-form">
+          <div class="row">
+            <label class="skip" for="house-email">Email</label>
+            <input id="house-email" type="email" placeholder="Enter your email address" required>
+            <button type="submit" aria-label="Join">${chevron("right")}</button>
+          </div>
+          <p class="err" hidden></p>
+        </form>
+      </section>
+      <div class="pdp-sticky">
+        <button type="button" disabled>Available soon</button>
+      </div>
+    </div>`;
   }
 
   function house() {
@@ -326,13 +464,8 @@
     if (saved) saved.remove();
   }
 
+
   function bindUi() {
-    main.querySelectorAll(".size").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        main.querySelectorAll(".size").forEach((b) => b.setAttribute("aria-pressed", "false"));
-        btn.setAttribute("aria-pressed", "true");
-      });
-    });
     const form = document.getElementById("care-form");
     if (form) {
       form.addEventListener("submit", (event) => {
@@ -348,6 +481,119 @@
           return;
         }
         form.outerHTML = `<p class="serif" style="font-size:28px;margin-top:24px">Received. We will write to ${esc(email)}.</p>`;
+      });
+    }
+
+    const page = main.querySelector("[data-product]");
+    if (!page) return;
+
+    const images = JSON.parse(page.dataset.images || "[]");
+    let imgIndex = 0;
+    const mainImg = page.querySelector("[data-main-img]");
+    const dots = [...page.querySelectorAll(".pdp-dots button")];
+    function show(i) {
+      if (!images.length) return;
+      imgIndex = (i + images.length) % images.length;
+      mainImg.src = images[imgIndex];
+      dots.forEach((d, n) => d.classList.toggle("on", n === imgIndex));
+    }
+    page.querySelectorAll("[data-step]").forEach((btn) => btn.addEventListener("click", () => show(imgIndex + Number(btn.dataset.step))));
+    dots.forEach((d) => d.addEventListener("click", () => show(Number(d.dataset.index))));
+    const gallery = page.querySelector("[data-gallery]");
+    let touchX = 0;
+    if (gallery && images.length > 1) {
+      gallery.addEventListener("touchstart", (e) => { touchX = e.touches[0].clientX; }, { passive: true });
+      gallery.addEventListener("touchend", (e) => {
+        const delta = e.changedTouches[0].clientX - touchX;
+        if (delta > 48) show(imgIndex - 1);
+        if (delta < -48) show(imgIndex + 1);
+      }, { passive: true });
+    }
+
+    const sizeBox = page.querySelector(".pdp-size");
+    const sizeToggle = page.querySelector(".pdp-size-toggle");
+    const sizeLabel = page.querySelector("[data-size-label]");
+    if (sizeToggle) {
+      sizeToggle.addEventListener("click", () => {
+        const open = !sizeBox.classList.contains("open");
+        sizeBox.classList.toggle("open", open);
+        sizeToggle.setAttribute("aria-expanded", String(open));
+      });
+    }
+    page.querySelectorAll(".pdp-sizes .size").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
+        btn.setAttribute("aria-pressed", "true");
+        if (sizeLabel) sizeLabel.textContent = "Size: " + btn.textContent;
+      });
+    });
+
+    page.querySelectorAll(".pdp-acc-item .acc").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".pdp-acc-item");
+        const open = !item.classList.contains("open");
+        page.querySelectorAll(".pdp-acc-item").forEach((el) => {
+          el.classList.remove("open");
+          el.querySelector(".acc").setAttribute("aria-expanded", "false");
+        });
+        if (open) {
+          item.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    function bindHearts() {
+      page.querySelectorAll("[data-save]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const set = savedSet();
+          const slug = btn.dataset.save;
+          if (set.has(slug)) set.delete(slug); else set.add(slug);
+          writeSaved(set);
+          page.querySelectorAll(`[data-save="${slug}"]`).forEach((b) => b.setAttribute("aria-pressed", String(set.has(slug))));
+        });
+      });
+    }
+    bindHearts();
+
+    const look = JSON.parse(page.dataset.look || "[]");
+    let lookIndex = 0;
+    const lookRoot = page.querySelector("[data-look]");
+    if (lookRoot && look.length) {
+      const img = lookRoot.querySelector("[data-look-img]");
+      const name = lookRoot.querySelector("[data-look-name]");
+      const link = lookRoot.querySelector("[data-look-link]");
+      const idx = lookRoot.querySelector("[data-look-index]");
+      function showLook(i) {
+        lookIndex = (i + look.length) % look.length;
+        const item = look[lookIndex];
+        img.src = item.image;
+        img.alt = item.name;
+        img.classList.toggle("cover", !!item.cover);
+        name.textContent = item.name;
+        name.setAttribute("href", "#/product/" + item.slug);
+        link.setAttribute("href", "#/product/" + item.slug);
+        if (idx) idx.textContent = String(lookIndex + 1);
+      }
+      lookRoot.querySelectorAll("[data-look-step]").forEach((btn) => {
+        btn.addEventListener("click", () => showLook(lookIndex + Number(btn.dataset.lookStep)));
+      });
+    }
+
+    const join = document.getElementById("join-form");
+    if (join) {
+      join.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const email = join.querySelector("input").value.trim();
+        const err = join.querySelector(".err");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          err.hidden = false;
+          err.textContent = "Enter a valid email.";
+          return;
+        }
+        join.outerHTML = `<p class="thanks">You are on the list. We write rarely.</p>`;
       });
     }
   }
