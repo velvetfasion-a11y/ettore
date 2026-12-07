@@ -202,6 +202,40 @@
       "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
     },
     {
+      "slug": "wordmark-tee-natural-raw",
+      "name": "ETTORE Wordmark Tee",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "tops",
+      "price": 990,
+      "summary": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "details": [
+        "Organic cotton, Stanley/Stella Sparker 2.0",
+        "Substantial, heavyweight feel",
+        "Brown ETTORE wordmark on the chest",
+        "ETTORE label printed inside the neck"
+      ],
+      "supplier": "shirtigo",
+      "supplier_product_id": "4682687",
+      "base_garment": "Stanley/Stella Sparker 2.0 tee STTU171",
+      "decoration": "Brown ETTORE wordmark on the chest; ETTORE label printed inside the neck",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/wordmark-tee-natural-raw.jpg"
+      ],
+      "thumb": "assets/products/wordmark-tee-natural-raw-sm.jpg",
+      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
+    },
+    {
       "slug": "signature-sweatpants-latte",
       "name": "Signature Sweatpants",
       "colour": "Latte",
