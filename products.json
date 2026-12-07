@@ -1,22 +1,32 @@
 {
   "brand": "ETTORE",
   "updated": "2026-12-07",
+  "audiences": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "women",
+      "label": "Women"
+    },
+    {
+      "id": "men",
+      "label": "Men"
+    }
+  ],
   "categories": [
     {
       "id": "tops",
       "label": "Tops"
     },
     {
-      "id": "quarter-zips",
-      "label": "Knitwear & Quarter-zips"
+      "id": "sets",
+      "label": "Sets"
     },
     {
-      "id": "pants",
-      "label": "Pants"
-    },
-    {
-      "id": "outerwear",
-      "label": "Outerwear"
+      "id": "bottoms",
+      "label": "Trousers"
     },
     {
       "id": "accessories",
@@ -25,53 +35,252 @@
   ],
   "products": [
     {
-      "slug": "monogram-quarter-zip-brown",
-      "name": "Monogram Quarter-Zip",
-      "colour": "Brown",
-      "category": "quarter-zips",
-      "supplier": "printify",
-      "supplier_product_id": "6b16d2359036a054c40c0339",
-      "base_garment": "Independent Trading Co. quarter-zip pullover",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "A rich brown quarter-zip with a stand collar and a small gold double-E monogram on the left chest. Made to be worn over a collared shirt or on its own.",
-      "images": [
-        "assets/products/monogram-quarter-zip-brown.jpg"
-      ],
-      "thumb": "assets/products/monogram-quarter-zip-brown-sm.jpg",
-      "price": null,
-      "currency": "SEK",
-      "status": "coming-soon",
-      "signature": true
-    },
-    {
-      "slug": "monogram-polo-natural-raw",
-      "name": "Monogram Polo",
-      "colour": "Natural Raw",
+      "slug": "sculpt-shoulder",
+      "name": "Polo",
+      "colour": "Ivory",
+      "audience": "women",
       "category": "tops",
+      "price": 2290,
+      "summary": "An ivory polo. A soft collar, two buttons, the monogram at the chest.",
+      "details": [
+        "Ivory piqué",
+        "Ribbed collar and cuff",
+        "Two-button placket",
+        "House monogram embroidered at the chest"
+      ],
       "supplier": "caspar",
       "supplier_product_id": "2172215",
       "base_garment": "Stanley/Stella Prepster 2.0 polo",
-      "decoration": "Embroidered ETTORE monogram, left chest",
-      "description": "A clean natural-raw piqué polo with a tonal embroidered monogram. Understated, crisp, made for summers by the water.",
-      "images": [
-        "assets/products/monogram-polo-natural-raw.jpg"
-      ],
-      "thumb": "assets/products/monogram-polo-natural-raw-sm.jpg",
-      "price": null,
+      "decoration": "House monogram embroidered at the chest",
       "currency": "SEK",
-      "status": "coming-soon",
-      "signature": true
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/sculpt-shoulder.jpg"
+      ],
+      "thumb": "assets/products/sculpt-shoulder-sm.jpg",
+      "description": "An ivory polo. A soft collar, two buttons, the monogram at the chest."
+    },
+    {
+      "slug": "curve-quarter-zip",
+      "name": "Curve Quarter Zip",
+      "colour": "Cocoa",
+      "audience": "women",
+      "category": "tops",
+      "price": 2490,
+      "summary": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
+      "details": [
+        "Cocoa jersey",
+        "Gold-tone quarter zip",
+        "Ribbed collar, cuff, and hem",
+        "Monogram embroidered at the chest"
+      ],
+      "supplier": "printify",
+      "supplier_product_id": "6b16d2359036a054c40c0339",
+      "base_garment": "Independent Trading Co. quarter-zip pullover",
+      "decoration": "Monogram embroidered at the chest",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/curve-quarter-zip.jpg"
+      ],
+      "thumb": "assets/products/curve-quarter-zip-sm.jpg",
+      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest."
+    },
+    {
+      "slug": "pleat-trouser",
+      "name": "Sweatpant",
+      "colour": "Ivory",
+      "audience": "women",
+      "category": "bottoms",
+      "price": 1790,
+      "summary": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh.",
+      "details": [
+        "Ivory jersey",
+        "Drawstring waist",
+        "Ribbed cuff",
+        "Ettore embroidered at the thigh"
+      ],
+      "supplier": "caspar",
+      "supplier_product_id": "2172222",
+      "base_garment": "Stanley/Stella Mover 2.0 jogger",
+      "decoration": "Ettore embroidered at the thigh",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/pleat-trouser.jpg"
+      ],
+      "thumb": "assets/products/pleat-trouser-sm.jpg",
+      "description": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh."
+    },
+    {
+      "slug": "monogram-cap",
+      "name": "Beanie",
+      "colour": "Ivory",
+      "audience": "all",
+      "category": "accessories",
+      "price": 790,
+      "sizes": [
+        "One size"
+      ],
+      "summary": "An ivory ribbed beanie. The monogram sits on the cuff.",
+      "details": [
+        "Ribbed knit",
+        "Folded cuff",
+        "Monogram embroidered on the cuff",
+        "One size"
+      ],
+      "supplier": "printify",
+      "supplier_product_id": null,
+      "base_garment": "Organic rib beanie",
+      "decoration": "Monogram embroidered on the cuff",
+      "note": "Printify draft 'ETTORE Monogram Beanie'; product id to be filled in by sync.",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "images": [
+        "assets/products/monogram-cap.jpg"
+      ],
+      "thumb": "assets/products/monogram-cap-sm.jpg",
+      "description": "An ivory ribbed beanie. The monogram sits on the cuff."
+    },
+    {
+      "slug": "arc-tee",
+      "name": "Arc Tee",
+      "colour": "Ivory",
+      "audience": "women",
+      "category": "tops",
+      "price": 1890,
+      "summary": "The house tee. A gold arc runs from shoulder to hem.",
+      "details": [
+        "Matte technical jersey",
+        "Gold-bound neckline and cuff",
+        "Sculpted side seam",
+        "Monogram embroidered at the chest"
+      ],
+      "supplier": null,
+      "supplier_product_id": null,
+      "base_garment": null,
+      "decoration": "Monogram embroidered at the chest",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/arc-tee.jpg"
+      ],
+      "thumb": "assets/products/arc-tee-sm.jpg",
+      "description": "The house tee. A gold arc runs from shoulder to hem."
+    },
+    {
+      "slug": "ivory-set",
+      "name": "The Ivory Set",
+      "colour": "Ivory",
+      "audience": "women",
+      "category": "sets",
+      "price": 3480,
+      "summary": "The arc tee with its pleat trouser, cut to be worn as one line.",
+      "details": [
+        "Tee and trouser, sized together",
+        "Matte technical jersey",
+        "Gold arc and house monogram",
+        "Two hundred less than the pieces apart"
+      ],
+      "supplier": null,
+      "supplier_product_id": null,
+      "base_garment": null,
+      "decoration": "Gold arc and house monogram",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/ivory-set.jpg"
+      ],
+      "thumb": "assets/products/ivory-set-sm.jpg",
+      "description": "The arc tee with its pleat trouser, cut to be worn as one line."
+    },
+    {
+      "slug": "cocoa-quarter-zip",
+      "name": "Cocoa Quarter Zip",
+      "colour": "Cocoa",
+      "audience": "men",
+      "category": "tops",
+      "price": 2690,
+      "summary": "The curve seam, recut in cocoa. A gold zip, a quiet collar.",
+      "details": [
+        "Matte technical jersey in cocoa",
+        "Gold-tone zipper",
+        "Curved chest panel",
+        "The first piece of the men’s line"
+      ],
+      "supplier": null,
+      "supplier_product_id": null,
+      "base_garment": null,
+      "decoration": "Gold-tone zipper",
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "images": [
+        "assets/products/cocoa-quarter-zip.jpg"
+      ],
+      "thumb": "assets/products/cocoa-quarter-zip-sm.jpg",
+      "description": "The curve seam, recut in cocoa. A gold zip, a quiet collar."
     },
     {
       "slug": "signature-sweatpants-latte",
       "name": "Signature Sweatpants",
       "colour": "Latte",
-      "category": "pants",
+      "audience": "all",
+      "category": "bottoms",
       "supplier": "caspar",
       "supplier_product_id": "2172221",
       "base_garment": "Stanley/Stella Mover 2.0 jogger",
       "decoration": "Embroidered ETTORE wordmark, front left leg",
       "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
+      "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
       "images": [
         "assets/products/signature-sweatpants-latte.jpg"
       ],
@@ -79,18 +288,22 @@
       "price": null,
       "currency": "SEK",
       "status": "coming-soon",
-      "signature": true
+      "signature": false,
+      "sizes": [],
+      "details": []
     },
     {
       "slug": "monogram-zip-jacket-desert-dust",
       "name": "Monogram Zip Jacket",
       "colour": "Desert Dust",
-      "category": "outerwear",
+      "audience": "all",
+      "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": "2172224",
       "base_garment": "Stanley/Stella Trailer 2.0 zip-through",
       "decoration": "Embroidered ETTORE monogram, left chest",
       "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
+      "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
       "images": [
         "assets/products/monogram-zip-jacket-desert-dust.jpg"
       ],
@@ -98,18 +311,22 @@
       "price": null,
       "currency": "SEK",
       "status": "coming-soon",
-      "signature": true
+      "signature": false,
+      "sizes": [],
+      "details": []
     },
     {
       "slug": "monogram-quarter-zip-desert-dust",
       "name": "Monogram Quarter-Zip",
       "colour": "Desert Dust",
-      "category": "quarter-zips",
+      "audience": "all",
+      "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": "2172217",
       "base_garment": "Stanley/Stella Trucker 2.0 quarter-zip",
       "decoration": "Embroidered ETTORE monogram, left chest",
       "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with an embroidered monogram on the left chest.",
+      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with an embroidered monogram on the left chest.",
       "images": [
         "assets/products/monogram-quarter-zip-desert-dust.jpg"
       ],
@@ -117,37 +334,22 @@
       "price": null,
       "currency": "SEK",
       "status": "coming-soon",
-      "signature": false
-    },
-    {
-      "slug": "signature-sweatpants-natural-raw",
-      "name": "Signature Sweatpants",
-      "colour": "Natural Raw",
-      "category": "pants",
-      "supplier": "caspar",
-      "supplier_product_id": "2172222",
-      "base_garment": "Stanley/Stella Mover 2.0 jogger",
-      "decoration": "Embroidered ETTORE wordmark, front left leg",
-      "description": "Natural raw sweatpants with the ETTORE wordmark embroidered on the left leg. Pairs with every piece in the collection.",
-      "images": [
-        "assets/products/signature-sweatpants-natural-raw.jpg"
-      ],
-      "thumb": "assets/products/signature-sweatpants-natural-raw-sm.jpg",
-      "price": null,
-      "currency": "SEK",
-      "status": "coming-soon",
-      "signature": false
+      "signature": false,
+      "sizes": [],
+      "details": []
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
       "name": "Cropped Zip Hoodie",
       "colour": "Coffee",
+      "audience": "all",
       "category": "tops",
       "supplier": "printify",
       "supplier_product_id": null,
       "base_garment": "Lane Seven cropped zip hoodie (Printify)",
       "decoration": "Gold ETTORE monogram, left chest (preview)",
       "description": "A cropped zip hoodie in deep coffee with a gold monogram. Design preview.",
+      "summary": "A cropped zip hoodie in deep coffee with a gold monogram. Design preview.",
       "images": [
         "assets/products/cropped-zip-hoodie-coffee.jpg"
       ],
@@ -156,19 +358,23 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
-      "note": "Design preview: Printify currently prints this style on the back only, so the chest monogram shown is not yet producible. No Printify product saved yet.",
+      "sizes": [],
+      "details": [],
+      "note": "Design preview: Printify currently prints this style on the back only.",
       "preview": true
     },
     {
       "slug": "monogram-crewneck-natural-raw",
       "name": "Monogram Crewneck",
       "colour": "Natural Raw",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE crewneck in natural raw, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE crewneck in natural raw, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-natural-raw.jpg"
       ],
@@ -177,18 +383,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-crewneck-latte",
       "name": "Monogram Crewneck",
       "colour": "Latte",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE crewneck in latte, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE crewneck in latte, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-latte.jpg"
       ],
@@ -197,18 +407,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-crewneck-desert-dust",
       "name": "Monogram Crewneck",
       "colour": "Desert Dust",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-desert-dust.jpg"
       ],
@@ -217,18 +431,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-crewneck-heritage-brown",
       "name": "Monogram Crewneck",
       "colour": "Heritage Brown",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE crewneck in heritage brown, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE crewneck in heritage brown, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-heritage-brown.jpg"
       ],
@@ -237,18 +455,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-hoodie-natural-raw",
       "name": "Monogram Hoodie",
       "colour": "Natural Raw",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE hoodie in natural raw, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE hoodie in natural raw, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-natural-raw.jpg"
       ],
@@ -257,18 +479,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-hoodie-latte",
       "name": "Monogram Hoodie",
       "colour": "Latte",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE hoodie in latte, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE hoodie in latte, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-latte.jpg"
       ],
@@ -277,18 +503,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-hoodie-desert-dust",
       "name": "Monogram Hoodie",
       "colour": "Desert Dust",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-desert-dust.jpg"
       ],
@@ -297,18 +527,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-hoodie-heritage-brown",
       "name": "Monogram Hoodie",
       "colour": "Heritage Brown",
+      "audience": "all",
       "category": "tops",
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE hoodie in heritage brown, with a small gold monogram embroidered on the left chest.",
+      "summary": "The ETTORE hoodie in heritage brown, with a small gold monogram embroidered on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-heritage-brown.jpg"
       ],
@@ -317,18 +551,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
+      "sizes": [],
+      "details": [],
       "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
     },
     {
       "slug": "monogram-cap-ivory",
       "name": "Monogram Cap",
       "colour": "Ivory",
+      "audience": "all",
       "category": "accessories",
       "supplier": "printify",
       "supplier_product_id": null,
       "base_garment": "Printify cap",
       "decoration": "ETTORE monogram, front",
       "description": "An ivory six-panel cap with the ETTORE double-E monogram on the front.",
+      "summary": "An ivory six-panel cap with the ETTORE double-E monogram on the front.",
       "images": [
         "assets/products/monogram-cap-ivory.jpg"
       ],
@@ -337,18 +575,22 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
-      "note": "Printify draft 'ETTORE Monogram Cap' (Dec 6); product id to be filled in by sync."
+      "sizes": [],
+      "details": [],
+      "note": "Printify draft 'ETTORE Monogram Cap'; product id to be filled in by sync."
     },
     {
       "slug": "signature-tote-natural",
       "name": "Signature Tote",
       "colour": "Natural",
+      "audience": "all",
       "category": "accessories",
       "supplier": "printify",
       "supplier_product_id": null,
       "base_garment": "Printify tote bag",
       "decoration": "ETTORE monogram and wordmark",
       "description": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
+      "summary": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
       "images": [
         "assets/products/signature-tote-natural.jpg"
       ],
@@ -357,7 +599,9 @@
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
-      "note": "Printify draft 'ETTORE Signature Tote' (Dec 6); product id to be filled in by sync."
+      "sizes": [],
+      "details": [],
+      "note": "Printify draft 'ETTORE Signature Tote'; product id to be filled in by sync."
     }
   ]
 }

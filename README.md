@@ -26,3 +26,7 @@ Notes:
 - Prices are empty until real retail prices are set, so the site shows "Coming soon". There is no checkout yet.
 
 Never commit secrets.
+
+## What this merge keeps
+
+The home, cream header, product-page layout and typography follow the GitHub Pages site Julia screenshotted. The hamburger opens her Grok house drawer (Women, Men, Accessories, Tops, Sets, Trousers, The house, Client care). House, Care and Legal pages, her lifestyle photographs, and her priced pieces (Polo, Curve Quarter Zip, Sweatpant, Beanie, plus Arc Tee, The Ivory Set and the men’s Cocoa Quarter Zip) are taken from her source. Extra Caspar/Printify pieces stay in the collection as Coming soon. `products.json` still carries supplier ids; `scripts/sync-products.mjs` and `ci/sync-products.yml` are unchanged. The previous published site is on the `rebuild-v1` branch.

@@ -21,15 +21,9 @@
 <div class="announce">The Signature Collection · Coming soon</div>
 <header class="site-header">
   <div class="bar">
-    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
     <a href="#/" class="brand" aria-label="ETTORE home"><img src="assets/brand/ettore-wordmark-brown.png" alt="ETTORE" width="900" height="86"></a>
-    <nav id="nav" class="nav">
-      <a href="#/collection" data-nav="collection">Collection</a>
-      <a href="#/collection/quarter-zips" data-nav="quarter-zips">Quarter-zips</a>
-      <a href="#/collection/pants" data-nav="pants">Pants</a>
-      <a href="#/about" data-nav="about">About</a>
-    </nav>
-    <a href="#/collection" class="bag-link" aria-label="Collection">Shop</a>
+    <a href="#/collection" class="bag-link" aria-label="Shop">Shop</a>
   </div>
 </header>
 <main id="main" tabindex="-1"></main>
@@ -38,11 +32,40 @@
   <img class="foot-word" src="assets/brand/ettore-wordmark-brown.png" alt="ETTORE" width="900" height="86" loading="lazy">
   <nav class="foot-nav">
     <a href="#/collection">Collection</a>
-    <a href="#/about">About</a>
-    <a href="#/collection/accessories">Accessories</a>
+    <a href="#/house">The house</a>
+    <a href="#/care">Client care</a>
   </nav>
-  <p class="fine">Sweden &nbsp;·&nbsp; © <span id="yr">2026</span> ETTORE</p>
+  <p class="fine">Sweden &nbsp;·&nbsp; © <span id="yr">2026</span> ETTORE &nbsp;·&nbsp; <a href="#/legal/privacy">Privacy</a> &nbsp;·&nbsp; <a href="#/legal/terms">Terms</a></p>
 </footer>
+
+<div id="drawer-root" class="drawer-root" hidden>
+  <button type="button" class="drawer-dim" aria-label="Close"></button>
+  <nav id="drawer" class="drawer" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-top">
+      <span class="drawer-mono" aria-hidden="true"></span>
+      <button type="button" class="drawer-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#/collection/women">Women</a></li>
+      <li><a href="#/collection/men">Men</a></li>
+      <li><a href="#/collection/accessories">Accessories</a></li>
+      <li><a href="#/collection/tops">Tops</a></li>
+      <li><a href="#/collection/sets">Sets</a></li>
+      <li><a href="#/collection/bottoms">Trousers</a></li>
+    </ul>
+    <div class="drawer-foot">
+      <button type="button" class="drawer-saved" id="saved-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Saved pieces
+      </button>
+      <a href="#/house">The house</a>
+      <a href="#/care">Client care</a>
+    </div>
+  </nav>
+</div>
+
 <script src="app.js" defer></script>
 </body>
 </html>

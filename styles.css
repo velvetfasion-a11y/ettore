@@ -28,13 +28,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nav.open{opacity:1;transform:none;pointer-events:auto}
 .nav a{font-family:var(--serif);font-size:24px;padding:10px 0;border-bottom:1px solid var(--line)}
 @media(min-width:900px){
-  .bar{grid-template-columns:1fr auto 1fr;padding:22px var(--pad)}
-  .menu-btn{display:none}
-  .brand{grid-column:2;grid-row:1}.brand img{width:200px}
-  .nav{position:static;grid-column:1;grid-row:1;flex-direction:row;gap:30px;padding:0;border:0;opacity:1;transform:none;pointer-events:auto;background:none}
-  .nav a{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:4px 0;border:0;border-bottom:1px solid transparent}
-  .nav a:hover,.nav a.active{border-bottom-color:var(--gold)}
-  .bag-link{grid-column:3}
+  .bar{padding:22px var(--pad)}
+  .brand img{width:200px}
 }
 
 main{min-height:60vh;outline:none}
@@ -163,3 +158,73 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:.01em;line-heig
 .fine{font-size:11px;color:var(--muted);letter-spacing:.08em}
 .fade{animation:fade .6s ease both}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Prices on cards */
+.card .price{font-size:13px;letter-spacing:.04em;color:var(--espresso);margin-top:6px}
+
+/* Her Grok hamburger drawer — layout, type and contrast as in her source */
+.drawer-root{position:fixed;inset:0;z-index:60}
+.drawer-dim{position:absolute;inset:0;background:rgba(58,42,34,.4);border:0;width:100%;height:100%;cursor:pointer}
+.drawer{position:absolute;top:0;left:0;display:flex;flex-direction:column;height:100%;width:100%;max-width:24rem;background:#f6f1ea;padding:16px 24px;color:#3a2a22}
+.drawer-top{display:flex;align-items:center;justify-content:space-between}
+.drawer-mono{display:inline-block;width:2.25rem;height:1.5rem;background:#a68456;
+  -webkit-mask:url("assets/brand/monogram.png") center / contain no-repeat;
+  mask:url("assets/brand/monogram.png") center / contain no-repeat}
+.drawer-close{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#3a2a22}
+.drawer-links{margin-top:40px;list-style:none}
+.drawer-links a{display:block;padding:8px 0;font-family:var(--serif);font-size:2.25rem;line-height:1.15;font-weight:400;color:#3a2a22}
+.drawer-foot{margin-top:auto;padding:24px 0;border-top:1px solid #d9cec2;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.drawer-foot a{color:#7a6556}
+.drawer-foot a:hover{color:#3a2a22}
+.drawer-saved{display:flex;align-items:center;gap:12px;color:#3a2a22;text-align:left}
+.saved-empty{padding:20px 0 8px;color:#7a6556;font-size:14px}
+
+/* Size picker */
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}
+.size{min-width:48px;height:44px;padding:0 14px;border:1px solid var(--line);background:var(--ivory);font-size:12px;letter-spacing:.08em;color:var(--espresso)}
+.size[aria-pressed=true]{border-color:var(--espresso);background:var(--cream)}
+.size:hover{border-color:var(--sand)}
+.size-label{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:18px}
+.pdp .price{font-family:var(--serif);font-size:28px;margin:20px 0 8px;color:var(--espresso);letter-spacing:.02em}
+.detail-list{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.detail-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+
+/* Collection filters */
+.filters-wrap{max-width:var(--max);margin:0 auto;padding:8px var(--pad) 0}
+.filters-row{display:flex;gap:8px;overflow-x:auto;padding:8px 0;scrollbar-width:none;justify-content:flex-start}
+.filters-row::-webkit-scrollbar{display:none}
+.filters-row + .filters-row{padding-top:0;padding-bottom:16px}
+@media(min-width:900px){.filters-row{justify-content:center}}
+.empty{text-align:center;color:var(--muted);padding:60px 0 40px;font-family:var(--serif);font-size:22px;font-style:italic}
+
+/* Editorial bands (her lifestyle photos, after the kept home blocks) */
+.editorial{position:relative}
+.editorial img.full{width:100%;height:18rem;object-fit:cover}
+@media(min-width:900px){.editorial img.full{height:24rem}}
+.editorial-caption{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ivory);background:rgba(59,42,32,.30);padding:24px}
+.editorial-caption h2{font-size:clamp(34px,5vw,60px);letter-spacing:.08em}
+.editorial-caption .rule{background:var(--gold);margin:20px auto 0}
+
+.house-split{display:grid;grid-template-columns:1fr}
+@media(min-width:900px){.house-split{grid-template-columns:1fr 1fr}}
+.house-split img{width:100%;height:20rem;object-fit:cover}
+@media(min-width:900px){.house-split img{height:36rem}}
+.house-copy{display:flex;flex-direction:column;justify-content:center;padding:56px var(--pad);background:var(--cream)}
+.house-copy p.body{max-width:28em;color:var(--muted);margin-top:22px}
+.house-figs{display:grid;grid-template-columns:1fr;gap:28px;padding:56px var(--pad);max-width:var(--max);margin:0 auto}
+@media(min-width:900px){.house-figs{grid-template-columns:repeat(3,1fr)}}
+.house-figs figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.house-figs figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.house-end{background:var(--cream);text-align:center;padding:80px var(--pad)}
+.house-end p{font-family:var(--serif);font-size:clamp(28px,4vw,40px);font-style:italic}
+
+.prose{max-width:760px;margin:0 auto;padding:70px var(--pad) 90px}
+.prose .eyebrow{margin-bottom:10px}
+.prose h1{font-size:clamp(40px,7vw,68px)}
+.prose h2{font-size:clamp(28px,4vw,40px);margin-top:48px}
+.prose p,.prose li{color:var(--muted);margin-top:14px;max-width:38em}
+.prose section{border-top:1px solid var(--line);margin-top:56px;padding-top:36px}
+.field{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.field input,.field textarea{display:block;width:100%;margin-top:8px;border:1px solid var(--line);background:transparent;padding:12px 14px;font:inherit;color:var(--text);outline:none}
+.form{margin-top:28px;display:flex;flex-direction:column;gap:16px;max-width:28em}
+body.drawer-open{overflow:hidden}
