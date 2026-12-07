@@ -274,7 +274,7 @@ body.drawer-open{overflow:hidden}
 .pdp-cta{margin-top:.5rem;width:100%;background:var(--p-espresso);color:#fbf7f2;padding:1rem 0;font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;border:0;cursor:default}
 .pdp-express{margin-top:.75rem;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .pdp-express button{height:3rem;display:flex;align-items:center;justify-content:center;gap:.35rem;font-size:.875rem;font-weight:500;cursor:default}
-.pdp-paypal{border:1px solid var(--p-ink);background:var(--p-ivory);gap:0}
+.pdp-paypal{border:1px solid var(--p-ink);background:var(--p-ivory);gap:0;letter-spacing:0}
 .pdp-paypal .pay{color:#003087}.pdp-paypal .pal{color:#009cde}
 .pdp-apple{background:#000;color:#fff;border:0}
 .pdp-note{margin-top:.5rem;text-align:center;font-size:.75rem;color:var(--p-mute)}

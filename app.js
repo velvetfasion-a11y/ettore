@@ -113,11 +113,7 @@
         <a class="btn btn-ghost" href="#/house">Discover the house</a>
       </div>
     </section>
-    <section class="section" style="padding-top:0">
-      <div class="wrap">
-        <img src="assets/catalog/ivory-set.jpg" alt="The ivory set" style="width:100%;aspect-ratio:3/2;object-fit:cover" loading="lazy">
-      </div>
-    </section>`;
+    `;
   }
 
   function hrefFor(audience, cat) {
@@ -140,16 +136,18 @@
 
   function matchesAudience(p, audience) {
     if (audience === "all") return true;
+    if (audience === "men") return p.audience === "men";
     return p.audience === audience || p.audience === "all";
   }
 
   function collection(a, b) {
     const { audience, cat } = parseFilters(a, b);
     const list = DATA.products.filter((p) => matchesAudience(p, audience) && (!cat || p.category === cat));
-    const audChips = (DATA.audiences || []).map((x) =>
+    const audChips = (DATA.audiences || []).filter((x) => x.id === "all" || DATA.products.some((p) => p.audience === x.id)).map((x) =>
       `<a class="chip ${audience === x.id ? "active" : ""}" href="${hrefFor(x.id, cat)}">${esc(x.label)}</a>`).join("");
+    const visibleCats = DATA.categories.filter((c) => DATA.products.some((p) => p.category === c.id));
     const catChips = [`<a class="chip ${cat ? "" : "active"}" href="${hrefFor(audience, null)}">All</a>`]
-      .concat(DATA.categories.map((c) => `<a class="chip ${cat === c.id ? "active" : ""}" href="${hrefFor(audience, c.id)}">${esc(c.label)}</a>`)).join("");
+      .concat(visibleCats.map((c) => `<a class="chip ${cat === c.id ? "active" : ""}" href="${hrefFor(audience, c.id)}">${esc(c.label)}</a>`)).join("");
     const title = cat ? catLabel(cat) : audience === "women" ? "Women" : audience === "men" ? "Men" : "The Collection";
     return `
     <section class="page-head"><div class="wrap fade">
@@ -178,7 +176,7 @@
   }
 
   function isCover(p) {
-    return /arc-tee|ivory-set|cocoa-quarter-zip/.test(p.slug);
+    return false;
   }
 
   function savedSet() {
@@ -465,6 +463,17 @@
   }
 
 
+  function updateNavAvailability() {
+    document.querySelectorAll("[data-need-audience]").forEach((el) => {
+      const id = el.dataset.needAudience;
+      el.hidden = !DATA.products.some((p) => p.audience === id);
+    });
+    document.querySelectorAll("[data-need-category]").forEach((el) => {
+      const id = el.dataset.needCategory;
+      el.hidden = !DATA.products.some((p) => p.category === id);
+    });
+  }
+
   function bindUi() {
     const form = document.getElementById("care-form");
     if (form) {
@@ -625,6 +634,7 @@
     document.title = title;
     closeDrawer();
     bindUi();
+    updateNavAvailability();
     if (page === "care" && arg) {
       document.getElementById(arg)?.scrollIntoView();
     } else {
