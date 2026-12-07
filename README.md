@@ -30,6 +30,21 @@ Never commit secrets.
 
 ## Checkout
 
+### On-site checkout (Stripe Embedded Checkout)
+
+- Buy / Apple Pay on a product page opens `#/checkout/<slug>/<size>`, which mounts Stripe Embedded Checkout
+  (`ui_mode: embedded_page`) on the site. Apple Pay, Klarna, Link and cards show inside it
+  (Apple Pay in Safari 17+ / iOS 17+). `velvetfasion-a11y.github.io` is registered as a payment method domain.
+- Sessions are created by the Netlify Function in `checkout-api/` (deployed at
+  `https://ettore-checkout.netlify.app/api/checkout`). It only accepts the whitelisted slugs, prices and sizes,
+  answers CORS only for `https://velvetfasion-a11y.github.io`, and reads the key from the Netlify env secret
+  `STRIPE_SECRET_KEY_ETTORE_LIVE`. No key is in this repo.
+- The size is a prefilled required "Size" field in Checkout and is also stored as `size` metadata on the session
+  and the PaymentIntent. Shipping is free (SE + EU), phone is collected, and the return goes to `#/thanks`.
+- Fallback: the site asks `GET /api/checkout?health=1` first. Until the backend has its key, or if anything fails,
+  buttons go to the Stripe payment links in `products.json` (`stripe_link`).
+- Deploy the backend: `cd checkout-api && netlify deploy --prod --site dd6afbcc-0256-47be-8c5e-548291c22b7a --dir public --functions netlify/functions --no-build`
+
 The public site uses **live** Stripe Payment Links on the ETTORE account. The Buy button on a product page opens `stripe_link` when that product has one. Coming-soon pieces without a price stay disabled.
 
 - Size is chosen on the product page. Stripe also asks for size on apparel links (the beanie and the wordmark cap are one size).

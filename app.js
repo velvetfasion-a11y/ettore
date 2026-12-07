@@ -1,6 +1,9 @@
 /* ETTORE storefront — merged from the current GitHub Pages look and her Grok house. */
 (() => {
   const main = document.getElementById("main");
+  // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
+  const CHECKOUT_API = "https://ettore-checkout.netlify.app/api/checkout";
+  const STRIPE_PK = "pk_live_51Uk6l3Pc80AOEZ95TF3oyxjBfJ9vXEjbuxInvTXNwzYV53eH7SyqmhD8sdC22Z1yhpjVfTFQY9qdzEDD5f418FKi00lpf8gCYl";
   const menuBtn = document.querySelector(".menu-btn");
   const drawerRoot = document.getElementById("drawer-root");
   const SWATCH = {
@@ -289,13 +292,14 @@
             </div>
           </div>
           ${checkoutUrl
-            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
+            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
             : `<button type="button" class="pdp-cta" disabled>Available soon</button>`}
           <div class="pdp-express">
-            <button type="button" class="pdp-paypal" disabled aria-disabled="true" tabindex="-1"><span class="pay">Pay</span><span class="pal">Pal</span></button>
-            <button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>
+            ${checkoutUrl
+              ? `<button type="button" class="pdp-apple" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" aria-label="Buy with Apple Pay">${appleMark()} Pay</button>`
+              : `<button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>`}
           </div>
-          <p class="pdp-note">${checkoutUrl ? "Secure checkout with Stripe." : "Available soon."}</p>
+          <p class="pdp-note">${checkoutUrl ? "Secure checkout on this page with Stripe: card, Apple Pay, Klarna and Link." : "Available soon."}</p>
           <div class="pdp-acc">
             <div class="pdp-acc-item open" data-acc="details">
               <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
@@ -350,7 +354,7 @@
       </section>
       <div class="pdp-sticky">
         ${checkoutUrl
-          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
+          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
           : `<button type="button" disabled>Available soon</button>`}
       </div>
     </div>`;
@@ -449,7 +453,33 @@
   }
 
   const notFound = () => `<section class="about"><h1>Not found</h1><div class="rule" style="margin:26px auto"></div><p>This page has moved.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
-  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p>We have your order. A confirmation arrives by email from Stripe.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
+  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
+
+  const checkoutView = (slug, size) => {
+    const p = bySlug(slug);
+    if (!p || !p.stripe_link) return notFound();
+    const sizeText = size && size !== "one" ? size : (p.sizes && p.sizes[0]) || "One size";
+    return `
+    <section class="co-page">
+      <a class="co-back" href="#/product/${esc(p.slug)}">${chevron("left")} Back to ${esc(p.name)}</a>
+      <div class="co-shell">
+        <aside class="co-summary">
+          <img src="${esc(p.images[0])}" alt="ETTORE ${esc(p.name)}">
+          <div>
+            <h1>${esc(p.name)}</h1>
+            <p>${esc(p.colour)} · Size ${esc(sizeText)}</p>
+            <p>${esc(priceText(p))}</p>
+            <p class="co-ship">Complimentary shipping in signature packaging.</p>
+          </div>
+        </aside>
+        <div class="co-form">
+          <div id="checkout" data-co-slug="${esc(p.slug)}" data-co-size="${esc(size || "one")}" data-co-fallback="${esc(p.stripe_link)}">
+            <p class="co-loading">Loading secure checkout…</p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  };
 
   function openDrawer() {
     drawerRoot.hidden = false;
@@ -557,7 +587,11 @@
           if (sizeLabel) sizeLabel.textContent = "Select a size to continue";
           return;
         }
-        window.location.assign(btn.dataset.checkout);
+        const goEmbedded = () => { location.hash = `#/checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}`; };
+        const goLink = () => window.location.assign(btn.dataset.checkout);
+        if (!(CHECKOUT_API && STRIPE_PK && btn.dataset.slug)) return goLink();
+        btn.disabled = true;
+        checkoutReady().then((ok) => { btn.disabled = false; ok ? goEmbedded() : goLink(); });
       });
     });
 
@@ -631,6 +665,84 @@
     }
   }
 
+  // ---- Stripe Embedded Checkout (session created by the ETTORE checkout API) ----
+  let embedded = null;
+  let stripeJs = null;
+  function loadStripeJs() {
+    if (window.Stripe) return Promise.resolve();
+    if (stripeJs) return stripeJs;
+    stripeJs = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = "https://js.stripe.com/endive/stripe.js";
+      s.onload = resolve;
+      s.onerror = () => { stripeJs = null; reject(new Error("stripe.js")); };
+      document.head.appendChild(s);
+    });
+    return stripeJs;
+  }
+  // Embedded checkout is used only when the backend reports it is configured; otherwise the payment link is used.
+  let readyCache = null;
+  function checkoutReady() {
+    if (readyCache) return readyCache;
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 3000);
+    readyCache = fetch(`${CHECKOUT_API}?health=1`, { signal: ctl.signal })
+      .then((r) => r.json()).then((d) => Boolean(d.ready)).catch(() => false)
+      .finally(() => clearTimeout(t));
+    readyCache.then((ok) => { if (!ok) readyCache = null; });
+    return readyCache;
+  }
+  function destroyCheckout() {
+    if (embedded) { try { embedded.destroy(); } catch (e) {} embedded = null; }
+  }
+  async function mountCheckout() {
+    const box = document.getElementById("checkout");
+    if (!box) return;
+    const fallback = box.dataset.coFallback;
+    const slug = box.dataset.coSlug;
+    const size = box.dataset.coSize === "one" ? "" : box.dataset.coSize;
+    try {
+      await loadStripeJs();
+      const stripe = window.Stripe(STRIPE_PK);
+      const fetchClientSecret = async () => {
+        const res = await fetch(CHECKOUT_API, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ slug, size }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
+        return data.clientSecret;
+      };
+      const instance = await stripe.createEmbeddedCheckoutPage({ fetchClientSecret });
+      if (!document.getElementById("checkout")) { instance.destroy(); return; }
+      embedded = instance;
+      box.innerHTML = "";
+      instance.mount("#checkout");
+    } catch (e) {
+      // Embedded checkout unavailable: fall back to the Stripe-hosted payment link.
+      if (fallback && document.getElementById("checkout")) window.location.assign(fallback);
+    }
+  }
+  async function showOrderStatus() {
+    const id = new URLSearchParams(location.search).get("session_id");
+    if (!id || !CHECKOUT_API) return;
+    history.replaceState(null, "", location.pathname + location.hash);
+    try {
+      const res = await fetch(`${CHECKOUT_API}?session_id=${encodeURIComponent(id)}`);
+      const data = await res.json();
+      const msg = document.querySelector("[data-thanks-msg]");
+      if (!msg) return;
+      if (data.status === "complete") {
+        msg.textContent = data.email
+          ? `We have your order. A confirmation is on its way to ${data.email}.`
+          : "We have your order. A confirmation arrives by email from Stripe.";
+      } else if (data.status === "open") {
+        msg.textContent = "Your payment did not go through. Please return to the piece and try again.";
+      }
+    } catch (e) {}
+  }
+
   function render() {
     const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
     const [page, arg, arg2] = parts;
@@ -650,6 +762,10 @@
     } else if (page === "care") {
       html = care();
       title = "Client care · ETTORE";
+    } else if (page === "checkout") {
+      html = checkoutView(arg, arg2 ? decodeURIComponent(arg2) : "");
+      const p = bySlug(arg);
+      title = `Checkout${p ? " · " + p.name : ""} · ETTORE`;
     } else if (page === "thanks") {
       html = thanks();
       title = "Thank you · ETTORE";
@@ -657,11 +773,14 @@
       html = legal(arg);
       title = `${arg === "terms" ? "Terms" : "Privacy"} · ETTORE`;
     } else html = notFound();
+    destroyCheckout();
     main.innerHTML = html;
     document.title = title;
     closeDrawer();
     bindUi();
     updateNavAvailability();
+    if (page === "checkout") mountCheckout();
+    if (page === "thanks") showOrderStatus();
     if (page === "care" && arg) {
       document.getElementById(arg)?.scrollIntoView();
     } else {
