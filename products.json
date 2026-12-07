@@ -238,7 +238,8 @@
         "assets/products/wordmark-tee-natural-raw.jpg"
       ],
       "thumb": "assets/products/wordmark-tee-natural-raw-sm.jpg",
-      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
+      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "stripe_test_link": "https://buy.stripe.com/test_14A28q1TLecXaTK7lX8Vi05"
     },
     {
       "slug": "signature-sweatpants-latte",
