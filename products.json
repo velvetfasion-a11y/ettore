@@ -66,7 +66,8 @@
         "assets/products/sculpt-shoulder.jpg"
       ],
       "thumb": "assets/products/sculpt-shoulder-sm.jpg",
-      "description": "An ivory polo. A soft collar, two buttons, the monogram at the chest."
+      "description": "An ivory polo. A soft collar, two buttons, the monogram at the chest.",
+      "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06"
     },
     {
       "slug": "curve-quarter-zip",
@@ -100,7 +101,8 @@
         "assets/products/curve-quarter-zip.jpg"
       ],
       "thumb": "assets/products/curve-quarter-zip-sm.jpg",
-      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest."
+      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
+      "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05"
     },
     {
       "slug": "pleat-trouser",
@@ -134,7 +136,8 @@
         "assets/products/pleat-trouser.jpg"
       ],
       "thumb": "assets/products/pleat-trouser-sm.jpg",
-      "description": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh."
+      "description": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh.",
+      "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04"
     },
     {
       "slug": "monogram-cap",
@@ -165,7 +168,8 @@
         "assets/products/monogram-cap.jpg"
       ],
       "thumb": "assets/products/monogram-cap-sm.jpg",
-      "description": "An ivory ribbed beanie. The monogram sits on the cuff."
+      "description": "An ivory ribbed beanie. The monogram sits on the cuff.",
+      "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03"
     },
     {
       "slug": "wordmark-tee-latte",
@@ -199,7 +203,8 @@
         "assets/products/wordmark-tee-latte.jpg"
       ],
       "thumb": "assets/products/wordmark-tee-latte-sm.jpg",
-      "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
+      "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02"
     },
     {
       "slug": "wordmark-tee-natural-raw",
@@ -233,7 +238,8 @@
         "assets/products/wordmark-tee-natural-raw.jpg"
       ],
       "thumb": "assets/products/wordmark-tee-natural-raw-sm.jpg",
-      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck."
+      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01"
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -263,7 +269,8 @@
         "assets/products/wordmark-cap-espresso.jpg"
       ],
       "thumb": "assets/products/wordmark-cap-espresso-sm.jpg",
-      "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size."
+      "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
+      "stripe_link": "https://buy.stripe.com/bJe00l1lB6Of0rpcVP8Zq00"
     },
     {
       "slug": "signature-sweatpants-latte",

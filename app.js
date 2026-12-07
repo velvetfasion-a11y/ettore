@@ -231,6 +231,7 @@
     const audienceLabel = p.audience === "men" ? "Men" : p.audience === "women" ? "Women" : "Accessories";
     const details = (p.details && p.details.length) ? p.details : [p.decoration, p.colour && `Colour: ${p.colour}`].filter(Boolean);
     const summary = p.summary || p.description || "";
+    const checkoutUrl = p.stripe_link || "";
     const swatches = siblings.length
       ? siblings.map((s) => {
           const href = s.slug === p.slug ? "" : `href="#/product/${esc(s.slug)}"`;
@@ -287,12 +288,14 @@
               ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
             </div>
           </div>
-          <button type="button" class="pdp-cta" disabled>Available soon</button>
+          ${checkoutUrl
+            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
+            : `<button type="button" class="pdp-cta" disabled>Available soon</button>`}
           <div class="pdp-express">
             <button type="button" class="pdp-paypal" disabled aria-disabled="true" tabindex="-1"><span class="pay">Pay</span><span class="pal">Pal</span></button>
             <button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>
           </div>
-          <p class="pdp-note">Available soon.</p>
+          <p class="pdp-note">${checkoutUrl ? "Secure checkout with Stripe." : "Available soon."}</p>
           <div class="pdp-acc">
             <div class="pdp-acc-item open" data-acc="details">
               <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
@@ -346,7 +349,9 @@
         </form>
       </section>
       <div class="pdp-sticky">
-        <button type="button" disabled>Available soon</button>
+        ${checkoutUrl
+          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
+          : `<button type="button" disabled>Available soon</button>`}
       </div>
     </div>`;
   }
@@ -444,6 +449,7 @@
   }
 
   const notFound = () => `<section class="about"><h1>Not found</h1><div class="rule" style="margin:26px auto"></div><p>This page has moved.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
+  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p>We have your order. A confirmation arrives by email from Stripe.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
 
   function openDrawer() {
     drawerRoot.hidden = false;
@@ -531,6 +537,27 @@
         page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
         if (sizeLabel) sizeLabel.textContent = "Size: " + btn.textContent;
+      });
+    });
+
+    function selectedSize() {
+      const pressed = page.querySelector(".pdp-sizes .size[aria-pressed='true']");
+      return pressed ? pressed.textContent.trim() : "";
+    }
+    page.querySelectorAll("[data-checkout]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.needSize === "true" && !selectedSize()) {
+          const row = document.getElementById("size-row");
+          if (row) {
+            row.classList.add("open");
+            const toggle = row.querySelector(".pdp-size-toggle");
+            if (toggle) toggle.setAttribute("aria-expanded", "true");
+            row.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+          if (sizeLabel) sizeLabel.textContent = "Select a size to continue";
+          return;
+        }
+        window.location.assign(btn.dataset.checkout);
       });
     });
 
@@ -623,6 +650,9 @@
     } else if (page === "care") {
       html = care();
       title = "Client care · ETTORE";
+    } else if (page === "thanks") {
+      html = thanks();
+      title = "Thank you · ETTORE";
     } else if (page === "legal") {
       html = legal(arg);
       title = `${arg === "terms" ? "Terms" : "Privacy"} · ETTORE`;

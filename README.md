@@ -23,9 +23,21 @@ The live site never calls supplier APIs and holds no keys. To sync, add these **
 Notes:
 - Printify: product titles, mockup references and (if `sync_prices` is ticked) retail prices are pulled per product.
 - Caspar Create's public API (`https://casparcreate.com/api`, spec at `/api/openapi.yml`) currently covers **orders only**, so Caspar products are kept by hand in `products.json`; the script just verifies the credentials.
-- Prices are empty until real retail prices are set, so the site shows "Coming soon". There is no checkout yet.
+- Priced pieces use live Stripe Payment Links (`stripe_link` in `products.json`). Pieces without a price stay "Coming soon".
 
 Never commit secrets.
+
+
+## Checkout
+
+The public site uses **live** Stripe Payment Links on the ETTORE account. The Buy button on a product page opens `stripe_link` when that product has one. Coming-soon pieces without a price stay disabled.
+
+- Size is chosen on the product page. Stripe also asks for size on apparel links (the beanie and the wordmark cap are one size).
+- Checkout collects a shipping address for Sweden and the other EU countries, and a phone number.
+- Shipping is complimentary, matching the shop copy. No separate shipping fee is added.
+- After payment, Stripe redirects to `#/thanks`.
+
+Never commit Stripe secret keys.
 
 ## What this merge keeps
 
