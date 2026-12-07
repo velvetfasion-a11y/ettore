@@ -269,7 +269,8 @@
         "assets/products/wordmark-cap-espresso.jpg"
       ],
       "thumb": "assets/products/wordmark-cap-espresso-sm.jpg",
-      "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size."
+      "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
+      "stripe_test_link": "https://buy.stripe.com/test_6oUaEW7e55Gr1jacGh8Vi06"
     },
     {
       "slug": "signature-sweatpants-latte",
