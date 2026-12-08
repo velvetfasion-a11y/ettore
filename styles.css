@@ -418,3 +418,22 @@ body.drawer-open{overflow:hidden}
 
 #checkout .co-loading,#checkout>p{text-align:center}
 #checkout>p .btn{display:inline-block}
+
+/* Lookbook: real product photos side by side on the plain site background */
+.look-intro{text-align:center;color:var(--muted);max-width:32em;margin:-8px auto 40px}
+.look-grid{display:grid;grid-template-columns:1fr;gap:48px}
+@media(min-width:900px){.look-grid{grid-template-columns:repeat(3,1fr);gap:40px 28px}.look-grid.all{grid-template-columns:1fr 1fr}}
+.look{margin:0}
+.look-photos{display:grid;gap:8px}
+.look-photos.n1{grid-template-columns:1fr}
+.look-photos.n2{grid-template-columns:1fr 1fr}
+.look-photos.n3{grid-template-columns:1fr 1fr 1fr}
+.look-photos a{display:block;aspect-ratio:4/5;overflow:hidden;background:#F3EFE6}
+.look-photos img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+@media(hover:hover){.look-photos a:hover img{transform:scale(1.03)}}
+.look figcaption{display:grid;gap:4px;padding-top:14px}
+.look-n{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.look strong{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15}
+.look-list{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--muted)}
+.look-list a{border-bottom:1px solid var(--line)}
+.look-list a:hover{color:var(--espresso);border-color:var(--espresso)}
