@@ -1,0 +1,25 @@
+rules_version = '2';
+// ETTORE waitlist: the public site may only CREATE a sign-up. Nobody can read, list,
+// update or delete through the client API. Julia reads sign-ups in the Firebase console
+// (console users bypass these rules).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /waitlist/{id} {
+      allow get, list, update, delete: if false;
+      allow create: if id.size() == 64
+        && request.resource.data.keys().hasOnly(['email', 'consent', 'consentText', 'source'])
+        && request.resource.data.keys().hasAll(['email', 'consent', 'consentText', 'source'])
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 254
+        && request.resource.data.email.matches('^[^@ ]+@[^@ ]+[.][^@ ]+$')
+        && request.resource.data.consent == true
+        && request.resource.data.consentText is string
+        && request.resource.data.consentText.size() <= 200
+        && request.resource.data.source is string
+        && request.resource.data.source.size() <= 40;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
