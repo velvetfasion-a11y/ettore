@@ -682,7 +682,7 @@ body.scrolled .site-header{box-shadow:0 1px 0 var(--line)}
   .hp-1.cut{width:44%;left:46%;bottom:14%}.hp-0.cut{width:30%;left:12%;bottom:24%}.hp-2.cut{width:30%;right:2%;bottom:26%}
 }
 @media(max-width:767px){
-  .complete .also-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-1.25rem;padding-right:1.25rem}
+  .complete .also-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-1rem;padding-right:1rem}
   .complete .also-grid::-webkit-scrollbar{display:none}
   .complete .also-grid>*{scroll-snap-align:start}
 }
@@ -912,3 +912,26 @@ h2,h3,.card h3,.look strong,.also h2,.section-head h2{font-family:var(--sans);fo
 .pdp-eyebrow{letter-spacing:.14em}
 .pdp-crumbs{font-size:11px;letter-spacing:.14em}
 .look-photo,.look-photos a{background:#F3EFE6}
+
+/* =====================================================================
+   White theme + no sideways scroll (mobile fix). Overrides colours only.
+   Page surfaces #FFFFFF; section bands #F6F6F6; product-photo grounds stay
+   #F3EFE6 because the product photos have that beige baked in.
+   ===================================================================== */
+:root{ --line:#E5E5E5; --sand:#D4D4D4; }
+html,body{overflow-x:hidden}
+@supports (overflow:clip){ html,body{overflow-x:clip} }
+html,body{background:#FFFFFF}
+.site-header,.nav,.hero,.page-head,.mani-light,.house-pal,.arch,.lb-home,.section,.about,.site-footer,.drawer,.pdp-sticky,.pop-card,.waitlist,.skip:focus{background:#FFFFFF}
+.chap,.mani,.craft,.why,.pdp-drop.closed,.pop-img{background:#F6F6F6}
+.arch-tile{background:#F6F6F6}
+.pdp-page{--p-ivory:#FFFFFF;--p-line:#E5E5E5}
+.drawer-foot{border-top-color:#E5E5E5}
+.waitlist .wl-row input,.pop .wl-form input[type=email]{background:#FFFFFF;border-color:#E5E5E5}
+.pdp-sizes button,.size,.pdp-chip,.chip{border-color:#E5E5E5}
+.pdp-sticky,.pop-card,.page-head,.site-header,.site-footer{border-color:#E5E5E5}
+.pdp-crumbs{max-width:100%;overflow-wrap:anywhere}
+.pdp-crumbs>*{min-width:0}
+.waitlist,.waitlist .wl-form,.wl-row{max-width:100%;min-width:0}
+#loader,.house-hero{background:#FFFFFF}
+.also-card img,.saved-list img,.co-summary img{background:#F3EFE6}
