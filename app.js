@@ -272,17 +272,18 @@
               </div>
             </div>
             <div class="pdp-acc-item" data-acc="shipping">
-              <button type="button" class="acc" aria-expanded="false">Packaging, shipping &amp; returns ${plusSvg()}</button>
+              <button type="button" class="acc" aria-expanded="false">Delivery &amp; returns ${plusSvg()}</button>
               <div class="pdp-acc-body">
-                <p>Complimentary shipping, worldwide, in signature packaging.</p>
-                <p class="mt-2" style="margin-top:.5rem">The atelier ships within three working days. Unworn pieces return within thirty days.</p>
+                <p>${esc(LEGAL.COPY.shipping)}</p>
+                <p style="margin-top:.5rem">${esc(LEGAL.COPY.timing)}</p>
+                <p style="margin-top:.5rem">${esc(LEGAL.COPY.returns)} <a href="#/legal/returns">How to return</a></p>
               </div>
             </div>
             <div class="pdp-acc-item" data-acc="contact">
               <button type="button" class="acc" aria-expanded="false">Contact us ${plusSvg()}</button>
               <div class="pdp-acc-body">
                 <p>Client care replies within two working days.</p>
-                <a href="#/care">Write to the house</a>
+                <a href="#/care">Write to us</a>
               </div>
             </div>
           </div>
@@ -360,27 +361,36 @@
   }
 
   function care() {
+    const S = LEGAL.SELLER, C = LEGAL.COPY;
     return `
     <article class="prose fade">
       <div class="eyebrow">Client care</div>
       <h1>We are here.</h1>
-      <p>Write to the house, or read how a piece travels. This preview keeps your note on the page only.</p>
+      <p>Write to us, or read how a piece travels and how to look after it.</p>
       <section id="contact">
         <h2>Contact us</h2>
-        <p>Client care replies within two working days.</p>
+        <p>${legalText("Write to {email}. We reply within two working days. The form below opens your email app with your message ready to send.")}</p>
         <form class="form" id="care-form">
           <label class="field">Name <input name="name" required></label>
           <label class="field">Email <input name="email" type="email" required></label>
           <label class="field">Note <textarea name="note" rows="4" required></textarea></label>
           <p class="form-error" style="display:none;color:#5c4033"></p>
-          <button class="btn btn-dark" type="submit">Send</button>
+          <button class="btn btn-dark" type="submit">Open email</button>
         </form>
       </section>
       <section id="delivery">
-        <h2>Delivery & returns</h2>
-        <p>Complimentary shipping on every piece, worldwide. Signature packaging, tissue, and the house card.</p>
-        <p>Most reservations leave the Stockholm atelier within three working days. Europe arrives in two to five days; the rest of the world in five to eight.</p>
-        <p>Unworn pieces may return within thirty days.</p>
+        <h2>Delivery &amp; returns</h2>
+        <p>${esc(C.shipping)} We deliver to addresses in the European Union.</p>
+        <p>${esc(C.timing)}</p>
+        <p>${esc(C.returns)} ${legalText("Read the {returns} page for how to send a piece back, or the {terms}.")}</p>
+      </section>
+      <section id="care">
+        <h2>Caring for your piece</h2>
+        <p>${esc(C.care)}</p>
+      </section>
+      <section id="seller">
+        <h2>Seller</h2>
+        <p class="box">${esc(S.name)} (${esc(S.form)})<br>${esc(LEGAL.addressLine)}<br>${legalText("Email: {email}")}${S.orgNo ? `<br>Organisation number: ${esc(S.orgNo)}` : ""}${S.vatNo ? `<br>VAT number: ${esc(S.vatNo)}` : ""}</p>
       </section>
     </article>`;
   }
@@ -412,7 +422,7 @@
   }
 
   const notFound = () => `<section class="about"><h1>Not found</h1><div class="rule" style="margin:26px auto"></div><p>This page has moved.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
-  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
+  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><p>Each piece is finished to order, so please allow 1–3 weeks. You will get tracking details by email when it ships.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
 
   const checkoutView = (slug, size) => {
     const p = bySlug(slug);
@@ -428,7 +438,7 @@
             <h1>${esc(p.name)}</h1>
             <p>${esc(p.colour)} · Size ${esc(sizeText)}</p>
             <p>${esc(priceText(p))}</p>
-            <p class="co-ship">Complimentary shipping in signature packaging.</p>
+            <p class="co-ship">${esc(LEGAL.COPY.shipping)} Finished to order, 1–3 weeks in total.</p>
           </div>
         </aside>
         <div class="co-form">
@@ -481,7 +491,11 @@
           err.textContent = "Name, a valid email, and a short note.";
           return;
         }
-        form.outerHTML = `<p class="serif" style="font-size:28px;margin-top:24px">Received. We will write to ${esc(email)}.</p>`;
+        const to = LEGAL.SELLER.email;
+        const body = `${note}\n\n${name}\n${email}`;
+        const href = `mailto:${to}?subject=${encodeURIComponent("ETTORE client care")}&body=${encodeURIComponent(body)}`;
+        form.outerHTML = `<p class="serif" style="font-size:24px;margin-top:24px">Your email app should now open with your message ready to send.</p><p style="margin-top:12px">If nothing opens, write to <a href="mailto:${esc(to)}">${esc(to)}</a>.</p>`;
+        window.location.href = href;
       });
     }
 
