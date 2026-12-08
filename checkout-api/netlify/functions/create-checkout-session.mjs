@@ -11,6 +11,19 @@ const CATALOG = {
   "monogram-cap":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
   "wordmark-tee-latte":      { price: "price_1Uk9xLPc80AOEZ95UOgVulvU", sizes: APPAREL },
   "wordmark-tee-natural-raw":{ price: "price_1Uk9xLPc80AOEZ95rV3nOIiY", sizes: APPAREL },
+  "signature-sweatpants-latte": { price: "price_1UkNTgPc80AOEZ95spTGe2h3", sizes: APPAREL },
+  "monogram-zip-jacket-desert-dust": { price: "price_1UkNTkPc80AOEZ95eMiNBxma", sizes: APPAREL },
+  "monogram-quarter-zip-desert-dust": { price: "price_1UkNToPc80AOEZ95ELCvf1mn", sizes: APPAREL },
+  "cropped-zip-hoodie-coffee": { price: "price_1UkNTsPc80AOEZ95cxqRR7wO", sizes: APPAREL },
+  "monogram-crewneck-natural-raw": { price: "price_1UkNTvPc80AOEZ95YaMUdGOo", sizes: APPAREL },
+  "monogram-crewneck-latte": { price: "price_1UkNTzPc80AOEZ95v0E9SXBs", sizes: APPAREL },
+  "monogram-crewneck-desert-dust": { price: "price_1UkNU2Pc80AOEZ95B3Y0J87o", sizes: APPAREL },
+  "monogram-crewneck-heritage-brown": { price: "price_1UkNU6Pc80AOEZ953uEOTFLo", sizes: APPAREL },
+  "monogram-hoodie-natural-raw": { price: "price_1UkNU9Pc80AOEZ95RGb2BQzD", sizes: APPAREL },
+  "monogram-hoodie-latte": { price: "price_1UkNUCPc80AOEZ95MhIeSHpD", sizes: APPAREL },
+  "monogram-hoodie-desert-dust": { price: "price_1UkNUGPc80AOEZ952PoSYagB", sizes: APPAREL },
+  "monogram-hoodie-heritage-brown": { price: "price_1UkNUJPc80AOEZ95pTta0iRf", sizes: APPAREL },
+  "signature-tote-natural": { price: "price_1UkNUNPc80AOEZ95nsAwT9UZ", sizes: null },
 };
 const COUNTRIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" ");
 const INTEGRATION_ID = "ettore_embedded_qkvmzrta";

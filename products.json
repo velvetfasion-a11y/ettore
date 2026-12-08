@@ -289,13 +289,19 @@
         "assets/products/signature-sweatpants-latte.jpg"
       ],
       "thumb": "assets/products/signature-sweatpants-latte-sm.jpg",
-      "price": null,
+      "price": 1790,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07"
     },
     {
       "slug": "monogram-zip-jacket-desert-dust",
@@ -313,13 +319,19 @@
         "assets/products/monogram-zip-jacket-desert-dust.jpg"
       ],
       "thumb": "assets/products/monogram-zip-jacket-desert-dust-sm.jpg",
-      "price": null,
+      "price": 2490,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08"
     },
     {
       "slug": "monogram-quarter-zip-desert-dust",
@@ -337,13 +349,19 @@
         "assets/products/monogram-quarter-zip-desert-dust.jpg"
       ],
       "thumb": "assets/products/monogram-quarter-zip-desert-dust-sm.jpg",
-      "price": null,
+      "price": 2290,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09"
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -361,15 +379,20 @@
         "assets/products/cropped-zip-hoodie-coffee.jpg"
       ],
       "thumb": "assets/products/cropped-zip-hoodie-coffee-sm.jpg",
-      "price": null,
+      "price": 1990,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Design preview: Printify currently prints this style on the back only.",
       "preview": true,
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/4gM7sN0hx7Sja1Z1d78Zq0a"
     },
     {
       "slug": "monogram-crewneck-natural-raw",
@@ -387,14 +410,19 @@
         "assets/products/monogram-crewneck-natural-raw.jpg"
       ],
       "thumb": "assets/products/monogram-crewneck-natural-raw-sm.jpg",
-      "price": null,
+      "price": 1690,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b"
     },
     {
       "slug": "monogram-crewneck-latte",
@@ -412,14 +440,19 @@
         "assets/products/monogram-crewneck-latte.jpg"
       ],
       "thumb": "assets/products/monogram-crewneck-latte-sm.jpg",
-      "price": null,
+      "price": 1690,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c"
     },
     {
       "slug": "monogram-crewneck-desert-dust",
@@ -437,14 +470,19 @@
         "assets/products/monogram-crewneck-desert-dust.jpg"
       ],
       "thumb": "assets/products/monogram-crewneck-desert-dust-sm.jpg",
-      "price": null,
+      "price": 1690,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d"
     },
     {
       "slug": "monogram-crewneck-heritage-brown",
@@ -462,14 +500,19 @@
         "assets/products/monogram-crewneck-heritage-brown.jpg"
       ],
       "thumb": "assets/products/monogram-crewneck-heritage-brown-sm.jpg",
-      "price": null,
+      "price": 1690,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e"
     },
     {
       "slug": "monogram-hoodie-natural-raw",
@@ -487,14 +530,19 @@
         "assets/products/monogram-hoodie-natural-raw.jpg"
       ],
       "thumb": "assets/products/monogram-hoodie-natural-raw-sm.jpg",
-      "price": null,
+      "price": 1990,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f"
     },
     {
       "slug": "monogram-hoodie-latte",
@@ -512,14 +560,19 @@
         "assets/products/monogram-hoodie-latte.jpg"
       ],
       "thumb": "assets/products/monogram-hoodie-latte-sm.jpg",
-      "price": null,
+      "price": 1990,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g"
     },
     {
       "slug": "monogram-hoodie-desert-dust",
@@ -537,14 +590,19 @@
         "assets/products/monogram-hoodie-desert-dust.jpg"
       ],
       "thumb": "assets/products/monogram-hoodie-desert-dust-sm.jpg",
-      "price": null,
+      "price": 1990,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h"
     },
     {
       "slug": "monogram-hoodie-heritage-brown",
@@ -562,14 +620,19 @@
         "assets/products/monogram-hoodie-heritage-brown.jpg"
       ],
       "thumb": "assets/products/monogram-hoodie-heritage-brown-sm.jpg",
-      "price": null,
+      "price": 1990,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i"
     },
     {
       "slug": "monogram-cap-ivory",
@@ -612,14 +675,15 @@
         "assets/products/signature-tote-natural.jpg"
       ],
       "thumb": "assets/products/signature-tote-natural-sm.jpg",
-      "price": null,
+      "price": 690,
       "currency": "SEK",
-      "status": "coming-soon",
+      "status": "available",
       "signature": false,
-      "sizes": [],
+      "sizes": [
+        "One size"
+      ],
       "details": [],
-      "note": "Printify draft 'ETTORE Signature Tote'; product id to be filled in by sync.",
-      "hidden": true
+      "stripe_link": "https://buy.stripe.com/6oUcN7e8n5Kbeiff3X8Zq0j"
     }
   ]
 }
