@@ -269,7 +269,6 @@
               <div class="pdp-acc-body">
                 ${summary ? `<p>${esc(summary)}</p>` : ""}
                 <ul>${details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
-                ${p.preview ? `<p style="margin-top:.75rem">Design preview. Final placement may differ.</p>` : ""}
               </div>
             </div>
             <div class="pdp-acc-item" data-acc="shipping">

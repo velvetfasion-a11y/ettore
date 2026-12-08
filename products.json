@@ -391,8 +391,9 @@
         "XL"
       ],
       "details": [],
-      "preview": true,
-      "stripe_link": "https://buy.stripe.com/4gM7sN0hx7Sja1Z1d78Zq0a"
+      "stripe_link": "https://buy.stripe.com/4gM7sN0hx7Sja1Z1d78Zq0a",
+      "hidden": true,
+      "note": "Hidden: design render only, no real sample yet. Unhide once a real garment is photographed."
     },
     {
       "slug": "monogram-crewneck-natural-raw",
