@@ -11,7 +11,6 @@ const CATALOG = {
   "monogram-cap":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
   "wordmark-tee-latte":      { price: "price_1Uk9xLPc80AOEZ95UOgVulvU", sizes: APPAREL },
   "wordmark-tee-natural-raw":{ price: "price_1Uk9xLPc80AOEZ95rV3nOIiY", sizes: APPAREL },
-  "wordmark-cap-espresso":   { price: "price_1Uk9xLPc80AOEZ95p8lTvccP", sizes: null },
 };
 const COUNTRIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" ");
 const INTEGRATION_ID = "ettore_embedded_qkvmzrta";

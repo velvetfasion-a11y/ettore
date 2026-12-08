@@ -16,7 +16,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const catLabel = (id) => (DATA.categories.find((c) => c.id === id) || {}).label || "";
   const priced = (p) => Boolean(p.price);
-  const priceText = (p) => (p.price ? `${new Intl.NumberFormat("sv-SE").format(p.price)} kr` : "Coming soon");
+  const priceText = (p) => `${new Intl.NumberFormat("sv-SE").format(p.price)} kr`;
   const bySlug = (slug) => DATA.products.find((p) => p.slug === slug);
 
   const card = (p, eager) => `
@@ -35,33 +35,7 @@
   /* Home look is locked to the screenshots she liked. Labels on the four
      signature cards stay as they were, even when the linked product uses her name. */
   function home() {
-    const sig = [
-      { slug: "curve-quarter-zip", name: "Monogram Quarter-Zip", colour: "Brown",
-        thumb: "assets/products/monogram-quarter-zip-brown-sm.jpg",
-        image: "assets/products/monogram-quarter-zip-brown.jpg" },
-      { slug: "sculpt-shoulder", name: "Monogram Polo", colour: "Natural Raw",
-        thumb: "assets/products/monogram-polo-natural-raw-sm.jpg",
-        image: "assets/products/monogram-polo-natural-raw.jpg" },
-      { slug: "signature-sweatpants-latte", name: "Signature Sweatpants", colour: "Latte",
-        thumb: "assets/products/signature-sweatpants-latte-sm.jpg",
-        image: "assets/products/signature-sweatpants-latte.jpg" },
-      { slug: "monogram-zip-jacket-desert-dust", name: "Monogram Zip Jacket", colour: "Desert Dust",
-        thumb: "assets/products/monogram-zip-jacket-desert-dust-sm.jpg",
-        image: "assets/products/monogram-zip-jacket-desert-dust.jpg" },
-    ];
-    const sigCardExact = (item) => `
-      <a class="card" href="#/product/${item.slug}">
-        <div class="ph">
-          <img src="${item.thumb}" srcset="${item.thumb} 600w, ${item.image} 1200w" sizes="(min-width:900px) 25vw, 50vw"
-               alt="ETTORE ${item.name} in ${item.colour}" width="600" height="750" decoding="async">
-        </div>
-        <div class="meta">
-          <h3>${item.name}</h3>
-          <div class="col">${item.colour}</div>
-          <div class="soon">Coming soon</div>
-        </div>
-      </a>`;
-
+    const sig = DATA.products;
     return `
     <section class="hero">
       <div class="hero-grid">
@@ -70,43 +44,35 @@
           <div class="eyebrow">Autumn · Winter</div>
           <h1>The Signature<br><em>Collection</em></h1>
           <div class="rule"></div>
-          <p>Quiet essentials in cream, sand, latte and espresso. Each piece carries a small ETTORE monogram, and nothing more.</p>
+          <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries a small ETTORE monogram, and nothing more.</p>
           <a class="btn btn-dark" href="#/collection">Discover the collection</a>
         </div>
-        <a class="hero-media" href="#/product/curve-quarter-zip">
-          <img src="assets/products/monogram-quarter-zip-brown.jpg" alt="ETTORE Monogram Quarter-Zip in Brown" width="1200" height="1500" fetchpriority="high">
-          <span class="hero-tag">Monogram Quarter-Zip · Brown</span>
+        <a class="hero-media" href="#/product/sculpt-shoulder">
+          <img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory" width="1200" height="1500" fetchpriority="high">
+          <span class="hero-tag">Polo · Ivory</span>
         </a>
       </div>
     </section>
     <section class="section"><div class="wrap">
       <div class="section-head"><div class="eyebrow">Curated</div><h2>Signature pieces</h2><div class="rule"></div></div>
-      <div class="grid">${sig.map(sigCardExact).join("")}</div>
+      <div class="grid">${sig.map((p) => card(p)).join("")}</div>
       <div class="center" style="margin-top:44px"><a class="btn btn-ghost" href="#/collection">View the collection</a></div>
     </div></section>
     <section class="band"><div class="band-inner">
-      <div class="band-media"><img src="assets/products/monogram-zip-jacket-desert-dust.jpg" alt="ETTORE Monogram Zip Jacket in Desert Dust" width="1200" height="1500" loading="lazy"></div>
+      <div class="band-media"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa" width="1200" height="1500" loading="lazy"></div>
       <div class="band-copy">
-        <div class="eyebrow" style="color:var(--gold-soft)">Outerwear</div>
+        <div class="eyebrow" style="color:var(--gold-soft)">The Curve Quarter Zip</div>
         <h2>Structured, never loud.</h2>
         <div class="rule"></div>
-        <p>The Monogram Zip Jacket in desert dust: a stand collar, a clean zip and a monogram you notice up close.</p>
-        <a class="btn" href="#/product/monogram-zip-jacket-desert-dust">View the jacket</a>
+        <p>The Curve Quarter Zip in cocoa: a tall collar, a fine gold zip and a monogram you notice up close.</p>
+        <a class="btn" href="#/product/curve-quarter-zip">View the quarter zip</a>
       </div>
     </div></section>
     <section class="section"><div class="wrap values">
       <div><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
-      <div><h3>A quiet palette</h3><p>Cream, ivory, oatmeal, sand, latte and espresso. Everything works together.</p></div>
+      <div><h3>A quiet palette</h3><p>Ivory, latte, cocoa and espresso. Everything works together.</p></div>
       <div><h3>Made to order</h3><p>Produced when you order, so nothing is made in excess.</p></div>
     </div></section>
-    <section class="editorial">
-      <img class="full" src="assets/catalog/fabric.jpg" alt="" loading="lazy">
-      <div class="editorial-caption">
-        <h2>Crafted for</h2>
-        <h2>modern icons</h2>
-        <div class="rule"></div>
-      </div>
-    </section>
     <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
         <div class="eyebrow">The world of</div>
         <h2 style="font-size:clamp(40px,6vw,60px);letter-spacing:.12em;margin-top:12px">ETTORE</h2>
@@ -261,7 +227,7 @@
         </div>
         <div class="look-meta">
           <a data-look-name href="#/product/${esc(look[0].slug)}">${esc(look[0].name)}</a>
-          <button type="button" class="look-bag" disabled aria-label="Available soon">${`<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`}</button>
+          
         </div>
       </section>` : "";
 
@@ -284,7 +250,7 @@
           </div>
           <div class="pdp-size${oneSize ? " open" : ""}" id="size-row">
             <button type="button" class="pdp-size-toggle" aria-expanded="${oneSize ? "true" : "false"}">
-              <span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Select size"}</span>
+              <span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span>
               ${chevron("right")}
             </button>
             <div class="pdp-sizes" role="group" aria-label="Size">
@@ -292,14 +258,14 @@
             </div>
           </div>
           ${checkoutUrl
-            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
-            : `<button type="button" class="pdp-cta" disabled>Available soon</button>`}
+            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>`
+            : ``}
           <div class="pdp-express">
             ${checkoutUrl
               ? `<button type="button" class="pdp-apple" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" aria-label="Buy with Apple Pay">${appleMark()} Pay</button>`
               : `<button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>`}
           </div>
-          <p class="pdp-note">${checkoutUrl ? "Secure checkout on this page with Stripe: card, Apple Pay, Klarna and Link." : "Available soon."}</p>
+          ${checkoutUrl ? `<p class="pdp-note">Secure checkout with Stripe: card, Apple Pay, Klarna and Link.</p>` : ""}
           <div class="pdp-acc">
             <div class="pdp-acc-item open" data-acc="details">
               <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
@@ -354,8 +320,8 @@
       </section>
       <div class="pdp-sticky">
         ${checkoutUrl
-          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}">Buy</button>`
-          : `<button type="button" disabled>Available soon</button>`}
+          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>`
+          : ``}
       </div>
     </div>`;
   }
@@ -365,25 +331,25 @@
     return `
     <div class="fade">
       <section class="house-split">
-        <img src="assets/catalog/hero.jpg" alt="A quiet portrait in the sculpt shoulder top">
+        <a href="#/product/sculpt-shoulder"><img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory"></a>
         <div class="house-copy">
           <div class="eyebrow">The house</div>
           <h1 style="font-size:clamp(40px,6vw,60px);margin-top:12px">A uniform for modern icons.</h1>
-          <p class="body">Ettore is cut in Stockholm from one cloth — a matte technical jersey — and finished with a single gold arc. The monogram is two E’s, set back to back. It marks the chest, the cap, the clasp. Nothing else is needed.</p>
+          <p class="body">Quiet essentials in ivory, latte and cocoa, each finished with one embroidered monogram. Two E’s, set back to back. Nothing else is needed.</p>
         </div>
       </section>
       <section class="house-figs">
         <figure>
-          <img src="assets/catalog/sculpt-detail.jpg" alt="Embroidered monogram">
-          <figcaption>The mark, embroidered once.</figcaption>
+          <a href="#/product/curve-quarter-zip"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa"></a>
+          <figcaption>The Curve Quarter Zip, in cocoa.</figcaption>
         </figure>
         <figure>
-          <img src="assets/catalog/zip-close.jpg" alt="Gold zipper on the curve quarter zip">
-          <figcaption>A gold pull, and a seam that maps the body.</figcaption>
+          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Sweatpant in Ivory"></a>
+          <figcaption>The Sweatpant, in ivory.</figcaption>
         </figure>
         <figure>
-          <img src="assets/catalog/cap.jpg" alt="Ivory cap with the house monogram">
-          <figcaption>The same mark, on twill.</figcaption>
+          <a href="#/product/monogram-cap"><img src="assets/products/monogram-cap.jpg" alt="ETTORE Beanie in Ivory"></a>
+          <figcaption>The Beanie, in ivory.</figcaption>
         </figure>
       </section>
       <section class="about" style="padding-top:10px;padding-bottom:40px">
@@ -567,8 +533,16 @@
         page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
         if (sizeLabel) sizeLabel.textContent = "Size: " + btn.textContent;
+        updateCtaLabels();
       });
     });
+
+    function updateCtaLabels() {
+      const chosen = Boolean(selectedSize());
+      page.querySelectorAll("[data-cta-label]").forEach((b) => {
+        b.textContent = b.dataset.needSize === "true" && !chosen ? "Choose size" : "Buy now";
+      });
+    }
 
     function selectedSize() {
       const pressed = page.querySelector(".pdp-sizes .size[aria-pressed='true']");
@@ -584,7 +558,9 @@
             if (toggle) toggle.setAttribute("aria-expanded", "true");
             row.scrollIntoView({ behavior: "smooth", block: "center" });
           }
-          if (sizeLabel) sizeLabel.textContent = "Select a size to continue";
+          if (sizeLabel) sizeLabel.textContent = "Choose a size";
+          const first = row && row.querySelector(".pdp-sizes .size");
+          if (first) first.focus({ preventScroll: true });
           return;
         }
         const goEmbedded = () => { location.hash = `#/checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}`; };
@@ -808,6 +784,6 @@
   });
   window.addEventListener("hashchange", render);
   document.getElementById("yr").textContent = new Date().getFullYear();
-  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; render(); })
+  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); })
     .catch(() => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; });
 })();

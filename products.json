@@ -270,7 +270,8 @@
       ],
       "thumb": "assets/products/wordmark-cap-espresso-sm.jpg",
       "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
-      "stripe_link": "https://buy.stripe.com/bJe00l1lB6Of0rpcVP8Zq00"
+      "stripe_link": "https://buy.stripe.com/bJe00l1lB6Of0rpcVP8Zq00",
+      "hidden": true
     },
     {
       "slug": "signature-sweatpants-latte",
@@ -293,7 +294,8 @@
       "status": "coming-soon",
       "signature": false,
       "sizes": [],
-      "details": []
+      "details": [],
+      "hidden": true
     },
     {
       "slug": "monogram-zip-jacket-desert-dust",
@@ -316,7 +318,8 @@
       "status": "coming-soon",
       "signature": false,
       "sizes": [],
-      "details": []
+      "details": [],
+      "hidden": true
     },
     {
       "slug": "monogram-quarter-zip-desert-dust",
@@ -339,7 +342,8 @@
       "status": "coming-soon",
       "signature": false,
       "sizes": [],
-      "details": []
+      "details": [],
+      "hidden": true
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -364,7 +368,8 @@
       "sizes": [],
       "details": [],
       "note": "Design preview: Printify currently prints this style on the back only.",
-      "preview": true
+      "preview": true,
+      "hidden": true
     },
     {
       "slug": "monogram-crewneck-natural-raw",
@@ -388,7 +393,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-crewneck-latte",
@@ -412,7 +418,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-crewneck-desert-dust",
@@ -436,7 +443,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-crewneck-heritage-brown",
@@ -460,7 +468,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-hoodie-natural-raw",
@@ -484,7 +493,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-hoodie-latte",
@@ -508,7 +518,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-hoodie-desert-dust",
@@ -532,7 +543,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-hoodie-heritage-brown",
@@ -556,7 +568,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed."
+      "note": "Saved on Caspar Create as one of products 2172205–2172213; exact id per colour to be confirmed.",
+      "hidden": true
     },
     {
       "slug": "monogram-cap-ivory",
@@ -580,7 +593,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Printify draft 'ETTORE Monogram Cap'; product id to be filled in by sync."
+      "note": "Printify draft 'ETTORE Monogram Cap'; product id to be filled in by sync.",
+      "hidden": true
     },
     {
       "slug": "signature-tote-natural",
@@ -604,7 +618,8 @@
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Printify draft 'ETTORE Signature Tote'; product id to be filled in by sync."
+      "note": "Printify draft 'ETTORE Signature Tote'; product id to be filled in by sync.",
+      "hidden": true
     }
   ]
 }
