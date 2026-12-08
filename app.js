@@ -18,11 +18,11 @@
     next: "Chapter II",
     closes: "2026-12-31T23:59:00+01:00", // DROP_CLOSES: real end of the Chapter I production window (CET)
     closesLabel: "31 December, 23:59 CET",
-    line: "Finished to order within one production window. Chapter I is available until 31 December.",
-    archiveLine: "When Chapter I closes, its colourways leave the shop and move here.",
-    retireAfterClose: true,   // after the close: buy buttons become "Retired" and the pieces show as archive
+    line: "The Signature Collection is available until 31 December.",
+    archiveLine: "When the collection closes, its colourways leave the shop and move here.",
+    retireAfterClose: false,  // OFF: nothing retires or disappears after the close date
     numberedEditions: false,  // OFF by default. Only switch on if every piece really is numbered.
-    editionNote: "Each piece in Chapter I carries its own number.", // shown only when numberedEditions is true
+    editionNote: "Each piece in The Signature Collection carries its own number.", // shown only when numberedEditions is true
   };
   // Detail crops for the gallery: where the embroidered mark sits in each product photo (x% y%).
   const FOCUS = { "monogram-cap": "50% 69%", "signature-tote-natural": "49% 62%", "wordmark-tee-latte": "50% 37%", "wordmark-tee-natural-raw": "50% 37%", "pleat-trouser": "62% 29%", "signature-sweatpants-latte": "60% 28%" };
@@ -36,7 +36,7 @@
     return { ms, d: Math.floor(ms / 864e5), h: Math.floor(ms / 36e5) % 24, m: Math.floor(ms / 6e4) % 60, s: Math.floor(ms / 1e3) % 60 };
   }
   const countdownBig = () => `
-      <div class="cd" role="timer" aria-label="Time until Chapter I closes">
+      <div class="cd" role="timer" aria-label="Time until the collection closes">
         <div><b data-cd="d">--</b><span>Days</span></div><i>:</i>
         <div><b data-cd="h">--</b><span>Hours</span></div><i>:</i>
         <div><b data-cd="m">--</b><span>Minutes</span></div><i>:</i>
@@ -152,8 +152,7 @@
       <div class="wrap">
         <p class="eyebrow rv">The archive</p>
         <h2 class="rv">Retired colourways <br><em>will live here.</em></h2>
-        <p class="arch-line rv">${esc(DROP.archiveLine)} ${dropOpen() ? "" : "Chapter I has closed."}</p>
-        <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"><span>${esc(DROP.chapter)} · ${["I", "II", "III", "IV"][i]}</span></div>`).join("")}</div>
+        <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"></div>`).join("")}</div>
         <a class="link-arrow rv" href="#/archive">Enter the archive</a>
       </div>
     </section>`;
@@ -181,16 +180,14 @@
 
     <section class="chap" id="chapter">
       <div class="chap-inner">
-        <p class="eyebrow rv">${dropOpen() ? "Now open" : "Closed"}</p>
-        <h2 class="rv">${esc(DROP.collection)}<br><em>${esc(DROP.chapter)}</em></h2>
-        <p class="chap-line rv">${esc(DROP.line)}</p>
-        <p class="chap-fine rv">${dropOpen() ? "" : "Orders are closed · "}${pieces} pieces · ${colourways} colourways${DROP.numberedEditions ? ` · ${esc(DROP.editionNote)}` : ""}</p>
-        <a class="btn btn-light rv" href="#/collection">${retired() ? "View the archive" : "Shop the chapter"}</a>
+        <h2 class="rv">${esc(DROP.collection)}</h2>
+        <p class="chap-fine rv">${pieces} pieces · ${colourways} colourways${DROP.numberedEditions ? ` · ${esc(DROP.editionNote)}` : ""}</p>
+        <a class="btn btn-light rv" href="#/collection">${retired() ? "View the archive" : "Shop the collection"}</a>
       </div>
     </section>
 
     <section class="section pieces"><div class="wrap">
-      <div class="section-head"><p class="eyebrow rv">${esc(DROP.chapter)}</p><h2 class="rv">The pieces</h2><div class="rule rv"></div></div>
+      <div class="section-head"><h2 class="rv">The pieces</h2><div class="rule rv"></div></div>
       <div class="grid">${groups.map((g, i) => card(g, i < 2)).join("")}</div>
     </div></section>
 
@@ -205,7 +202,7 @@
 
     <section class="lb-home">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow rv">Lookbook</p><h2 class="rv">${esc(DROP.chapter)}, styled</h2><div class="rule rv"></div></div>
+        <div class="section-head"><p class="eyebrow rv">Lookbook</p><h2 class="rv">The collection, styled</h2><div class="rule rv"></div></div>
         <div class="lb-grid">${[LOOKS[2], LOOKS[0], LOOKS[1]].map((l, i) => lookTile(l, i === 0)).join("")}</div>
         <div class="center rv" style="margin-top:36px"><a class="btn btn-ghost" href="#/lookbook">View the lookbook</a></div>
       </div>
@@ -222,7 +219,7 @@
     <section class="page-head lb-head"><div class="wrap">
       <p class="eyebrow rv">${esc(DROP.collection)}</p>
       <h1 class="rv">Lookbook</h1>
-      <p class="rv">Five ways to wear ${esc(DROP.chapter)}. Every piece shown is in the shop.</p>
+      <p class="rv">Five ways to wear the collection. Every piece shown is in the shop.</p>
     </div></section>
     <section class="lb-page"><div class="wrap"><div class="lb-grid all">${LOOKS.map((l, i) => lookTile(l, i % 3 === 0)).join("")}</div></div></section>
     ${waitlistSection()}`;
@@ -234,12 +231,11 @@
     <section class="page-head"><div class="wrap">
       <p class="eyebrow rv">ETTORE</p>
       <h1 class="rv">The archive</h1>
-      <p class="rv">${esc(DROP.archiveLine)}</p>
     </div></section>
     <section class="section"><div class="wrap">
       ${retiredList.length
         ? `<div class="grid">${retiredList.map((g) => card(g)).join("")}</div>`
-        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="#/collection">Shop ${esc(DROP.chapter)}</a></div>`}
+        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="#/collection">Shop the collection</a></div>`}
     </div></section>
     ${waitlistSection()}`;
   }
@@ -478,7 +474,7 @@
           <h1>${esc(p.name)}</h1>
           <p class="pdp-sum">${esc(priceText(p))}</p>
           ${retired()
-            ? `<div class="pdp-drop closed"><strong>Retired.</strong> ${esc(DROP.chapter)} has closed and this colourway now lives in the archive. <button type="button" class="linkish" data-scroll="the-list">Join The List for ${esc(DROP.next)}</button></div>`
+            ? `<div class="pdp-drop closed"><strong>Retired.</strong> The collection has closed and this colourway now lives in the archive. <button type="button" class="linkish" data-scroll="the-list">Join The List for ${esc(DROP.next)}</button></div>`
             : ""}
           <div class="pdp-row">
             <span>Colour</span>
@@ -547,7 +543,7 @@
       </section>` : ""}
       ${more.length ? `
       <section class="also">
-        <h2>More from ${esc(DROP.chapter)}</h2>
+        <h2>More from the collection</h2>
         <span class="rule"></span>
         <div class="also-grid four">${more.map((x) => alsoCard(x, saved)).join("")}</div>
       </section>` : ""}
