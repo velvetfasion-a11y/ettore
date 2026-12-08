@@ -208,8 +208,6 @@
       </div>
     </section>
 
-    ${craftBlock("Why it costs <br><em>what it does</em>")}
-    ${archiveTeaser()}
     ${waitlistSection()}
     `;
   }
@@ -527,13 +525,6 @@
           </div>
         </div>
       </div>
-      <section class="why">
-        <div class="why-copy">
-          <p class="eyebrow rv">The craft</p>
-          <h2 class="rv">Why it costs <br><em>what it does</em></h2>
-          <ol class="craft-list">${whyItems.map((t, i) => `<li class="rv"><span>${pad2(i + 1)}</span><div><p>${esc(t)}</p></div></li>`).join("")}</ol>
-        </div>
-      </section>
       ${complete.length ? `
       <section class="also complete">
         <p class="eyebrow">Styled with</p>
@@ -592,12 +583,10 @@
         <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="#/care">write to client care</a>.</p>
       </div>
     </section>
-    ${craftBlock("Made with care,<br><em>finished to order</em>")}
     <section class="house-pal">
       <div class="palette rv">${[["#FAF7F1", "Ivory"], ["#F4EFE6", "Cream"], ["#EAE1D3", "Oatmeal"], ["#D9CBB5", "Sand"], ["#C2A587", "Latte"], ["#A89A86", "Stone"], ["#3B2A20", "Espresso"]].map(([c, n]) => `<span style="background:${c}" title="${n}"></span>`).join("")}</div>
       <p class="pal-caption rv">Ivory · Cream · Oatmeal · Sand · Latte · Stone · Espresso</p>
     </section>
-    ${archiveTeaser()}
     ${waitlistSection()}`;
   }
 
