@@ -36,7 +36,7 @@
   "products": [
     {
       "slug": "sculpt-shoulder",
-      "name": "Polo",
+      "name": "Portofino Polo",
       "colour": "Ivory",
       "audience": "women",
       "category": "tops",
@@ -69,11 +69,12 @@
       "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
-      "fit": "Medium fit."
+      "fit": "Medium fit.",
+      "old_name": "Polo"
     },
     {
       "slug": "curve-quarter-zip",
-      "name": "Curve Quarter Zip",
+      "name": "Bellagio Quarter-Zip",
       "colour": "Cocoa",
       "audience": "women",
       "category": "tops",
@@ -104,11 +105,12 @@
       ],
       "thumb": "assets/products/curve-quarter-zip-sm.jpg",
       "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
-      "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05"
+      "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05",
+      "old_name": "Curve Quarter Zip"
     },
     {
       "slug": "pleat-trouser",
-      "name": "Signature Sweatpants",
+      "name": "Capri Sweatpant",
       "colour": "Ivory",
       "audience": "women",
       "category": "bottoms",
@@ -142,11 +144,12 @@
       "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
-      "fit": "Medium fit, with an elasticated drawcord waist."
+      "fit": "Medium fit, with an elasticated drawcord waist.",
+      "old_name": "Signature Sweatpants"
     },
     {
       "slug": "monogram-cap",
-      "name": "Beanie",
+      "name": "Cortina Beanie",
       "colour": "Ivory",
       "audience": "all",
       "category": "accessories",
@@ -174,11 +177,12 @@
       ],
       "thumb": "assets/products/monogram-cap-sm.jpg",
       "description": "An ivory ribbed beanie. The monogram sits on the cuff.",
-      "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03"
+      "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
+      "old_name": "Beanie"
     },
     {
       "slug": "wordmark-tee-latte",
-      "name": "Wordmark Tee",
+      "name": "Positano Tee",
       "colour": "Latte",
       "audience": "all",
       "category": "tops",
@@ -212,11 +216,12 @@
       "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
       "chart": "tee",
-      "fit": "Relaxed fit."
+      "fit": "Relaxed fit.",
+      "old_name": "Wordmark Tee"
     },
     {
       "slug": "wordmark-tee-natural-raw",
-      "name": "Wordmark Tee",
+      "name": "Positano Tee",
       "colour": "Natural Raw",
       "audience": "all",
       "category": "tops",
@@ -250,11 +255,12 @@
       "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
       "chart": "tee",
-      "fit": "Relaxed fit."
+      "fit": "Relaxed fit.",
+      "old_name": "Wordmark Tee"
     },
     {
       "slug": "wordmark-cap-espresso",
-      "name": "ETTORE Wordmark Cap",
+      "name": "Siena Cap",
       "colour": "Espresso",
       "audience": "all",
       "category": "accessories",
@@ -282,11 +288,12 @@
       "thumb": "assets/products/wordmark-cap-espresso-sm.jpg",
       "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
       "stripe_link": "https://buy.stripe.com/bJe00l1lB6Of0rpcVP8Zq00",
-      "hidden": true
+      "hidden": true,
+      "old_name": "ETTORE Wordmark Cap"
     },
     {
       "slug": "signature-sweatpants-latte",
-      "name": "Signature Sweatpants",
+      "name": "Capri Sweatpant",
       "colour": "Latte",
       "audience": "all",
       "category": "bottoms",
@@ -320,11 +327,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07",
       "chart": "jogger",
-      "fit": "Medium fit, with an elasticated drawcord waist."
+      "fit": "Medium fit, with an elasticated drawcord waist.",
+      "old_name": "Signature Sweatpants"
     },
     {
       "slug": "monogram-zip-jacket-desert-dust",
-      "name": "Monogram Zip Jacket",
+      "name": "Verona Zip Jacket",
       "colour": "Desert Dust",
       "audience": "all",
       "category": "tops",
@@ -358,11 +366,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
       "chart": "sweat280",
-      "fit": "Medium fit."
+      "fit": "Medium fit.",
+      "old_name": "Monogram Zip Jacket"
     },
     {
       "slug": "monogram-quarter-zip-desert-dust",
-      "name": "Monogram Quarter-Zip",
+      "name": "Como Quarter-Zip",
       "colour": "Desert Dust",
       "audience": "all",
       "category": "tops",
@@ -395,11 +404,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
       "chart": "sweat280",
-      "fit": "Medium fit."
+      "fit": "Medium fit.",
+      "old_name": "Monogram Quarter-Zip"
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
-      "name": "Cropped Zip Hoodie",
+      "name": "Ravello Cropped Zip",
       "colour": "Coffee",
       "audience": "all",
       "category": "tops",
@@ -427,11 +437,12 @@
       "details": [],
       "stripe_link": "https://buy.stripe.com/4gM7sN0hx7Sja1Z1d78Zq0a",
       "hidden": true,
-      "note": "Hidden: design render only, no real sample yet. Unhide once a real garment is photographed."
+      "note": "Hidden: design render only, no real sample yet. Unhide once a real garment is photographed.",
+      "old_name": "Cropped Zip Hoodie"
     },
     {
       "slug": "monogram-crewneck-natural-raw",
-      "name": "Monogram Crewneck",
+      "name": "Amalfi Crewneck",
       "colour": "Natural Raw",
       "audience": "all",
       "category": "tops",
@@ -463,11 +474,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Crewneck"
     },
     {
       "slug": "monogram-crewneck-latte",
-      "name": "Monogram Crewneck",
+      "name": "Amalfi Crewneck",
       "colour": "Latte",
       "audience": "all",
       "category": "tops",
@@ -499,11 +511,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Crewneck"
     },
     {
       "slug": "monogram-crewneck-desert-dust",
-      "name": "Monogram Crewneck",
+      "name": "Amalfi Crewneck",
       "colour": "Desert Dust",
       "audience": "all",
       "category": "tops",
@@ -535,11 +548,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Crewneck"
     },
     {
       "slug": "monogram-crewneck-heritage-brown",
-      "name": "Monogram Crewneck",
+      "name": "Amalfi Crewneck",
       "colour": "Heritage Brown",
       "audience": "all",
       "category": "tops",
@@ -571,11 +585,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Crewneck"
     },
     {
       "slug": "monogram-hoodie-natural-raw",
-      "name": "Monogram Hoodie",
+      "name": "Milano Hoodie",
       "colour": "Natural Raw",
       "audience": "all",
       "category": "tops",
@@ -608,11 +623,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Hoodie"
     },
     {
       "slug": "monogram-hoodie-latte",
-      "name": "Monogram Hoodie",
+      "name": "Milano Hoodie",
       "colour": "Latte",
       "audience": "all",
       "category": "tops",
@@ -645,11 +661,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Hoodie"
     },
     {
       "slug": "monogram-hoodie-desert-dust",
-      "name": "Monogram Hoodie",
+      "name": "Milano Hoodie",
       "colour": "Desert Dust",
       "audience": "all",
       "category": "tops",
@@ -682,11 +699,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Hoodie"
     },
     {
       "slug": "monogram-hoodie-heritage-brown",
-      "name": "Monogram Hoodie",
+      "name": "Milano Hoodie",
       "colour": "Heritage Brown",
       "audience": "all",
       "category": "tops",
@@ -719,11 +737,12 @@
       ],
       "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
       "chart": "sweat350",
-      "fit": "Relaxed medium fit."
+      "fit": "Relaxed medium fit.",
+      "old_name": "Monogram Hoodie"
     },
     {
       "slug": "monogram-cap-ivory",
-      "name": "Monogram Cap",
+      "name": "Lucca Cap",
       "colour": "Ivory",
       "audience": "all",
       "category": "accessories",
@@ -744,11 +763,12 @@
       "sizes": [],
       "details": [],
       "note": "Printify draft 'ETTORE Monogram Cap'; product id to be filled in by sync.",
-      "hidden": true
+      "hidden": true,
+      "old_name": "Monogram Cap"
     },
     {
       "slug": "signature-tote-natural",
-      "name": "Signature Tote",
+      "name": "Firenze Tote",
       "colour": "Natural",
       "audience": "all",
       "category": "accessories",
@@ -774,7 +794,8 @@
         "ETTORE monogram and wordmark",
         "One size"
       ],
-      "stripe_link": "https://buy.stripe.com/6oUcN7e8n5Kbeiff3X8Zq0j"
+      "stripe_link": "https://buy.stripe.com/6oUcN7e8n5Kbeiff3X8Zq0j",
+      "old_name": "Signature Tote"
     }
   ],
   "size_charts": {

@@ -63,6 +63,40 @@
 
   /* Home look is locked to the screenshots she liked. Labels on the four
      signature cards stay as they were, even when the linked product uses her name. */
+  // Lookbook: outfits built only from pieces in the shop, shown as the real product photos side by side.
+  const LOOKS = [
+    { n: "01", title: "Latte, head to toe", slugs: ["monogram-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
+    { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "monogram-cap"] },
+    { n: "03", title: "Desert dust", slugs: ["monogram-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"] },
+    { n: "04", title: "Heritage", slugs: ["monogram-crewneck-heritage-brown", "signature-sweatpants-latte"] },
+    { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "monogram-cap"] },
+  ];
+  const lookItems = (look) => look.slugs.map(bySlug).filter(Boolean);
+  const lookTile = (look) => {
+    const items = lookItems(look);
+    if (!items.length) return "";
+    return `
+      <figure class="look">
+        <div class="look-photos n${items.length}">
+          ${items.map((x) => `<a href="#/product/${esc(x.slug)}"><img src="${esc(x.images[0])}" alt="${esc(altFor(x))}" loading="lazy" decoding="async"></a>`).join("")}
+        </div>
+        <figcaption>
+          <span class="look-n">Look ${look.n}</span>
+          <strong>${esc(look.title)}</strong>
+          <span class="look-list">${items.map((x) => `<a href="#/product/${esc(x.slug)}">${esc(x.name)}, ${esc(x.colour)}</a>`).join("")}</span>
+        </figcaption>
+      </figure>`;
+  };
+  function lookbook() {
+    return `
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">ETTORE</div><h2>Lookbook</h2><div class="rule"></div></div>
+      <p class="look-intro">Five ways to wear the collection. Every piece shown is in the shop.</p>
+      <div class="look-grid all">${LOOKS.map(lookTile).join("")}</div>
+    </div></section>
+    ${waitlistSection()}`;
+  }
+
   function home() {
     const sig = DATA.products;
     return `
@@ -77,8 +111,8 @@
           <a class="btn btn-dark" href="#/collection">Discover the collection</a>
         </div>
         <a class="hero-media" href="#/product/sculpt-shoulder">
-          <img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory" width="1200" height="1500" fetchpriority="high">
-          <span class="hero-tag">Polo · Ivory</span>
+          <img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Portofino Polo in Ivory" width="1200" height="1500" fetchpriority="high">
+          <span class="hero-tag">Portofino Polo · Ivory</span>
         </a>
       </div>
     </section>
@@ -88,19 +122,24 @@
       <div class="center" style="margin-top:44px"><a class="btn btn-ghost" href="#/collection">View the collection</a></div>
     </div></section>
     <section class="band"><div class="band-inner">
-      <div class="band-media"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa" width="1200" height="1500" loading="lazy"></div>
+      <div class="band-media"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Bellagio Quarter-Zip in Cocoa" width="1200" height="1500" loading="lazy"></div>
       <div class="band-copy">
-        <div class="eyebrow" style="color:var(--gold-soft)">The Curve Quarter Zip</div>
+        <div class="eyebrow" style="color:var(--gold-soft)">The Bellagio Quarter-Zip</div>
         <h2>Structured, never loud.</h2>
         <div class="rule"></div>
-        <p>The Curve Quarter Zip in cocoa: a tall collar, a fine gold zip and a monogram you notice up close.</p>
-        <a class="btn" href="#/product/curve-quarter-zip">View the quarter zip</a>
+        <p>The Bellagio Quarter-Zip in cocoa: a tall collar, a fine gold zip and a monogram you notice up close.</p>
+        <a class="btn" href="#/product/curve-quarter-zip">View the Bellagio</a>
       </div>
     </div></section>
     <section class="section"><div class="wrap values">
       <div><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
       <div><h3>A quiet palette</h3><p>Ivory, latte, cocoa and espresso. Everything works together.</p></div>
       <div><h3>Finished to order</h3><p>Each piece is finished when you order it, so nothing waits in a warehouse and nothing is made in excess.</p></div>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Lookbook</div><h2>Styled</h2><div class="rule"></div></div>
+      <div class="look-grid">${LOOKS.slice(0, 3).map(lookTile).join("")}</div>
+      <div class="center" style="margin-top:44px"><a class="btn btn-ghost" href="#/lookbook">View the lookbook</a></div>
     </div></section>
     ${waitlistSection()}
     <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
@@ -430,7 +469,7 @@
     return `
     <div class="fade">
       <section class="house-split">
-        <a href="#/product/sculpt-shoulder"><img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory"></a>
+        <a href="#/product/sculpt-shoulder"><img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Portofino Polo in Ivory"></a>
         <div class="house-copy">
           <div class="eyebrow">The house</div>
           <h1 style="font-size:clamp(40px,6vw,60px);margin-top:12px">A uniform for modern icons.</h1>
@@ -453,16 +492,16 @@
       </section>
       <section class="house-figs">
         <figure>
-          <a href="#/product/curve-quarter-zip"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa"></a>
-          <figcaption>The Curve Quarter Zip, in cocoa.</figcaption>
+          <a href="#/product/curve-quarter-zip"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Bellagio Quarter-Zip in Cocoa"></a>
+          <figcaption>The Bellagio Quarter-Zip, in cocoa.</figcaption>
         </figure>
         <figure>
-          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Signature Sweatpants in Ivory"></a>
-          <figcaption>The Signature Sweatpants, in ivory.</figcaption>
+          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Capri Sweatpant in Ivory"></a>
+          <figcaption>The Capri Sweatpant, in ivory.</figcaption>
         </figure>
         <figure>
-          <a href="#/product/monogram-cap"><img src="assets/products/monogram-cap.jpg" alt="ETTORE Beanie in Ivory"></a>
-          <figcaption>The Beanie, in ivory.</figcaption>
+          <a href="#/product/monogram-cap"><img src="assets/products/monogram-cap.jpg" alt="ETTORE Cortina Beanie in Ivory"></a>
+          <figcaption>The Cortina Beanie, in ivory.</figcaption>
         </figure>
       </section>
       <section class="about" style="padding-top:10px;padding-bottom:40px">
@@ -872,6 +911,9 @@
       html = product(arg);
       const p = bySlug(arg);
       if (p) title = `${p.name}, ${p.colour} · ETTORE`;
+    } else if (page === "lookbook") {
+      html = lookbook();
+      title = "Lookbook · ETTORE";
     } else if (page === "house" || page === "about") {
       html = house();
       title = "The house · ETTORE";
