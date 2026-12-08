@@ -92,7 +92,6 @@
         <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:900px) 25vw, 50vw"
              alt="${esc(altFor(p))}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
         ${alt}
-        <span class="tag">${retired() ? "Archive" : esc(DROP.chapter)}</span>
       </div>
       <div class="meta">
         <h3>${esc(p.name)}</h3>
@@ -152,7 +151,7 @@
     <section class="arch">
       <div class="wrap">
         <p class="eyebrow rv">The archive</p>
-        <h2 class="rv">Retired colourways<br><em>will live here.</em></h2>
+        <h2 class="rv">Retired colourways <br><em>will live here.</em></h2>
         <p class="arch-line rv">${esc(DROP.archiveLine)} ${dropOpen() ? "" : "Chapter I has closed."}</p>
         <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"><span>${esc(DROP.chapter)} · ${["I", "II", "III", "IV"][i]}</span></div>`).join("")}</div>
         <a class="link-arrow rv" href="#/archive">Enter the archive</a>
@@ -212,7 +211,7 @@
       </div>
     </section>
 
-    ${craftBlock("Why it costs<br><em>what it does</em>")}
+    ${craftBlock("Why it costs <br><em>what it does</em>")}
     ${archiveTeaser()}
     ${waitlistSection()}
     `;
@@ -272,8 +271,8 @@
     return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
   }
 
-  function bindWaitlist() {
-    main.querySelectorAll("form.wl-form").forEach((form) => {
+  function bindWaitlist(root) {
+    (root || main).querySelectorAll("form.wl-form").forEach((form) => {
       const msg = form.querySelector(".wl-msg");
       const btn = form.querySelector("button[type=submit]");
       const done = (text) => { form.innerHTML = `<p class="wl-done">${esc(text)}</p>`; };
@@ -297,7 +296,7 @@
               source: { stringValue: "site" },
             } }),
           });
-          if (res.ok) return done("You are on the list. We will write when the next drop opens.");
+          if (res.ok) { markListSeen(); return done("You are on the list. We will write when the next drop opens."); }
           if (res.status === 409) return done("You are already on the list. We will write when the next drop opens.");
           throw new Error("http_" + res.status);
         } catch (e) {
@@ -402,7 +401,6 @@
           <a href="#/product/${esc(p.slug)}">
             <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="${esc(altFor(p))}" class="${cover.trim()}" width="600" height="800">
           </a>
-          <span class="badge">${retired() ? "Archive" : esc(DROP.chapter)}</span>
           <button type="button" class="heart" data-save="${esc(p.slug)}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <a class="meta" href="#/product/${esc(p.slug)}">
@@ -473,7 +471,6 @@
         <div class="g2" data-gal>
           <div class="g2-track" data-gal-track>${slides.join("")}</div>
           <div class="g2-dots" aria-hidden="true">${slides.map((_, i) => `<button type="button" data-gal-dot="${i}" class="${i === 0 ? "on" : ""}" tabindex="-1"></button>`).join("")}</div>
-          <span class="g2-tag">${retired() ? "Archive" : esc(DROP.chapter)}</span>
           <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <div class="pdp-info">
@@ -537,7 +534,7 @@
       <section class="why">
         <div class="why-copy">
           <p class="eyebrow rv">The craft</p>
-          <h2 class="rv">Why it costs<br><em>what it does</em></h2>
+          <h2 class="rv">Why it costs <br><em>what it does</em></h2>
           <ol class="craft-list">${whyItems.map((t, i) => `<li class="rv"><span>${pad2(i + 1)}</span><div><p>${esc(t)}</p></div></li>`).join("")}</ol>
         </div>
       </section>
@@ -986,17 +983,97 @@
   function announce() {
     const el = document.getElementById("announce");
     if (!el) return;
-    const msgs = dropOpen()
-      ? ["Complimentary shipping within the EU", "Card · Apple Pay · Klarna at checkout", "Finished to order · 14-day returns"]
-      : ["Complimentary shipping within the EU"];
-    el.innerHTML = msgs.map((m, i) => `<span class="${i === 0 ? "on" : ""}">${m}</span>`).join("");
-    let i = 0;
-    const spans = [...el.children];
-    setInterval(() => { spans[i].classList.remove("on"); i = (i + 1) % spans.length; spans[i].classList.add("on"); }, 4200);
-    tick();
+    let closed = false;
+    try { closed = localStorage.getItem("ettore_announce_closed") === "1"; } catch (e) { /* storage unavailable */ }
+    if (closed) { el.hidden = true; return; }
+    el.innerHTML = `<p class="announce-line">Complimentary shipping within the EU</p><button type="button" class="announce-x" aria-label="Close announcement"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+    el.querySelector(".announce-x").addEventListener("click", () => {
+      el.hidden = true;
+      try { localStorage.setItem("ettore_announce_closed", "1"); } catch (e) { /* ignore */ }
+    });
   }
   announce();
   window.addEventListener("scroll", () => document.body.classList.toggle("scrolled", window.scrollY > 40), { passive: true });
+
+
+  // ---- The List: one quiet invitation per visitor (after 20 s or 40% scroll, once per 30 days) ----
+  const POP_KEY = "ettore_list_popup";
+  const POP_DAYS = 30;
+  function markListSeen() { try { localStorage.setItem(POP_KEY, String(Date.now())); } catch (e) { /* ignore */ } }
+  function listPopupDue() {
+    try { const t = Number(localStorage.getItem(POP_KEY) || 0); return !t || Date.now() - t > POP_DAYS * 864e5; } catch (e) { return false; }
+  }
+  const popupBlocked = () => /^#\/(checkout|legal|thanks)/.test(location.hash);
+  let popupShown = false;
+  function openListPopup() {
+    if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop")) return;
+    popupShown = true;
+    markListSeen();
+    const prevFocus = document.activeElement;
+    const root = document.createElement("div");
+    root.id = "list-pop";
+    root.className = "pop";
+    root.innerHTML = `
+      <div class="pop-dim" data-pop-close></div>
+      <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
+        <button type="button" class="pop-x" data-pop-close aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <div class="pop-img"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273"></div>
+        <div class="pop-body">
+          <h2 id="pop-title">Private access</h2>
+          <p>Join The List for first access to ${esc(DROP.next)} and private previews, before they open to everyone.</p>
+          <form class="wl-form" novalidate>
+            <label class="skip" for="pop-email">Email address</label>
+            <input id="pop-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="wl-consent">
+              <input type="checkbox" name="consent" required>
+              <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="#/legal/privacy" data-pop-close>privacy notice</a>.</span>
+            </label>
+            <p class="wl-msg" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-dark">Join the list</button>
+          </form>
+          <button type="button" class="pop-no" data-pop-close>No thanks</button>
+        </div>
+      </div>`;
+    document.body.appendChild(root);
+    bindWaitlist(root);
+    const close = () => {
+      root.classList.remove("in");
+      document.removeEventListener("keydown", onKey);
+      setTimeout(() => root.remove(), 400);
+      if (prevFocus && prevFocus.focus) prevFocus.focus();
+    };
+    const onKey = (e) => {
+      if (e.key === "Escape") return close();
+      if (e.key !== "Tab") return;
+      const f = [...root.querySelectorAll("button, input:not([tabindex='-1']), a[href]")].filter((x) => x.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    root.addEventListener("click", (e) => { if (e.target.closest("[data-pop-close]")) close(); });
+    document.addEventListener("keydown", onKey);
+    window.addEventListener("hashchange", () => { if (popupBlocked()) close(); }, { once: true });
+    requestAnimationFrame(() => { root.classList.add("in"); root.querySelector("#pop-email").focus({ preventScroll: true }); });
+  }
+  function armListPopup() {
+    if (!listPopupDue()) return;
+    const timer = setTimeout(maybeOpen, 20000);
+    function maybeOpen() {
+      window.removeEventListener("scroll", onScroll);
+      clearTimeout(timer);
+      if (popupBlocked()) { return; }
+      openListPopup();
+    }
+    function onScroll() {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (max > 0 && window.scrollY / max >= 0.4 && !popupBlocked()) maybeOpen();
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+  window.__ettoreListPopup = openListPopup; // test hook, respects every rule above
+  armListPopup();
 
   function render() {
     const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
