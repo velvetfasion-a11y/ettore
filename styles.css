@@ -269,7 +269,7 @@ body.drawer-open{overflow:hidden}
 .pdp-size-toggle[aria-expanded=true] svg{transform:rotate(90deg)}
 .pdp-sizes{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;padding-bottom:1rem}
 .pdp-size.open .pdp-sizes{display:grid}
-.pdp-sizes button{min-height:3rem;font-size:.875rem;border:1px solid var(--p-line);background:transparent;color:var(--p-ink)}
+.pdp-sizes button{min-height:3rem;font-family:var(--p-sans);font-size:.875rem;font-weight:300;border:1px solid var(--p-line);background:transparent;color:var(--p-ink)}
 .pdp-sizes button[aria-pressed=true]{background:var(--p-espresso);color:#fbf7f2;border-color:var(--p-espresso)}
 .pdp-cta{margin-top:.5rem;width:100%;background:var(--p-espresso);color:#fbf7f2;padding:1rem 0;font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;border:0;cursor:default}
 .pdp-express{margin-top:.75rem;display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
