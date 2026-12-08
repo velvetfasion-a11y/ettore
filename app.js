@@ -100,7 +100,7 @@
     <section class="section"><div class="wrap values">
       <div><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
       <div><h3>A quiet palette</h3><p>Ivory, latte, cocoa and espresso. Everything works together.</p></div>
-      <div><h3>Made to order</h3><p>Produced when you order, so nothing is made in excess.</p></div>
+      <div><h3>Finished to order</h3><p>Each piece is finished when you order it, so nothing waits in a warehouse and nothing is made in excess.</p></div>
     </div></section>
     ${waitlistSection()}
     <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
@@ -211,7 +211,7 @@
     return `
     <section class="page-head"><div class="wrap fade">
       <div class="eyebrow">ETTORE</div><h1>${esc(title)}</h1>
-      <p>Considered essentials, made to order.</p>
+      <p>Considered essentials, finished to order.</p>
     </div></section>
     <div class="filters-wrap">
       <nav class="filters-row" aria-label="Audience">${audChips}</nav>
@@ -435,6 +435,20 @@
           <div class="eyebrow">The house</div>
           <h1 style="font-size:clamp(40px,6vw,60px);margin-top:12px">A uniform for modern icons.</h1>
           <p class="body">Quiet essentials in ivory, latte and cocoa, each finished with one embroidered monogram. Two E’s, set back to back. Nothing else is needed.</p>
+        </div>
+      </section>
+      <section class="house-story">
+        <div>
+          <h2>One mark. Nothing else.</h2>
+          <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, embroidered where you would look for a label.</p>
+        </div>
+        <div>
+          <h2>Made with care, finished to order</h2>
+          <p>Most pieces are cut from organic cotton, in jersey, piqué and brushed fleece, with the weights and fit listed on each product page. We finish each piece when it is ordered, which is why delivery takes 1–3 weeks and why nothing is produced in excess.</p>
+        </div>
+        <div>
+          <h2>Straight about the details</h2>
+          <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="#/care">write to client care</a>.</p>
         </div>
       </section>
       <section class="house-figs">

@@ -410,3 +410,8 @@ body.drawer-open{overflow:hidden}
 .saved-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
 .saved-list a{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;font-size:14px;line-height:1.35}
 .saved-list img{object-fit:cover;background:#f4efe6}
+
+.house-story{display:grid;gap:32px;max-width:1080px;margin:0 auto;padding:56px 24px;grid-template-columns:1fr}
+.house-story h2{font-size:clamp(22px,3vw,28px);margin:0 0 10px}
+.house-story p{margin:0;line-height:1.7}
+@media(min-width:800px){.house-story{grid-template-columns:repeat(3,1fr);gap:48px}}
