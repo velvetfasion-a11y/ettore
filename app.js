@@ -248,11 +248,8 @@
             <span>Colour</span>
             <span class="pdp-swatches"><span>${esc(p.colour)}</span>${swatches}</span>
           </div>
-          <div class="pdp-size${oneSize ? " open" : ""}" id="size-row">
-            <button type="button" class="pdp-size-toggle" aria-expanded="${oneSize ? "true" : "false"}">
-              <span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span>
-              ${chevron("right")}
-            </button>
+          <div class="pdp-size open" id="size-row">
+            <p class="pdp-size-label"><span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span></p>
             <div class="pdp-sizes" role="group" aria-label="Size">
               ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
             </div>
@@ -518,16 +515,7 @@
       }, { passive: true });
     }
 
-    const sizeBox = page.querySelector(".pdp-size");
-    const sizeToggle = page.querySelector(".pdp-size-toggle");
     const sizeLabel = page.querySelector("[data-size-label]");
-    if (sizeToggle) {
-      sizeToggle.addEventListener("click", () => {
-        const open = !sizeBox.classList.contains("open");
-        sizeBox.classList.toggle("open", open);
-        sizeToggle.setAttribute("aria-expanded", String(open));
-      });
-    }
     page.querySelectorAll(".pdp-sizes .size").forEach((btn) => {
       btn.addEventListener("click", () => {
         page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
@@ -553,10 +541,10 @@
         if (btn.dataset.needSize === "true" && !selectedSize()) {
           const row = document.getElementById("size-row");
           if (row) {
-            row.classList.add("open");
-            const toggle = row.querySelector(".pdp-size-toggle");
-            if (toggle) toggle.setAttribute("aria-expanded", "true");
             row.scrollIntoView({ behavior: "smooth", block: "center" });
+            row.classList.remove("nudge");
+            void row.offsetWidth;
+            row.classList.add("nudge");
           }
           if (sizeLabel) sizeLabel.textContent = "Choose a size";
           const first = row && row.querySelector(".pdp-sizes .size");
