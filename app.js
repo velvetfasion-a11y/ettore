@@ -385,32 +385,29 @@
     </article>`;
   }
 
+  const LEGAL = window.ETTORE_LEGAL;
+  const legalText = (s) => esc(s)
+    .replace(/\{email\}/g, `<a href="mailto:${esc(LEGAL.SELLER.email)}">${esc(LEGAL.SELLER.email)}</a>`)
+    .replace(/\{returns\}/g, '<a href="#/legal/returns">Returns &amp; withdrawal</a>')
+    .replace(/\{terms\}/g, '<a href="#/legal/terms">terms of sale</a>')
+    .replace(/\{privacy\}/g, '<a href="#/legal/privacy">privacy notice</a>');
+
   function legal(page) {
-    const pages = {
-      privacy: {
-        title: "Privacy",
-        body: [
-          "Ettore keeps this preview on your device. Your bag, saved pieces, region, and reservations live in local storage in this browser. They are not sent to a server.",
-          "The newsletter and contact forms confirm on the page. We do not store the address you type.",
-          "If you clear your browser data, the reservation history on this device goes with it.",
-        ],
-      },
-      terms: {
-        title: "Terms",
-        body: [
-          "This is a private preview of the house. Reserving a piece does not take payment and does not create a binding order.",
-          "Prices are shown in Swedish kronor. They can change when the line is released.",
-          "The clothes, the monogram, and the name Ettore on this page are a design study. They are not an offer to sell.",
-        ],
-      },
-    };
-    const copy = pages[page];
+    const copy = LEGAL.pages[page];
     if (!copy) return notFound();
+    const blocks = copy.body.map(([kind, val]) => {
+      if (kind === "h") return `<h2>${esc(val)}</h2>`;
+      if (kind === "ul") return `<ul>${val.map((t) => `<li>${legalText(t)}</li>`).join("")}</ul>`;
+      if (kind === "box") return `<p class="box">${val.map(legalText).join("<br>")}</p>`;
+      return `<p>${legalText(val)}</p>`;
+    }).join("");
     return `
     <article class="prose fade">
       <div class="eyebrow">Legal</div>
       <h1>${esc(copy.title)}</h1>
-      ${copy.body.map((para) => `<p>${esc(para)}</p>`).join("")}
+      <p class="lead">${esc(copy.intro)}</p>
+      ${blocks}
+      <p class="updated">${esc(LEGAL.UPDATED)}</p>
     </article>`;
   }
 
@@ -734,7 +731,7 @@
       title = "Thank you · ETTORE";
     } else if (page === "legal") {
       html = legal(arg);
-      title = `${arg === "terms" ? "Terms" : "Privacy"} · ETTORE`;
+      title = `${(LEGAL.pages[arg] || { title: "Legal" }).title} · ETTORE`;
     } else html = notFound();
     destroyCheckout();
     main.innerHTML = html;

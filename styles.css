@@ -365,3 +365,13 @@ body.drawer-open{overflow:hidden}
 .pdp-sizes button[aria-pressed=true]{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
 @keyframes size-nudge{0%,100%{outline-color:transparent}25%,75%{outline-color:var(--espresso)}}
 .pdp-size.nudge .pdp-sizes{outline:1px solid transparent;outline-offset:6px;animation:size-nudge 1.2s ease}
+
+/* Legal pages */
+.prose .lead{font-family:var(--serif);font-size:clamp(20px,2.4vw,24px);line-height:1.5;color:var(--text);margin-top:18px}
+.prose ul{margin:12px 0 0 1.2em}
+.prose li{margin-top:8px}
+.prose a{border-bottom:1px solid var(--gold)}
+.prose .box{margin-top:16px;padding:16px 18px;border:1px solid var(--line);background:var(--cream);color:var(--text);font-size:14px;line-height:1.7}
+.prose .updated{margin-top:44px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.site-footer .fine + .fine{margin-top:6px}
+.site-footer .fine a{border-bottom:1px solid transparent}.site-footer .fine a:hover{border-bottom-color:var(--gold)}
