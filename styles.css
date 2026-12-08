@@ -375,3 +375,21 @@ body.drawer-open{overflow:hidden}
 .prose .updated{margin-top:44px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
 .site-footer .fine + .fine{margin-top:6px}
 .site-footer .fine a{border-bottom:1px solid transparent}.site-footer .fine a:hover{border-bottom-color:var(--gold)}
+
+/* Waitlist */
+.waitlist{max-width:620px;margin:0 auto;padding:72px var(--pad);text-align:center}
+.pdp-page .waitlist{border-top:1px solid var(--p-line);margin-top:1rem;max-width:none}
+.waitlist h2{font-size:clamp(30px,4.6vw,44px);margin-top:10px}
+.waitlist .lead{color:var(--muted);margin:14px auto 0;max-width:30em}
+.wl-form{max-width:30rem;margin:28px auto 0;text-align:left}
+.wl-row{display:flex;gap:10px;flex-wrap:wrap}
+.wl-row input{flex:1 1 220px;min-width:0;min-height:48px;border:1px solid var(--line);background:transparent;padding:0 14px;font:inherit;color:var(--text);outline:none}
+.wl-row input:focus{border-color:var(--espresso)}
+.wl-row .btn{flex:0 0 auto}
+.wl-consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.wl-consent input{margin-top:3px;flex:none;accent-color:var(--espresso);width:16px;height:16px}
+.wl-consent a{border-bottom:1px solid var(--gold)}
+.wl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.wl-msg{min-height:1.4em;margin-top:10px;font-size:13px;color:#5c4033}
+.wl-msg a{border-bottom:1px solid var(--gold)}
+.wl-done{font-family:var(--serif);font-size:24px;text-align:center;color:var(--espresso)}

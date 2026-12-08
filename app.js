@@ -4,6 +4,13 @@
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
   const CHECKOUT_API = "https://ettore-checkout.netlify.app/api/checkout";
   const STRIPE_PK = "pk_live_51Uk6l3Pc80AOEZ95TF3oyxjBfJ9vXEjbuxInvTXNwzYV53eH7SyqmhD8sdC22Z1yhpjVfTFQY9qdzEDD5f418FKi00lpf8gCYl";
+  // Waitlist storage: Firestore (EU, eur3) in the Firebase project "rense-shop". The web API key is public by design;
+  // the Firestore rules only allow CREATING a /waitlist/{sha256(email)} document with exactly four fields. Nothing can be read back.
+  const WAITLIST = {
+    endpoint: "https://firestore.googleapis.com/v1/projects/rense-shop/databases/(default)/documents/waitlist",
+    key: "AIzaSyBHs2RDEZDFb6VK1hLwfnDuI07G2Z8Iosc",
+    consentText: "waitlist-v1: agreed to store email for first access to the next ETTORE drop",
+  };
   const menuBtn = document.querySelector(".menu-btn");
   const drawerRoot = document.getElementById("drawer-root");
   const SWATCH = {
@@ -73,6 +80,7 @@
       <div><h3>A quiet palette</h3><p>Ivory, latte, cocoa and espresso. Everything works together.</p></div>
       <div><h3>Made to order</h3><p>Produced when you order, so nothing is made in excess.</p></div>
     </div></section>
+    ${waitlistSection()}
     <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
         <div class="eyebrow">The world of</div>
         <h2 style="font-size:clamp(40px,6vw,60px);letter-spacing:.12em;margin-top:12px">ETTORE</h2>
@@ -80,6 +88,69 @@
         <a class="btn btn-ghost" href="#/house">Discover the house</a>
     </div></section>
     `;
+  }
+
+  function waitlistSection() {
+    return `
+    <section class="waitlist" aria-labelledby="wl-title">
+      <p class="eyebrow">The next drop</p>
+      <h2 id="wl-title">Join the list for first access</h2>
+      <p class="lead">Be the first to know when the next ETTORE drop opens.</p>
+      <form class="wl-form" novalidate>
+        <label class="skip" for="wl-email">Email address</label>
+        <div class="wl-row">
+          <input id="wl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button type="submit" class="btn btn-dark">Join the list</button>
+        </div>
+        <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="wl-consent">
+          <input type="checkbox" name="consent" required>
+          <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="#/legal/privacy">privacy notice</a>.</span>
+        </label>
+        <p class="wl-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>`;
+  }
+
+  async function sha256Hex(text) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+    return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  }
+
+  function bindWaitlist() {
+    main.querySelectorAll("form.wl-form").forEach((form) => {
+      const msg = form.querySelector(".wl-msg");
+      const btn = form.querySelector("button[type=submit]");
+      const done = (text) => { form.innerHTML = `<p class="wl-done">${esc(text)}</p>`; };
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const email = String(form.elements.email.value || "").trim().toLowerCase();
+        msg.textContent = "";
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) { msg.textContent = "Please enter a valid email address."; return; }
+        if (!form.elements.consent.checked) { msg.textContent = "Please tick the box to agree before joining."; return; }
+        if (form.elements.website.value) return done("You are on the list. We will write when the next drop opens."); // bot trap
+        btn.disabled = true;
+        try {
+          const id = await sha256Hex(email);
+          const res = await fetch(`${WAITLIST.endpoint}?documentId=${id}&key=${WAITLIST.key}`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ fields: {
+              email: { stringValue: email },
+              consent: { booleanValue: true },
+              consentText: { stringValue: WAITLIST.consentText },
+              source: { stringValue: "site" },
+            } }),
+          });
+          if (res.ok) return done("You are on the list. We will write when the next drop opens.");
+          if (res.status === 409) return done("You are already on the list. We will write when the next drop opens.");
+          throw new Error("http_" + res.status);
+        } catch (e) {
+          btn.disabled = false;
+          msg.innerHTML = `Sorry, that did not work. Please try again, or write to <a href="mailto:${esc(LEGAL.SELLER.email)}">${esc(LEGAL.SELLER.email)}</a>.`;
+        }
+      });
+    });
   }
 
   function hrefFor(audience, cat) {
@@ -303,18 +374,7 @@
         <span aria-hidden="true">|</span>
         <span class="here">${esc(p.name)}</span>
       </nav>
-      <section class="join">
-        <p class="kicker">Join the house of Ettore</p>
-        <p class="lead">Sign up to stay up to date on the collection, and the next line.</p>
-        <form id="join-form">
-          <div class="row">
-            <label class="skip" for="house-email">Email</label>
-            <input id="house-email" type="email" placeholder="Enter your email address" required>
-            <button type="submit" aria-label="Join">${chevron("right")}</button>
-          </div>
-          <p class="err" hidden></p>
-        </form>
-      </section>
+      ${waitlistSection()}
       <div class="pdp-sticky">
         ${checkoutUrl
           ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>`
@@ -499,6 +559,8 @@
       });
     }
 
+    bindWaitlist();
+
     const page = main.querySelector("[data-product]");
     if (!page) return;
 
@@ -620,21 +682,6 @@
       }
       lookRoot.querySelectorAll("[data-look-step]").forEach((btn) => {
         btn.addEventListener("click", () => showLook(lookIndex + Number(btn.dataset.lookStep)));
-      });
-    }
-
-    const join = document.getElementById("join-form");
-    if (join) {
-      join.addEventListener("submit", (event) => {
-        event.preventDefault();
-        const email = join.querySelector("input").value.trim();
-        const err = join.querySelector(".err");
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-          err.hidden = false;
-          err.textContent = "Enter a valid email.";
-          return;
-        }
-        join.outerHTML = `<p class="thanks">You are on the list. We write rarely.</p>`;
       });
     }
   }
