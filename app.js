@@ -186,6 +186,17 @@
       </div>
     </section>
 
+    <section class="worn">
+      <a class="worn-tile rv" href="#/collection/men">
+        <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" loading="lazy" decoding="async" width="614" height="767">
+        <span class="worn-cap"><span class="eyebrow">Men</span><span class="worn-link">Shop men</span></span>
+      </a>
+      <a class="worn-tile rv" href="#/collection/women">
+        <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" loading="lazy" decoding="async" width="524" height="655">
+        <span class="worn-cap"><span class="eyebrow">Women</span><span class="worn-link">Shop women</span></span>
+      </a>
+    </section>
+
     <section class="section pieces"><div class="wrap">
       <div class="section-head"><h2 class="rv">The pieces</h2><div class="rule rv"></div></div>
       <div class="grid">${groups.map((g, i) => card(g, i < 2)).join("")}</div>
