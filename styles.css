@@ -393,3 +393,20 @@ body.drawer-open{overflow:hidden}
 .wl-msg{min-height:1.4em;margin-top:10px;font-size:13px;color:#5c4033}
 .wl-msg a{border-bottom:1px solid var(--gold)}
 .wl-done{font-family:var(--serif);font-size:24px;text-align:center;color:var(--espresso)}
+
+/* Colour-grouped cards, size tables */
+.card .col{display:flex;align-items:center;gap:8px}
+.card .dots{display:inline-flex;gap:4px}
+.card .dots i{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.15);display:inline-block}
+.pdp-table{width:100%;margin-top:.75rem;border-collapse:collapse;font-size:.8125rem}
+.pdp-table th,.pdp-table td{padding:.45rem .25rem;border-bottom:1px solid rgba(0,0,0,.1);text-align:left;font-weight:300}
+.pdp-table thead th{font-size:.6875rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65;vertical-align:bottom}
+.pdp-table tbody th{font-weight:500}
+.pdp-table tr.on th,.pdp-table tr.on td{background:rgba(0,0,0,.05)}
+.pdp-fine{margin-top:.75rem;font-size:.75rem;opacity:.65}
+
+.co-size{font-size:1rem;margin:.25rem 0}
+.co-size strong{font-weight:600}
+.saved-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.saved-list a{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit;font-size:14px;line-height:1.35}
+.saved-list img{object-fit:cover;background:#f4efe6}

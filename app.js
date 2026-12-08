@@ -23,21 +23,43 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const catLabel = (id) => (DATA.categories.find((c) => c.id === id) || {}).label || "";
   const priced = (p) => Boolean(p.price);
+  const payLink = (link, slug, size) => {
+    if (!link) return link;
+    const ref = `${slug || "item"}_${String(size || "one").replace(/[^A-Za-z0-9]/g, "")}`;
+    return link + (link.includes("?") ? "&" : "?") + "client_reference_id=" + encodeURIComponent(ref);
+  };
   const priceText = (p) => `${new Intl.NumberFormat("sv-SE").format(p.price)} kr`;
   const bySlug = (slug) => DATA.products.find((p) => p.slug === slug);
 
-  const card = (p, eager) => `
+  // One card per piece: colourways of the same piece are grouped under the first colour.
+  const groupByName = (list) => {
+    const map = new Map();
+    list.forEach((p) => { if (map.has(p.name)) map.get(p.name).all.push(p); else map.set(p.name, { p, all: [p] }); });
+    return [...map.values()];
+  };
+  const swatchDot = (colour) => `<i style="background:${SWATCH[colour] || "#E8DFD0"}" title="${esc(colour)}"></i>`;
+  const altFor = (p) => `ETTORE ${p.name} in ${p.colour}`;
+  const card = (g, eager) => {
+    const p = g.p;
+    const prices = g.all.map((x) => x.price).filter(Boolean);
+    const from = prices.length > 1 && Math.min(...prices) !== Math.max(...prices);
+    const priceLabel = prices.length ? `${from ? "From " : ""}${new Intl.NumberFormat("sv-SE").format(Math.min(...prices))} kr` : "";
+    const multi = g.all.length > 1;
+    return `
     <a class="card" href="#/product/${esc(p.slug)}">
       <div class="ph">
         <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:900px) 25vw, 50vw"
-             alt="ETTORE ${esc(p.name)} in ${esc(p.colour)}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
+             alt="${esc(altFor(p))}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
       </div>
       <div class="meta">
         <h3>${esc(p.name)}</h3>
-        <div class="col">${esc(p.colour)}</div>
-        <div class="${priced(p) ? "price" : "soon"}">${esc(priceText(p))}</div>
+        ${multi
+          ? `<div class="col"><span class="dots">${g.all.map((x) => swatchDot(x.colour)).join("")}</span>${g.all.length} colours</div>`
+          : `<div class="col">${esc(p.colour)}</div>`}
+        <div class="${priced(p) ? "price" : "soon"}">${esc(priceLabel)}</div>
       </div>
     </a>`;
+  };
 
   /* Home look is locked to the screenshots she liked. Labels on the four
      signature cards stay as they were, even when the linked product uses her name. */
@@ -62,7 +84,7 @@
     </section>
     <section class="section"><div class="wrap">
       <div class="section-head"><div class="eyebrow">Curated</div><h2>Signature pieces</h2><div class="rule"></div></div>
-      <div class="grid">${sig.map((p) => card(p)).join("")}</div>
+      <div class="grid">${groupByName(sig).map((g) => card(g)).join("")}</div>
       <div class="center" style="margin-top:44px"><a class="btn btn-ghost" href="#/collection">View the collection</a></div>
     </div></section>
     <section class="band"><div class="band-inner">
@@ -197,7 +219,7 @@
     </div>
     <section class="coll"><div class="wrap">${
       list.length
-        ? `<div class="grid">${list.map((p, i) => card(p, i < 4)).join("")}</div>`
+        ? `<div class="grid">${groupByName(list).map((g, i) => card(g, i < 4)).join("")}</div>`
         : `<p class="empty">Nothing in this selection yet.</p>`
     }</div></section>`;
   }
@@ -245,9 +267,9 @@
       <article class="also-card">
         <div class="ph">
           <a href="#/product/${esc(p.slug)}">
-            <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="ETTORE ${esc(p.name)}" class="${cover.trim()}" width="600" height="800">
+            <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="${esc(altFor(p))}" class="${cover.trim()}" width="600" height="800">
           </a>
-          <span class="badge">New</span>
+          ${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
           <button type="button" class="heart" data-save="${esc(p.slug)}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <a class="meta" href="#/product/${esc(p.slug)}">
@@ -265,12 +287,27 @@
     const sizes = productSizes(p);
     const oneSize = sizes.length === 1;
     const images = p.images && p.images.length ? p.images : [p.thumb];
-    const rest = DATA.products.filter((x) => x.slug !== p.slug);
+    const rest = groupByName(DATA.products.filter((x) => x.name !== p.name)).map((g) => g.p);
     const look = [...rest.filter((x) => x.category === p.category), ...rest.filter((x) => x.category !== p.category)].slice(0, 5);
-    const audience = p.audience === "men" ? "men" : p.audience === "women" ? "women" : "accessories";
-    const audienceLabel = p.audience === "men" ? "Men" : p.audience === "women" ? "Women" : "Accessories";
+    const crumbFirst = p.audience === "men" ? ["Men", "#/collection/men"] : p.audience === "women" ? ["Women", "#/collection/women"] : ["Collection", "#/collection"];
     const details = (p.details && p.details.length) ? p.details : [p.decoration, p.colour && `Colour: ${p.colour}`].filter(Boolean);
     const summary = p.summary || p.description || "";
+    const chart = p.chart && DATA.size_charts && DATA.size_charts[p.chart];
+    const sizeTable = chart ? `
+                <table class="pdp-table" data-size-table>
+                  <thead><tr><th>Size</th>${chart.columns.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+                  <tbody>${sizes.filter((s) => chart.rows[s]).map((s) => `<tr data-size-row="${esc(s)}"><th>${esc(s)}</th>${chart.rows[s].map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody>
+                </table>
+                <p class="pdp-fine">Measurements are in cm, taken flat on the finished garment, and are approximate.</p>` : "";
+    const sizeBlock = (p.fit || chart || oneSize) ? `
+            <div class="pdp-acc-item" data-acc="size">
+              <button type="button" class="acc" aria-expanded="false">Size &amp; fit ${plusSvg()}</button>
+              <div class="pdp-acc-body">
+                ${p.fit ? `<p>${esc(p.fit)}${chart ? " Between two sizes? Take the larger for a roomier fall." : ""}</p>` : ""}
+                ${oneSize ? `<p>One size.</p>` : ""}
+                ${sizeTable}
+              </div>
+            </div>` : "";
     const checkoutUrl = p.stripe_link || "";
     const swatches = siblings.length
       ? siblings.map((s) => {
@@ -306,8 +343,8 @@
     <div class="pdp-page" data-product data-images='${esc(JSON.stringify(images))}' data-look='${esc(JSON.stringify(look.map((x) => ({ slug: x.slug, name: x.name, image: x.images[0], cover: isCover(x) }))))}'>
       <div class="pdp-shell">
         <div class="pdp-gallery" data-gallery>
-          <img data-main-img src="${esc(images[0])}" alt="ETTORE ${esc(p.name)}" width="1200" height="1500">
-          <span class="pdp-new">New</span>
+          <img data-main-img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500">
+          ${p.badge ? `<span class="pdp-new">${esc(p.badge)}</span>` : ""}
           <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
           ${galleryBtns}
         </div>
@@ -340,7 +377,12 @@
               <div class="pdp-acc-body">
                 ${summary ? `<p>${esc(summary)}</p>` : ""}
                 <ul>${details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+                <p class="pdp-fine">Product images are studio renders or product photographs. Embroidery position and thread tone may vary slightly.</p>
               </div>
+            </div>${sizeBlock}
+            <div class="pdp-acc-item" data-acc="care">
+              <button type="button" class="acc" aria-expanded="false">Care ${plusSvg()}</button>
+              <div class="pdp-acc-body"><p>${esc(DATA.care || LEGAL.COPY.care)}</p></div>
             </div>
             <div class="pdp-acc-item" data-acc="shipping">
               <button type="button" class="acc" aria-expanded="false">Delivery &amp; returns ${plusSvg()}</button>
@@ -368,7 +410,7 @@
         <div class="also-grid">${look.map((x) => alsoCard(x, saved)).join("")}</div>
       </section>` : ""}
       <nav class="pdp-crumbs" aria-label="Breadcrumb">
-        <a href="#/collection/${audience}">${esc(audienceLabel)}</a>
+        <a href="${crumbFirst[1]}">${esc(crumbFirst[0])}</a>
         <span aria-hidden="true">|</span>
         <a href="${hrefFor("all", p.category)}">${esc(catLabel(p.category))}</a>
         <span aria-hidden="true">|</span>
@@ -401,8 +443,8 @@
           <figcaption>The Curve Quarter Zip, in cocoa.</figcaption>
         </figure>
         <figure>
-          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Sweatpant in Ivory"></a>
-          <figcaption>The Sweatpant, in ivory.</figcaption>
+          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Signature Sweatpants in Ivory"></a>
+          <figcaption>The Signature Sweatpants, in ivory.</figcaption>
         </figure>
         <figure>
           <a href="#/product/monogram-cap"><img src="assets/products/monogram-cap.jpg" alt="ETTORE Beanie in Ivory"></a>
@@ -487,16 +529,18 @@
   const checkoutView = (slug, size) => {
     const p = bySlug(slug);
     if (!p || !p.stripe_link) return notFound();
-    const sizeText = size && size !== "one" ? size : (p.sizes && p.sizes[0]) || "One size";
+    const isOne = !size || size === "one" || /^one size$/i.test(size);
+    const sizeText = isOne ? "One size" : size;
     return `
     <section class="co-page">
       <a class="co-back" href="#/product/${esc(p.slug)}">${chevron("left")} Back to ${esc(p.name)}</a>
       <div class="co-shell">
         <aside class="co-summary">
-          <img src="${esc(p.images[0])}" alt="ETTORE ${esc(p.name)}">
+          <img src="${esc(p.images[0])}" alt="${esc(altFor(p))}">
           <div>
             <h1>${esc(p.name)}</h1>
-            <p>${esc(p.colour)} · Size ${esc(sizeText)}</p>
+            <p>${esc(p.colour)}</p>
+            <p class="co-size">${isOne ? `One size` : `Size <strong>${esc(sizeText)}</strong> · <a href="#/product/${esc(p.slug)}">Change</a>`}</p>
             <p>${esc(priceText(p))}</p>
             <p class="co-ship">${esc(LEGAL.COPY.shipping)} Finished to order, 1–3 weeks in total.</p>
           </div>
@@ -520,8 +564,7 @@
     drawerRoot.hidden = true;
     menuBtn.setAttribute("aria-expanded", "false");
     document.body.classList.remove("drawer-open");
-    const saved = drawerRoot.querySelector(".saved-empty");
-    if (saved) saved.remove();
+    drawerRoot.querySelectorAll(".saved-empty, .saved-list").forEach((el) => el.remove());
   }
 
 
@@ -593,6 +636,7 @@
         page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
         if (sizeLabel) sizeLabel.textContent = "Size: " + btn.textContent;
+        page.querySelectorAll("[data-size-row]").forEach((r) => r.classList.toggle("on", r.dataset.sizeRow === btn.textContent.trim()));
         updateCtaLabels();
       });
     });
@@ -624,7 +668,7 @@
           return;
         }
         const goEmbedded = () => { location.hash = `#/checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}`; };
-        const goLink = () => window.location.assign(btn.dataset.checkout);
+        const goLink = () => window.location.assign(payLink(btn.dataset.checkout, btn.dataset.slug, selectedSize()));
         if (!(CHECKOUT_API && STRIPE_PK && btn.dataset.slug)) return goLink();
         btn.disabled = true;
         checkoutReady().then((ok) => { btn.disabled = false; ok ? goEmbedded() : goLink(); });
@@ -742,7 +786,11 @@
       instance.mount("#checkout");
     } catch (e) {
       // Embedded checkout unavailable: fall back to the Stripe-hosted payment link.
-      if (fallback && document.getElementById("checkout")) window.location.assign(fallback);
+      const target = document.getElementById("checkout");
+      if (fallback && target) {
+        const label = box.dataset.coSize === "one" ? "" : `${esc(box.dataset.coSize)}. `;
+        target.innerHTML = `<p class="co-loading">Secure checkout opens on Stripe. ${label}Your size is passed on with your order.</p><p><a class="btn btn-dark" href="${esc(payLink(fallback, slug, size))}">Continue to secure payment</a></p>`;
+      }
     }
   }
   async function showOrderStatus() {
@@ -818,11 +866,20 @@
   drawerRoot.querySelectorAll(".drawer-links a, .drawer-foot a").forEach((a) => a.addEventListener("click", closeDrawer));
   document.getElementById("saved-btn").addEventListener("click", () => {
     const foot = drawerRoot.querySelector(".drawer-foot");
-    if (foot.querySelector(".saved-empty")) return;
-    const p = document.createElement("p");
-    p.className = "saved-empty";
-    p.textContent = "Nothing saved on this device yet.";
-    foot.appendChild(p);
+    if (foot.querySelector(".saved-empty, .saved-list")) return;
+    const items = [...savedSet()].map(bySlug).filter(Boolean);
+    if (!items.length) {
+      const p = document.createElement("p");
+      p.className = "saved-empty";
+      p.textContent = "Nothing saved on this device yet. Tap the heart on a piece to keep it here.";
+      foot.appendChild(p);
+      return;
+    }
+    const ul = document.createElement("ul");
+    ul.className = "saved-list";
+    ul.innerHTML = items.map((p) => `<li><a href="#/product/${esc(p.slug)}"><img src="${esc(p.thumb)}" alt="" width="44" height="55"><span><strong>${esc(p.name)}</strong><br>${esc(p.colour)}${priced(p) ? " · " + esc(priceText(p)) : ""}</span></a></li>`).join("");
+    ul.querySelectorAll("a").forEach((l) => l.addEventListener("click", closeDrawer));
+    foot.appendChild(ul);
   });
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !drawerRoot.hidden) closeDrawer();

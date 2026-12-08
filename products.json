@@ -41,12 +41,12 @@
       "audience": "women",
       "category": "tops",
       "price": 2290,
-      "summary": "An ivory polo. A soft collar, two buttons, the monogram at the chest.",
+      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
       "details": [
-        "Ivory piqué",
-        "Ribbed collar and cuff",
-        "Two-button placket",
-        "House monogram embroidered at the chest"
+        "100% organic cotton piqué, 240 g/m²",
+        "Panel-washed fabric for a soft, stable finish",
+        "Ribbed collar and cuffs, two-button placket, side slits",
+        "ETTORE monogram embroidered at the chest"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172215",
@@ -66,8 +66,10 @@
         "assets/products/sculpt-shoulder.jpg"
       ],
       "thumb": "assets/products/sculpt-shoulder-sm.jpg",
-      "description": "An ivory polo. A soft collar, two buttons, the monogram at the chest.",
-      "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06"
+      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
+      "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
+      "chart": "polo",
+      "fit": "Medium fit."
     },
     {
       "slug": "curve-quarter-zip",
@@ -106,22 +108,23 @@
     },
     {
       "slug": "pleat-trouser",
-      "name": "Sweatpant",
+      "name": "Signature Sweatpants",
       "colour": "Ivory",
       "audience": "women",
       "category": "bottoms",
       "price": 1790,
-      "summary": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh.",
+      "summary": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
       "details": [
-        "Ivory jersey",
-        "Drawstring waist",
-        "Ribbed cuff",
-        "Ettore embroidered at the thigh"
+        "100% organic cotton, brushed, 350 g/m²",
+        "Elasticated waistband with drawcord",
+        "Side pockets and a back welt pocket",
+        "Ribbed cuffs",
+        "ETTORE wordmark embroidered high on the left leg"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172222",
       "base_garment": "Stanley/Stella Mover 2.0 jogger",
-      "decoration": "Ettore embroidered at the thigh",
+      "decoration": "Embroidered ETTORE wordmark, front left leg",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -136,8 +139,10 @@
         "assets/products/pleat-trouser.jpg"
       ],
       "thumb": "assets/products/pleat-trouser-sm.jpg",
-      "description": "An ivory sweatpant. Drawstring waist, a ribbed cuff, the name at the thigh.",
-      "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04"
+      "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
+      "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
+      "chart": "jogger",
+      "fit": "Medium fit, with an elasticated drawcord waist."
     },
     {
       "slug": "monogram-cap",
@@ -173,15 +178,16 @@
     },
     {
       "slug": "wordmark-tee-latte",
-      "name": "ETTORE Wordmark Tee",
+      "name": "Wordmark Tee",
       "colour": "Latte",
       "audience": "all",
       "category": "tops",
       "price": 990,
       "summary": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "details": [
-        "Organic cotton, Stanley/Stella Sparker 2.0",
-        "Substantial, heavyweight feel",
+        "100% organic cotton, loose-knit single jersey, 215 g/m²",
+        "Panel-washed fabric",
+        "Ribbed neckline with a back neck tape",
         "Brown ETTORE wordmark on the chest",
         "ETTORE label printed inside the neck"
       ],
@@ -204,19 +210,22 @@
       ],
       "thumb": "assets/products/wordmark-tee-latte-sm.jpg",
       "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
-      "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02"
+      "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
+      "chart": "tee",
+      "fit": "Relaxed fit."
     },
     {
       "slug": "wordmark-tee-natural-raw",
-      "name": "ETTORE Wordmark Tee",
+      "name": "Wordmark Tee",
       "colour": "Natural Raw",
       "audience": "all",
       "category": "tops",
       "price": 990,
-      "summary": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "summary": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "details": [
-        "Organic cotton, Stanley/Stella Sparker 2.0",
-        "Substantial, heavyweight feel",
+        "100% organic cotton, loose-knit single jersey, 215 g/m²",
+        "Panel-washed fabric",
+        "Ribbed neckline with a back neck tape",
         "Brown ETTORE wordmark on the chest",
         "ETTORE label printed inside the neck"
       ],
@@ -238,8 +247,10 @@
         "assets/products/wordmark-tee-natural-raw.jpg"
       ],
       "thumb": "assets/products/wordmark-tee-natural-raw-sm.jpg",
-      "description": "The ETTORE Wordmark Tee in natural raw organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
-      "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01"
+      "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
+      "chart": "tee",
+      "fit": "Relaxed fit."
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -300,8 +311,16 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Elasticated waistband with drawcord",
+        "Side pockets and a back welt pocket",
+        "Ribbed cuffs",
+        "ETTORE wordmark embroidered high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07",
+      "chart": "jogger",
+      "fit": "Medium fit, with an elasticated drawcord waist."
     },
     {
       "slug": "monogram-zip-jacket-desert-dust",
@@ -330,8 +349,16 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08"
+      "details": [
+        "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
+        "Mock-neck collar and a full-length metal zip",
+        "Welt pockets",
+        "Ribbed cuffs and hem",
+        "ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
+      "chart": "sweat280",
+      "fit": "Medium fit."
     },
     {
       "slug": "monogram-quarter-zip-desert-dust",
@@ -360,8 +387,15 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09"
+      "details": [
+        "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
+        "Mock-neck collar with a quarter zip",
+        "Ribbed cuffs and hem",
+        "ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
+      "chart": "sweat280",
+      "fit": "Medium fit."
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -422,8 +456,14 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Ribbed neckline, cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-crewneck-latte",
@@ -452,8 +492,14 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Ribbed neckline, cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-crewneck-desert-dust",
@@ -482,8 +528,14 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Ribbed neckline, cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-crewneck-heritage-brown",
@@ -512,8 +564,14 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Ribbed neckline, cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-hoodie-natural-raw",
@@ -542,8 +600,15 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Double-layered hood with drawcord",
+        "Kangaroo pocket, ribbed cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-hoodie-latte",
@@ -572,8 +637,15 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Double-layered hood with drawcord",
+        "Kangaroo pocket, ribbed cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-hoodie-desert-dust",
@@ -602,8 +674,15 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Double-layered hood with drawcord",
+        "Kangaroo pocket, ribbed cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-hoodie-heritage-brown",
@@ -632,8 +711,15 @@
         "L",
         "XL"
       ],
-      "details": [],
-      "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i"
+      "details": [
+        "100% organic cotton, brushed, 350 g/m²",
+        "Double-layered hood with drawcord",
+        "Kangaroo pocket, ribbed cuffs and hem",
+        "Gold ETTORE monogram embroidered on the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
+      "chart": "sweat350",
+      "fit": "Relaxed medium fit."
     },
     {
       "slug": "monogram-cap-ivory",
@@ -683,8 +769,185 @@
       "sizes": [
         "One size"
       ],
-      "details": [],
+      "details": [
+        "Natural canvas",
+        "ETTORE monogram and wordmark",
+        "One size"
+      ],
       "stripe_link": "https://buy.stripe.com/6oUcN7e8n5Kbeiff3X8Zq0j"
     }
-  ]
+  ],
+  "size_charts": {
+    "tee": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "XS": [
+          49.5,
+          67,
+          21
+        ],
+        "S": [
+          51.5,
+          71,
+          22.5
+        ],
+        "M": [
+          55.5,
+          75,
+          24
+        ],
+        "L": [
+          58.5,
+          77,
+          24.5
+        ],
+        "XL": [
+          61.5,
+          79,
+          25
+        ]
+      }
+    },
+    "polo": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "XS": [
+          47.5,
+          64,
+          22.5
+        ],
+        "S": [
+          50.5,
+          68,
+          23
+        ],
+        "M": [
+          53.5,
+          72,
+          23.5
+        ],
+        "L": [
+          56.5,
+          74,
+          24
+        ],
+        "XL": [
+          59.5,
+          76,
+          24.5
+        ]
+      }
+    },
+    "sweat280": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "XS": [
+          48,
+          62,
+          58.5
+        ],
+        "S": [
+          50,
+          66,
+          63
+        ],
+        "M": [
+          54,
+          70,
+          65.5
+        ],
+        "L": [
+          57,
+          72,
+          67.5
+        ],
+        "XL": [
+          60,
+          74,
+          68
+        ]
+      }
+    },
+    "sweat350": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "XS": [
+          53,
+          67,
+          60.5
+        ],
+        "S": [
+          55,
+          71,
+          64.5
+        ],
+        "M": [
+          59,
+          74,
+          66.5
+        ],
+        "L": [
+          62,
+          76,
+          68.5
+        ],
+        "XL": [
+          65,
+          78,
+          69
+        ]
+      }
+    },
+    "jogger": {
+      "columns": [
+        "Waist (unstretched)",
+        "Leg length",
+        "Thigh width"
+      ],
+      "rows": {
+        "XS": [
+          35,
+          101,
+          30
+        ],
+        "S": [
+          37,
+          103,
+          31
+        ],
+        "M": [
+          39,
+          105,
+          32
+        ],
+        "L": [
+          42,
+          107,
+          33.5
+        ],
+        "XL": [
+          45,
+          109,
+          35
+        ]
+      }
+    }
+  },
+  "care": "Wash similar colours together, inside out. Do not iron directly on the embroidery. Follow the care label inside the garment."
 }
