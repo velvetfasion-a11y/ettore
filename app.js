@@ -172,7 +172,7 @@
           <a class="btn btn-dark" href="#/collection">${retired() ? "View the archive" : "Discover the collection"}</a>
         </div>
         <a class="hero-media" href="#/product/sculpt-shoulder">
-          <img src="assets/products/portofino-polo-ivory-front.jpg" alt="ETTORE Portofino Polo in Ivory" width="1200" height="1500" fetchpriority="high">
+          <img src="assets/products/portofino-polo-ivory-front.jpg?v=5" alt="ETTORE Portofino Polo in Ivory" width="1200" height="1500" fetchpriority="high">
           <span class="hero-tag">Portofino Polo · Ivory</span>
         </a>
       </div>

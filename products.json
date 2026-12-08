@@ -63,9 +63,9 @@
         "XL"
       ],
       "images": [
-        "assets/products/portofino-polo-ivory-front.jpg"
+        "assets/products/portofino-polo-ivory-front.jpg?v=5"
       ],
-      "thumb": "assets/products/portofino-polo-ivory-front-sm.jpg",
+      "thumb": "assets/products/portofino-polo-ivory-front-sm.jpg?v=5",
       "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
@@ -138,11 +138,11 @@
         "XL"
       ],
       "images": [
-        "assets/products/capri-sweatpant-ivory-front.jpg",
-        "assets/products/capri-sweatpant-ivory-folded.jpg",
-        "assets/products/capri-sweatpant-ivory-detail.jpg"
+        "assets/products/capri-sweatpant-ivory-front.jpg?v=5",
+        "assets/products/capri-sweatpant-ivory-folded.jpg?v=5",
+        "assets/products/capri-sweatpant-ivory-detail.jpg?v=5"
       ],
-      "thumb": "assets/products/capri-sweatpant-ivory-front-sm.jpg",
+      "thumb": "assets/products/capri-sweatpant-ivory-front-sm.jpg?v=5",
       "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
@@ -251,10 +251,10 @@
         "XL"
       ],
       "images": [
-        "assets/products/positano-tee-natural-front.jpg",
-        "assets/products/positano-tee-natural-flat.jpg"
+        "assets/products/positano-tee-natural-front.jpg?v=5",
+        "assets/products/positano-tee-natural-flat.jpg?v=5"
       ],
-      "thumb": "assets/products/positano-tee-natural-front-sm.jpg",
+      "thumb": "assets/products/positano-tee-natural-front-sm.jpg?v=5",
       "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
       "chart": "tee",
