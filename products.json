@@ -7,12 +7,12 @@
       "label": "All"
     },
     {
-      "id": "women",
-      "label": "Women"
-    },
-    {
       "id": "men",
       "label": "Men"
+    },
+    {
+      "id": "women",
+      "label": "Women"
     }
   ],
   "categories": [

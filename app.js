@@ -166,7 +166,7 @@
       <div class="hero-grid">
         <div class="hero-copy fade">
           <img class="hero-mono" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273">
-          <div class="eyebrow">${esc(DROP.collection)} — ${esc(DROP.chapter)}</div>
+          <div class="eyebrow">${esc(DROP.collection)}</div>
           <h1>The Signature<br><em>Collection</em></h1>
           <div class="rule"></div>
           <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries a small ETTORE monogram, and nothing more.</p>
@@ -220,7 +220,7 @@
   function lookbook() {
     return `
     <section class="page-head lb-head"><div class="wrap">
-      <p class="eyebrow rv">${esc(DROP.collection)} — ${esc(DROP.chapter)}</p>
+      <p class="eyebrow rv">${esc(DROP.collection)}</p>
       <h1 class="rv">Lookbook</h1>
       <p class="rv">Five ways to wear ${esc(DROP.chapter)}. Every piece shown is in the shop.</p>
     </div></section>
@@ -474,7 +474,7 @@
           <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <div class="pdp-info">
-          <p class="eyebrow pdp-eyebrow">${esc(DROP.collection)} — ${esc(DROP.chapter)}</p>
+          <p class="eyebrow pdp-eyebrow">${esc(DROP.collection)}</p>
           <h1>${esc(p.name)}</h1>
           <p class="pdp-sum">${esc(priceText(p))}</p>
           ${retired()
@@ -485,7 +485,7 @@
             <span class="pdp-swatches"><span>${esc(p.colour)}</span>${swatches}</span>
           </div>
           <div class="pdp-size open" id="size-row">
-            <p class="pdp-size-label"><span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span></p>
+            <p class="pdp-size-label"><span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span><span class="pdp-size-hint" data-size-hint role="status" aria-live="polite" hidden>Please select a size</span></p>
             <div class="pdp-sizes" role="group" aria-label="Size">
               ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
             </div>
@@ -774,6 +774,7 @@
         page.querySelectorAll(".pdp-sizes .size").forEach((b) => b.setAttribute("aria-pressed", "false"));
         btn.setAttribute("aria-pressed", "true");
         if (sizeLabel) sizeLabel.textContent = "Size: " + btn.textContent;
+        const hint = page.querySelector("[data-size-hint]"); if (hint) hint.hidden = true;
         page.querySelectorAll("[data-size-row]").forEach((r) => r.classList.toggle("on", r.dataset.sizeRow === btn.textContent.trim()));
         updateCtaLabels();
       });
@@ -796,13 +797,9 @@
           const row = document.getElementById("size-row");
           if (row) {
             row.scrollIntoView({ behavior: "smooth", block: "center" });
-            row.classList.remove("nudge");
-            void row.offsetWidth;
-            row.classList.add("nudge");
           }
-          if (sizeLabel) sizeLabel.textContent = "Choose a size";
-          const first = row && row.querySelector(".pdp-sizes .size");
-          if (first) first.focus({ preventScroll: true });
+          const hint = page.querySelector("[data-size-hint]");
+          if (hint) hint.hidden = false;
           return;
         }
         const goEmbedded = () => { location.hash = `#/checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}`; };

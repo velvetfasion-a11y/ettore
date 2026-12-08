@@ -363,8 +363,9 @@ body.drawer-open{overflow:hidden}
 .pdp-size .pdp-sizes{display:grid;padding-bottom:1rem}
 .pdp-sizes button{border-color:var(--p-ink);background:transparent;color:var(--p-ink)}
 .pdp-sizes button[aria-pressed=true]{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
-@keyframes size-nudge{0%,100%{outline-color:transparent}25%,75%{outline-color:var(--espresso)}}
-.pdp-size.nudge .pdp-sizes{outline:1px solid transparent;outline-offset:6px;animation:size-nudge 1.2s ease}
+/* "Please select a size" cue under the SIZE label (no box around the size row) */
+.pdp-size-hint{display:block;margin-top:6px;font-size:11px;letter-spacing:.04em;text-transform:none;color:#7A6654}
+.pdp-size-hint[hidden]{display:none}
 
 /* Legal pages */
 .prose .lead{font-family:var(--serif);font-size:clamp(20px,2.4vw,24px);line-height:1.5;color:var(--text);margin-top:18px}
