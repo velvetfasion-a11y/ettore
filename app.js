@@ -11,6 +11,55 @@
     key: "AIzaSyBHs2RDEZDFb6VK1hLwfnDuI07G2Z8Iosc",
     consentText: "waitlist-v1: agreed to store email for first access to the next ETTORE drop",
   };
+  // ================= DROP CONFIG: change the drop here, in one place =================
+  const DROP = {
+    collection: "The Signature Collection",
+    chapter: "Chapter I",
+    next: "Chapter II",
+    closes: "2026-12-31T23:59:00+01:00", // DROP_CLOSES: real end of the Chapter I production window (CET)
+    closesLabel: "31 December, 23:59 CET",
+    line: "Finished to order within one production window. Orders close 31 December, then these colourways retire to the archive.",
+    archiveLine: "When Chapter I closes, its colourways leave the shop and move here.",
+    retireAfterClose: true,   // after the close: buy buttons become "Retired" and the pieces show as archive
+    numberedEditions: false,  // OFF by default. Only switch on if every piece really is numbered.
+    editionNote: "Each piece in Chapter I carries its own number.", // shown only when numberedEditions is true
+  };
+  // Detail crops for the gallery: where the embroidered mark sits in each product photo (x% y%).
+  const FOCUS = { "monogram-cap": "50% 69%", "signature-tote-natural": "49% 62%", "wordmark-tee-latte": "50% 37%", "wordmark-tee-natural-raw": "50% 37%", "pleat-trouser": "62% 29%", "signature-sweatpants-latte": "60% 28%" };
+  const focusFor = (p) => FOCUS[p.slug] || (/hoodie/.test(p.slug) ? "61% 38%" : "61% 34%");
+  const closesAt = Date.parse(DROP.closes);
+  const dropOpen = () => Date.now() < closesAt;
+  const retired = () => DROP.retireAfterClose && !dropOpen();
+  const pad2 = (n) => String(n).padStart(2, "0");
+  function remaining() {
+    const ms = Math.max(0, closesAt - Date.now());
+    return { ms, d: Math.floor(ms / 864e5), h: Math.floor(ms / 36e5) % 24, m: Math.floor(ms / 6e4) % 60, s: Math.floor(ms / 1e3) % 60 };
+  }
+  const countdownBig = () => `
+      <div class="cd" role="timer" aria-label="Time until Chapter I closes">
+        <div><b data-cd="d">--</b><span>Days</span></div><i>:</i>
+        <div><b data-cd="h">--</b><span>Hours</span></div><i>:</i>
+        <div><b data-cd="m">--</b><span>Minutes</span></div><i>:</i>
+        <div><b data-cd="s">--</b><span>Seconds</span></div>
+      </div>`;
+  function tick() {
+    const r = remaining();
+    document.querySelectorAll("[data-cd]").forEach((el) => { el.textContent = el.dataset.cd === "d" ? String(r.d) : pad2(r[el.dataset.cd]); });
+    document.querySelectorAll("[data-cd-short]").forEach((el) => {
+      el.textContent = r.ms ? `${r.d}d ${pad2(r.h)}h ${pad2(r.m)}m ${pad2(r.s)}s` : "now closed";
+    });
+  }
+  setInterval(tick, 1000);
+  const NO_CUT = ["curve-quarter-zip", "monogram-cap"];
+  function cutSrc(src) {
+    const base = String(src || "").split("/").pop().replace(/\.jpg$/, "");
+    if (!base || NO_CUT.some((n) => base === n)) return null;
+    return "assets/cutouts/" + base + ".webp";
+  }
+  function cutImg(src, cls, extra) {
+    const c = cutSrc(src);
+    return `<img class="${cls}${c ? " cut" : " mb"}" src="${esc(c || src)}" ${extra || ""}>`;
+  }
   const menuBtn = document.querySelector(".menu-btn");
   const drawerRoot = document.getElementById("drawer-root");
   const SWATCH = {
@@ -45,11 +94,16 @@
     const from = prices.length > 1 && Math.min(...prices) !== Math.max(...prices);
     const priceLabel = prices.length ? `${from ? "From " : ""}${new Intl.NumberFormat("sv-SE").format(Math.min(...prices))} kr` : "";
     const multi = g.all.length > 1;
+    const alt = multi
+      ? `<img class="alt" src="${esc(g.all[1].thumb)}" alt="" loading="lazy" decoding="async">`
+      : `<img class="alt zoom" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async" style="transform-origin:${focusFor(p)}">`;
     return `
-    <a class="card" href="#/product/${esc(p.slug)}">
+    <a class="card rv" href="#/product/${esc(p.slug)}">
       <div class="ph">
         <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:900px) 25vw, 50vw"
              alt="${esc(altFor(p))}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
+        ${alt}
+        <span class="tag">${retired() ? "Archive" : esc(DROP.chapter)}</span>
       </div>
       <div class="meta">
         <h3>${esc(p.name)}</h3>
@@ -63,61 +117,158 @@
 
   /* Home look is locked to the screenshots she liked. Labels on the four
      signature cards stay as they were, even when the linked product uses her name. */
-  function home() {
-    const sig = DATA.products;
+  const LOOKS = [
+    { n: "01", title: "Latte, head to toe", slugs: ["monogram-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
+    { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "monogram-cap"] },
+    { n: "03", title: "Desert dust", slugs: ["monogram-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"] },
+    { n: "04", title: "Heritage", slugs: ["monogram-crewneck-heritage-brown", "signature-sweatpants-latte"] },
+    { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "monogram-cap"] },
+  ];
+  const lookItems = (look) => look.slugs.map(bySlug).filter(Boolean);
+  const lookTile = (look, big) => {
+    const items = lookItems(look);
+    if (!items.length) return "";
     return `
-    <section class="hero">
-      <div class="hero-grid">
-        <div class="hero-copy fade">
-          <img class="hero-mono" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273">
-          <div class="eyebrow">Autumn · Winter</div>
-          <h1>The Signature<br><em>Collection</em></h1>
-          <div class="rule"></div>
-          <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries a small ETTORE monogram, and nothing more.</p>
-          <a class="btn btn-dark" href="#/collection">Discover the collection</a>
-        </div>
-        <a class="hero-media" href="#/product/sculpt-shoulder">
-          <img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory" width="1200" height="1500" fetchpriority="high">
-          <span class="hero-tag">Polo · Ivory</span>
+      <figure class="look-tile rv ${big ? "big" : ""}">
+        <a class="lt-stage" href="#/product/${esc(items[0].slug)}" aria-label="Look ${look.n}: ${esc(items.map((x) => x.name).join(", "))}">
+          ${items.map((x, i) => cutImg(x.images[0], "lt-" + i, `alt="${esc(altFor(x))}" loading="lazy" decoding="async"`)).join("")}
         </a>
+        <figcaption>
+          <span class="lt-n">Look ${look.n}</span>
+          <strong>${esc(look.title)}</strong>
+          <span class="lt-list">${items.map((x) => `<a href="#/product/${esc(x.slug)}">${esc(x.name)}, ${esc(x.colour)}</a>`).join("")}</span>
+        </figcaption>
+      </figure>`;
+  };
+  const craftItems = () => [
+    ["Organic cotton you can feel", "From 215 g/m² jersey tees to 350 g/m² brushed fleece. Tees and the polo are panel-washed for a soft, stable hand."],
+    ["Embroidered, not printed", "The EE monogram is embroidered stitch by stitch on the sweats, the polo and the beanie."],
+    ["Finished to order", "Nothing is made ahead and nothing is made in excess. Your piece is finished after you order it."],
+    ["Measured in centimetres", "Real size charts from the garment specifications, so you can choose your size the first time."],
+    ["Free EU shipping, 14 days to decide", "Tracked delivery within the EU at no cost, and 14 days to change your mind."],
+  ];
+  const craftBlock = (title, extra) => `
+    <section class="craft">
+      <div class="craft-media rv"><img src="assets/editorial/thread.jpg" alt="Embroidery thread in gold, cocoa and ivory on raw linen" loading="lazy" decoding="async"></div>
+      <div class="craft-copy">
+        <p class="eyebrow rv">The craft</p>
+        <h2 class="rv">${title}</h2>
+        ${extra || ""}
+        <ol class="craft-list">${craftItems().map(([h, t], i) => `<li class="rv"><span>${pad2(i + 1)}</span><div><h3>${esc(h)}</h3><p>${esc(t)}</p></div></li>`).join("")}</ol>
+      </div>
+    </section>`;
+  const archiveTeaser = () => `
+    <section class="arch">
+      <div class="wrap">
+        <p class="eyebrow rv">The archive</p>
+        <h2 class="rv">Retired colourways<br><em>will live here.</em></h2>
+        <p class="arch-line rv">${esc(DROP.archiveLine)} ${dropOpen() ? `Chapter I closes ${esc(DROP.closesLabel)}.` : "Chapter I has closed."}</p>
+        <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"><span>${esc(DROP.chapter)} · ${["I", "II", "III", "IV"][i]}</span></div>`).join("")}</div>
+        <a class="link-arrow rv" href="#/archive">Enter the archive</a>
+      </div>
+    </section>`;
+
+  function home() {
+    const groups = groupByName(DATA.products);
+    const pieces = groups.length, colourways = DATA.products.length;
+    const heroSet = ["monogram-crewneck-natural-raw", "monogram-hoodie-latte", "monogram-crewneck-heritage-brown"].map(bySlug).filter(Boolean);
+    return `
+    <section class="hx">
+      <picture class="hx-bg">
+        <source media="(min-width:900px)" srcset="assets/editorial/atmosphere-wide.jpg">
+        <img src="assets/editorial/atmosphere-tall.jpg" alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <div class="hx-pieces" aria-hidden="true">
+        ${heroSet.map((p, i) => cutImg(p.images[0], "hp hp-" + i, `alt="" ${i === 1 ? 'fetchpriority="high"' : 'loading="eager"'} decoding="async"`)).join("")}
+      </div>
+      <div class="hx-copy">
+        <p class="eyebrow hx-in" style="--d:.1s">${esc(DROP.collection)} — ${esc(DROP.chapter)}</p>
+        <h1 class="hx-in" style="--d:.25s">One mark.<br><em>Nothing else.</em></h1>
+        <p class="hx-line hx-in" style="--d:.45s">Quiet essentials in ivory, latte and cocoa, finished to order and marked with a single embroidered monogram.</p>
+        ${dropOpen()
+          ? `<p class="hx-cd hx-in" style="--d:.6s"><span class="dot"></span>Orders close in <span data-cd-short></span></p>`
+          : `<p class="hx-cd hx-in" style="--d:.6s">${esc(DROP.chapter)} has closed. ${esc(DROP.next)} is next.</p>`}
+        <div class="hx-cta hx-in" style="--d:.75s">
+          <a class="btn btn-dark" href="#/collection">${retired() ? "View the archive" : `Shop ${esc(DROP.chapter)}`}</a>
+          <button type="button" class="btn btn-ghost" data-scroll="the-list">Join The List</button>
+        </div>
+      </div>
+      <button type="button" class="hx-scroll" data-scroll="chapter" aria-label="Scroll to Chapter I"><span></span></button>
+    </section>
+
+    <section class="chap" id="chapter">
+      <div class="chap-inner">
+        <p class="eyebrow rv">${dropOpen() ? "Now open" : "Closed"}</p>
+        <h2 class="rv">${esc(DROP.collection)}<br><em>${esc(DROP.chapter)}</em></h2>
+        <p class="chap-line rv">${esc(DROP.line)}</p>
+        ${dropOpen() ? `<div class="rv">${countdownBig()}</div>` : ""}
+        <p class="chap-fine rv">${dropOpen() ? `Orders close ${esc(DROP.closesLabel)}` : "Orders are closed"} · ${pieces} pieces · ${colourways} colourways${DROP.numberedEditions ? ` · ${esc(DROP.editionNote)}` : ""}</p>
+        <a class="btn btn-light rv" href="#/collection">${retired() ? "View the archive" : "Shop the chapter"}</a>
       </div>
     </section>
-    <section class="section"><div class="wrap">
-      <div class="section-head"><div class="eyebrow">Curated</div><h2>Signature pieces</h2><div class="rule"></div></div>
-      <div class="grid">${groupByName(sig).map((g) => card(g)).join("")}</div>
-      <div class="center" style="margin-top:44px"><a class="btn btn-ghost" href="#/collection">View the collection</a></div>
+
+    <section class="section pieces"><div class="wrap">
+      <div class="section-head"><p class="eyebrow rv">${esc(DROP.chapter)}</p><h2 class="rv">The pieces</h2><div class="rule rv"></div></div>
+      <div class="grid">${groups.map((g, i) => card(g, i < 2)).join("")}</div>
     </div></section>
-    <section class="band"><div class="band-inner">
-      <div class="band-media"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa" width="1200" height="1500" loading="lazy"></div>
-      <div class="band-copy">
-        <div class="eyebrow" style="color:var(--gold-soft)">The Curve Quarter Zip</div>
-        <h2>Structured, never loud.</h2>
-        <div class="rule"></div>
-        <p>The Curve Quarter Zip in cocoa: a tall collar, a fine gold zip and a monogram you notice up close.</p>
-        <a class="btn" href="#/product/curve-quarter-zip">View the quarter zip</a>
+
+    <section class="mani">
+      <div class="mani-bg" aria-hidden="true"><img src="assets/editorial/fleece.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="mani-copy">
+        <img class="mani-mono rv" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy">
+        <p class="eyebrow rv">Manifesto</p>
+        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, embroidered where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
+        <a class="link-arrow rv" href="#/house">Enter the house</a>
       </div>
-    </div></section>
-    <section class="section"><div class="wrap values">
-      <div><h3>Embroidered detail</h3><p>A small double-E monogram, stitched rather than shouted.</p></div>
-      <div><h3>A quiet palette</h3><p>Ivory, latte, cocoa and espresso. Everything works together.</p></div>
-      <div><h3>Finished to order</h3><p>Each piece is finished when you order it, so nothing waits in a warehouse and nothing is made in excess.</p></div>
-    </div></section>
+    </section>
+
+    <section class="lb-home">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow rv">Lookbook</p><h2 class="rv">${esc(DROP.chapter)}, styled</h2><div class="rule rv"></div></div>
+        <div class="lb-grid">${LOOKS.slice(0, 3).map((l, i) => lookTile(l, i === 0)).join("")}</div>
+        <div class="center rv" style="margin-top:36px"><a class="btn btn-ghost" href="#/lookbook">View the lookbook</a></div>
+      </div>
+    </section>
+
+    ${craftBlock("Why it costs<br><em>what it does</em>")}
+    ${archiveTeaser()}
     ${waitlistSection()}
-    <section class="section"><div class="wrap" style="text-align:center;display:flex;flex-direction:column;align-items:center">
-        <div class="eyebrow">The world of</div>
-        <h2 style="font-size:clamp(40px,6vw,60px);letter-spacing:.12em;margin-top:12px">ETTORE</h2>
-        <div class="rule"></div>
-        <a class="btn btn-ghost" href="#/house">Discover the house</a>
-    </div></section>
     `;
+  }
+
+  function lookbook() {
+    return `
+    <section class="page-head lb-head"><div class="wrap">
+      <p class="eyebrow rv">${esc(DROP.collection)} — ${esc(DROP.chapter)}</p>
+      <h1 class="rv">Lookbook</h1>
+      <p class="rv">Five ways to wear ${esc(DROP.chapter)}. Every piece shown is in the shop${dropOpen() ? ` until ${esc(DROP.closesLabel)}` : ""}.</p>
+    </div></section>
+    <section class="lb-page"><div class="wrap"><div class="lb-grid all">${LOOKS.map((l, i) => lookTile(l, i % 3 === 0)).join("")}</div></div></section>
+    ${waitlistSection()}`;
+  }
+
+  function archive() {
+    const retiredList = retired() ? groupByName(DATA.products) : [];
+    return `
+    <section class="page-head"><div class="wrap">
+      <p class="eyebrow rv">ETTORE</p>
+      <h1 class="rv">The archive</h1>
+      <p class="rv">${esc(DROP.archiveLine)}</p>
+    </div></section>
+    <section class="section"><div class="wrap">
+      ${retiredList.length
+        ? `<div class="grid">${retiredList.map((g) => card(g)).join("")}</div>`
+        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet. ${esc(DROP.chapter)} is open until ${esc(DROP.closesLabel)}.</p><a class="btn btn-dark" href="#/collection">Shop ${esc(DROP.chapter)}</a></div>`}
+    </div></section>
+    ${waitlistSection()}`;
   }
 
   function waitlistSection() {
     return `
-    <section class="waitlist" aria-labelledby="wl-title">
-      <p class="eyebrow">The next drop</p>
-      <h2 id="wl-title">Join the list for first access</h2>
-      <p class="lead">Be the first to know when the next ETTORE drop opens.</p>
+    <section class="waitlist" id="the-list" aria-labelledby="wl-title">
+      <p class="eyebrow">The List</p>
+      <h2 id="wl-title">First access to <em>${esc(DROP.next)}</em></h2>
+      <p class="lead">List members hear about ${esc(DROP.next)} first and get access before it opens to everyone.</p>
       <form class="wl-form" novalidate>
         <label class="skip" for="wl-email">Email address</label>
         <div class="wl-row">
@@ -269,7 +420,7 @@
           <a href="#/product/${esc(p.slug)}">
             <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="${esc(altFor(p))}" class="${cover.trim()}" width="600" height="800">
           </a>
-          ${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
+          <span class="badge">${retired() ? "Archive" : esc(DROP.chapter)}</span>
           <button type="button" class="heart" data-save="${esc(p.slug)}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <a class="meta" href="#/product/${esc(p.slug)}">
@@ -288,7 +439,6 @@
     const oneSize = sizes.length === 1;
     const images = p.images && p.images.length ? p.images : [p.thumb];
     const rest = groupByName(DATA.products.filter((x) => x.name !== p.name)).map((g) => g.p);
-    const look = [...rest.filter((x) => x.category === p.category), ...rest.filter((x) => x.category !== p.category)].slice(0, 5);
     const crumbFirst = p.audience === "men" ? ["Men", "#/collection/men"] : p.audience === "women" ? ["Women", "#/collection/women"] : ["Collection", "#/collection"];
     const details = (p.details && p.details.length) ? p.details : [p.decoration, p.colour && `Colour: ${p.colour}`].filter(Boolean);
     const summary = p.summary || p.description || "";
@@ -308,7 +458,7 @@
                 ${sizeTable}
               </div>
             </div>` : "";
-    const checkoutUrl = p.stripe_link || "";
+    const checkoutUrl = retired() ? "" : (p.stripe_link || "");
     const swatches = siblings.length
       ? siblings.map((s) => {
           const href = s.slug === p.slug ? "" : `href="#/product/${esc(s.slug)}"`;
@@ -317,41 +467,43 @@
         }).join("")
       : `<span class="pdp-chip on" style="background:${SWATCH[p.colour] || "#E8DFD0"}" aria-hidden="true"></span>`;
 
-    const galleryBtns = images.length > 1 ? `
-      <button type="button" class="pdp-nav prev" data-step="-1" aria-label="Previous photo">${chevron("left")}</button>
-      <button type="button" class="pdp-nav next" data-step="1" aria-label="Next photo">${chevron("right")}</button>` : "";
-    const dots = images.length > 1 ? `<div class="pdp-dots" aria-hidden="true">${images.map((_, i) => `<button type="button" data-index="${i}" class="${i === 0 ? "on" : ""}" aria-label="Photo ${i + 1}"></button>`).join("")}</div>` : "";
-
-    const lookSlide = look[0] ? `
-      <section class="look" data-look>
-        <h2 class="gp-display">Shop the look</h2>
-        <p class="count"><span data-look-index>1</span> / ${look.length}</p>
-        <div class="look-frame">
-          <a data-look-link href="#/product/${esc(look[0].slug)}">
-            <img data-look-img src="${esc(look[0].images[0])}" alt="${esc(look[0].name)}" class="${isCover(look[0]) ? "cover" : ""}">
-          </a>
-          <button type="button" class="look-nav prev" data-look-step="-1" aria-label="Previous piece">${chevron("left")}</button>
-          <button type="button" class="look-nav next" data-look-step="1" aria-label="Next piece">${chevron("right")}</button>
-        </div>
-        <div class="look-meta">
-          <a data-look-name href="#/product/${esc(look[0].slug)}">${esc(look[0].name)}</a>
-          
-        </div>
-      </section>` : "";
+    const focus = focusFor(p);
+    const isMark = /monogram|polo|sweat|quarter|zip|crew|hoodie|beanie|cap|shoulder/i.test(p.slug + p.name);
+    const slides = [
+      `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
+      `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The embroidered mark, up close" : "The detail, up close"}</figcaption></figure>`,
+      `<figure class="g2-s g2-light"><img class="bg" src="assets/editorial/atmosphere-tall.jpg" alt="" loading="lazy" decoding="async">${cutImg(images[0], "pc", 'alt="" loading="lazy" decoding="async"')}<figcaption>In the light</figcaption></figure>`,
+    ];
+    // Complete the look: one piece from each complementary category, same colour first.
+    const pool = DATA.products.filter((x) => x.name !== p.name);
+    const want = p.category === "bottoms" ? ["tops", "accessories", "tops"] : p.category === "accessories" ? ["tops", "bottoms", "accessories"] : ["bottoms", "accessories", "accessories"];
+    const complete = [];
+    want.forEach((c) => {
+      const cands = pool.filter((x) => x.category === c && !complete.some((o) => o.name === x.name));
+      const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => /Ivory|Natural/.test(x.colour)) || cands[0];
+      if (pick) complete.push(pick);
+    });
+    const more = rest.filter((x) => !complete.some((c) => c.name === x.name)).slice(0, 4);
+    const whyItems = [...details.slice(0, 4), "Finished to order after you buy it: nothing is made in excess", "Free tracked shipping within the EU and 14 days to change your mind"];
 
     return `
-    <div class="pdp-page" data-product data-images='${esc(JSON.stringify(images))}' data-look='${esc(JSON.stringify(look.map((x) => ({ slug: x.slug, name: x.name, image: x.images[0], cover: isCover(x) }))))}'>
+    <div class="pdp-page" data-product>
       <div class="pdp-shell">
-        <div class="pdp-gallery" data-gallery>
-          <img data-main-img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500">
-          ${p.badge ? `<span class="pdp-new">${esc(p.badge)}</span>` : ""}
+        <div class="g2" data-gal>
+          <div class="g2-track" data-gal-track>${slides.join("")}</div>
+          <div class="g2-dots" aria-hidden="true">${slides.map((_, i) => `<button type="button" data-gal-dot="${i}" class="${i === 0 ? "on" : ""}" tabindex="-1"></button>`).join("")}</div>
+          <span class="g2-tag">${retired() ? "Archive" : esc(DROP.chapter)}</span>
           <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
-          ${galleryBtns}
         </div>
         <div class="pdp-info">
-          ${dots}
+          <p class="eyebrow pdp-eyebrow">${esc(DROP.collection)} — ${esc(DROP.chapter)}</p>
           <h1>${esc(p.name)}</h1>
           <p class="pdp-sum">${esc(priceText(p))}</p>
+          ${retired()
+            ? `<div class="pdp-drop closed"><strong>Retired.</strong> ${esc(DROP.chapter)} has closed and this colourway now lives in the archive. <button type="button" class="linkish" data-scroll="the-list">Join The List for ${esc(DROP.next)}</button></div>`
+            : dropOpen()
+              ? `<div class="pdp-drop"><span class="dot"></span><div><strong>${esc(DROP.chapter)} closes in <span data-cd-short></span></strong><br>Orders close ${esc(DROP.closesLabel)}. Then this colourway retires to the archive.${DROP.numberedEditions ? ` ${esc(DROP.editionNote)}` : ""}</div></div>`
+              : ""}
           <div class="pdp-row">
             <span>Colour</span>
             <span class="pdp-swatches"><span>${esc(p.colour)}</span>${swatches}</span>
@@ -370,7 +522,8 @@
               ? `<button type="button" class="pdp-apple" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" aria-label="Buy with Apple Pay">${appleMark()} Pay</button>`
               : `<button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>`}
           </div>
-          ${checkoutUrl ? `<p class="pdp-note">Secure checkout with Stripe: card, Apple Pay, Klarna and Link.</p>` : ""}
+          ${checkoutUrl ? `<p class="pdp-note">Secure checkout with Stripe: card, Apple Pay, Klarna and Link.</p>
+          <ul class="pdp-promise"><li>Finished to order · 1–3 weeks</li><li>Free EU shipping</li><li>14-day returns</li></ul>` : ""}
           <div class="pdp-acc">
             <div class="pdp-acc-item open" data-acc="details">
               <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
@@ -402,12 +555,26 @@
           </div>
         </div>
       </div>
-      ${lookSlide}
-      ${look.length ? `
-      <section class="also">
-        <h2>You may also like</h2>
+      <section class="why">
+        <div class="why-media rv"><img src="assets/editorial/thread.jpg" alt="Embroidery thread in gold, cocoa and ivory on raw linen" loading="lazy" decoding="async"></div>
+        <div class="why-copy">
+          <p class="eyebrow rv">The craft</p>
+          <h2 class="rv">Why it costs<br><em>what it does</em></h2>
+          <ol class="craft-list">${whyItems.map((t, i) => `<li class="rv"><span>${pad2(i + 1)}</span><div><p>${esc(t)}</p></div></li>`).join("")}</ol>
+        </div>
+      </section>
+      ${complete.length ? `
+      <section class="also complete">
+        <p class="eyebrow">Styled with</p>
+        <h2>Complete the look</h2>
         <span class="rule"></span>
-        <div class="also-grid">${look.map((x) => alsoCard(x, saved)).join("")}</div>
+        <div class="also-grid">${complete.map((x) => alsoCard(x, saved)).join("")}</div>
+      </section>` : ""}
+      ${more.length ? `
+      <section class="also">
+        <h2>More from ${esc(DROP.chapter)}</h2>
+        <span class="rule"></span>
+        <div class="also-grid four">${more.map((x) => alsoCard(x, saved)).join("")}</div>
       </section>` : ""}
       <nav class="pdp-crumbs" aria-label="Breadcrumb">
         <a href="${crumbFirst[1]}">${esc(crumbFirst[0])}</a>
@@ -417,63 +584,51 @@
         <span class="here">${esc(p.name)}</span>
       </nav>
       ${waitlistSection()}
-      <div class="pdp-sticky">
-        ${checkoutUrl
-          ? `<button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>`
-          : ``}
-      </div>
+      ${checkoutUrl ? `
+      <div class="pdp-sticky" data-sticky>
+        <div class="ps-meta"><strong>${esc(p.name)}</strong><span>${esc(p.colour)} · ${esc(priceText(p))}</span></div>
+        <button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>
+      </div>` : ""}
     </div>`;
   }
 
   function house() {
-    const pal = [["#FAF7F1", "Ivory"], ["#F4EFE6", "Cream"], ["#EAE1D3", "Oatmeal"], ["#D9CBB5", "Sand"], ["#C2A587", "Latte"], ["#A89A86", "Stone"], ["#3B2A20", "Espresso"]];
     return `
-    <div class="fade">
-      <section class="house-split">
-        <a href="#/product/sculpt-shoulder"><img src="assets/products/sculpt-shoulder.jpg" alt="ETTORE Polo in Ivory"></a>
-        <div class="house-copy">
-          <div class="eyebrow">The house</div>
-          <h1 style="font-size:clamp(40px,6vw,60px);margin-top:12px">A uniform for modern icons.</h1>
-          <p class="body">Quiet essentials in ivory, latte and cocoa, each finished with one embroidered monogram. Two E’s, set back to back. Nothing else is needed.</p>
-        </div>
-      </section>
-      <section class="house-story">
-        <div>
-          <h2>One mark. Nothing else.</h2>
-          <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, embroidered where you would look for a label.</p>
-        </div>
-        <div>
-          <h2>Made with care, finished to order</h2>
-          <p>Most pieces are cut from organic cotton, in jersey, piqué and brushed fleece, with the weights and fit listed on each product page. We finish each piece when it is ordered, which is why delivery takes 1–3 weeks and why nothing is produced in excess.</p>
-        </div>
-        <div>
-          <h2>Straight about the details</h2>
-          <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="#/care">write to client care</a>.</p>
-        </div>
-      </section>
-      <section class="house-figs">
-        <figure>
-          <a href="#/product/curve-quarter-zip"><img src="assets/products/curve-quarter-zip.jpg" alt="ETTORE Curve Quarter Zip in Cocoa"></a>
-          <figcaption>The Curve Quarter Zip, in cocoa.</figcaption>
-        </figure>
-        <figure>
-          <a href="#/product/pleat-trouser"><img src="assets/products/pleat-trouser.jpg" alt="ETTORE Signature Sweatpants in Ivory"></a>
-          <figcaption>The Signature Sweatpants, in ivory.</figcaption>
-        </figure>
-        <figure>
-          <a href="#/product/monogram-cap"><img src="assets/products/monogram-cap.jpg" alt="ETTORE Beanie in Ivory"></a>
-          <figcaption>The Beanie, in ivory.</figcaption>
-        </figure>
-      </section>
-      <section class="about" style="padding-top:10px;padding-bottom:40px">
-        <div class="palette">${pal.map(([c]) => `<span style="background:${c}"></span>`).join("")}</div>
-        <div class="pal-names">${pal.map(([, n]) => `<span>${n}</span>`).join("")}</div>
-      </section>
-      <section class="house-end">
-        <p>Cut to be worn as one line.</p>
-        <div style="margin-top:32px"><a class="btn btn-dark" href="#/collection">Shop the signature collection</a></div>
-      </section>
-    </div>`;
+    <section class="house-hero">
+      <picture class="hx-bg"><source media="(min-width:900px)" srcset="assets/editorial/atmosphere-wide.jpg"><img src="assets/editorial/atmosphere-tall.jpg" alt="" decoding="async"></picture>
+      <div class="house-hero-copy">
+        <img class="mani-mono hx-in" style="--d:.1s" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273">
+        <p class="eyebrow hx-in" style="--d:.2s">The house</p>
+        <h1 class="hx-in" style="--d:.35s">A uniform for<br><em>modern icons.</em></h1>
+      </div>
+    </section>
+    <section class="mani mani-light">
+      <div class="mani-copy">
+        <p class="eyebrow rv">Manifesto</p>
+        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, embroidered where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
+      </div>
+    </section>
+    <section class="house-story">
+      <div class="rv">
+        <h2>One mark. Nothing else.</h2>
+        <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, embroidered where you would look for a label.</p>
+      </div>
+      <div class="rv">
+        <h2>Chapters, not seasons</h2>
+        <p>We release in chapters. Each one is finished to order within a single production window. When the window closes, its colourways retire to the archive and the next chapter begins.</p>
+      </div>
+      <div class="rv">
+        <h2>Straight about the details</h2>
+        <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="#/care">write to client care</a>.</p>
+      </div>
+    </section>
+    ${craftBlock("Made with care,<br><em>finished to order</em>")}
+    <section class="house-pal">
+      <div class="palette rv">${[["#FAF7F1", "Ivory"], ["#F4EFE6", "Cream"], ["#EAE1D3", "Oatmeal"], ["#D9CBB5", "Sand"], ["#C2A587", "Latte"], ["#A89A86", "Stone"], ["#3B2A20", "Espresso"]].map(([c, n]) => `<span style="background:${c}" title="${n}"></span>`).join("")}</div>
+      <p class="pal-caption rv">Ivory · Cream · Oatmeal · Sand · Latte · Stone · Espresso</p>
+    </section>
+    ${archiveTeaser()}
+    ${waitlistSection()}`;
   }
 
   function care() {
@@ -542,7 +697,7 @@
 
   const checkoutView = (slug, size) => {
     const p = bySlug(slug);
-    if (!p || !p.stripe_link) return notFound();
+    if (!p || !p.stripe_link || retired()) return notFound();
     const isOne = !size || size === "one" || /^one size$/i.test(size);
     const sizeText = isOne ? "One size" : size;
     return `
@@ -621,28 +776,23 @@
     const page = main.querySelector("[data-product]");
     if (!page) return;
 
-    const images = JSON.parse(page.dataset.images || "[]");
-    let imgIndex = 0;
-    const mainImg = page.querySelector("[data-main-img]");
-    const dots = [...page.querySelectorAll(".pdp-dots button")];
-    function show(i) {
-      if (!images.length) return;
-      imgIndex = (i + images.length) % images.length;
-      mainImg.src = images[imgIndex];
-      dots.forEach((d, n) => d.classList.toggle("on", n === imgIndex));
-    }
-    page.querySelectorAll("[data-step]").forEach((btn) => btn.addEventListener("click", () => show(imgIndex + Number(btn.dataset.step))));
-    dots.forEach((d) => d.addEventListener("click", () => show(Number(d.dataset.index))));
-    const gallery = page.querySelector("[data-gallery]");
-    let touchX = 0;
-    if (gallery && images.length > 1) {
-      gallery.addEventListener("touchstart", (e) => { touchX = e.touches[0].clientX; }, { passive: true });
-      gallery.addEventListener("touchend", (e) => {
-        const delta = e.changedTouches[0].clientX - touchX;
-        if (delta > 48) show(imgIndex - 1);
-        if (delta < -48) show(imgIndex + 1);
+    const track = page.querySelector("[data-gal-track]");
+    const galDots = [...page.querySelectorAll("[data-gal-dot]")];
+    if (track) {
+      const slidesEl = [...track.children];
+      const setDot = (i) => galDots.forEach((d, n) => d.classList.toggle("on", n === i));
+      track.addEventListener("scroll", () => {
+        const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+        setDot(Math.min(slidesEl.length - 1, Math.max(0, i)));
       }, { passive: true });
+      galDots.forEach((d, i) => d.addEventListener("click", () => slidesEl[i].scrollIntoView({ behavior: "smooth", block: "nearest", inline: "start" })));
     }
+    // Sticky buy bar appears once the main buy button scrolls out of view.
+    const sticky = page.querySelector("[data-sticky]");
+    const mainCta = page.querySelector(".pdp-cta");
+    if (sticky && mainCta && "IntersectionObserver" in window) {
+      new IntersectionObserver(([e]) => sticky.classList.toggle("show", !e.isIntersecting && e.boundingClientRect.top < 0)).observe(mainCta);
+    } else if (sticky) sticky.classList.add("show");
 
     const sizeLabel = page.querySelector("[data-size-label]");
     page.querySelectorAll(".pdp-sizes .size").forEach((btn) => {
@@ -719,29 +869,6 @@
     }
     bindHearts();
 
-    const look = JSON.parse(page.dataset.look || "[]");
-    let lookIndex = 0;
-    const lookRoot = page.querySelector("[data-look]");
-    if (lookRoot && look.length) {
-      const img = lookRoot.querySelector("[data-look-img]");
-      const name = lookRoot.querySelector("[data-look-name]");
-      const link = lookRoot.querySelector("[data-look-link]");
-      const idx = lookRoot.querySelector("[data-look-index]");
-      function showLook(i) {
-        lookIndex = (i + look.length) % look.length;
-        const item = look[lookIndex];
-        img.src = item.image;
-        img.alt = item.name;
-        img.classList.toggle("cover", !!item.cover);
-        name.textContent = item.name;
-        name.setAttribute("href", "#/product/" + item.slug);
-        link.setAttribute("href", "#/product/" + item.slug);
-        if (idx) idx.textContent = String(lookIndex + 1);
-      }
-      lookRoot.querySelectorAll("[data-look-step]").forEach((btn) => {
-        btn.addEventListener("click", () => showLook(lookIndex + Number(btn.dataset.lookStep)));
-      });
-    }
   }
 
   // ---- Stripe Embedded Checkout (session created by the ETTORE checkout API) ----
@@ -859,6 +986,41 @@
     el.textContent = JSON.stringify(ld);
   }
 
+  // Smooth reveal on scroll (respects reduced motion via CSS).
+  let revealObs = null;
+  function reveal() {
+    const els = main.querySelectorAll(".rv:not(.in)");
+    if (!("IntersectionObserver" in window)) { els.forEach((el) => el.classList.add("in")); return; }
+    if (!revealObs) revealObs = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add("in"); revealObs.unobserve(e.target); }
+    }), { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    els.forEach((el) => revealObs.observe(el));
+  }
+  // In-page scroll buttons (hash routing owns location.hash, so anchors use data-scroll).
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-scroll]");
+    if (!t) return;
+    e.preventDefault();
+    const go = () => document.getElementById(t.dataset.scroll)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (document.getElementById(t.dataset.scroll)) go(); else { location.hash = "#/"; setTimeout(go, 400); }
+    closeDrawer();
+  });
+  // Announcement bar: real facts only, rotating.
+  function announce() {
+    const el = document.getElementById("announce");
+    if (!el) return;
+    const msgs = dropOpen()
+      ? [`${DROP.chapter} · orders close in <span data-cd-short></span>`, "Free shipping within the EU", "Card · Apple Pay · Klarna at checkout", "Finished to order · 14-day returns"]
+      : [`${DROP.chapter} has closed · join The List for ${DROP.next}`, "Free shipping within the EU"];
+    el.innerHTML = msgs.map((m, i) => `<span class="${i === 0 ? "on" : ""}">${m}</span>`).join("");
+    let i = 0;
+    const spans = [...el.children];
+    setInterval(() => { spans[i].classList.remove("on"); i = (i + 1) % spans.length; spans[i].classList.add("on"); }, 4200);
+    tick();
+  }
+  announce();
+  window.addEventListener("scroll", () => document.body.classList.toggle("scrolled", window.scrollY > 40), { passive: true });
+
   function render() {
     const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
     const [page, arg, arg2] = parts;
@@ -872,6 +1034,12 @@
       html = product(arg);
       const p = bySlug(arg);
       if (p) title = `${p.name}, ${p.colour} · ETTORE`;
+    } else if (page === "lookbook") {
+      html = lookbook();
+      title = "Lookbook · ETTORE";
+    } else if (page === "archive") {
+      html = archive();
+      title = "The archive · ETTORE";
     } else if (page === "house" || page === "about") {
       html = house();
       title = "The house · ETTORE";
@@ -896,6 +1064,11 @@
     closeDrawer();
     bindUi();
     updateNavAvailability();
+    tick();
+    reveal();
+    document.body.classList.toggle("is-home", !page);
+    const loader = document.getElementById("loader");
+    if (loader && !loader.classList.contains("done")) setTimeout(() => loader.classList.add("done"), 350);
     if (page === "checkout") mountCheckout();
     if (page === "thanks") showOrderStatus();
     if (page === "care" && arg) {
