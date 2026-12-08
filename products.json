@@ -212,9 +212,11 @@
         "XL"
       ],
       "images": [
-        "assets/products/wordmark-tee-latte.jpg"
+        "assets/products/positano-tee-latte-front.jpg?v=6",
+        "assets/products/positano-tee-latte-folded.jpg?v=6",
+        "assets/products/positano-tee-latte-detail.jpg?v=6"
       ],
-      "thumb": "assets/products/wordmark-tee-latte-sm.jpg",
+      "thumb": "assets/products/positano-tee-latte-front-sm.jpg?v=6",
       "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
       "chart": "tee",
@@ -346,9 +348,9 @@
       "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
       "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
       "images": [
-        "assets/products/monogram-zip-jacket-desert-dust.jpg"
+        "assets/products/verona-zip-jacket-desert-dust-front.jpg?v=6"
       ],
-      "thumb": "assets/products/monogram-zip-jacket-desert-dust-sm.jpg",
+      "thumb": "assets/products/verona-zip-jacket-desert-dust-front-sm.jpg?v=6",
       "price": 2490,
       "currency": "SEK",
       "status": "available",
@@ -680,9 +682,10 @@
       "description": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
       "summary": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
       "images": [
-        "assets/products/monogram-hoodie-desert-dust.jpg"
+        "assets/products/milano-hoodie-desert-dust-front.jpg?v=6",
+        "assets/products/milano-hoodie-desert-dust-detail.jpg?v=6"
       ],
-      "thumb": "assets/products/monogram-hoodie-desert-dust-sm.jpg",
+      "thumb": "assets/products/milano-hoodie-desert-dust-front-sm.jpg?v=6",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
