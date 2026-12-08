@@ -780,18 +780,26 @@
     const fallback = box.dataset.coFallback;
     const slug = box.dataset.coSlug;
     const size = box.dataset.coSize === "one" ? "" : box.dataset.coSize;
+    const showFallback = () => {
+      const target = document.getElementById("checkout");
+      if (!fallback || !target) return;
+      const label = box.dataset.coSize === "one" ? "" : `Size ${esc(box.dataset.coSize)}. `;
+      target.innerHTML = `<p class="co-loading">Secure checkout opens on Stripe. ${label}Your size is passed on with your order.</p><p><a class="btn btn-dark" href="${esc(payLink(fallback, slug, size))}">Continue to secure payment</a></p>`;
+    };
     try {
       await loadStripeJs();
       const stripe = window.Stripe(STRIPE_PK);
       const fetchClientSecret = async () => {
-        const res = await fetch(CHECKOUT_API, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ slug, size }),
-        });
-        const data = await res.json().catch(() => ({}));
-        if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
-        return data.clientSecret;
+        try {
+          const res = await fetch(CHECKOUT_API, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ slug, size }),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
+          return data.clientSecret;
+        } catch (err) { showFallback(); throw err; }
       };
       const instance = await stripe.createEmbeddedCheckoutPage({ fetchClientSecret });
       if (!document.getElementById("checkout")) { instance.destroy(); return; }
@@ -800,11 +808,7 @@
       instance.mount("#checkout");
     } catch (e) {
       // Embedded checkout unavailable: fall back to the Stripe-hosted payment link.
-      const target = document.getElementById("checkout");
-      if (fallback && target) {
-        const label = box.dataset.coSize === "one" ? "" : `${esc(box.dataset.coSize)}. `;
-        target.innerHTML = `<p class="co-loading">Secure checkout opens on Stripe. ${label}Your size is passed on with your order.</p><p><a class="btn btn-dark" href="${esc(payLink(fallback, slug, size))}">Continue to secure payment</a></p>`;
-      }
+      showFallback();
     }
   }
   async function showOrderStatus() {

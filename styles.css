@@ -415,3 +415,6 @@ body.drawer-open{overflow:hidden}
 .house-story h2{font-size:clamp(22px,3vw,28px);margin:0 0 10px}
 .house-story p{margin:0;line-height:1.7}
 @media(min-width:800px){.house-story{grid-template-columns:repeat(3,1fr);gap:48px}}
+
+#checkout .co-loading,#checkout>p{text-align:center}
+#checkout>p .btn{display:inline-block}

@@ -44,7 +44,7 @@
         ["p", "All prices are in Swedish kronor (SEK) and include VAT. Shipping within the EU is free, so the price you see is the price you pay. We do not add fees at checkout. The total is shown again before you pay. A price shown on the site applies to orders placed while it is shown."],
         ["h", "3. Placing an order"],
         ["p", "Choose a piece, a colour and a size, then pay in our secure checkout. At the moment each order contains one piece. Your order is accepted when your payment is completed and you receive an order confirmation by email. Please check your size and delivery address before you pay."],
-        ["p", "Product images are studio renders of the finished pieces. Embroidery position and thread tone may vary slightly, and measurements are approximate."],
+        ["p", "Product images are studio renders or product photographs of the pieces. Embroidery position and thread tone may vary slightly, and measurements are approximate."],
         ["h", "4. Payment"],
         ["p", "Payment is handled by Stripe. You can pay by card, Apple Pay, Klarna or another method shown at checkout. Payment is taken when you place the order. We never see or store your card number. If you pay with Klarna, Klarna’s own terms apply to that payment."],
         ["h", "5. Made to order, delivery and shipping"],
