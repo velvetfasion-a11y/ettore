@@ -826,6 +826,35 @@
     } catch (e) {}
   }
 
+  // Product JSON-LD for the page being shown (removed again on other pages).
+  function structuredData(p) {
+    let el = document.getElementById("ld-product");
+    if (!p || !priced(p)) { if (el) el.remove(); return; }
+    const base = location.origin + location.pathname.replace(/[^/]*$/, "");
+    const abs = (u) => new URL(u, base).href;
+    const ld = {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: p.name,
+      sku: p.slug,
+      color: p.colour,
+      description: p.summary || p.description || "",
+      image: (p.images || []).map(abs),
+      brand: { "@type": "Brand", name: "ETTORE" },
+      offers: {
+        "@type": "Offer",
+        url: `${base}#/product/${p.slug}`,
+        priceCurrency: "SEK",
+        price: String(p.price),
+        availability: "https://schema.org/InStock",
+        itemCondition: "https://schema.org/NewCondition",
+        seller: { "@type": "Organization", name: LEGAL.SELLER.name },
+      },
+    };
+    if (!el) { el = document.createElement("script"); el.type = "application/ld+json"; el.id = "ld-product"; document.head.appendChild(el); }
+    el.textContent = JSON.stringify(ld);
+  }
+
   function render() {
     const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
     const [page, arg, arg2] = parts;
@@ -859,6 +888,7 @@
     destroyCheckout();
     main.innerHTML = html;
     document.title = title;
+    structuredData(page === "product" ? bySlug(arg) : null);
     closeDrawer();
     bindUi();
     updateNavAvailability();
