@@ -108,13 +108,6 @@ export default async (req) => {
       payment_intent_data: { metadata: meta, description: `${body.slug} / ${meta.size}` },
       return_url: `${SITE}?session_id={CHECKOUT_SESSION_ID}#/thanks`,
     };
-    if (size) {
-      params.custom_fields = { 0: {
-        key: "size", type: "dropdown", optional: false,
-        label: { type: "custom", custom: "Size" },
-        dropdown: { default_value: size, options: Object.fromEntries(item.sizes.map((s, i) => [i, { label: s, value: s }])) },
-      } };
-    }
     const session = await stripe("POST", "/v1/checkout/sessions", params);
     return json(200, { clientSecret: session.client_secret });
   } catch (e) {
