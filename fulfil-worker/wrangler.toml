@@ -1,0 +1,16 @@
+name = "ettore-fulfil"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PRINTIFY_SHOP_ID = "30049435"
+SEND_TO_PRODUCTION = "false"   # orders stay as Printify drafts until this is "true"
+DRY_RUN = "false"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ettore-fulfil"
+database_id = "0487a88e-13bd-4508-a38e-6a3111e61de6"
+
+[observability]
+enabled = true
