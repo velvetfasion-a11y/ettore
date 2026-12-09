@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "audiences": [
     {
       "id": "all",
@@ -94,14 +94,14 @@
       "status": "available",
       "signature": false,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
         "XL"
       ],
       "images": [
-        "assets/products/curve-quarter-zip.jpg"
+        "assets/products/curve-quarter-zip.jpg",
+        "assets/products/printify/bellagio-quarter-zip-cocoa-front.jpg"
       ],
       "thumb": "assets/products/curve-quarter-zip-sm.jpg",
       "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
@@ -278,7 +278,7 @@
         "One size"
       ],
       "supplier": "printify",
-      "supplier_product_id": null,
+      "supplier_product_id": "6b1716bd2bb5cb4aa4094d6a",
       "base_garment": "Adams LP101 dad cap, Espresso",
       "decoration": "Cream ETTORE wordmark centred on the front",
       "currency": "SEK",
@@ -526,14 +526,15 @@
       "colour": "Desert Dust",
       "audience": "all",
       "category": "tops",
-      "supplier": "caspar",
-      "supplier_product_id": null,
+      "supplier": "printify",
+      "supplier_product_id": "6b15e5151dc2407ff9079967",
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Embroidered gold ETTORE monogram, left chest",
       "description": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
       "summary": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
       "images": [
-        "assets/products/monogram-crewneck-desert-dust.jpg"
+        "assets/products/monogram-crewneck-desert-dust.jpg",
+        "assets/products/printify/amalfi-crewneck-desert-dust-front.jpg"
       ],
       "thumb": "assets/products/monogram-crewneck-desert-dust-sm.jpg",
       "price": 1690,
@@ -541,7 +542,6 @@
       "status": "available",
       "signature": false,
       "sizes": [
-        "XS",
         "S",
         "M",
         "L",
@@ -553,7 +553,7 @@
         "Gold ETTORE monogram embroidered on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
-      "chart": "sweat350",
+      "chart": "sasu004",
       "fit": "Relaxed medium fit.",
       "old_name": "Monogram Crewneck"
     },
@@ -754,7 +754,7 @@
       "audience": "all",
       "category": "accessories",
       "supplier": "printify",
-      "supplier_product_id": null,
+      "supplier_product_id": "6b171bbc14e2ac1d7e09648d",
       "base_garment": "Printify cap",
       "decoration": "ETTORE monogram, front",
       "description": "An ivory six-panel cap with the ETTORE double-E monogram on the front.",
@@ -973,6 +973,40 @@
           45,
           109,
           35
+        ]
+      }
+    },
+    "sasu004": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          55.2,
+          71.1,
+          64.8
+        ],
+        "M": [
+          59.0,
+          73.0,
+          65.4
+        ],
+        "L": [
+          62.9,
+          74.9,
+          66.7
+        ],
+        "XL": [
+          67.9,
+          78.1,
+          67.3
+        ],
+        "2XL": [
+          73.0,
+          80.6,
+          67.9
         ]
       }
     }

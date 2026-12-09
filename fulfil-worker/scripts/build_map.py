@@ -11,6 +11,7 @@ MATCH = {
     "wordmark-cap-espresso": ("6b1716bd2bb5cb4aa4094d6a", "Espresso", "Siena Cap (hidden on site) = Printify 'Wordmark Dad Cap' Espresso"),
     "monogram-cap-ivory": ("6b171bbc14e2ac1d7e09648d", "Ivory", "Lucca Cap (hidden on site) = Printify 'Monogram Dad Cap'; Ivory variant exists but is DISABLED in Printify"),
 }
+EXTRA_2XL = {"curve-quarter-zip", "monogram-crewneck-desert-dust"}
 def size_of(v):
     for part in v["title"].split(" / "):
         if part in ("XS","S","M","L","XL","2XL","3XL","4XL","5XL","One size"): return part
@@ -19,6 +20,7 @@ out, rows = {}, []
 for p in site:
     slug = p["slug"]
     sizes = p.get("sizes") or ["One size"]
+    if slug in EXTRA_2XL and "2XL" not in sizes: sizes = sizes + ["2XL"]  # not sold on the site yet, but mapped so the worker can fulfil it once the checkout whitelist allows XXL
     m = MATCH.get(slug)
     if not m:
         rows.append([slug, p["name"], p["colour"], " ".join(sizes), "", "", "", "", "", "", "", "no Printify product in shop" + (" (hidden on site)" if p.get("hidden") else "")])

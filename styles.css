@@ -945,3 +945,5 @@ html,body{background:#FFFFFF}
 .worn-cap .eyebrow{color:#fff;letter-spacing:.24em;margin:0}
 .worn-link{font-size:12px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.7);align-self:flex-start;padding-bottom:3px}
 @media(max-width:640px){.worn{grid-template-columns:1fr}.worn-cap{padding:40px 18px 18px}}
+.g2-s.g2-mock{background:#fff}
+.g2.g2 .g2-s.g2-mock:not(.g2-detail) img{object-fit:contain;transform:none}

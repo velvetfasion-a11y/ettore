@@ -6,7 +6,7 @@
     "curve-quarter-zip": {
       "supplier": "printify",
       "product_id": "6b16d2359036a054c40c0339",
-      "printify_title": "ETTORE Monogram Quarter-Zip - Brown",
+      "printify_title": "ETTORE Bellagio Quarter-Zip - Cocoa",
       "blueprint_id": 2397,
       "print_provider_id": 99,
       "note": "Bellagio Quarter-Zip (cocoa) = Printify 'Monogram Quarter-Zip - Brown'",
@@ -15,14 +15,14 @@
           "variant_id": 396874,
           "variant_title": "Brown / S",
           "enabled": true,
-          "available": false,
+          "available": true,
           "cost_cents": 2940
         },
         "M": {
           "variant_id": 396875,
           "variant_title": "Brown / M",
           "enabled": true,
-          "available": false,
+          "available": true,
           "cost_cents": 2860
         },
         "L": {
@@ -38,13 +38,20 @@
           "enabled": true,
           "available": false,
           "cost_cents": 2860
+        },
+        "2XL": {
+          "variant_id": 396878,
+          "variant_title": "Brown / 2XL",
+          "enabled": true,
+          "available": false,
+          "cost_cents": 3083
         }
       }
     },
     "wordmark-cap-espresso": {
       "supplier": "printify",
       "product_id": "6b1716bd2bb5cb4aa4094d6a",
-      "printify_title": "ETTORE Wordmark Dad Cap",
+      "printify_title": "ETTORE Siena Cap - Espresso",
       "blueprint_id": 7712,
       "print_provider_id": 99,
       "note": "Siena Cap (hidden on site) = Printify 'Wordmark Dad Cap' Espresso",
@@ -61,7 +68,7 @@
     "monogram-crewneck-desert-dust": {
       "supplier": "printify",
       "product_id": "6b15e5151dc2407ff9079967",
-      "printify_title": "ETTORE Monogram Crewneck",
+      "printify_title": "ETTORE Amalfi Crewneck - Desert Dust",
       "blueprint_id": 2674,
       "print_provider_id": 99,
       "note": "Amalfi Crewneck Desert Dust = Printify 'Monogram Crewneck' Desert Dust",
@@ -71,35 +78,42 @@
           "variant_title": "S / Desert Dust",
           "enabled": true,
           "available": true,
-          "cost_cents": 4324
+          "cost_cents": 4033
         },
         "M": {
           "variant_id": 148012,
           "variant_title": "M / Desert Dust",
           "enabled": true,
           "available": true,
-          "cost_cents": 4324
+          "cost_cents": 4033
         },
         "L": {
           "variant_id": 148013,
           "variant_title": "L / Desert Dust",
           "enabled": true,
           "available": true,
-          "cost_cents": 4324
+          "cost_cents": 4033
         },
         "XL": {
           "variant_id": 148014,
           "variant_title": "XL / Desert Dust",
           "enabled": true,
           "available": true,
-          "cost_cents": 4324
+          "cost_cents": 4033
+        },
+        "2XL": {
+          "variant_id": 148015,
+          "variant_title": "2XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4260
         }
       }
     },
     "monogram-cap-ivory": {
       "supplier": "printify",
       "product_id": "6b171bbc14e2ac1d7e09648d",
-      "printify_title": "ETTORE Monogram Dad Cap",
+      "printify_title": "ETTORE Lucca Cap",
       "blueprint_id": 7712,
       "print_provider_id": 99,
       "note": "Lucca Cap (hidden on site) = Printify 'Monogram Dad Cap'; Ivory variant exists but is DISABLED in Printify",
