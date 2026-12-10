@@ -166,10 +166,10 @@
         "One size"
       ],
       "supplier": "printify",
-      "supplier_product_id": null,
+      "supplier_product_id": "6b1a87fcd547ab7e5e0a64a7",
       "base_garment": "Organic rib beanie",
       "decoration": "Monogram embroidered on the cuff",
-      "note": "Printify draft 'ETTORE Monogram Beanie'; product id to be filled in by sync.",
+      "note": "Printify product 'ETTORE Cortina Beanie - Ivory' (unpublished draft, front cuff monogram).",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -418,7 +418,7 @@
       "audience": "all",
       "category": "tops",
       "supplier": "printify",
-      "supplier_product_id": null,
+      "supplier_product_id": "6b1a8804d547ab7e5e0a64c8",
       "base_garment": "Lane Seven cropped zip hoodie (Printify)",
       "decoration": "Gold ETTORE monogram, left chest (preview)",
       "description": "A cropped zip hoodie in deep coffee with a gold monogram. Design preview.",
@@ -779,13 +779,14 @@
       "audience": "all",
       "category": "accessories",
       "supplier": "printify",
-      "supplier_product_id": null,
+      "supplier_product_id": "6b1a8800a7eec772fe008b64",
       "base_garment": "Printify tote bag",
       "decoration": "ETTORE monogram and wordmark",
       "description": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
       "summary": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
       "images": [
-        "assets/products/signature-tote-natural.jpg"
+        "assets/products/signature-tote-natural.jpg",
+        "assets/products/printify/firenze-tote-natural-front.jpg"
       ],
       "thumb": "assets/products/signature-tote-natural-sm.jpg",
       "price": 690,
