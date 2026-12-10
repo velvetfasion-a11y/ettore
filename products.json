@@ -81,7 +81,7 @@
       "price": 2490,
       "summary": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
       "details": [
-        "Cocoa jersey",
+        "80% cotton, 20% polyester midweight fleece (about 290 g/m²), cocoa",
         "Gold-tone quarter zip",
         "Ribbed collar, cuff, and hem",
         "Monogram printed at the chest"
@@ -160,6 +160,7 @@
       ],
       "summary": "An ivory ribbed beanie. The monogram sits on the cuff.",
       "details": [
+        "100% acrylic, mid-weight rib knit",
         "Ribbed knit",
         "Folded cuff",
         "Monogram printed on the cuff",
@@ -167,7 +168,7 @@
       ],
       "supplier": "printify",
       "supplier_product_id": "6b1a87fcd547ab7e5e0a64a7",
-      "base_garment": "Organic rib beanie",
+      "base_garment": "AS Colour cuff beanie",
       "decoration": "Monogram printed on the cuff",
       "note": "Printify product 'ETTORE Cortina Beanie - Ivory' (unpublished draft, front cuff monogram).",
       "currency": "SEK",
@@ -798,7 +799,7 @@
         "One size"
       ],
       "details": [
-        "Natural canvas",
+        "100% certified organic cotton canvas, 305 g/m², natural",
         "ETTORE monogram and wordmark",
         "One size"
       ],
