@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://velvetfasion-a11y.github.io/ettore/sitemap.xml
+Sitemap: https://ettorehouse.com/sitemap.xml

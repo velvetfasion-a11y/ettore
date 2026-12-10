@@ -35,10 +35,10 @@ Never commit secrets.
 
 - Buy / Apple Pay on a product page opens `#/checkout/<slug>/<size>`, which mounts Stripe Embedded Checkout
   (`ui_mode: embedded_page`) on the site. Apple Pay, Klarna, Link and cards show inside it
-  (Apple Pay in Safari 17+ / iOS 17+). `velvetfasion-a11y.github.io` is registered as a payment method domain.
+  (Apple Pay in Safari 17+ / iOS 17+). `ettorehouse.com` (and the old `velvetfasion-a11y.github.io`) must be registered as Stripe payment method domains.
 - Sessions are created by the Netlify Function in `checkout-api/` (deployed at
   `https://ettore-checkout.netlify.app/api/checkout`). It only accepts the whitelisted slugs, prices and sizes,
-  answers CORS only for `https://velvetfasion-a11y.github.io`, and reads the key from the Netlify env secret
+  answers CORS only for `https://ettorehouse.com`, `https://www.ettorehouse.com` and `https://velvetfasion-a11y.github.io`, and reads the key from the Netlify env secret
   `STRIPE_SECRET_KEY_ETTORE_LIVE`. No key is in this repo.
 - The size is a prefilled required "Size" field in Checkout and is also stored as `size` metadata on the session
   and the PaymentIntent. Shipping is free (SE + EU), phone is collected, and the return goes to `#/thanks`.

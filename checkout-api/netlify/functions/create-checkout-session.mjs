@@ -2,8 +2,11 @@
 // The secret key comes ONLY from the env secret STRIPE_SECRET_KEY_ETTORE_LIVE. Never commit it.
 // Prices are decided here, never by the browser: every line is priced from CATALOG (Stripe Price IDs,
 // or a fixed SEK amount for pieces without a Price yet).
-const ORIGIN = "https://velvetfasion-a11y.github.io";
-const SITE = "https://velvetfasion-a11y.github.io/ettore/";
+// Allowed browser origins (exact match). The live site is ettorehouse.com; the old github.io origin stays allowed.
+const ORIGINS = ["https://ettorehouse.com", "https://www.ettorehouse.com", "https://velvetfasion-a11y.github.io"];
+const SITE_BY_ORIGIN = { "https://velvetfasion-a11y.github.io": "https://velvetfasion-a11y.github.io/ettore/" };
+const DEFAULT_SITE = "https://ettorehouse.com/";
+const siteFor = (o) => SITE_BY_ORIGIN[o] || (o && ORIGINS.includes(o) ? o + "/" : DEFAULT_SITE);
 const APPAREL = ["XS", "S", "M", "L", "XL"];
 const MAX_LINES = 8;
 const MAX_QTY = 5;
@@ -33,15 +36,15 @@ const CATALOG = {
 const COUNTRIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" ");
 const INTEGRATION_ID = "ettore_embedded_qkvmzrta";
 
-const cors = {
-  "Access-Control-Allow-Origin": ORIGIN,
+const corsFor = (origin) => ({
+  "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
   "Access-Control-Allow-Methods": "POST, GET, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
   "Access-Control-Max-Age": "86400",
   "Vary": "Origin",
-};
+});
 const json = (status, body) =>
-  new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
+  new Response(JSON.stringify(body), { status, headers: { ...corsFor(null), "Content-Type": "application/json" } });
 
 function form(obj, prefix = "", out = new URLSearchParams()) {
   for (const [k, v] of Object.entries(obj)) {
@@ -127,10 +130,18 @@ async function findPromo(code) {
   };
 }
 
+// The CORS origin is set per request on the way out, so concurrent requests never share state.
 export default async (req) => {
+  const res = await handle(req);
+  const o = req.headers.get("origin");
+  if (o && ORIGINS.includes(o)) res.headers.set("Access-Control-Allow-Origin", o);
+  return res;
+};
+
+async function handle(req) {
   const origin = req.headers.get("origin");
-  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
-  if (origin && origin !== ORIGIN) return json(403, { error: "origin_not_allowed" });
+  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: corsFor(origin) });
+  if (origin && !ORIGINS.includes(origin)) return json(403, { error: "origin_not_allowed" });
   try {
     if (req.method === "GET") {
       const q = new URL(req.url).searchParams;
@@ -152,7 +163,7 @@ export default async (req) => {
       return json(200, { status: s.status, payment_status: s.payment_status, email: s.customer_details?.email || null });
     }
     if (req.method !== "POST") return json(405, { error: "method_not_allowed" });
-    if (origin !== ORIGIN) return json(403, { error: "origin_not_allowed" });
+    if (!ORIGINS.includes(origin)) return json(403, { error: "origin_not_allowed" });
     let body = {};
     try { body = await req.json(); } catch { return json(400, { error: "bad_json" }); }
     // Bag: { items: [{slug, size, qty}], promo? }. Single piece (older pages): { slug, size }.
@@ -176,7 +187,7 @@ export default async (req) => {
       billing_address_collection: "auto",
       metadata: meta,
       payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
-      return_url: SITE + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
+      return_url: siteFor(origin) + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
     };
     // A code applied in the bag is checked again here; otherwise Checkout shows its own code field.
     const promo = body.promo ? await findPromo(cleanCode(body.promo)) : null;

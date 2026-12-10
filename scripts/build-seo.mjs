@@ -13,7 +13,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = (process.env.SITE_URL || "https://velvetfasion-a11y.github.io/ettore/").replace(/\/?$/, "/");
+const SITE = (process.env.SITE_URL || "https://ettorehouse.com/").replace(/\/?$/, "/");
 const SITE_PATH = new URL(SITE).pathname;
 const read = (f) => fs.readFileSync(path.join(DIR, f), "utf8");
 const data = JSON.parse(read("products.json"));
