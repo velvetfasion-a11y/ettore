@@ -41,17 +41,17 @@
       "audience": "women",
       "category": "tops",
       "price": 2290,
-      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
+      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram at the chest.",
       "details": [
         "100% organic cotton piqué, 240 g/m²",
         "Panel-washed fabric for a soft, stable finish",
         "Ribbed collar and cuffs, two-button placket, side slits",
-        "ETTORE monogram embroidered at the chest"
+        "ETTORE monogram at the chest"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172215",
       "base_garment": "Stanley/Stella Prepster 2.0 polo",
-      "decoration": "House monogram embroidered at the chest",
+      "decoration": "House monogram at the chest",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -66,7 +66,7 @@
         "assets/products/portofino-polo-ivory-front.jpg?v=5"
       ],
       "thumb": "assets/products/portofino-polo-ivory-front-sm.jpg?v=5",
-      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram embroidered at the chest.",
+      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
       "fit": "Medium fit.",
@@ -114,18 +114,18 @@
       "audience": "women",
       "category": "bottoms",
       "price": 1790,
-      "summary": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
+      "summary": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Elasticated waistband with drawcord",
         "Side pockets and a back welt pocket",
         "Ribbed cuffs",
-        "ETTORE wordmark embroidered high on the left leg"
+        "ETTORE wordmark high on the left leg"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172222",
       "base_garment": "Stanley/Stella Mover 2.0 jogger",
-      "decoration": "Embroidered ETTORE wordmark, front left leg",
+      "decoration": "ETTORE wordmark, front left leg",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -142,7 +142,7 @@
         "assets/products/capri-sweatpant-ivory-detail.jpg?v=5"
       ],
       "thumb": "assets/products/capri-sweatpant-ivory-front-sm.jpg?v=5",
-      "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
+      "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
       "fit": "Medium fit, with an elasticated drawcord waist.",
@@ -344,7 +344,7 @@
       "supplier": "caspar",
       "supplier_product_id": "2172224",
       "base_garment": "Stanley/Stella Trailer 2.0 zip-through",
-      "decoration": "Embroidered ETTORE monogram, left chest",
+      "decoration": "ETTORE monogram, left chest",
       "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
       "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
       "images": [
@@ -367,7 +367,7 @@
         "Mock-neck collar and a full-length metal zip",
         "Welt pockets",
         "Ribbed cuffs and hem",
-        "ETTORE monogram embroidered on the left chest"
+        "ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
       "chart": "sweat280",
@@ -454,9 +454,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in natural raw, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE crewneck in natural raw, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/amalfi-crewneck-natural-raw-front.jpg?v=7",
         "assets/products/amalfi-crewneck-natural-raw-detail.jpg?v=7"
@@ -476,7 +476,7 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
       "chart": "sweat350",
@@ -603,9 +603,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in natural raw, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE hoodie in natural raw, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-natural-raw.jpg"
       ],
@@ -625,7 +625,7 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
       "chart": "sweat350",
@@ -679,9 +679,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE hoodie in desert dust, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/milano-hoodie-desert-dust-front.jpg?v=6",
         "assets/products/milano-hoodie-desert-dust-detail.jpg?v=6"
@@ -702,7 +702,7 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
       "chart": "sweat350",
@@ -1013,5 +1013,5 @@
       }
     }
   },
-  "care": "Wash similar colours together, inside out. Do not iron directly on the embroidery. Follow the care label inside the garment."
+  "care": "Wash similar colours together, inside out. Do not iron directly on the monogram. Follow the care label inside the garment."
 }

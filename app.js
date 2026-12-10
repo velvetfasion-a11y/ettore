@@ -115,7 +115,7 @@
   };
   const craftItems = () => [
     ["Organic cotton you can feel", "From 215 g/m² jersey tees to 350 g/m² brushed fleece. Tees and the polo are panel-washed for a soft, stable hand."],
-    ["One quiet monogram", "The EE monogram is embroidered stitch by stitch on the sweats and the polo, and printed in a fine, tonal finish on the beanie."],
+    ["One quiet monogram", "The EE monogram sits on the sweats and the polo, and in a fine, tonal finish on the beanie."],
     ["Finished to order", "Nothing is made ahead and nothing is made in excess. Your piece is finished after you order it."],
     ["Measured in centimetres", "Real size charts from the garment specifications, so you can choose your size the first time."],
     ["Free EU shipping, 14 days to decide", "Tracked delivery within the EU at no cost, and 14 days to change your mind."],
