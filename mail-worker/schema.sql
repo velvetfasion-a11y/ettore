@@ -19,3 +19,15 @@ CREATE TABLE IF NOT EXISTS mail_log (
   created_at TEXT, sent_at TEXT, updated_at TEXT
 );
 CREATE INDEX IF NOT EXISTS mail_log_status ON mail_log(status, created_at);
+-- Withdrawal statements from ettorehouse.com/withdraw/ (EU Directive 2023/2673)
+CREATE TABLE IF NOT EXISTS withdrawals (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL,
+  order_ref TEXT NOT NULL,
+  items TEXT,
+  submitted_at TEXT NOT NULL,   -- date and time of submission (UTC), shown to the customer in Stockholm time
+  ack_status TEXT,              -- result of the acknowledgement email to the customer
+  created_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS withdrawals_email ON withdrawals(email, created_at);

@@ -632,6 +632,7 @@
   const legalText = (s) => esc(s)
     .replace(/\{email\}/g, `<a href="mailto:${esc(LEGAL.SELLER.email)}">${esc(LEGAL.SELLER.email)}</a>`)
     .replace(/\{returns\}/g, '<a href="legal/returns/">Returns &amp; withdrawal</a>')
+    .replace(/\{withdraw\}/g, '<a href="withdraw/">Withdraw from contract</a>')
     .replace(/\{terms\}/g, '<a href="legal/terms/">terms of sale</a>')
     .replace(/\{privacy\}/g, '<a href="legal/privacy/">privacy notice</a>');
 

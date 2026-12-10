@@ -185,6 +185,9 @@ async function handle(req) {
       } } },
       phone_number_collection: { enabled: true },
       billing_address_collection: "auto",
+      // Checkout sessions expire after 2 hours (Stripe allows 30 minutes to 24 hours; default 24 hours), so the
+      // checkout.session.expired webhook, and the abandoned-checkout email, come sooner.
+      expires_at: Math.floor(Date.now() / 1000) + 2 * 60 * 60,
       metadata: meta,
       payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
       return_url: siteFor(origin) + "?session_id={CHECKOUT_SESSION_ID}#/thanks",

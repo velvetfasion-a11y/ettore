@@ -68,7 +68,7 @@ const sign = p("With care,<br>ETTORE", "margin-bottom:0;");
 // ---- the withdrawal information (confirmation of the contract: Konsumentverket / Directive 2011/83 art. 8(7), Annex I) ----
 const WITHDRAW = [
   "You may withdraw from your purchase within 14 days without giving a reason. The 14 days start on the day you, or a person you name, receive the goods.",
-  "To withdraw, tell us clearly, for example by email to " + REPLY_TO + ", or use the model withdrawal form below. You do not have to use the form. You can also use the page " + SITE + "/legal/returns/.",
+  "To withdraw, tell us clearly, for example by email to " + REPLY_TO + ", or use the online form " + SITE + "/withdraw/ (Withdraw from contract). You can also use the model withdrawal form below; you do not have to use it. The details are on the page " + SITE + "/legal/returns/.",
   "Send the goods back to us without undue delay and no later than 14 days after you tell us that you withdraw, to: " + SELLER_NAME + ", " + SELLER_ADDRESS + ". You pay the direct cost of returning the goods. Pieces must be unworn, unwashed and in the condition you received them.",
   "We refund the price you paid, including the standard delivery cost (which is free), within 14 days of receiving your notice, to the payment method you used. We may wait until we have received the goods back, or until you show that you have sent them.",
   "If a piece is faulty or not what you ordered, you have the rights given to consumers by Swedish law (konsumentköplagen). They are described in our Terms of sale: " + SITE + "/legal/terms/.",
@@ -127,9 +127,9 @@ export function delivered(o, d, v = {}) {
   const subject = "Your ETTORE order has arrived";
   const preheader = "We hope you love it. You can change your mind until " + until + ".";
   const body = section(h1("Your order has arrived.") + p("Order " + esc(o.ref) + " was delivered on " + esc(dateLong(d.deliveredAt)) + ". We hope it is exactly what you imagined.") +
-      p("If it is not, you can change your mind until <strong>" + esc(until) + "</strong>: write to " + link("mailto:" + REPLY_TO, REPLY_TO) + " and we will take care of the rest. How it works: " + link(SITE + "/legal/returns/", "returns & withdrawal") + ".") +
+      p("If it is not, you can change your mind until <strong>" + esc(until) + "</strong>: write to " + link("mailto:" + REPLY_TO, REPLY_TO) + " and we will take care of the rest. How it works: " + link(SITE + "/legal/returns/", "returns & withdrawal") + ". You can withdraw online: " + link(SITE + "/withdraw/", "Withdraw from contract") + ".") +
       p("In a few days we will send a short note on looking after your piece.", "margin-bottom:0;")) + rule + section(sign);
-  const text = "Your order has arrived.\n\nOrder " + o.ref + " was delivered on " + dateLong(d.deliveredAt) + ". We hope it is exactly what you imagined.\n\nIf it is not, you can change your mind until " + until + ": write to " + REPLY_TO + " and we will take care of the rest. How it works: " + SITE + "/legal/returns/\n\nIn a few days we will send a short note on looking after your piece.\n\nWith care,\nETTORE\n\n" + textFooterService(v);
+  const text = "Your order has arrived.\n\nOrder " + o.ref + " was delivered on " + dateLong(d.deliveredAt) + ". We hope it is exactly what you imagined.\n\nIf it is not, you can change your mind until " + until + ": write to " + REPLY_TO + " and we will take care of the rest. How it works: " + SITE + "/legal/returns/\nWithdraw online: " + SITE + "/withdraw/\n\nIn a few days we will send a short note on looking after your piece.\n\nWith care,\nETTORE\n\n" + textFooterService(v);
   return make({ subject, preheader, body, footer: footerService(v), text });
 }
 
@@ -185,4 +185,28 @@ export function winBack(o, unsub, v = {}) {
   const body = section(h1("Hello again.") + p("It has been a while since " + esc(piece(o)) + ". We wanted to say thank you, and to let you know the house is open whenever you would like to look around.") + button(SITE + "/", "Visit ETTORE") + p("If you would rather not hear from us, you can unsubscribe below. We will not mind.", "margin:16px 0 0;")) + rule + section(sign);
   const text = "Hello again.\n\nIt has been a while since " + piece(o) + ". We wanted to say thank you, and to let you know the house is open whenever you would like to look around.\n" + SITE + "/\n\nIf you would rather not hear from us, you can unsubscribe below. We will not mind.\n\nWith care,\nETTORE\n\n" + textFooterMarketing(v, unsub);
   return make({ subject, preheader, body, footer: footerMarketing(v, unsub), text });
+}
+
+// ================= WITHDRAWAL ACKNOWLEDGEMENT (Directive 2023/2673: acknowledgement of receipt on a durable medium, with the content of the withdrawal and the date and time of submission) =================
+export const stockholmTime = (iso) => {
+  const d = new Date(iso);
+  const day = d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Stockholm" });
+  const time = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Europe/Stockholm" });
+  return day + " at " + time + " (Stockholm time)";
+};
+export function withdrawalAck(w, v = {}) {
+  const when = stockholmTime(w.submittedAt);
+  const subject = (w.copy ? "Copy: " : "") + "We have received your withdrawal" + (w.order ? ", order " + w.order : "");
+  const preheader = "Confirmation of receipt of your withdrawal from the contract, submitted " + when + ".";
+  const rows = [["Submitted", esc(when)], ["Name", esc(w.name)], ["Order number", esc(w.order)], ["Email", esc(w.email)]];
+  if (w.items) rows.push(["Items", esc(w.items)]);
+  const lead = w.copy ? "A customer submitted a withdrawal from the contract on the website. This is the copy for ETTORE." : "We have received your withdrawal from the contract. This email confirms that we received it.";
+  const body = section(h1(w.copy ? "Withdrawal received." : "We have received your withdrawal.") + p(lead) + kv(rows)) + rule +
+    section(label("What happens next") + p("Please send the goods back, unworn and unwashed, without undue delay and no later than 14 days after you told us. Send them to: " + esc(SELLER_NAME) + ", " + esc(SELLER_ADDRESS) + ". You pay the direct cost of returning the goods, unless the piece is faulty or not what you ordered.") +
+      p("We refund the price you paid within 14 days of receiving your withdrawal, to the payment method you used. We may wait until we have received the goods back, or until you show that you have sent them.") +
+      p("How to return a piece: " + link(SITE + "/legal/returns/", "returns & withdrawal") + ".", "margin-bottom:0;")) + rule + section(sign);
+  const text = (w.copy ? "A customer submitted a withdrawal from the contract on the website. This is the copy for ETTORE." : "We have received your withdrawal from the contract. This email confirms that we received it.") +
+    "\n\nSubmitted: " + when + "\nName: " + w.name + "\nOrder number: " + w.order + "\nEmail: " + w.email + (w.items ? "\nItems: " + w.items : "") +
+    "\n\nWHAT HAPPENS NEXT\nPlease send the goods back, unworn and unwashed, without undue delay and no later than 14 days after you told us. Send them to: " + SELLER_NAME + ", " + SELLER_ADDRESS + ". You pay the direct cost of returning the goods, unless the piece is faulty or not what you ordered.\n\nWe refund the price you paid within 14 days of receiving your withdrawal, to the payment method you used. We may wait until we have received the goods back, or until you show that you have sent them.\n\nHow to return a piece: " + SITE + "/legal/returns/\n\nWith care,\nETTORE\n\n" + textFooterService(v);
+  return make({ subject, preheader, body, footer: footerService(v), text });
 }

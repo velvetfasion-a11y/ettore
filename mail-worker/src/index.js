@@ -49,6 +49,8 @@ export function render(ctx, unsub, v) {
     case "review": return T.reviewRequest(o, unsub, v);
     case "winback": return T.winBack(o, unsub, v);
     case "backinstock": return T.backInStock(ctx.back, unsub, v);
+    case "withdrawal": return T.withdrawalAck(ctx.withdrawal, v);
+    case "withdrawal_copy": return T.withdrawalAck({ ...ctx.withdrawal, copy: true }, v);
     default: throw new Error("unknown_kind " + ctx.kind);
   }
 }
@@ -198,6 +200,39 @@ async function sweep(env) {
   for (const r of rows.results) await attempt(env, r.key);
 }
 
+
+// ---------- withdrawal function (Directive 2023/2673) ----------
+const WD_ORIGINS = new Set(["https://ettorehouse.com", "https://www.ettorehouse.com", "https://velvetfasion-a11y.github.io"]);
+const wdCors = (req) => { const o = req.headers.get("origin"); return { "access-control-allow-origin": WD_ORIGINS.has(o) ? o : "https://ettorehouse.com", "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type", vary: "origin" }; };
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+async function withdrawRoute(request, env, ctx_) {
+  const cors = wdCors(request);
+  const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", "cache-control": "no-store", ...cors } });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return reply(405, { error: "method_not_allowed" });
+  let b; try { b = await request.json(); } catch { return reply(400, { error: "bad_json" }); }
+  if (b.website) return reply(200, { ok: true, submitted: T.stockholmTime(new Date().toISOString()) }); // bot trap
+  const w = { name: String(b.name || "").trim().slice(0, 120), order: String(b.order || "").trim().slice(0, 80), email: String(b.email || "").trim().toLowerCase().slice(0, 254), items: String(b.items || "").trim().slice(0, 500) };
+  if (!w.name) return reply(400, { error: "name_required" });
+  if (!w.order) return reply(400, { error: "order_required" });
+  if (!EMAIL_RE.test(w.email)) return reply(400, { error: "invalid_email" });
+  const recent = await env.DB.prepare("SELECT COUNT(*) AS n FROM withdrawals WHERE created_at > ?1").bind(nowSql(-3600000)).first();
+  if (recent.n >= 200) return reply(429, { error: "busy" });
+  // same statement again within 10 minutes: answer with the first one, do not email twice
+  const dup = await env.DB.prepare("SELECT id, submitted_at FROM withdrawals WHERE email=?1 AND order_ref=?2 AND name=?3 AND created_at > ?4 ORDER BY created_at DESC LIMIT 1").bind(w.email, w.order, w.name, nowSql(-600000)).first();
+  if (dup) return reply(200, { ok: true, id: dup.id, submitted: T.stockholmTime(isoOf(dup.submitted_at)), duplicate: true });
+  const id = crypto.randomUUID();
+  const at = nowSql();
+  w.submittedAt = isoOf(at);
+  await env.DB.prepare("INSERT INTO withdrawals (id, name, email, order_ref, items, submitted_at, created_at) VALUES (?1,?2,?3,?4,?5,?6,?6)").bind(id, w.name, w.email, w.order, w.items, at).run();
+  await enqueue(env, "withdrawal:" + id, { kind: "withdrawal", withdrawal: w }, w.email);
+  if (w.email !== T.REPLY_TO) await enqueue(env, "withdrawal-copy:" + id, { kind: "withdrawal_copy", withdrawal: w }, T.REPLY_TO);
+  const ack = await attempt(env, "withdrawal:" + id);
+  if (w.email !== T.REPLY_TO) ctx_.waitUntil(attempt(env, "withdrawal-copy:" + id).catch(() => {}));
+  await env.DB.prepare("UPDATE withdrawals SET ack_status=?2 WHERE id=?1").bind(id, ack).run();
+  return reply(200, { ok: true, id, submitted: T.stockholmTime(w.submittedAt), acknowledgement: ack });
+}
+
 export default {
   async fetch(request, env, ctx_) {
     const url = new URL(request.url);
@@ -225,6 +260,7 @@ export default {
       await enqueue(env, key, { ...c, sim: true }, to);
       return json(200, { key, result: await attempt(env, key) });
     }
+    if (url.pathname === "/api/withdraw") return withdrawRoute(request, env, ctx_);
     if (request.method !== "POST" || !["/stripe/webhook", "/printify/webhook"].includes(url.pathname)) return json(404, { error: "not_found" });
     const raw = await request.text();
     let event; 

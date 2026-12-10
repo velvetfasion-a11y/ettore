@@ -1105,3 +1105,22 @@ button.co-back{background:none;border:0;cursor:pointer;display:inline-flex;align
 /* Consent line under The List forms: plain inline text (the old flex row was for the checkbox) */
 p.wl-consent{display:block}
 p.wl-consent a{white-space:nowrap}
+
+/* Withdraw from contract (EU online withdrawal function) */
+.site-footer .foot-withdraw{margin-top:14px}
+.site-footer .foot-withdraw a{letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.wd-form{max-width:30rem}
+.wd-form .field textarea{display:block;width:100%;margin-top:8px;border:1px solid var(--line);background:transparent;padding:12px 14px;font:inherit;color:var(--text);outline:none;resize:vertical}
+.wd-form .field textarea:focus{border-color:var(--espresso)}
+.wd-opt{text-transform:none;letter-spacing:.02em}
+.wd-hint{font-size:12.5px!important;margin-top:-8px!important}
+.wd-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.wd-error{color:#5c4033!important;font-size:14px}
+.wd .wd-h2{font-size:clamp(24px,3vw,32px);margin-top:40px}
+.wd-review{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px 20px;margin:20px 0 8px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wd-review dt{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.wd-review dd{margin:0;font-family:var(--serif);font-size:19px;color:var(--text);overflow-wrap:anywhere}
+.wd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:24px}
+.wd-back{background:none;border:0;padding:0;font:inherit;font-size:13px;color:var(--muted);border-bottom:1px solid var(--gold);cursor:pointer}
+.wd-note{font-size:13px!important;margin-top:36px!important}
+@media (max-width:520px){.wd-review{grid-template-columns:1fr;gap:4px}.wd-review dd{margin-bottom:10px}}

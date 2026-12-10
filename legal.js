@@ -74,6 +74,7 @@
         ["h", "How to return a piece"],
         ["ul", [
           "Write to {email} within 14 days of receiving your order. Include your name, the email you ordered with, and the piece and size.",
+          "You can also use the online form: {withdraw}.",
           "Send the piece back, unworn and unwashed, within 14 days of telling us. Please pack it carefully and keep your proof of postage.",
           "Send it to the address below. You pay the cost of returning it, unless the piece is faulty or not what you ordered.",
           "We refund the price you paid to your original payment method within 14 days of receiving your notice. We may wait until the piece has arrived.",
