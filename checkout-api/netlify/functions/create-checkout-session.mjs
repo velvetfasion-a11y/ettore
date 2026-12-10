@@ -31,7 +31,7 @@ const CATALOG = {
   "monogram-hoodie-latte": { price: "price_1UkNUCPc80AOEZ95MhIeSHpD", sizes: APPAREL },
   "monogram-hoodie-desert-dust": { price: "price_1UkNUGPc80AOEZ952PoSYagB", sizes: APPAREL },
   "monogram-hoodie-heritage-brown": { price: "price_1UkNUJPc80AOEZ95pTta0iRf", sizes: APPAREL },
-  "signature-tote-natural": { price: "price_1UkNUNPc80AOEZ95nsAwT9UZ", sizes: null },
+  "signature-tote-natural": { price: "price_1UlAnaPc80AOEZ95PoIOJiRS", sizes: null },
 };
 const COUNTRIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" ");
 const INTEGRATION_ID = "ettore_embedded_qkvmzrta";

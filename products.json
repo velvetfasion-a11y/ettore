@@ -791,7 +791,7 @@
         "assets/products/printify/firenze-tote-natural-back.jpg"
       ],
       "thumb": "assets/products/signature-tote-natural-sm.jpg",
-      "price": 690,
+      "price": 990,
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -803,7 +803,7 @@
         "ETTORE monogram and wordmark",
         "One size"
       ],
-      "stripe_link": "https://buy.stripe.com/6oUcN7e8n5Kbeiff3X8Zq0j",
+      "stripe_link": "https://buy.stripe.com/fZu7sN0hxb4v5LJ8Fz8Zq0k",
       "old_name": "Signature Tote"
     }
   ],
