@@ -10,6 +10,9 @@ MATCH = {
     "monogram-crewneck-desert-dust": ("6b15e5151dc2407ff9079967", "Desert Dust", "Amalfi Crewneck Desert Dust = Printify 'Monogram Crewneck' Desert Dust"),
     "wordmark-cap-espresso": ("6b1716bd2bb5cb4aa4094d6a", "Espresso", "Siena Cap (hidden on site) = Printify 'Wordmark Dad Cap' Espresso"),
     "monogram-cap-ivory": ("6b171bbc14e2ac1d7e09648d", "Ivory", "Lucca Cap (hidden on site) = Printify 'Monogram Dad Cap'; Ivory variant exists but is DISABLED in Printify"),
+    "monogram-cap": ("6b1a87fcd547ab7e5e0a64a7", "Ecru", "Cortina Beanie (ivory) = Printify 'ETTORE Cortina Beanie - Ivory' (AS Colour Cuff Beanie, Ecru), Fulfill Engine"),
+    "signature-tote-natural": ("6b1a8800a7eec772fe008b64", "Natural", "Firenze Tote (natural) = Printify 'ETTORE Firenze Tote - Natural' (Econscious organic canvas tote), Ink Blot"),
+    "cropped-zip-hoodie-coffee": ("6b1a8804d547ab7e5e0a64c8", "Coffee", "Ravello Cropped Zip (coffee) = Printify 'ETTORE Ravello Cropped Zip - Coffee' (Lane Seven relaxed crop zip), Fulfill Engine"),
 }
 EXTRA_2XL = {"curve-quarter-zip", "monogram-crewneck-desert-dust"}
 def size_of(v):

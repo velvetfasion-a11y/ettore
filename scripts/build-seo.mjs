@@ -38,7 +38,7 @@ const add = (r) => routes.push({ index: true, type: "website", image: OG_DEFAULT
 
 add({
   path: "", title: "ETTORE · The Signature Collection",
-  desc: "ETTORE: quiet, considered essentials in cream, sand, latte and espresso. Embroidered monogram pieces, finished to order, with free shipping within the EU.",
+  desc: "ETTORE: quiet, considered essentials in cream, sand, latte and espresso. Monogram pieces, finished to order, with free shipping within the EU.",
   main: () => mainList("ETTORE", "Quiet, considered essentials, finished to order.", products, [["collection/men/", "Men"], ["collection/women/", "Women"], ["collection/", "The collection"], ["lookbook/", "Lookbook"], ["house/", "The house"]]),
   preload: products[0] && products[0].images[0] ? products[0].images[0] : null,
 });

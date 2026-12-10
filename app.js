@@ -22,41 +22,17 @@
   // ================= DROP CONFIG: change the drop here, in one place =================
   const DROP = {
     collection: "The Signature Collection",
-    chapter: "Chapter I",
     next: "new pieces",
-    closes: "2026-12-31T23:59:00+01:00", // DROP_CLOSES: real end of the Chapter I production window (CET)
-    closesLabel: "31 December, 23:59 CET",
-    line: "The Signature Collection is available until 31 December.",
-    archiveLine: "When the collection closes, its colourways leave the shop and move here.",
     retireAfterClose: false,  // OFF: nothing retires or disappears after the close date
     numberedEditions: false,  // OFF by default. Only switch on if every piece really is numbered.
     editionNote: "Each piece in The Signature Collection carries its own number.", // shown only when numberedEditions is true
   };
-  // Detail crops for the gallery: where the embroidered mark sits in each product photo (x% y%).
+  // Detail crops for the gallery: where the monogram sits in each product photo (x% y%).
   const FOCUS = { "monogram-cap": "50% 69%", "signature-tote-natural": "49% 62%", "wordmark-tee-latte": "50% 37%", "wordmark-tee-natural-raw": "50% 37%", "pleat-trouser": "62% 29%", "signature-sweatpants-latte": "60% 28%" };
   const focusFor = (p) => FOCUS[p.slug] || (/hoodie/.test(p.slug) ? "61% 38%" : "61% 34%");
-  const closesAt = Date.parse(DROP.closes);
-  const dropOpen = () => Date.now() < closesAt;
-  const retired = () => DROP.retireAfterClose && !dropOpen();
+  // No drop deadlines or countdowns: products stay available.
+  const retired = () => false;
   const pad2 = (n) => String(n).padStart(2, "0");
-  function remaining() {
-    const ms = Math.max(0, closesAt - Date.now());
-    return { ms, d: Math.floor(ms / 864e5), h: Math.floor(ms / 36e5) % 24, m: Math.floor(ms / 6e4) % 60, s: Math.floor(ms / 1e3) % 60 };
-  }
-  const countdownBig = () => `
-      <div class="cd" role="timer" aria-label="Time until the collection closes">
-        <div><b data-cd="d">--</b><span>Days</span></div><i>:</i>
-        <div><b data-cd="h">--</b><span>Hours</span></div><i>:</i>
-        <div><b data-cd="m">--</b><span>Minutes</span></div><i>:</i>
-        <div><b data-cd="s">--</b><span>Seconds</span></div>
-      </div>`;
-  function tick() {
-    const r = remaining();
-    document.querySelectorAll("[data-cd]").forEach((el) => { el.textContent = el.dataset.cd === "d" ? String(r.d) : pad2(r[el.dataset.cd]); });
-    document.querySelectorAll("[data-cd-short]").forEach((el) => {
-      el.textContent = r.ms ? `${r.d}d ${pad2(r.h)}h ${pad2(r.m)}m ${pad2(r.s)}s` : "now closed";
-    });
-  }
   
   const menuBtn = document.querySelector(".menu-btn");
   const drawerRoot = document.getElementById("drawer-root");
@@ -141,7 +117,7 @@
   };
   const craftItems = () => [
     ["Organic cotton you can feel", "From 215 g/m² jersey tees to 350 g/m² brushed fleece. Tees and the polo are panel-washed for a soft, stable hand."],
-    ["Embroidered, not printed", "The EE monogram is embroidered stitch by stitch on the sweats, the polo and the beanie."],
+    ["One quiet monogram", "The EE monogram is embroidered stitch by stitch on the sweats and the polo, and printed in a fine, tonal finish on the beanie."],
     ["Finished to order", "Nothing is made ahead and nothing is made in excess. Your piece is finished after you order it."],
     ["Measured in centimetres", "Real size charts from the garment specifications, so you can choose your size the first time."],
     ["Free EU shipping, 14 days to decide", "Tracked delivery within the EU at no cost, and 14 days to change your mind."],
@@ -214,7 +190,7 @@
       <div class="mani-copy">
         <img class="mani-mono rv" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy">
         <p class="eyebrow rv">Manifesto</p>
-        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, embroidered where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
+        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, placed where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
         <a class="link-arrow rv" href="house/">Enter the house</a>
       </div>
     </section>
@@ -465,7 +441,7 @@
     const slides = images.length > 1 ? images.map((src, i) =>
       `<figure class="g2-s${src.includes("/printify/") ? " g2-mock" : ""}"><img src="${esc(src)}" alt="${i === 0 ? esc(altFor(p)) : esc(altFor(p) + ", product view")}" width="1200" height="1500" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`) : [
       `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
-      `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The embroidered mark, up close" : "The detail, up close"}</figcaption></figure>`,
+      `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The monogram, up close" : "The detail, up close"}</figcaption></figure>`,
     ];
     // Complete the look: one piece from each complementary category, same colour first.
     const pool = DATA.products.filter((x) => x.name !== p.name);
@@ -520,7 +496,7 @@
               <div class="pdp-acc-body">
                 ${summary ? `<p>${esc(summary)}</p>` : ""}
                 <ul>${details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
-                <p class="pdp-fine">Product images are studio renders or product photographs. Embroidery position and thread tone may vary slightly.</p>
+                <p class="pdp-fine">Product images are studio renders or product photographs. Decoration placement and tone may vary slightly.</p>
               </div>
             </div>${sizeBlock}
             <div class="pdp-acc-item" data-acc="care">
@@ -586,13 +562,13 @@
     <section class="mani mani-light">
       <div class="mani-copy">
         <p class="eyebrow rv">Manifesto</p>
-        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, embroidered where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
+        <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, placed where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
       </div>
     </section>
     <section class="house-story">
       <div class="rv">
         <h2>One mark. Nothing else.</h2>
-        <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, embroidered where you would look for a label.</p>
+        <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, placed where you would look for a label.</p>
       </div>
       <div class="rv">
         <h2>Collections, not seasons</h2>
@@ -1450,7 +1426,7 @@
     const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el && val != null) el.setAttribute(attr, val); };
     const page = parts[0], p = page === "product" ? bySlug(parts[1]) : null;
     const url = new URL(parts.length ? parts.join("/") + "/" : "", document.baseURI).href;
-    const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials. Embroidered monogram pieces, finished to order, free shipping within the EU.";
+    const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials. Monogram pieces, finished to order, free shipping within the EU.";
     const img = p && p.images && p.images[0] ? new URL(p.images[0], document.baseURI).href : new URL("assets/brand/og.jpg", document.baseURI).href;
     set('link[rel="canonical"]', "href", url);
     set('meta[property="og:url"]', "content", url);
@@ -1513,7 +1489,6 @@
     closeBag();
     bindUi();
     updateNavAvailability();
-    tick();
     reveal();
     document.body.classList.toggle("is-home", !page);
     const loader = document.getElementById("loader");

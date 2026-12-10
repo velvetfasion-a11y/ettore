@@ -84,12 +84,12 @@
         "Cocoa jersey",
         "Gold-tone quarter zip",
         "Ribbed collar, cuff, and hem",
-        "Monogram embroidered at the chest"
+        "Monogram printed at the chest"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b16d2359036a054c40c0339",
       "base_garment": "Independent Trading Co. quarter-zip pullover",
-      "decoration": "Monogram embroidered at the chest",
+      "decoration": "Monogram printed at the chest",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -162,13 +162,13 @@
       "details": [
         "Ribbed knit",
         "Folded cuff",
-        "Monogram embroidered on the cuff",
+        "Monogram printed on the cuff",
         "One size"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b1a87fcd547ab7e5e0a64a7",
       "base_garment": "Organic rib beanie",
-      "decoration": "Monogram embroidered on the cuff",
+      "decoration": "Monogram printed on the cuff",
       "note": "Printify product 'ETTORE Cortina Beanie - Ivory' (unpublished draft, front cuff monogram).",
       "currency": "SEK",
       "status": "available",
@@ -528,9 +528,9 @@
       "supplier": "printify",
       "supplier_product_id": "6b15e5151dc2407ff9079967",
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE crewneck in desert dust, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Printed gold ETTORE monogram, left chest",
+      "description": "The ETTORE crewneck in desert dust, with a small gold monogram printed on the left chest.",
+      "summary": "The ETTORE crewneck in desert dust, with a small gold monogram printed on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-desert-dust.jpg",
         "assets/products/printify/amalfi-crewneck-desert-dust-front.jpg"
@@ -549,7 +549,7 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram printed on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sasu004",
@@ -786,7 +786,8 @@
       "summary": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
       "images": [
         "assets/products/signature-tote-natural.jpg",
-        "assets/products/printify/firenze-tote-natural-front.jpg"
+        "assets/products/printify/firenze-tote-natural-front.jpg",
+        "assets/products/printify/firenze-tote-natural-back.jpg"
       ],
       "thumb": "assets/products/signature-tote-natural-sm.jpg",
       "price": 690,
