@@ -424,7 +424,7 @@
       ? siblings.map((s) => {
           const href = s.slug === p.slug ? "" : `href="product/${esc(s.slug)}/"`;
           const tag = s.slug === p.slug ? "span" : "a";
-          return `<${tag} class="pdp-chip${s.slug === p.slug ? " on" : ""}" ${href} title="${esc(s.colour)}" aria-label="${esc(s.colour)}" style="background:${SWATCH[s.colour] || "#E8DFD0"}"></${tag}>`;
+          return `<${tag} class="pdp-chip${s.slug === p.slug ? " on" : ""}" ${href} ${tag === "span" ? 'role="img" ' : ""}title="${esc(s.colour)}" aria-label="${esc(s.colour)}" style="background:${SWATCH[s.colour] || "#E8DFD0"}"></${tag}>`;
         }).join("")
       : `<span class="pdp-chip on" style="background:${SWATCH[p.colour] || "#E8DFD0"}" aria-hidden="true"></span>`;
 
@@ -452,7 +452,7 @@
       <div class="pdp-shell">
         <div class="g2" data-gal>
           <div class="g2-track" data-gal-track>${slides.join("")}</div>
-          <div class="g2-dots" aria-hidden="true">${slides.map((_, i) => `<button type="button" data-gal-dot="${i}" class="${i === 0 ? "on" : ""}" tabindex="-1"></button>`).join("")}</div>
+          <div class="g2-dots" aria-hidden="true">${slides.map((_, i) => `<button type="button" data-gal-dot="${i}" class="${i === 0 ? "on" : ""}" tabindex="-1" aria-label="Image ${i + 1}"></button>`).join("")}</div>
           <button type="button" class="pdp-heart" data-save="${esc(p.slug)}" aria-pressed="${saved.has(p.slug) ? "true" : "false"}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
         <div class="pdp-info">
@@ -1219,6 +1219,7 @@
     bagRoot = document.createElement("div");
     bagRoot.id = "bag-root";
     bagRoot.className = "bag-root";
+    document.querySelectorAll(".bag-btn").forEach((b) => b.setAttribute("aria-controls", "bag-root"));
     bagRoot.hidden = true;
     bagRoot.innerHTML = `
       <button type="button" class="bag-dim" data-bag-close aria-label="Close bag" tabindex="-1"></button>
