@@ -305,9 +305,9 @@
       "supplier": "caspar",
       "supplier_product_id": "2172221",
       "base_garment": "Stanley/Stella Mover 2.0 jogger",
-      "decoration": "Embroidered ETTORE wordmark, front left leg",
-      "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
-      "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark embroidered high on the left leg.",
+      "decoration": "ETTORE wordmark, front left leg",
+      "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
+      "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "images": [
         "assets/products/signature-sweatpants-latte.jpg"
       ],
@@ -328,7 +328,7 @@
         "Elasticated waistband with drawcord",
         "Side pockets and a back welt pocket",
         "Ribbed cuffs",
-        "ETTORE wordmark embroidered high on the left leg"
+        "ETTORE wordmark high on the left leg"
       ],
       "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07",
       "chart": "jogger",
@@ -383,9 +383,9 @@
       "supplier": "caspar",
       "supplier_product_id": "2172217",
       "base_garment": "Stanley/Stella Trucker 2.0 quarter-zip",
-      "decoration": "Embroidered ETTORE monogram, left chest",
-      "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with an embroidered monogram on the left chest.",
-      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with an embroidered monogram on the left chest.",
+      "decoration": "ETTORE monogram, left chest",
+      "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE monogram on the left chest.",
+      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-quarter-zip-desert-dust.jpg"
       ],
@@ -405,7 +405,7 @@
         "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
         "Mock-neck collar with a quarter zip",
         "Ribbed cuffs and hem",
-        "ETTORE monogram embroidered on the left chest"
+        "ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
       "chart": "sweat280",
@@ -492,9 +492,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in latte, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE crewneck in latte, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE crewneck in latte, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE crewneck in latte, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-latte.jpg"
       ],
@@ -513,7 +513,7 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
       "chart": "sweat350",
@@ -566,9 +566,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in heritage brown, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE crewneck in heritage brown, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-crewneck-heritage-brown.jpg"
       ],
@@ -587,7 +587,7 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
       "chart": "sweat350",
@@ -641,9 +641,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in latte, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE hoodie in latte, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE hoodie in latte, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE hoodie in latte, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-latte.jpg"
       ],
@@ -663,7 +663,7 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
       "chart": "sweat350",
@@ -718,9 +718,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Embroidered gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in heritage brown, with a small gold monogram embroidered on the left chest.",
-      "summary": "The ETTORE hoodie in heritage brown, with a small gold monogram embroidered on the left chest.",
+      "decoration": "Gold ETTORE monogram, left chest",
+      "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE monogram on the left chest.",
+      "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE monogram on the left chest.",
       "images": [
         "assets/products/monogram-hoodie-heritage-brown.jpg"
       ],
@@ -740,7 +740,7 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram embroidered on the left chest"
+        "Gold ETTORE monogram on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
       "chart": "sweat350",
