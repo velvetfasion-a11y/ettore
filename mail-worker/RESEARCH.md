@@ -34,4 +34,4 @@ Written 10 Dec 2026 (Europe/Stockholm). Sources were opened this session unless 
 - The parcel, packing slip and neck label are out of scope here (another worker is checking them).
 
 ## Stripe receipt emails
-The Dashboard setting "Email customers about successful payments" cannot be read through the API. See the report for what was found. We did not change it.
+The Dashboard setting "Email customers about successful payments" (Settings > Customer emails) cannot be read through the API, and the ETTORE account has no charges yet to inspect, so its state is unknown. We did not change it. If it is on, customers get a plain Stripe receipt in addition to the ETTORE confirmation; that is harmless (it is a proper receipt) but a second email, so Julia may prefer to switch it off in the Dashboard once she has seen the ETTORE confirmation.
