@@ -10,7 +10,7 @@
     postcode: "872 30",
     city: "Kramfors",
     country: "Sweden",
-    email: "hello@rense.se",
+    email: "hello@ettorehouse.com",
     orgNo: "",   // Swedish organisation number, to be confirmed by the owner
     vatNo: "",   // EU VAT number (SE…01), to be confirmed by the owner
   };

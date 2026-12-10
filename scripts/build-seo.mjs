@@ -142,7 +142,7 @@ const MAIN_RE = /<main id="main" tabindex="-1">[\s\S]*?<\/main>/;
 const BASE_RE = /<base href="[^"]*">/;
 for (const re of [SEO_RE, TAIL_RE, MAIN_RE, BASE_RE]) if (!re.test(tpl)) throw new Error("index.html is missing a template marker: " + re);
 
-const ORG = { "@context": "https://schema.org", "@type": "Organization", name: "ETTORE", legalName: "Rensé Advisory", url: SITE, logo: abs("assets/brand/favicon.png"), email: "hello@rense.se" };
+const ORG = { "@context": "https://schema.org", "@type": "Organization", name: "ETTORE", legalName: "Rensé Advisory", url: SITE, logo: abs("assets/brand/favicon.png"), email: "hello@ettorehouse.com" };
 const WEBSITE = { "@context": "https://schema.org", "@type": "WebSite", name: "ETTORE", url: SITE };
 const meta = (k, v, attr = "name") => "<meta " + attr + "=\"" + k + "\" content=\"" + esc(v) + "\">";
 
