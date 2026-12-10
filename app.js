@@ -606,6 +606,21 @@
         <h2>Caring for your piece</h2>
         <p>${esc(C.care)}</p>
       </section>
+      <section id="questions">
+        <h2>Questions</h2>
+        <h3>How do I find my size?</h3>
+        <p>Every piece has its measurements in centimetres under Size &amp; fit on its page. Lay a piece you love flat, measure it and compare. Between two sizes? Write to us and we will help you choose.</p>
+        <h3>When will my order arrive?</h3>
+        <p>${esc(C.timing)}</p>
+        <h3>Where do you deliver, and what does it cost?</h3>
+        <p>${esc(C.shipping)} We deliver to addresses in the European Union. The price you see is the price you pay.</p>
+        <h3>How can I pay?</h3>
+        <p>${esc(C.payment)}</p>
+        <h3>Can I return a piece?</h3>
+        <p>${esc(C.returns)} ${legalText("See {returns}.")}</p>
+        <h3>Why is every piece finished to order?</h3>
+        <p>So nothing is made in excess. Your piece is finished for you after you order, then sent with tracking.</p>
+      </section>
       <section id="seller">
         <h2>Seller</h2>
         <p class="box">${esc(S.name)} (${esc(S.form)})<br>${esc(LEGAL.addressLine)}<br>${legalText("Email: {email}")}${S.orgNo ? `<br>Organisation number: ${esc(S.orgNo)}` : ""}${S.vatNo ? `<br>VAT number: ${esc(S.vatNo)}` : ""}</p>
