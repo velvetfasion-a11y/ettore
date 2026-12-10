@@ -1036,3 +1036,6 @@ body.bag-open{overflow:hidden}
 .co-bag-total{font-size:14px;font-weight:500}
 button.co-back{background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;padding:0}
 .co-summary.co-bag{display:block}
+/* Consent line under The List forms: plain inline text (the old flex row was for the checkbox) */
+p.wl-consent{display:block}
+p.wl-consent a{white-space:nowrap}

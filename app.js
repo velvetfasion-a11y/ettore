@@ -17,7 +17,7 @@
   const WAITLIST = {
     endpoint: "https://firestore.googleapis.com/v1/projects/rense-shop/databases/(default)/documents/waitlist",
     key: "AIzaSyBHs2RDEZDFb6VK1hLwfnDuI07G2Z8Iosc",
-    consentText: "waitlist-v1: agreed to store email for first access to the next ETTORE drop",
+    consentText: "list-v2: By signing up you agree to receive emails from ETTORE about new pieces and offers. Unsubscribe anytime.",
   };
   // ================= DROP CONFIG: change the drop here, in one place =================
   const DROP = {
@@ -246,10 +246,7 @@
           <button type="submit" class="btn btn-dark">Join the list</button>
         </div>
         <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <label class="wl-consent">
-          <input type="checkbox" name="consent" required>
-          <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="legal/privacy/">privacy notice</a>.</span>
-        </label>
+        <p class="wl-consent">By signing up you agree to receive emails from ETTORE about new pieces and offers. Unsubscribe anytime. See our <a href="legal/privacy/">privacy notice</a>.</p>
         <p class="wl-msg" role="status" aria-live="polite"></p>
       </form>
     </section>`;
@@ -270,7 +267,6 @@
         const email = String(form.elements.email.value || "").trim().toLowerCase();
         msg.textContent = "";
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) { msg.textContent = "Please enter a valid email address."; return; }
-        if (!form.elements.consent.checked) { msg.textContent = "Please tick the box to agree before joining."; return; }
         if (form.elements.website.value) return done("You are on the list. We will write when the next drop opens."); // bot trap
         btn.disabled = true;
         try {
@@ -1026,12 +1022,9 @@
             <label class="skip" for="pop-email">Email address</label>
             <input id="pop-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
             <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
-            <label class="wl-consent">
-              <input type="checkbox" name="consent" required>
-              <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="legal/privacy/" data-pop-close>privacy notice</a>.</span>
-            </label>
-            <p class="wl-msg" role="status" aria-live="polite"></p>
             <button type="submit" class="btn btn-dark">Join the list</button>
+            <p class="wl-consent">By signing up you agree to receive emails from ETTORE about new pieces and offers. Unsubscribe anytime. See our <a href="legal/privacy/" data-pop-close>privacy notice</a>.</p>
+            <p class="wl-msg" role="status" aria-live="polite"></p>
           </form>
           <button type="button" class="pop-no" data-pop-close>No thanks</button>
         </div>

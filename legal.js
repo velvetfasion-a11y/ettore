@@ -30,7 +30,7 @@
     if (SELLER.vatNo) l.push(`VAT number: ${SELLER.vatNo}`);
     return l;
   };
-  const UPDATED = "Last updated 8 December 2026";
+  const UPDATED = "Last updated 10 December 2026";
 
   const pages = {
     terms: {
@@ -106,7 +106,7 @@
         ["ul", [
           "Order details you give at checkout: name, email, phone number, delivery and billing address, the piece, colour and size you ordered.",
           "Payment details. These are entered on Stripe’s checkout. We never see or store your card number.",
-          "Your email address, if you join the waitlist for first access to the next drop, together with a record that you agreed.",
+          "Your email address, if you join The List, together with a record of the consent wording you agreed to.",
           "Messages you send us, and our replies.",
           "Technical data (such as IP address) that our hosting and checkout services process when you use the site.",
           "Pieces you save with the heart icon, which are kept only in your own browser (local storage) and are not sent to us.",
@@ -115,7 +115,7 @@
         ["ul", [
           "To take payment, finish and deliver your order, and handle returns and complaints. This is necessary to fulfil our contract with you.",
           "To keep accounting records, as the Swedish Bookkeeping Act requires. This is a legal obligation.",
-          "To tell you about the next ETTORE drop if you join the waitlist. This is based on your consent, which you can withdraw at any time by writing to {email}. Withdrawing does not affect anything done before.",
+          "To send you emails from ETTORE about new pieces and offers, including a welcome email, if you join The List. This is based on your consent, which you can withdraw at any time by unsubscribing or by writing to {email}. Withdrawing does not affect anything done before.",
           "To prevent fraud and keep the site and checkout secure. This is our legitimate interest.",
         ]],
         ["p", "We do not sell your data, and we do not use it for advertising or profiling."],
@@ -131,12 +131,12 @@
         ]],
         ["p", "Stripe, Netlify, GitHub and Google may process data outside the EU/EEA, for example in the United States. Where they do, the transfer relies on safeguards such as the EU–US Data Privacy Framework or the EU Standard Contractual Clauses."],
         ["h", "How long we keep it"],
-        ["p", "Order details are kept for as long as needed to deliver your order and handle returns and complaints, and then for the period the Bookkeeping Act requires, which is the current year plus seven years. Emails you send us are kept for as long as needed to answer you and deal with any follow-up. Waitlist sign-ups are kept until you withdraw your consent or the waitlist is closed."],
+        ["p", "Order details are kept for as long as needed to deliver your order and handle returns and complaints, and then for the period the Bookkeeping Act requires, which is the current year plus seven years. Emails you send us are kept for as long as needed to answer you and deal with any follow-up. List sign-ups are kept until you withdraw your consent."],
         ["h", "Your rights"],
-        ["p", "You can ask to see the data we hold about you, to have it corrected or erased, to restrict or object to how we use it, and to receive it in a portable format. You can withdraw your waitlist consent at any time. Write to {email}. You can also complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY), www.imy.se."],
+        ["p", "You can ask to see the data we hold about you, to have it corrected or erased, to restrict or object to how we use it, and to receive it in a portable format. You can withdraw your consent to emails from The List at any time. Write to {email}. You can also complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY), www.imy.se."],
         ["h", "Cookies and forms"],
         ["p", "This site does not set cookies of its own and uses no analytics or advertising trackers. Stripe’s checkout may use cookies or similar technology that are strictly necessary for payment and fraud prevention."],
-        ["p", "The contact form on the Client care page opens your own email app with your message ready to send. Nothing reaches us until you press send in your email app. The waitlist form saves your email address, with a record of your consent, to our database when you press “Join the list”. We use it only to tell you about the next drop."],
+        ["p", "The contact form on the Client care page opens your own email app with your message ready to send. Nothing reaches us until you press send in your email app. The List form saves your email address, with a record of your consent, to our database when you press “Join the list”. We use it only to send you emails from ETTORE about new pieces and offers."],
       ],
     },
   };
