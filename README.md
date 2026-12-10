@@ -2,7 +2,8 @@
 
 Static storefront for **ETTORE**, a quiet-luxury label for Sweden. Hosted on GitHub Pages.
 
-- `index.html`, `styles.css`, `app.js`: the site (hash routes: `#/`, `#/collection/<category>`, `#/product/<slug>`, `#/about`).
+- `index.html`, `styles.css`, `app.js`: the site. Routes are real paths: `/`, `collection/`, `collection/men/`, `collection/<category>/`, `product/<slug>/`, `lookbook/`, `house/`, `care/`, `legal/<page>/`. Old `#/...` links are redirected to the path by a snippet in `<head>`.
+- `scripts/build-seo.mjs`: **run `node scripts/build-seo.mjs` after changing `products.json` or `index.html`, then commit.** It writes one static entry file per route (unique title, description, canonical, Open Graph, Product JSON-LD), `404.html` (shell for dynamic paths such as checkout), `sitemap.xml` and `robots.txt`. `index.html` is also the template: only the parts between its `seo`, `seo-tail` and `<main>` markers are regenerated. The generated folders (`product/`, `collection/`, `legal/`, `lookbook/`, `house/`, `care/`, `archive/`, `thanks/`, `checkout/`) are output; do not edit them by hand.
 - `products.json`: the catalogue the site renders. Every product has `supplier` (`caspar` or `printify`) and `supplier_product_id`.
 - `assets/`: brand marks and cream-background product images (`tools/build_images.py` rebuilds them from the design files).
 - `scripts/sync-products.mjs`: refreshes `products.json` from the supplier APIs.

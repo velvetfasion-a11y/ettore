@@ -1,6 +1,14 @@
 /* ETTORE storefront — merged from the current GitHub Pages look and her Grok house. */
 (() => {
   const main = document.getElementById("main");
+  // ---- Routing: real paths under the site root (the <base> element points at it). Old #/ links are redirected in <head>. ----
+  const ROOT = new URL(document.baseURI).pathname;
+  const routeParts = () => {
+    const p = location.pathname.startsWith(ROOT) ? location.pathname.slice(ROOT.length) : location.pathname;
+    return p.split("/").filter((x) => x && x !== "index.html");
+  };
+  const routeKey = () => routeParts().join("/");
+  const go = (route) => { history.pushState(null, "", ROOT + route); render(); };
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
   const CHECKOUT_API = "https://ettore-checkout.netlify.app/api/checkout";
   const STRIPE_PK = "pk_live_51Uk6l3Pc80AOEZ95TF3oyxjBfJ9vXEjbuxInvTXNwzYV53eH7SyqmhD8sdC22Z1yhpjVfTFQY9qdzEDD5f418FKi00lpf8gCYl";
@@ -87,7 +95,7 @@
       ? `<img class="alt" src="${esc(g.all[1].thumb)}" alt="" loading="lazy" decoding="async">`
       : `<img class="alt zoom" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async" style="transform-origin:${focusFor(p)}">`;
     return `
-    <a class="card rv" href="#/product/${esc(p.slug)}">
+    <a class="card rv" href="product/${esc(p.slug)}/">
       <div class="ph">
         <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:900px) 25vw, 50vw"
              alt="${esc(altFor(p))}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
@@ -120,14 +128,14 @@
     return `
       <figure class="look">
         ${look.photo
-          ? `<a class="look-photo" href="#/lookbook"><picture><source type="image/webp" srcset="${esc(look.photo)}.webp"><img src="${esc(look.photo)}.jpg" alt="${esc(look.photoAlt)}" width="1122" height="1402" loading="lazy" decoding="async"></picture></a>`
+          ? `<a class="look-photo" href="lookbook/"><picture><source type="image/webp" srcset="${esc(look.photo)}.webp"><img src="${esc(look.photo)}.jpg" alt="${esc(look.photoAlt)}" width="1122" height="1402" loading="lazy" decoding="async"></picture></a>`
           : `<div class="look-photos n${items.length}">
-          ${items.map((x) => `<a href="#/product/${esc(x.slug)}"><img src="${esc(x.images[0])}" alt="${esc(altFor(x))}" loading="lazy" decoding="async"></a>`).join("")}
+          ${items.map((x) => `<a href="product/${esc(x.slug)}/"><img src="${esc(x.images[0])}" alt="${esc(altFor(x))}" loading="lazy" decoding="async"></a>`).join("")}
         </div>`}
         <figcaption>
           <span class="look-n">Look ${look.n}</span>
           <strong>${esc(look.title)}</strong>
-          <span class="look-list">${items.map((x) => `<a href="#/product/${esc(x.slug)}">${esc(x.name)}, ${esc(x.colour)}</a>`).join("")}</span>
+          <span class="look-list">${items.map((x) => `<a href="product/${esc(x.slug)}/">${esc(x.name)}, ${esc(x.colour)}</a>`).join("")}</span>
         </figcaption>
       </figure>`;
   };
@@ -153,7 +161,7 @@
         <p class="eyebrow rv">The archive</p>
         <h2 class="rv">Retired colourways <br><em>will live here.</em></h2>
         <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"></div>`).join("")}</div>
-        <a class="link-arrow rv" href="#/archive">Enter the archive</a>
+        <a class="link-arrow rv" href="archive/">Enter the archive</a>
       </div>
     </section>`;
 
@@ -169,9 +177,9 @@
           <h1>The Signature<br><em>Collection</em></h1>
           <div class="rule"></div>
           <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries a small ETTORE monogram, and nothing more.</p>
-          <a class="btn btn-dark" href="#/collection">${retired() ? "View the archive" : "Discover the collection"}</a>
+          <a class="btn btn-dark" href="collection/">${retired() ? "View the archive" : "Discover the collection"}</a>
         </div>
-        <a class="hero-media" href="#/product/sculpt-shoulder">
+        <a class="hero-media" href="product/sculpt-shoulder/">
           <img src="assets/products/portofino-polo-ivory-front.jpg?v=5" alt="ETTORE Portofino Polo in Ivory" width="1200" height="1500" fetchpriority="high">
           <span class="hero-tag">Portofino Polo · Ivory</span>
         </a>
@@ -182,16 +190,16 @@
       <div class="chap-inner">
         <h2 class="rv">${esc(DROP.collection)}</h2>
         <p class="chap-fine rv">${pieces} pieces · ${colourways} colourways${DROP.numberedEditions ? ` · ${esc(DROP.editionNote)}` : ""}</p>
-        <a class="btn btn-light rv" href="#/collection">${retired() ? "View the archive" : "Shop the collection"}</a>
+        <a class="btn btn-light rv" href="collection/">${retired() ? "View the archive" : "Shop the collection"}</a>
       </div>
     </section>
 
     <section class="worn">
-      <a class="worn-tile rv" href="#/collection/men">
+      <a class="worn-tile rv" href="collection/men/">
         <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" loading="lazy" decoding="async" width="614" height="767">
         <span class="worn-cap"><span class="eyebrow">Men</span><span class="worn-link">Shop men</span></span>
       </a>
-      <a class="worn-tile rv" href="#/collection/women">
+      <a class="worn-tile rv" href="collection/women/">
         <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" loading="lazy" decoding="async" width="524" height="655">
         <span class="worn-cap"><span class="eyebrow">Women</span><span class="worn-link">Shop women</span></span>
       </a>
@@ -207,7 +215,7 @@
         <img class="mani-mono rv" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy">
         <p class="eyebrow rv">Manifesto</p>
         <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, embroidered where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
-        <a class="link-arrow rv" href="#/house">Enter the house</a>
+        <a class="link-arrow rv" href="house/">Enter the house</a>
       </div>
     </section>
 
@@ -215,7 +223,7 @@
       <div class="wrap">
         <div class="section-head"><p class="eyebrow rv">Lookbook</p><h2 class="rv">The collection, styled</h2><div class="rule rv"></div></div>
         <div class="lb-grid">${[LOOKS[2], LOOKS[0], LOOKS[1]].map((l, i) => lookTile(l, i === 0)).join("")}</div>
-        <div class="center rv" style="margin-top:36px"><a class="btn btn-ghost" href="#/lookbook">View the lookbook</a></div>
+        <div class="center rv" style="margin-top:36px"><a class="btn btn-ghost" href="lookbook/">View the lookbook</a></div>
       </div>
     </section>
 
@@ -244,7 +252,7 @@
     <section class="section"><div class="wrap">
       ${retiredList.length
         ? `<div class="grid">${retiredList.map((g) => card(g)).join("")}</div>`
-        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="#/collection">Shop the collection</a></div>`}
+        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="collection/">Shop the collection</a></div>`}
     </div></section>
     ${waitlistSection()}`;
   }
@@ -264,7 +272,7 @@
         <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
         <label class="wl-consent">
           <input type="checkbox" name="consent" required>
-          <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="#/legal/privacy">privacy notice</a>.</span>
+          <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="legal/privacy/">privacy notice</a>.</span>
         </label>
         <p class="wl-msg" role="status" aria-live="polite"></p>
       </form>
@@ -313,10 +321,10 @@
   }
 
   function hrefFor(audience, cat) {
-    if (audience === "all" && !cat) return "#/collection";
-    if (audience === "all") return `#/collection/${cat}`;
-    if (!cat) return `#/collection/${audience}`;
-    return `#/collection/${audience}/${cat}`;
+    if (audience === "all" && !cat) return "collection/";
+    if (audience === "all") return `collection/${cat}/`;
+    if (!cat) return `collection/${audience}/`;
+    return `collection/${audience}/${cat}/`;
   }
 
   function parseFilters(a, b) {
@@ -403,12 +411,12 @@
     return `
       <article class="also-card">
         <div class="ph">
-          <a href="#/product/${esc(p.slug)}">
+          <a href="product/${esc(p.slug)}/">
             <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="${esc(altFor(p))}" class="${cover.trim()}" width="600" height="800">
           </a>
           <button type="button" class="heart" data-save="${esc(p.slug)}" aria-pressed="${on}" aria-label="Save ${esc(p.name)}">${heartSvg()}</button>
         </div>
-        <a class="meta" href="#/product/${esc(p.slug)}">
+        <a class="meta" href="product/${esc(p.slug)}/">
           <h3>${esc(p.name)}</h3>
           <p class="sum">${esc(priceText(p))}</p>
         </a>
@@ -424,7 +432,7 @@
     const oneSize = sizes.length === 1;
     const images = p.images && p.images.length ? p.images : [p.thumb];
     const rest = groupByName(DATA.products.filter((x) => x.name !== p.name)).map((g) => g.p);
-    const crumbFirst = p.audience === "men" ? ["Men", "#/collection/men"] : p.audience === "women" ? ["Women", "#/collection/women"] : ["Collection", "#/collection"];
+    const crumbFirst = p.audience === "men" ? ["Men", "collection/men/"] : p.audience === "women" ? ["Women", "collection/women/"] : ["Collection", "collection/"];
     const details = (p.details && p.details.length) ? p.details : [p.decoration, p.colour && `Colour: ${p.colour}`].filter(Boolean);
     const summary = p.summary || p.description || "";
     const chart = p.chart && DATA.size_charts && DATA.size_charts[p.chart];
@@ -446,7 +454,7 @@
     const checkoutUrl = retired() ? "" : (p.stripe_link || "");
     const swatches = siblings.length
       ? siblings.map((s) => {
-          const href = s.slug === p.slug ? "" : `href="#/product/${esc(s.slug)}"`;
+          const href = s.slug === p.slug ? "" : `href="product/${esc(s.slug)}/"`;
           const tag = s.slug === p.slug ? "span" : "a";
           return `<${tag} class="pdp-chip${s.slug === p.slug ? " on" : ""}" ${href} title="${esc(s.colour)}" aria-label="${esc(s.colour)}" style="background:${SWATCH[s.colour] || "#E8DFD0"}"></${tag}>`;
         }).join("")
@@ -524,14 +532,14 @@
               <div class="pdp-acc-body">
                 <p>${esc(LEGAL.COPY.shipping)}</p>
                 <p style="margin-top:.5rem">${esc(LEGAL.COPY.timing)}</p>
-                <p style="margin-top:.5rem">${esc(LEGAL.COPY.returns)} <a href="#/legal/returns">How to return</a></p>
+                <p style="margin-top:.5rem">${esc(LEGAL.COPY.returns)} <a href="legal/returns/">How to return</a></p>
               </div>
             </div>
             <div class="pdp-acc-item" data-acc="contact">
               <button type="button" class="acc" aria-expanded="false">Contact us ${plusSvg()}</button>
               <div class="pdp-acc-body">
                 <p>Client care replies within two working days.</p>
-                <a href="#/care">Write to us</a>
+                <a href="care/">Write to us</a>
               </div>
             </div>
           </div>
@@ -592,7 +600,7 @@
       </div>
       <div class="rv">
         <h2>Straight about the details</h2>
-        <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="#/care">write to client care</a>.</p>
+        <p>Free shipping within the EU, 14 days to change your mind, and size measurements in centimetres on every piece. Questions go to a real inbox: <a href="care/">write to client care</a>.</p>
       </div>
     </section>
     <section class="house-pal">
@@ -640,9 +648,9 @@
   const LEGAL = window.ETTORE_LEGAL;
   const legalText = (s) => esc(s)
     .replace(/\{email\}/g, `<a href="mailto:${esc(LEGAL.SELLER.email)}">${esc(LEGAL.SELLER.email)}</a>`)
-    .replace(/\{returns\}/g, '<a href="#/legal/returns">Returns &amp; withdrawal</a>')
-    .replace(/\{terms\}/g, '<a href="#/legal/terms">terms of sale</a>')
-    .replace(/\{privacy\}/g, '<a href="#/legal/privacy">privacy notice</a>');
+    .replace(/\{returns\}/g, '<a href="legal/returns/">Returns &amp; withdrawal</a>')
+    .replace(/\{terms\}/g, '<a href="legal/terms/">terms of sale</a>')
+    .replace(/\{privacy\}/g, '<a href="legal/privacy/">privacy notice</a>');
 
   function legal(page) {
     const copy = LEGAL.pages[page];
@@ -663,8 +671,8 @@
     </article>`;
   }
 
-  const notFound = () => `<section class="about"><h1>Not found</h1><div class="rule" style="margin:26px auto"></div><p>This page has moved.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
-  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><p>Each piece is finished to order, so please allow 1–3 weeks. You will get tracking details by email when it ships.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
+  const notFound = () => `<section class="about"><h1>Not found</h1><div class="rule" style="margin:26px auto"></div><p>This page has moved.</p><a class="btn btn-dark" href="collection/">Back to the collection</a></section>`;
+  const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><p>Each piece is finished to order, so please allow 1–3 weeks. You will get tracking details by email when it ships.</p><a class="btn btn-dark" href="collection/">Back to the collection</a></section>`;
 
   const checkoutView = (slug, size) => {
     if (slug === "bag") return bagCheckoutView();
@@ -674,14 +682,14 @@
     const sizeText = isOne ? "One size" : size;
     return `
     <section class="co-page">
-      <a class="co-back" href="#/product/${esc(p.slug)}">${chevron("left")} Back to ${esc(p.name)}</a>
+      <a class="co-back" href="product/${esc(p.slug)}/">${chevron("left")} Back to ${esc(p.name)}</a>
       <div class="co-shell">
         <aside class="co-summary">
           <img src="${esc(p.images[0])}" alt="${esc(altFor(p))}">
           <div>
             <h1>${esc(p.name)}</h1>
             <p>${esc(p.colour)}</p>
-            <p class="co-size">${isOne ? `One size` : `Size <strong>${esc(sizeText)}</strong> · <a href="#/product/${esc(p.slug)}">Change</a>`}</p>
+            <p class="co-size">${isOne ? `One size` : `Size <strong>${esc(sizeText)}</strong> · <a href="product/${esc(p.slug)}/">Change</a>`}</p>
             <p>${esc(priceText(p))}</p>
             <p class="co-ship">${esc(LEGAL.COPY.shipping)} Finished to order, 1–3 weeks in total.</p>
           </div>
@@ -800,7 +808,7 @@
           if (hint) hint.hidden = false;
           return;
         }
-        const goEmbedded = () => { location.hash = `#/checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}`; };
+        const goEmbedded = () => { go(`checkout/${btn.dataset.slug}/${encodeURIComponent(selectedSize() || "one")}/`); };
         const goLink = () => window.location.assign(payLink(btn.dataset.checkout, btn.dataset.slug, selectedSize()));
         if (!(CHECKOUT_API && STRIPE_PK && btn.dataset.slug)) return goLink();
         btn.disabled = true;
@@ -931,7 +939,7 @@
   async function showOrderStatus() {
     const id = new URLSearchParams(location.search).get("session_id");
     if (!id || !CHECKOUT_API) return;
-    history.replaceState(null, "", location.pathname + location.hash);
+    history.replaceState(null, "", location.pathname);
     try {
       const res = await fetch(`${CHECKOUT_API}?session_id=${encodeURIComponent(id)}`);
       const data = await res.json();
@@ -952,7 +960,7 @@
   function structuredData(p) {
     let el = document.getElementById("ld-product");
     if (!p || !priced(p)) { if (el) el.remove(); return; }
-    const base = location.origin + location.pathname.replace(/[^/]*$/, "");
+    const base = new URL(document.baseURI).href;
     const abs = (u) => new URL(u, base).href;
     const ld = {
       "@context": "https://schema.org",
@@ -965,7 +973,7 @@
       brand: { "@type": "Brand", name: "ETTORE" },
       offers: {
         "@type": "Offer",
-        url: `${base}#/product/${p.slug}`,
+        url: `${base}product/${p.slug}/`,
         priceCurrency: "SEK",
         price: String(p.price),
         availability: "https://schema.org/InStock",
@@ -987,13 +995,13 @@
     }), { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
     els.forEach((el) => revealObs.observe(el));
   }
-  // In-page scroll buttons (hash routing owns location.hash, so anchors use data-scroll).
+  // In-page scroll buttons (they are buttons, so the router never treats them as links).
   document.addEventListener("click", (e) => {
     const t = e.target.closest("[data-scroll]");
     if (!t) return;
     e.preventDefault();
     const go = () => document.getElementById(t.dataset.scroll)?.scrollIntoView({ behavior: "smooth", block: "start" });
-    if (document.getElementById(t.dataset.scroll)) go(); else { location.hash = "#/"; setTimeout(go, 400); }
+    if (document.getElementById(t.dataset.scroll)) go(); else { window.history.pushState(null, "", ROOT); render(); setTimeout(go, 400); }
     closeDrawer();
   });
   // Announcement bar: real facts only, rotating.
@@ -1020,7 +1028,7 @@
   function listPopupDue() {
     try { const t = Number(localStorage.getItem(POP_KEY) || 0); return !t || Date.now() - t > POP_DAYS * 864e5; } catch (e) { return false; }
   }
-  const popupBlocked = () => /^#\/(checkout|legal|thanks)/.test(location.hash) || document.body.classList.contains("bag-open");
+  const popupBlocked = () => /^(checkout|legal|thanks)(\/|$)/.test(routeKey()) || document.body.classList.contains("bag-open");
   let popupShown = false;
   function openListPopup() {
     if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop")) return;
@@ -1044,7 +1052,7 @@
             <div class="wl-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
             <label class="wl-consent">
               <input type="checkbox" name="consent" required>
-              <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="#/legal/privacy" data-pop-close>privacy notice</a>.</span>
+              <span>I agree that Rensé Advisory stores my email address to send me first access to the next ETTORE drop. I can withdraw my consent at any time by writing to ${esc(LEGAL.SELLER.email)}. See the <a href="legal/privacy/" data-pop-close>privacy notice</a>.</span>
             </label>
             <p class="wl-msg" role="status" aria-live="polite"></p>
             <button type="submit" class="btn btn-dark">Join the list</button>
@@ -1071,7 +1079,7 @@
     };
     root.addEventListener("click", (e) => { if (e.target.closest("[data-pop-close]")) close(); });
     document.addEventListener("keydown", onKey);
-    window.addEventListener("hashchange", () => { if (popupBlocked()) close(); }, { once: true });
+    window.addEventListener("ettore:route", () => { if (popupBlocked()) close(); }, { once: true });
     requestAnimationFrame(() => { root.classList.add("in"); root.querySelector("#pop-email").focus({ preventScroll: true }); });
   }
   function armListPopup() {
@@ -1165,10 +1173,10 @@
   }
   const lineHtml = (l, i, saved) => `
     <li class="bag-line">
-      <a class="bag-img" href="#/product/${esc(l.slug)}"><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(altFor(l.p))}" width="96" height="120" loading="lazy" decoding="async"></a>
+      <a class="bag-img" href="product/${esc(l.slug)}/"><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(altFor(l.p))}" width="96" height="120" loading="lazy" decoding="async"></a>
       <div class="bag-info">
         <div class="bag-top">
-          <a class="bag-name" href="#/product/${esc(l.slug)}">${esc(l.p.name)}</a>
+          <a class="bag-name" href="product/${esc(l.slug)}/">${esc(l.p.name)}</a>
           <span class="bag-price">${esc(kr(l.p.price * l.qty))}</span>
         </div>
         <p class="bag-meta">${esc(l.p.colour)} · ${/^one size$/i.test(l.size) ? "One size" : "Size " + esc(l.size)}</p>
@@ -1185,7 +1193,7 @@
     </li>`;
   const extraHtml = (p) => `
     <div class="bag-xcard">
-      <a href="#/product/${esc(p.slug)}"><img src="${esc(p.thumb || p.images[0])}" alt="${esc(altFor(p))}" width="300" height="375" loading="lazy" decoding="async"></a>
+      <a href="product/${esc(p.slug)}/"><img src="${esc(p.thumb || p.images[0])}" alt="${esc(altFor(p))}" width="300" height="375" loading="lazy" decoding="async"></a>
       <p class="bag-xname">${esc(p.name)}</p>
       <p class="bag-xmeta">${esc(p.colour)} · ${esc(kr(p.price))}</p>
       ${isOne(p)
@@ -1200,7 +1208,7 @@
     const body = bagRoot.querySelector("[data-bag-body]");
     const foot = bagRoot.querySelector("[data-bag-foot]");
     if (!lines.length) {
-      body.innerHTML = `<div class="bag-empty"><p>Your bag is empty.</p><a class="btn btn-dark" href="#/collection">Explore the collection</a></div>`;
+      body.innerHTML = `<div class="bag-empty"><p>Your bag is empty.</p><a class="btn btn-dark" href="collection/">Explore the collection</a></div>`;
       foot.innerHTML = "";
       foot.hidden = true;
       return;
@@ -1387,20 +1395,20 @@
     if (caps.ready && caps.multi && STRIPE_PK) {
       setPending("bag");
       closeBag();
-      location.hash = "#/checkout/bag";
+      go("checkout/bag/");
       return;
     }
     if (caps.ready && STRIPE_PK) {
       setPending([{ slug: first.slug, size: first.size }]);
       closeBag();
-      location.hash = `#/checkout/${first.slug}/${encodeURIComponent(sizeSeg(first.size))}`;
+      go(`checkout/${first.slug}/${encodeURIComponent(sizeSeg(first.size))}/`);
       return;
     }
     window.location.assign(payLink(first.p.stripe_link, first.slug, /^one size$/i.test(first.size) ? "" : first.size));
   }
   const bagCheckoutView = () => {
     const lines = bagLines();
-    if (!lines.length) return `<section class="about"><h1>Your bag is empty</h1><div class="rule" style="margin:26px auto"></div><a class="btn btn-dark" href="#/collection">Explore the collection</a></section>`;
+    if (!lines.length) return `<section class="about"><h1>Your bag is empty</h1><div class="rule" style="margin:26px auto"></div><a class="btn btn-dark" href="collection/">Explore the collection</a></section>`;
     const t = bagTotals(lines);
     return `
     <section class="co-page">
@@ -1437,8 +1445,31 @@
   window.__ettoreBag = { open: openBag, add: addToBag, read: readBag }; // test hook
   document.querySelector(".bag-btn")?.addEventListener("click", openBag);
 
+  // Keep canonical / Open Graph / description in step when the page changes in-page (the static entry files carry the real ones).
+  function syncHead(parts, title) {
+    const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el && val != null) el.setAttribute(attr, val); };
+    const page = parts[0], p = page === "product" ? bySlug(parts[1]) : null;
+    const url = new URL(parts.length ? parts.join("/") + "/" : "", document.baseURI).href;
+    const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials. Embroidered monogram pieces, finished to order, free shipping within the EU.";
+    const img = p && p.images && p.images[0] ? new URL(p.images[0], document.baseURI).href : new URL("assets/brand/og.jpg", document.baseURI).href;
+    set('link[rel="canonical"]', "href", url);
+    set('meta[property="og:url"]', "content", url);
+    set('meta[property="og:title"]', "content", title);
+    set('meta[name="twitter:title"]', "content", title);
+    set('meta[name="description"]', "content", desc);
+    set('meta[property="og:description"]', "content", desc);
+    set('meta[name="twitter:description"]', "content", desc);
+    set('meta[property="og:image"]', "content", img);
+    set('meta[name="twitter:image"]', "content", img);
+    const noindex = ["checkout", "thanks", "archive"].includes(page);
+    let rb = document.querySelector('meta[name="robots"]');
+    if (noindex) { if (!rb) { rb = document.createElement("meta"); rb.name = "robots"; document.head.appendChild(rb); } rb.content = "noindex, follow"; }
+    else if (rb && rb.dataset.dyn) rb.remove();
+    if (rb && noindex) rb.dataset.dyn = "1";
+  }
+
   function render() {
-    const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
+    const parts = routeParts();
     const [page, arg, arg2] = parts;
     let html, title = "ETTORE · The Signature Collection";
     if (!page) html = home();
@@ -1476,6 +1507,7 @@
     destroyCheckout();
     main.innerHTML = html;
     document.title = title;
+    syncHead(parts, title);
     structuredData(page === "product" ? bySlug(arg) : null);
     closeDrawer();
     closeBag();
@@ -1493,6 +1525,7 @@
     } else {
       window.scrollTo(0, 0);
     }
+    window.dispatchEvent(new Event("ettore:route"));
   }
 
   menuBtn.addEventListener("click", () => {
@@ -1515,14 +1548,34 @@
     }
     const ul = document.createElement("ul");
     ul.className = "saved-list";
-    ul.innerHTML = items.map((p) => `<li><a href="#/product/${esc(p.slug)}"><img src="${esc(p.thumb)}" alt="" width="44" height="55"><span><strong>${esc(p.name)}</strong><br>${esc(p.colour)}${priced(p) ? " · " + esc(priceText(p)) : ""}</span></a></li>`).join("");
+    ul.innerHTML = items.map((p) => `<li><a href="product/${esc(p.slug)}/"><img src="${esc(p.thumb)}" alt="" width="44" height="55"><span><strong>${esc(p.name)}</strong><br>${esc(p.colour)}${priced(p) ? " · " + esc(priceText(p)) : ""}</span></a></li>`).join("");
     ul.querySelectorAll("a").forEach((l) => l.addEventListener("click", closeDrawer));
     foot.appendChild(ul);
   });
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !drawerRoot.hidden) closeDrawer();
   });
-  window.addEventListener("hashchange", render);
+  window.addEventListener("popstate", render);
+  // Internal links are real URLs; clicks are handled in-page so the shell, bag and loader stay put.
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest("a[href]");
+    if (!a || (a.target && a.target !== "_self") || a.hasAttribute("download")) return;
+    const raw = a.getAttribute("href");
+    if (raw.startsWith("#")) { // in-page jump (skip link)
+      e.preventDefault();
+      const t = raw.length > 1 ? document.getElementById(raw.slice(1)) : null;
+      if (t) { t.focus({ preventScroll: true }); t.scrollIntoView(); }
+      return;
+    }
+    let u;
+    try { u = new URL(a.href, document.baseURI); } catch (err) { return; }
+    if (u.origin !== location.origin || !u.pathname.startsWith(ROOT) || /\.[a-z0-9]+$/i.test(u.pathname) || !DATA) return;
+    e.preventDefault();
+    if (u.pathname === location.pathname && u.search === location.search) { window.scrollTo(0, 0); return; }
+    history.pushState(null, "", u.pathname + u.search);
+    render();
+  });
   document.getElementById("yr").textContent = new Date().getFullYear();
   fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); })
     .catch(() => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; });
