@@ -12,11 +12,9 @@
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
   const CHECKOUT_API = "https://ettore-checkout.netlify.app/api/checkout";
   const STRIPE_PK = "pk_live_51Uk6l3Pc80AOEZ95TF3oyxjBfJ9vXEjbuxInvTXNwzYV53eH7SyqmhD8sdC22Z1yhpjVfTFQY9qdzEDD5f418FKi00lpf8gCYl";
-  // Waitlist storage: Firestore (EU, eur3) in the Firebase project "rense-shop". The web API key is public by design;
-  // the Firestore rules only allow CREATING a /waitlist/{sha256(email)} document with exactly four fields. Nothing can be read back.
+  // The List storage: Cloudflare Worker "ettore-list" (D1). It saves the address with the consent wording and sends the welcome email.
   const WAITLIST = {
-    endpoint: "https://firestore.googleapis.com/v1/projects/rense-shop/databases/(default)/documents/waitlist",
-    key: "AIzaSyBHs2RDEZDFb6VK1hLwfnDuI07G2Z8Iosc",
+    endpoint: "https://list.ettorehouse.com/api/list",
     consentText: "list-v2: By signing up you agree to receive emails from ETTORE about new pieces and offers. Unsubscribe anytime.",
   };
   // ================= DROP CONFIG: change the drop here, in one place =================
@@ -270,19 +268,17 @@
         if (form.elements.website.value) return done("You are on the list. We will write when the next drop opens."); // bot trap
         btn.disabled = true;
         try {
-          const id = await sha256Hex(email);
-          const res = await fetch(`${WAITLIST.endpoint}?documentId=${id}&key=${WAITLIST.key}`, {
+          const res = await fetch(WAITLIST.endpoint, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ fields: {
-              email: { stringValue: email },
-              consent: { booleanValue: true },
-              consentText: { stringValue: WAITLIST.consentText },
-              source: { stringValue: "site" },
-            } }),
+            body: JSON.stringify({ email, consentText: WAITLIST.consentText, source: "site", website: "" }),
           });
-          if (res.ok) { markListSeen(); return done("You are on the list. We will write when the next drop opens."); }
-          if (res.status === 409) return done("You are already on the list. We will write when the next drop opens.");
+          if (res.ok) {
+            const out = await res.json().catch(() => ({}));
+            if (out.status === "exists") return done("You are already on the list. We will write when the next drop opens.");
+            markListSeen();
+            return done("You are on the list. We will write when the next drop opens.");
+          }
           throw new Error("http_" + res.status);
         } catch (e) {
           btn.disabled = false;

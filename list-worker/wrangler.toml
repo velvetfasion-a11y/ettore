@@ -1,0 +1,19 @@
+name = "ettore-list"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PUBLIC_BASE = "https://list.ettorehouse.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ettore-fulfil"   # shared D1, table list_signups
+database_id = "0487a88e-13bd-4508-a38e-6a3111e61de6"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Sending (pick one, see README): the worker uses env.EMAIL if bound, otherwise env.RESEND_API_KEY.
+# [[send_email]]
+# name = "EMAIL"
+# remote = true
