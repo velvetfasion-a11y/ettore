@@ -15,7 +15,7 @@
   const DROP = {
     collection: "The Signature Collection",
     chapter: "Chapter I",
-    next: "Chapter II",
+    next: "new pieces",
     closes: "2026-12-31T23:59:00+01:00", // DROP_CLOSES: real end of the Chapter I production window (CET)
     closesLabel: "31 December, 23:59 CET",
     line: "The Signature Collection is available until 31 December.",
@@ -254,7 +254,7 @@
     <section class="waitlist" id="the-list" aria-labelledby="wl-title">
       <p class="eyebrow">The List</p>
       <h2 id="wl-title">First access to <em>${esc(DROP.next)}</em></h2>
-      <p class="lead">List members hear about ${esc(DROP.next)} first and get access before it opens to everyone.</p>
+      <p class="lead">List members hear about ${esc(DROP.next)} first and get access before they open to everyone.</p>
       <form class="wl-form" novalidate>
         <label class="skip" for="wl-email">Email address</label>
         <div class="wl-row">
@@ -497,7 +497,7 @@
             </div>
           </div>
           ${checkoutUrl
-            ? `<button type="button" class="pdp-cta" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>`
+            ? `<button type="button" class="pdp-cta" data-add="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Add to bag" : "Choose size"}</button>`
             : ``}
           <div class="pdp-express">
             ${checkoutUrl
@@ -561,7 +561,7 @@
       ${checkoutUrl ? `
       <div class="pdp-sticky" data-sticky>
         <div class="ps-meta"><strong>${esc(p.name)}</strong><span>${esc(p.colour)} · ${esc(priceText(p))}</span></div>
-        <button type="button" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Buy now" : "Choose size"}</button>
+        <button type="button" data-add="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Add to bag" : "Choose size"}</button>
       </div>` : ""}
     </div>`;
   }
@@ -587,8 +587,8 @@
         <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, embroidered where you would look for a label.</p>
       </div>
       <div class="rv">
-        <h2>Chapters, not seasons</h2>
-        <p>We release in chapters. Each one is finished to order within a single production window. When the window closes, its colourways retire to the archive and the next chapter begins.</p>
+        <h2>Collections, not seasons</h2>
+        <p>We release in small collections. Every piece is finished to order, so nothing is made in excess, and new pieces arrive when they are ready.</p>
       </div>
       <div class="rv">
         <h2>Straight about the details</h2>
@@ -667,6 +667,7 @@
   const thanks = () => `<section class="about"><h1>Thank you</h1><div class="rule" style="margin:26px auto"></div><p data-thanks-msg>We have your order. A confirmation arrives by email from Stripe.</p><p>Each piece is finished to order, so please allow 1–3 weeks. You will get tracking details by email when it ships.</p><a class="btn btn-dark" href="#/collection">Back to the collection</a></section>`;
 
   const checkoutView = (slug, size) => {
+    if (slug === "bag") return bagCheckoutView();
     const p = bySlug(slug);
     if (!p || !p.stripe_link || retired()) return notFound();
     const isOne = !size || size === "one" || /^one size$/i.test(size);
@@ -780,7 +781,7 @@
     function updateCtaLabels() {
       const chosen = Boolean(selectedSize());
       page.querySelectorAll("[data-cta-label]").forEach((b) => {
-        b.textContent = b.dataset.needSize === "true" && !chosen ? "Choose size" : "Buy now";
+        b.textContent = b.dataset.needSize === "true" && !chosen ? "Choose size" : (b.dataset.add ? "Add to bag" : "Buy now");
       });
     }
 
@@ -804,6 +805,19 @@
         if (!(CHECKOUT_API && STRIPE_PK && btn.dataset.slug)) return goLink();
         btn.disabled = true;
         checkoutReady().then((ok) => { btn.disabled = false; ok ? goEmbedded() : goLink(); });
+      });
+    });
+
+    page.querySelectorAll("[data-add]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.needSize === "true" && !selectedSize()) {
+          document.getElementById("size-row")?.scrollIntoView({ behavior: "smooth", block: "center" });
+          const hint = page.querySelector("[data-size-hint]");
+          if (hint) hint.hidden = false;
+          return;
+        }
+        addToBag(btn.dataset.add, btn.dataset.needSize === "true" ? selectedSize() : ONE);
+        openBag();
       });
     });
 
@@ -855,17 +869,21 @@
     return stripeJs;
   }
   // Embedded checkout is used only when the backend reports it is configured; otherwise the payment link is used.
-  let readyCache = null;
-  function checkoutReady() {
-    if (readyCache) return readyCache;
+  let capsCache = null;
+  function checkoutCaps() {
+    if (capsCache) return capsCache;
+    if (!CHECKOUT_API) return Promise.resolve({ ready: false, multi: false, promo: false });
     const ctl = new AbortController();
     const t = setTimeout(() => ctl.abort(), 3000);
-    readyCache = fetch(`${CHECKOUT_API}?health=1`, { signal: ctl.signal })
-      .then((r) => r.json()).then((d) => Boolean(d.ready)).catch(() => false)
+    capsCache = fetch(CHECKOUT_API + "?health=1", { signal: ctl.signal })
+      .then((r) => r.json())
+      .then((d) => ({ ready: Boolean(d.ready), multi: Boolean(d.ready && d.multi), promo: Boolean(d.ready && d.promo) }))
+      .catch(() => ({ ready: false, multi: false, promo: false }))
       .finally(() => clearTimeout(t));
-    readyCache.then((ok) => { if (!ok) readyCache = null; });
-    return readyCache;
+    capsCache.then((c) => { if (!c.ready) capsCache = null; });
+    return capsCache;
   }
+  function checkoutReady() { return checkoutCaps().then((c) => c.ready); }
   function destroyCheckout() {
     if (embedded) { try { embedded.destroy(); } catch (e) {} embedded = null; }
   }
@@ -877,6 +895,10 @@
     const size = box.dataset.coSize === "one" ? "" : box.dataset.coSize;
     const showFallback = () => {
       const target = document.getElementById("checkout");
+      if (slug === "bag" && target) {
+        target.innerHTML = '<p class="co-loading">Secure checkout could not load just now.</p><p><button type="button" class="btn btn-dark" data-open-bag>Return to your bag</button></p>';
+        return;
+      }
       if (!fallback || !target) return;
       const label = box.dataset.coSize === "one" ? "" : `Size ${esc(box.dataset.coSize)}. `;
       target.innerHTML = `<p class="co-loading">Secure checkout opens on Stripe. ${label}Your size is passed on with your order.</p><p><a class="btn btn-dark" href="${esc(payLink(fallback, slug, size))}">Continue to secure payment</a></p>`;
@@ -889,7 +911,7 @@
           const res = await fetch(CHECKOUT_API, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ slug, size }),
+            body: JSON.stringify(slug === "bag" ? { items: bagLines().map((l) => ({ slug: l.slug, size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug, size }),
           });
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
@@ -913,6 +935,7 @@
     try {
       const res = await fetch(`${CHECKOUT_API}?session_id=${encodeURIComponent(id)}`);
       const data = await res.json();
+      if (data.status === "complete") settlePending();
       const msg = document.querySelector("[data-thanks-msg]");
       if (!msg) return;
       if (data.status === "complete") {
@@ -997,7 +1020,7 @@
   function listPopupDue() {
     try { const t = Number(localStorage.getItem(POP_KEY) || 0); return !t || Date.now() - t > POP_DAYS * 864e5; } catch (e) { return false; }
   }
-  const popupBlocked = () => /^#\/(checkout|legal|thanks)/.test(location.hash);
+  const popupBlocked = () => /^#\/(checkout|legal|thanks)/.test(location.hash) || document.body.classList.contains("bag-open");
   let popupShown = false;
   function openListPopup() {
     if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop")) return;
@@ -1069,6 +1092,351 @@
   window.__ettoreListPopup = openListPopup; // test hook, respects every rule above
   armListPopup();
 
+
+  // ---- The bag: a slide-out drawer, stored on this device. The checkout backend re-prices every line. ----
+  const BAG_KEY = "ettore_bag", CODE_KEY = "ettore_bag_code", PENDING_KEY = "ettore_bag_pending";
+  const FREE_SHIP_SEK = 0; // 0 = shipping is complimentary within the EU on every order (set a SEK amount to show progress)
+  const BAG_MAX_LINES = 8, BAG_MAX_QTY = 5;
+  const kr = (n) => `${new Intl.NumberFormat("sv-SE").format(n)} kr`;
+  const ONE = "One size";
+  const isOne = (p) => !p.sizes || p.sizes.length <= 1;
+  const buyable = (p) => Boolean(p && priced(p) && p.stripe_link && !retired() && p.status !== "coming-soon");
+  const sizeSeg = (size) => (/^one size$/i.test(size) ? "one" : size);
+  let bagPromo = null;
+  let bagRoot = null;
+  let bagPrevFocus = null;
+  function readBag() {
+    try { const a = JSON.parse(localStorage.getItem(BAG_KEY) || "[]"); return Array.isArray(a) ? a.filter((l) => l && l.slug && l.qty > 0) : []; }
+    catch (e) { return []; }
+  }
+  function bagLines() {
+    if (!DATA) return [];
+    return readBag().map((l) => ({ slug: l.slug, size: l.size || ONE, qty: Math.min(BAG_MAX_QTY, Math.max(1, Math.round(l.qty))), p: bySlug(l.slug) })).filter((l) => buyable(l.p));
+  }
+  function writeBag(lines) {
+    try { localStorage.setItem(BAG_KEY, JSON.stringify(lines.map(({ slug, size, qty }) => ({ slug, size, qty })))); } catch (e) { /* storage unavailable */ }
+    updateBagCount();
+  }
+  function addToBag(slug, size, qty = 1) {
+    const lines = readBag();
+    const l = lines.find((x) => x.slug === slug && x.size === size);
+    if (l) l.qty = Math.min(BAG_MAX_QTY, l.qty + qty);
+    else if (lines.length >= BAG_MAX_LINES) return false;
+    else lines.push({ slug, size, qty });
+    writeBag(lines);
+    return true;
+  }
+  function updateBagCount() {
+    const n = bagLines().reduce((a, l) => a + l.qty, 0);
+    document.querySelectorAll("[data-bag-count]").forEach((el) => { el.textContent = n ? String(n) : ""; el.hidden = !n; });
+    const btn = document.querySelector(".bag-btn");
+    if (btn) btn.setAttribute("aria-label", n ? `Bag, ${n} ${n === 1 ? "piece" : "pieces"}` : "Bag");
+  }
+  function bagTotals(lines) {
+    const subtotal = lines.reduce((a, l) => a + l.p.price * l.qty, 0);
+    let discount = 0;
+    if (bagPromo && (!bagPromo.minimum || subtotal >= bagPromo.minimum)) {
+      discount = bagPromo.percent_off ? Math.round((subtotal * bagPromo.percent_off) / 100) : Math.min(subtotal, Math.round(bagPromo.amount_off || 0));
+    }
+    return { subtotal, discount, total: subtotal - discount };
+  }
+  const svgX = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg>`;
+  const svgLock = `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;
+  const payIcons = () => `
+    <ul class="bag-pay" aria-label="Payment methods">
+      <li title="Visa"><svg viewBox="0 0 38 24" aria-label="Visa"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" font-style="italic" letter-spacing=".5">VISA</text></svg></li>
+      <li title="Mastercard"><svg viewBox="0 0 38 24" aria-label="Mastercard"><rect x=".5" y=".5" width="37" height="23" rx="3"/><circle cx="15.5" cy="12" r="6" class="f"/><circle cx="22.5" cy="12" r="6" class="f2"/></svg></li>
+      <li title="Apple Pay"><svg viewBox="0 0 38 24" aria-label="Apple Pay"><rect x=".5" y=".5" width="37" height="23" rx="3"/><path class="f" d="M12.6 8.3c.4-.5.7-1.1.6-1.8-.6 0-1.3.4-1.7.9-.4.4-.7 1.1-.6 1.7.7.1 1.3-.3 1.7-.8Zm.6 1c-.9-.1-1.7.5-2.2.5-.4 0-1.1-.5-1.8-.5-1 0-1.8.6-2.3 1.4-1 1.7-.3 4.2.7 5.6.5.7 1 1.4 1.7 1.4s.9-.4 1.8-.4c.8 0 1 .4 1.8.4s1.2-.7 1.6-1.4c.5-.8.7-1.5.7-1.6 0 0-1.4-.5-1.4-2.1 0-1.3 1.1-2 1.2-2-.6-1-1.6-1.1-2-1.1Z"/><text x="25" y="15.6" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="8.5" font-weight="500">Pay</text></svg></li>
+      <li title="Google Pay"><svg viewBox="0 0 38 24" aria-label="Google Pay"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="500">G Pay</text></svg></li>
+      <li title="Klarna"><svg viewBox="0 0 38 24" aria-label="Klarna"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="700">Klarna.</text></svg></li>
+    </ul>`;
+  function bagExtras(lines) {
+    const inBag = new Set(lines.map((l) => l.slug));
+    const names = new Set(lines.map((l) => l.p.name));
+    const cats = new Set(lines.map((l) => l.p.category));
+    const colours = new Set(lines.map((l) => l.p.colour));
+    const pool = DATA.products.filter((p) => buyable(p) && !inBag.has(p.slug) && !names.has(p.name));
+    const score = (p) => (cats.has(p.category) ? 0 : 3) + (isOne(p) ? 2 : 0) + (colours.has(p.colour) ? 1 : 0);
+    const ranked = pool.map((p, i) => ({ p, s: score(p), i })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.p);
+    const first = ranked[0];
+    if (!first) return [];
+    const second = ranked.find((p) => p !== first && p.name !== first.name && p.category !== first.category) || ranked.find((p) => p !== first && p.name !== first.name);
+    return second ? [first, second] : [first];
+  }
+  const lineHtml = (l, i, saved) => `
+    <li class="bag-line">
+      <a class="bag-img" href="#/product/${esc(l.slug)}"><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(altFor(l.p))}" width="96" height="120" loading="lazy" decoding="async"></a>
+      <div class="bag-info">
+        <div class="bag-top">
+          <a class="bag-name" href="#/product/${esc(l.slug)}">${esc(l.p.name)}</a>
+          <span class="bag-price">${esc(kr(l.p.price * l.qty))}</span>
+        </div>
+        <p class="bag-meta">${esc(l.p.colour)} · ${/^one size$/i.test(l.size) ? "One size" : "Size " + esc(l.size)}</p>
+        <div class="bag-row">
+          <div class="bag-qty" role="group" aria-label="Quantity of ${esc(l.p.name)}">
+            <button type="button" data-bag-q="-1" data-i="${i}" aria-label="One less" ${l.qty <= 1 ? "disabled" : ""}>−</button>
+            <span aria-live="polite">${l.qty}</span>
+            <button type="button" data-bag-q="1" data-i="${i}" aria-label="One more" ${l.qty >= BAG_MAX_QTY ? "disabled" : ""}>+</button>
+          </div>
+          <button type="button" class="bag-heart" data-bag-save="${esc(l.slug)}" aria-pressed="${saved.has(l.slug)}" aria-label="Save ${esc(l.p.name)}">${heartSvg()}</button>
+          <button type="button" class="bag-rm" data-bag-rm="${i}">Remove</button>
+        </div>
+      </div>
+    </li>`;
+  const extraHtml = (p) => `
+    <div class="bag-xcard">
+      <a href="#/product/${esc(p.slug)}"><img src="${esc(p.thumb || p.images[0])}" alt="${esc(altFor(p))}" width="300" height="375" loading="lazy" decoding="async"></a>
+      <p class="bag-xname">${esc(p.name)}</p>
+      <p class="bag-xmeta">${esc(p.colour)} · ${esc(kr(p.price))}</p>
+      ${isOne(p)
+        ? `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}">+ Add</button>`
+        : `<button type="button" class="bag-xadd" data-bag-pick>+ Add</button>
+           <div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}">${esc(s)}</button>`).join("")}</div>`}
+    </div>`;
+  let bagCaps = { ready: false, multi: false, promo: false };
+  function renderBag() {
+    if (!bagRoot || bagRoot.hidden) return;
+    const lines = bagLines();
+    const body = bagRoot.querySelector("[data-bag-body]");
+    const foot = bagRoot.querySelector("[data-bag-foot]");
+    if (!lines.length) {
+      body.innerHTML = `<div class="bag-empty"><p>Your bag is empty.</p><a class="btn btn-dark" href="#/collection">Explore the collection</a></div>`;
+      foot.innerHTML = "";
+      foot.hidden = true;
+      return;
+    }
+    const t = bagTotals(lines);
+    const left = Math.max(0, FREE_SHIP_SEK - t.total);
+    const pct = FREE_SHIP_SEK ? Math.min(100, (t.total / FREE_SHIP_SEK) * 100) : 100;
+    const saved = savedSet();
+    const extras = bagExtras(lines);
+    const oneAtATime = bagCaps.ready && !bagCaps.multi && (lines.length > 1 || lines[0].qty > 1);
+    body.innerHTML = `
+      <div class="bag-ship">
+        <p>${left ? `You are ${esc(kr(left))} away from complimentary shipping` : "Your order ships complimentary within the EU"}</p>
+        <div class="bag-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
+      </div>
+      <ul class="bag-lines">${lines.map((l, i) => lineHtml(l, i, saved)).join("")}</ul>
+      ${extras.length ? `<section class="bag-extra"><h3>Complete the look</h3><div class="bag-xrow">${extras.map(extraHtml).join("")}</div></section>` : ""}
+      ${bagCaps.promo ? `
+      <form class="bag-code" data-bag-code novalidate>
+        <label for="bag-code-in">Discount code</label>
+        ${bagPromo
+          ? `<p class="bag-code-on"><span>${esc(bagPromo.code)}</span> applied <button type="button" class="linkish" data-bag-code-off>Remove</button></p>`
+          : `<div class="bag-code-row"><input id="bag-code-in" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter code"><button type="submit">Apply</button></div>`}
+        <p class="bag-code-msg" role="status" aria-live="polite"></p>
+      </form>` : ""}
+      <section class="bag-sum">
+        <h3>Order summary</h3>
+        <dl>
+          <div><dt>Subtotal</dt><dd>${esc(kr(t.subtotal))}</dd></div>
+          ${t.discount ? `<div><dt>Discount</dt><dd>−${esc(kr(t.discount))}</dd></div>` : ""}
+          <div><dt>Shipping</dt><dd>Complimentary</dd></div>
+          <div class="bag-total"><dt>Total</dt><dd>${esc(kr(t.total))}</dd></div>
+        </dl>
+      </section>`;
+    foot.hidden = false;
+    foot.innerHTML = `
+      <button type="button" class="bag-go" data-bag-go>${svgLock}<span>Checkout securely</span></button>
+      ${oneAtATime ? `<p class="bag-note">Pieces go through checkout one at a time for now. The rest stay in your bag.</p>` : ""}
+      ${payIcons()}`;
+  }
+  function buildBag() {
+    if (bagRoot) return;
+    bagRoot = document.createElement("div");
+    bagRoot.id = "bag-root";
+    bagRoot.className = "bag-root";
+    bagRoot.hidden = true;
+    bagRoot.innerHTML = `
+      <button type="button" class="bag-dim" data-bag-close aria-label="Close bag" tabindex="-1"></button>
+      <aside class="bag" role="dialog" aria-modal="true" aria-labelledby="bag-title">
+        <header class="bag-head">
+          <h2 id="bag-title">Your bag <span class="bag-n" data-bag-count hidden></span></h2>
+          <button type="button" class="bag-x" data-bag-close aria-label="Close bag">${svgX}</button>
+        </header>
+        <div class="bag-body" data-bag-body></div>
+        <footer class="bag-foot" data-bag-foot hidden></footer>
+      </aside>`;
+    document.body.appendChild(bagRoot);
+    bagRoot.addEventListener("click", onBagClick);
+    bagRoot.addEventListener("submit", onBagSubmit);
+  }
+  function openBag() {
+    if (!DATA) return;
+    buildBag();
+    closeDrawer();
+    document.getElementById("list-pop")?.querySelector("[data-pop-close]")?.click();
+    if (bagRoot.hidden) bagPrevFocus = document.activeElement;
+    bagRoot.hidden = false;
+    document.body.classList.add("bag-open");
+    updateBagCount();
+    renderBag();
+    requestAnimationFrame(() => { bagRoot.classList.add("in"); bagRoot.querySelector(".bag-x").focus({ preventScroll: true }); });
+    checkoutCaps().then((c) => {
+      const changed = c.multi !== bagCaps.multi || c.promo !== bagCaps.promo || c.ready !== bagCaps.ready;
+      bagCaps = c;
+      if (changed) renderBag();
+    });
+  }
+  function closeBag() {
+    if (!bagRoot || bagRoot.hidden) return;
+    bagRoot.classList.remove("in");
+    document.body.classList.remove("bag-open");
+    setTimeout(() => { if (!bagRoot.classList.contains("in")) bagRoot.hidden = true; }, 320);
+    if (bagPrevFocus && bagPrevFocus.focus && document.contains(bagPrevFocus)) bagPrevFocus.focus({ preventScroll: true });
+  }
+  function onBagClick(e) {
+    const t = e.target.closest("button, a");
+    if (!t) return;
+    if (t.matches("[data-bag-close]")) return closeBag();
+    if (t.tagName === "A") return closeBag();
+    const lines = bagLines();
+    if (t.dataset.bagQ) {
+      const l = lines[Number(t.dataset.i)];
+      if (l) { l.qty = Math.max(1, Math.min(BAG_MAX_QTY, l.qty + Number(t.dataset.bagQ))); writeBag(lines); renderBag(); }
+      return;
+    }
+    if (t.dataset.bagRm) { lines.splice(Number(t.dataset.bagRm), 1); writeBag(lines); renderBag(); return; }
+    if (t.dataset.bagSave) {
+      const set = savedSet();
+      const slug = t.dataset.bagSave;
+      if (set.has(slug)) set.delete(slug); else set.add(slug);
+      writeSaved(set);
+      t.setAttribute("aria-pressed", String(set.has(slug)));
+      document.querySelectorAll(`[data-save="${slug}"]`).forEach((b) => b.setAttribute("aria-pressed", String(set.has(slug))));
+      return;
+    }
+    if (t.hasAttribute("data-bag-pick")) {
+      const sz = t.nextElementSibling;
+      t.hidden = true;
+      sz.hidden = false;
+      sz.querySelector("button")?.focus();
+      return;
+    }
+    if (t.dataset.bagAdd) { addToBag(t.dataset.bagAdd, t.dataset.size || ONE); renderBag(); return; }
+    if (t.hasAttribute("data-bag-code-off")) {
+      bagPromo = null;
+      try { localStorage.removeItem(CODE_KEY); } catch (err) { /* ignore */ }
+      renderBag();
+      return;
+    }
+    if (t.hasAttribute("data-bag-go")) bagCheckout(t);
+  }
+  async function onBagSubmit(e) {
+    const f = e.target.closest("[data-bag-code]");
+    if (!f) return;
+    e.preventDefault();
+    const input = f.querySelector("input");
+    const msg = f.querySelector(".bag-code-msg");
+    const code = String(input?.value || "").trim().toUpperCase();
+    if (!code) { msg.textContent = "Enter a code."; return; }
+    const btn = f.querySelector("button[type=submit]");
+    btn.disabled = true;
+    msg.textContent = "";
+    const p = await checkPromo(code);
+    btn.disabled = false;
+    if (!p) { msg.textContent = "This code is not valid."; return; }
+    bagPromo = p;
+    try { localStorage.setItem(CODE_KEY, p.code); } catch (err) { /* ignore */ }
+    renderBag();
+  }
+  async function checkPromo(code) {
+    try {
+      const r = await fetch(`${CHECKOUT_API}?promo=${encodeURIComponent(code)}`);
+      const d = await r.json();
+      return d && d.valid ? d : null;
+    } catch (e) { return null; }
+  }
+  async function restorePromo() {
+    let code = "";
+    try { code = localStorage.getItem(CODE_KEY) || ""; } catch (e) { /* ignore */ }
+    if (!code) return;
+    const c = await checkoutCaps();
+    if (!c.promo) return;
+    bagPromo = await checkPromo(code);
+    if (!bagPromo) { try { localStorage.removeItem(CODE_KEY); } catch (e) { /* ignore */ } }
+    renderBag();
+  }
+  function setPending(v) { try { sessionStorage.setItem(PENDING_KEY, JSON.stringify(v)); } catch (e) { /* ignore */ } }
+  // After a paid checkout, take what was paid for out of the bag.
+  function settlePending() {
+    let v = null;
+    try { v = JSON.parse(sessionStorage.getItem(PENDING_KEY) || "null"); sessionStorage.removeItem(PENDING_KEY); } catch (e) { return; }
+    if (!v) return;
+    if (v === "bag") {
+      writeBag([]);
+      bagPromo = null;
+      try { localStorage.removeItem(CODE_KEY); } catch (e) { /* ignore */ }
+      return;
+    }
+    const lines = readBag();
+    v.forEach((x) => {
+      const l = lines.find((y) => y.slug === x.slug && y.size === x.size);
+      if (l) l.qty -= 1;
+    });
+    writeBag(lines.filter((l) => l.qty > 0));
+  }
+  async function bagCheckout(btn) {
+    const lines = bagLines();
+    if (!lines.length) return;
+    btn.disabled = true;
+    const caps = await checkoutCaps();
+    bagCaps = caps;
+    btn.disabled = false;
+    const first = lines[0];
+    if (caps.ready && caps.multi && STRIPE_PK) {
+      setPending("bag");
+      closeBag();
+      location.hash = "#/checkout/bag";
+      return;
+    }
+    if (caps.ready && STRIPE_PK) {
+      setPending([{ slug: first.slug, size: first.size }]);
+      closeBag();
+      location.hash = `#/checkout/${first.slug}/${encodeURIComponent(sizeSeg(first.size))}`;
+      return;
+    }
+    window.location.assign(payLink(first.p.stripe_link, first.slug, /^one size$/i.test(first.size) ? "" : first.size));
+  }
+  const bagCheckoutView = () => {
+    const lines = bagLines();
+    if (!lines.length) return `<section class="about"><h1>Your bag is empty</h1><div class="rule" style="margin:26px auto"></div><a class="btn btn-dark" href="#/collection">Explore the collection</a></section>`;
+    const t = bagTotals(lines);
+    return `
+    <section class="co-page">
+      <button type="button" class="co-back linkish" data-open-bag>${chevron("left")} Back to your bag</button>
+      <div class="co-shell">
+        <aside class="co-summary co-bag">
+          <ul>${lines.map((l) => `<li><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(altFor(l.p))}" width="64" height="80"><div><strong>${esc(l.p.name)}</strong><span>${esc(l.p.colour)} · ${/^one size$/i.test(l.size) ? "One size" : "Size " + esc(l.size)}${l.qty > 1 ? " · " + l.qty + " pieces" : ""}</span></div><span>${esc(kr(l.p.price * l.qty))}</span></li>`).join("")}</ul>
+          <p class="co-bag-total">${t.discount ? `${esc(bagPromo.code)} −${esc(kr(t.discount))} · ` : ""}Total ${esc(kr(t.total))}</p>
+          <p class="co-ship">${esc(LEGAL.COPY.shipping)} Finished to order, 1–3 weeks in total.</p>
+        </aside>
+        <div class="co-form">
+          <div id="checkout" data-co-slug="bag" data-co-size="one" data-co-fallback="">
+            <p class="co-loading">Loading secure checkout…</p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-open-bag]");
+    if (b) { e.preventDefault(); openBag(); }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (!bagRoot || bagRoot.hidden) return;
+    if (e.key === "Escape") return closeBag();
+    if (e.key !== "Tab") return;
+    const f = [...bagRoot.querySelectorAll(".bag button:not([disabled]), .bag a[href], .bag input")].filter((x) => x.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  window.addEventListener("storage", (e) => { if (e.key === BAG_KEY) { updateBagCount(); renderBag(); } });
+  window.__ettoreBag = { open: openBag, add: addToBag, read: readBag }; // test hook
+  document.querySelector(".bag-btn")?.addEventListener("click", openBag);
+
   function render() {
     const parts = (location.hash.replace(/^#\/?/, "") || "").split("/").filter(Boolean);
     const [page, arg, arg2] = parts;
@@ -1110,6 +1478,7 @@
     document.title = title;
     structuredData(page === "product" ? bySlug(arg) : null);
     closeDrawer();
+    closeBag();
     bindUi();
     updateNavAvailability();
     tick();
@@ -1155,6 +1524,6 @@
   });
   window.addEventListener("hashchange", render);
   document.getElementById("yr").textContent = new Date().getFullYear();
-  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); })
+  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); })
     .catch(() => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; });
 })();

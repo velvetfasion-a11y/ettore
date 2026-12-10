@@ -45,6 +45,16 @@ Never commit secrets.
   buttons go to the Stripe payment links in `products.json` (`stripe_link`).
 - Deploy the backend: `cd checkout-api && netlify deploy --prod --site dd6afbcc-0256-47be-8c5e-548291c22b7a --dir public --functions netlify/functions --no-build`
 
+### Bag (multi-item checkout)
+
+- The bag icon in the header and "Add to bag" on product pages open a slide-out bag (stored in `localStorage` key `ettore_bag`).
+  It has quantities, a shipping bar (`FREE_SHIP_SEK` in app.js; 0 = every EU order ships free), "Complete the look", a discount code,
+  an order summary and one "Checkout securely" button. Apple Pay on a product page still buys that one piece directly.
+- `POST /api/checkout` takes `{ items: [{slug, size, qty}], promo? }` (or the old `{slug, size}`), re-prices every line from the
+  server-side CATALOG, writes `metadata.items` (read by the ettore-fulfil worker) and applies a promotion code or turns on
+  `allow_promotion_codes`. `GET ?promo=CODE` checks a code. `GET ?health=1` reports `multi`/`promo` so the site knows.
+- Until that new function is deployed, the bag falls back to checking out one piece at a time on the old function (and hides the code field).
+
 The public site uses **live** Stripe Payment Links on the ETTORE account. The Buy button on a product page opens `stripe_link` when that product has one. Coming-soon pieces without a price stay disabled.
 
 - Size is chosen on the product page. Stripe also asks for size on apparel links (the beanie and the wordmark cap are one size).

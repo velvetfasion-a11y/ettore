@@ -1,9 +1,13 @@
-// ETTORE: creates a Stripe Embedded Checkout session (ui_mode: embedded_page).
+// ETTORE: creates a Stripe Embedded Checkout session (ui_mode: embedded_page) for one piece or a whole bag.
 // The secret key comes ONLY from the env secret STRIPE_SECRET_KEY_ETTORE_LIVE. Never commit it.
+// Prices are decided here, never by the browser: every line is priced from CATALOG (Stripe Price IDs,
+// or a fixed SEK amount for pieces without a Price yet).
 const ORIGIN = "https://velvetfasion-a11y.github.io";
 const SITE = "https://velvetfasion-a11y.github.io/ettore/";
 const APPAREL = ["XS", "S", "M", "L", "XL"];
-// Whitelist: slug -> live price + allowed sizes (null = one size)
+const MAX_LINES = 8;
+const MAX_QTY = 5;
+// Whitelist: slug -> Stripe price (or SEK amount + name) + allowed sizes (null = one size)
 const CATALOG = {
   "sculpt-shoulder":         { price: "price_1Uk9xLPc80AOEZ95qTd1iFDe", sizes: APPAREL },
   "curve-quarter-zip":       { price: "price_1Uk9xKPc80AOEZ95kPCCLuW4", sizes: APPAREL },
@@ -11,6 +15,7 @@ const CATALOG = {
   "monogram-cap":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
   "wordmark-tee-latte":      { price: "price_1Uk9xLPc80AOEZ95UOgVulvU", sizes: APPAREL },
   "wordmark-tee-natural-raw":{ price: "price_1Uk9xLPc80AOEZ95rV3nOIiY", sizes: APPAREL },
+  "wordmark-cap-espresso":   { sek: 590, name: "ETTORE Wordmark Cap, Espresso", sizes: null },
   "signature-sweatpants-latte": { price: "price_1UkNTgPc80AOEZ95spTGe2h3", sizes: APPAREL },
   "monogram-zip-jacket-desert-dust": { price: "price_1UkNTkPc80AOEZ95eMiNBxma", sizes: APPAREL },
   "monogram-quarter-zip-desert-dust": { price: "price_1UkNToPc80AOEZ95ELCvf1mn", sizes: APPAREL },
@@ -40,7 +45,7 @@ const json = (status, body) =>
 
 function form(obj, prefix = "", out = new URLSearchParams()) {
   for (const [k, v] of Object.entries(obj)) {
-    const key = prefix ? `${prefix}[${k}]` : k;
+    const key = prefix ? prefix + "[" + k + "]" : k;
     if (v === undefined || v === null) continue;
     if (typeof v === "object") form(v, key, out);
     else out.append(key, String(v));
@@ -48,13 +53,14 @@ function form(obj, prefix = "", out = new URLSearchParams()) {
   return out;
 }
 
+const env = () => (globalThis.process && process.env) || {};
 async function stripe(method, path, params) {
-  const key = process.env.STRIPE_SECRET_KEY_ETTORE_LIVE;
+  const key = env().STRIPE_SECRET_KEY_ETTORE_LIVE;
   if (!key) throw Object.assign(new Error("not_configured"), { status: 503 });
-  const res = await fetch(`https://api.stripe.com${path}${method === "GET" && params ? "?" + form(params) : ""}`, {
+  const res = await fetch("https://api.stripe.com" + path + (method === "GET" && params ? "?" + form(params) : ""), {
     method,
     headers: {
-      Authorization: `Bearer ${key}`,
+      Authorization: "Bearer " + key,
       "Content-Type": "application/x-www-form-urlencoded",
       "Stripe-Version": "2026-11-18.endive",
     },
@@ -65,38 +71,102 @@ async function stripe(method, path, params) {
   return data;
 }
 
+// Validates a bag from the browser: known slugs, allowed sizes, whole quantities. Same slug+size lines merge.
+export function cleanItems(raw) {
+  if (!Array.isArray(raw) || !raw.length) return { error: "empty_bag" };
+  const merged = new Map();
+  for (const x of raw) {
+    const slug = String(x?.slug || "");
+    const item = CATALOG[slug];
+    if (!item) return { error: "unknown_product" };
+    let size = "One size";
+    if (item.sizes) {
+      if (!item.sizes.includes(x.size)) return { error: "invalid_size" };
+      size = x.size;
+    }
+    const qty = Number(x.qty ?? x.quantity ?? 1);
+    if (!Number.isInteger(qty) || qty < 1 || qty > MAX_QTY) return { error: "invalid_quantity" };
+    const k = slug + "|" + size;
+    const prev = merged.get(k);
+    merged.set(k, { slug, size, qty: Math.min(MAX_QTY, (prev ? prev.qty : 0) + qty) });
+  }
+  const items = [...merged.values()];
+  if (items.length > MAX_LINES) return { error: "bag_too_large" };
+  const meta = JSON.stringify(items);
+  if (meta.length > 500) return { error: "bag_too_large" };
+  return { items, meta };
+}
+
+export function lineItems(items) {
+  const out = {};
+  items.forEach((it, i) => {
+    const c = CATALOG[it.slug];
+    out[i] = c.price
+      ? { price: c.price, quantity: it.qty }
+      : { price_data: { currency: "sek", unit_amount: c.sek * 100, product_data: { name: c.name } }, quantity: it.qty };
+  });
+  return out;
+}
+
+const cleanCode = (c) => String(c || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 40);
+// Looks up an active promotion code and its coupon. Returns null when the code does not exist or is inactive.
+async function findPromo(code) {
+  if (!code) return null;
+  const list = await stripe("GET", "/v1/promotion_codes", { code, active: "true", limit: 1 });
+  const pc = list?.data?.[0];
+  if (!pc) return null;
+  let coupon = pc.coupon || pc.promotion?.coupon || null;
+  if (typeof coupon === "string") coupon = await stripe("GET", "/v1/coupons/" + coupon);
+  if (!coupon || coupon.valid === false) return null;
+  return {
+    id: pc.id,
+    code: pc.code,
+    percent_off: coupon.percent_off || null,
+    amount_off: coupon.amount_off && String(coupon.currency).toLowerCase() === "sek" ? coupon.amount_off / 100 : null,
+    minimum: pc.restrictions?.minimum_amount ? pc.restrictions.minimum_amount / 100 : null,
+  };
+}
+
 export default async (req) => {
   const origin = req.headers.get("origin");
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
   if (origin && origin !== ORIGIN) return json(403, { error: "origin_not_allowed" });
   try {
     if (req.method === "GET") {
-      if (new URL(req.url).searchParams.has("health")) {
-        return json(200, { ready: Boolean(process.env.STRIPE_SECRET_KEY_ETTORE_LIVE) });
+      const q = new URL(req.url).searchParams;
+      if (q.has("health")) {
+        // multi + promo tell the site this backend takes a whole bag and discount codes.
+        return json(200, { ready: Boolean(env().STRIPE_SECRET_KEY_ETTORE_LIVE), multi: true, promo: true });
+      }
+      if (q.has("promo")) {
+        const code = cleanCode(q.get("promo"));
+        const p = code ? await findPromo(code) : null;
+        if (!p) return json(200, { valid: false });
+        const { id, ...pub } = p;
+        return json(200, { valid: true, ...pub });
       }
       // Session status for the thanks page: returns only status + email.
-      const id = new URL(req.url).searchParams.get("session_id") || "";
-      if (!/^cs_live_[A-Za-z0-9]+$/.test(id)) return json(400, { error: "bad_session" });
-      const s = await stripe("GET", `/v1/checkout/sessions/${id}`);
+      const id = q.get("session_id") || "";
+      if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(id)) return json(400, { error: "bad_session" });
+      const s = await stripe("GET", "/v1/checkout/sessions/" + id);
       return json(200, { status: s.status, payment_status: s.payment_status, email: s.customer_details?.email || null });
     }
     if (req.method !== "POST") return json(405, { error: "method_not_allowed" });
     if (origin !== ORIGIN) return json(403, { error: "origin_not_allowed" });
     let body = {};
     try { body = await req.json(); } catch { return json(400, { error: "bad_json" }); }
-    const item = CATALOG[body.slug];
-    if (!item) return json(400, { error: "unknown_product" });
-    let size = null;
-    if (item.sizes) {
-      if (!item.sizes.includes(body.size)) return json(400, { error: "invalid_size" });
-      size = body.size;
-    }
-    const meta = { slug: body.slug, size: size || "One size" };
+    // Bag: { items: [{slug, size, qty}], promo? }. Single piece (older pages): { slug, size }.
+    const raw = Array.isArray(body.items) ? body.items : [{ slug: body.slug, size: body.size, qty: 1 }];
+    const bag = cleanItems(raw);
+    if (bag.error) return json(400, { error: bag.error });
+    const items = bag.items;
+    const single = items.length === 1 && items[0].qty === 1;
+    const meta = single ? { slug: items[0].slug, size: items[0].size, items: bag.meta } : { items: bag.meta };
     const params = {
       ui_mode: "embedded_page",
       mode: "payment",
       integration_identifier: INTEGRATION_ID,
-      line_items: { 0: { price: item.price, quantity: 1 } },
+      line_items: lineItems(items),
       shipping_address_collection: { allowed_countries: Object.fromEntries(COUNTRIES.map((c, i) => [i, c])) },
       shipping_options: { 0: { shipping_rate_data: {
         type: "fixed_amount", display_name: "Complimentary shipping",
@@ -105,9 +175,13 @@ export default async (req) => {
       phone_number_collection: { enabled: true },
       billing_address_collection: "auto",
       metadata: meta,
-      payment_intent_data: { metadata: meta, description: `${body.slug} / ${meta.size}` },
-      return_url: `${SITE}?session_id={CHECKOUT_SESSION_ID}#/thanks`,
+      payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
+      return_url: SITE + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
     };
+    // A code applied in the bag is checked again here; otherwise Checkout shows its own code field.
+    const promo = body.promo ? await findPromo(cleanCode(body.promo)) : null;
+    if (promo) params.discounts = { 0: { promotion_code: promo.id } };
+    else params.allow_promotion_codes = true;
     const session = await stripe("POST", "/v1/checkout/sessions", params);
     return json(200, { clientSecret: session.client_secret });
   } catch (e) {
