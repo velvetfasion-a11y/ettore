@@ -208,4 +208,44 @@ for (const r of indexable) {
 sm.push("</urlset>", "");
 fs.writeFileSync(path.join(DIR, "sitemap.xml"), sm.join("\n"));
 fs.writeFileSync(path.join(DIR, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");
+// ---------- Google Merchant Center feed (products.xml) ----------
+// One item per size (item_group_id = the piece), same prices, images and links as the site. Shipping and tax are set in Merchant Center.
+const GPC = { tops: "212", bottoms: "204", accessories: "173" };
+const gpcFor = (p) => /tote/.test(p.slug) ? "6551" : /jacket/.test(p.slug) ? "5598" : GPC[p.category] || "1604";
+const GENDER = { women: "female", men: "male", all: "unisex" };
+const items = [];
+for (const p of products.filter((x) => x.price)) {
+  const images = (p.images && p.images.length ? p.images : [p.thumb]).filter(Boolean);
+  const buyable = p.status !== "coming-soon";
+  const desc = (p.summary || p.description || p.name).replace(/\s+/g, " ").trim();
+  const apparel = p.category !== "accessories";
+  for (const size of (p.sizes && p.sizes.length ? p.sizes : [null])) {
+    const one = !size || /one size/i.test(size);
+    const t = (k, v) => v ? "      <g:" + k + ">" + esc(v) + "</g:" + k + ">" : "";
+    items.push([
+      "    <item>",
+      t("id", p.slug + (one ? "" : "-" + size.toLowerCase())),
+      t("item_group_id", p.slug),
+      "      <title>" + esc(p.name + ", " + p.colour + (one ? "" : ", " + size)) + "</title>",
+      "      <description>" + esc(desc) + "</description>",
+      "      <link>" + esc(abs("product/" + p.slug + "/")) + "</link>",
+      t("image_link", abs(images[0])),
+      ...images.slice(1, 10).map((i) => t("additional_image_link", abs(i))),
+      t("price", p.price + ".00 " + (p.currency || "SEK")),
+      t("availability", buyable ? "in_stock" : "preorder"),
+      t("brand", "ETTORE"),
+      t("condition", "new"),
+      t("identifier_exists", "no"),
+      t("color", p.colour),
+      one ? "" : t("size", size),
+      t("gender", GENDER[p.audience] || "unisex"),
+      t("age_group", "adult"),
+      t("google_product_category", gpcFor(p)),
+      t("product_type", "Apparel > " + catLabel(p.category)),
+      "    </item>",
+    ].filter(Boolean).join("\n"));
+  }
+}
+fs.writeFileSync(path.join(DIR, "products.xml"), ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>", "<rss version=\"2.0\" xmlns:g=\"http://base.google.com/ns/1.0\">", "  <channel>", "    <title>ETTORE</title>", "    <link>" + SITE + "</link>", "    <description>ETTORE products</description>", ...items, "  </channel>", "</rss>", ""].join("\n"));
+console.log("feed items: " + items.length);
 console.log("pages written: " + routes.length + " (+404.html); in sitemap: " + indexable.length + " (" + indexable.filter((r) => r.type === "product").length + " products)");
