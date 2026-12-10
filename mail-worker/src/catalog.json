@@ -1,0 +1,170 @@
+{
+ "sculpt-shoulder": {
+  "name": "Portofino Polo",
+  "colour": "Ivory",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/portofino-polo-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sculpt-shoulder/",
+  "fabric": "100% organic cotton piqué, 240 g/m²"
+ },
+ "curve-quarter-zip": {
+  "name": "Bellagio Quarter-Zip",
+  "colour": "Cocoa",
+  "price": 2490,
+  "image": "https://ettorehouse.com/assets/products/curve-quarter-zip-sm.jpg",
+  "url": "https://ettorehouse.com/product/curve-quarter-zip/",
+  "fabric": "80% cotton, 20% polyester midweight fleece (about 290 g/m²), cocoa"
+ },
+ "pleat-trouser": {
+  "name": "Capri Sweatpant",
+  "colour": "Ivory",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/capri-sweatpant-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pleat-trouser/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-cap": {
+  "name": "Cortina Beanie",
+  "colour": "Ivory",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/cortina-beanie-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-cap/",
+  "fabric": "100% acrylic, mid-weight rib knit"
+ },
+ "wordmark-tee-latte": {
+  "name": "Positano Tee",
+  "colour": "Latte",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/positano-tee-latte-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-tee-latte/",
+  "fabric": "100% organic cotton, loose-knit single jersey, 215 g/m²"
+ },
+ "wordmark-tee-natural-raw": {
+  "name": "Positano Tee",
+  "colour": "Natural Raw",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/positano-tee-natural-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-tee-natural-raw/",
+  "fabric": "100% organic cotton, loose-knit single jersey, 215 g/m²"
+ },
+ "wordmark-cap-espresso": {
+  "name": "Siena Cap",
+  "colour": "Espresso",
+  "price": 590,
+  "image": "https://ettorehouse.com/assets/products/wordmark-cap-espresso-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-cap-espresso/",
+  "fabric": "Washed pigment-dyed cotton"
+ },
+ "signature-sweatpants-latte": {
+  "name": "Capri Sweatpant",
+  "colour": "Latte",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/signature-sweatpants-latte-sm.jpg",
+  "url": "https://ettorehouse.com/product/signature-sweatpants-latte/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-zip-jacket-desert-dust": {
+  "name": "Verona Zip Jacket",
+  "colour": "Desert Dust",
+  "price": 2490,
+  "image": "https://ettorehouse.com/assets/products/verona-zip-jacket-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-zip-jacket-desert-dust/",
+  "fabric": "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²"
+ },
+ "monogram-quarter-zip-desert-dust": {
+  "name": "Como Quarter-Zip",
+  "colour": "Desert Dust",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/monogram-quarter-zip-desert-dust-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-quarter-zip-desert-dust/",
+  "fabric": "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²"
+ },
+ "cropped-zip-hoodie-coffee": {
+  "name": "Ravello Cropped Zip",
+  "colour": "Coffee",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/cropped-zip-hoodie-coffee-sm.jpg",
+  "url": "https://ettorehouse.com/product/cropped-zip-hoodie-coffee/",
+  "fabric": ""
+ },
+ "monogram-crewneck-natural-raw": {
+  "name": "Amalfi Crewneck",
+  "colour": "Natural Raw",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/amalfi-crewneck-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-crewneck-natural-raw/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-crewneck-latte": {
+  "name": "Amalfi Crewneck",
+  "colour": "Latte",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/monogram-crewneck-latte-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-crewneck-latte/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-crewneck-desert-dust": {
+  "name": "Amalfi Crewneck",
+  "colour": "Desert Dust",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/monogram-crewneck-desert-dust-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-crewneck-desert-dust/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-crewneck-heritage-brown": {
+  "name": "Amalfi Crewneck",
+  "colour": "Heritage Brown",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/monogram-crewneck-heritage-brown-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-crewneck-heritage-brown/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-hoodie-natural-raw": {
+  "name": "Milano Hoodie",
+  "colour": "Natural Raw",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/monogram-hoodie-natural-raw-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-hoodie-natural-raw/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-hoodie-latte": {
+  "name": "Milano Hoodie",
+  "colour": "Latte",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/monogram-hoodie-latte-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-hoodie-latte/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-hoodie-desert-dust": {
+  "name": "Milano Hoodie",
+  "colour": "Desert Dust",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/milano-hoodie-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-hoodie-desert-dust/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-hoodie-heritage-brown": {
+  "name": "Milano Hoodie",
+  "colour": "Heritage Brown",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/monogram-hoodie-heritage-brown-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-hoodie-heritage-brown/",
+  "fabric": "100% organic cotton, brushed, 350 g/m²"
+ },
+ "monogram-cap-ivory": {
+  "name": "Lucca Cap",
+  "colour": "Ivory",
+  "price": null,
+  "image": "https://ettorehouse.com/assets/products/monogram-cap-ivory-sm.jpg",
+  "url": "https://ettorehouse.com/product/monogram-cap-ivory/",
+  "fabric": ""
+ },
+ "signature-tote-natural": {
+  "name": "Firenze Tote",
+  "colour": "Natural",
+  "price": 690,
+  "image": "https://ettorehouse.com/assets/products/signature-tote-natural-sm.jpg",
+  "url": "https://ettorehouse.com/product/signature-tote-natural/",
+  "fabric": "100% certified organic cotton canvas, 305 g/m², natural"
+ }
+}

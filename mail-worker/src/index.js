@@ -1,0 +1,239 @@
+// ettore-mail: every customer email for ETTORE, sent through Resend from "ETTORE <hello@ettorehouse.com>".
+//   POST /stripe/webhook   Stripe-signed: checkout.session.completed / async_payment_succeeded -> order confirmation,
+//                          checkout.session.expired -> abandoned checkout (consent only), charge.refunded -> refund / cancellation
+//   POST /printify/webhook Printify-signed (X-Pfy-Signature): order:sent-to-production, order:shipment:created, order:shipment:delivered
+//   cron (every 10 min)    retries unsent mail; sends care guide (+5d), review request (+10d), win-back (+150d) after delivery
+//   POST /admin/simulate   (Bearer ADMIN_TOKEN) sends any email type with sample data to an @ettorehouse.com address
+// This worker never creates or changes a Printify order. Nothing is sent without RESEND_API_KEY: rows wait as "pending".
+import * as T from "./templates.js";
+import { orderFromSession, shipmentInfo } from "./order.js";
+import { sampleSession } from "./fixture.js";
+
+const json = (status, body) => new Response(JSON.stringify(body, null, 2), { status, headers: { "content-type": "application/json" } });
+const MARKETING = new Set(["abandoned", "review", "winback", "backinstock"]); // need a consenting, not-unsubscribed List signup
+const nowSql = (ms = 0) => new Date(Date.now() + ms).toISOString().replace("T", " ").slice(0, 19);
+const isoOf = (sql) => (sql ? String(sql).replace(" ", "T") + (String(sql).endsWith("Z") ? "" : "Z") : new Date().toISOString());
+const DAY = 86400000;
+const vars = (env) => ({ orgNo: env.ORG_NO || "", vatNo: env.VAT_NO || "" });
+
+// ---------- signatures ----------
+async function hmacHex(secret, msg) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return [...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(msg)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+const safeEqual = (a, b) => { if (a.length !== b.length) return false; let r = 0; for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i); return r === 0; };
+export async function verifyStripe(raw, header, secret, tol = 300, now = Date.now()) {
+  if (!header || !secret) return false;
+  const t = Number((header.split(",").find((x) => x.trim().startsWith("t=")) || "").trim().slice(2));
+  const sigs = header.split(",").filter((x) => x.trim().startsWith("v1=")).map((x) => x.trim().slice(3));
+  if (!t || !sigs.length || Math.abs(now / 1000 - t) > tol) return false;
+  const exp = await hmacHex(secret, t + "." + raw);
+  return sigs.some((s) => safeEqual(s, exp));
+}
+export async function verifyPrintify(raw, header, secret) {
+  if (!header || !secret) return false;
+  return safeEqual(header.trim().replace(/^sha256=/i, "").toLowerCase(), await hmacHex(secret, raw));
+}
+
+// ---------- render ----------
+export function render(ctx, unsub, v) {
+  const o = ctx.order;
+  switch (ctx.kind) {
+    case "confirmation": return T.orderConfirmation(o, v);
+    case "production": return T.inProduction(o, v);
+    case "shipped": return T.shipped(o, ctx.shipment, v);
+    case "delivered": return T.delivered(o, { deliveredAt: ctx.deliveredAt }, v);
+    case "refund": return T.refund({ order: o, amount: ctx.amount, cancelled: ctx.cancelled }, v);
+    case "abandoned": return T.abandonedCheckout(o, unsub, v);
+    case "care": return T.careGuide(o, unsub, v);
+    case "review": return T.reviewRequest(o, unsub, v);
+    case "winback": return T.winBack(o, unsub, v);
+    case "backinstock": return T.backInStock(ctx.back, unsub, v);
+    default: throw new Error("unknown_kind " + ctx.kind);
+  }
+}
+
+// ---------- queue + send ----------
+async function enqueue(env, key, ctx, to) {
+  const r = await env.DB.prepare("INSERT OR IGNORE INTO mail_log (key, kind, session_id, to_email, status, attempts, ctx, created_at, updated_at) VALUES (?1,?2,?3,?4,'pending',0,?5,?6,?6)")
+    .bind(key, ctx.kind, ctx.order?.sessionId || null, String(to).toLowerCase(), JSON.stringify(ctx), nowSql()).run();
+  return r.meta.changes === 1;
+}
+async function setStatus(env, key, status, extra = {}) {
+  await env.DB.prepare("UPDATE mail_log SET status=?2, error=?3, resend_id=COALESCE(?4,resend_id), sent_at=?5, updated_at=?6 WHERE key=?1").bind(key, status, extra.error || null, extra.id || null, extra.sent ? nowSql() : null, nowSql()).run();
+}
+export async function attempt(env, key) {
+  const row = await env.DB.prepare("SELECT * FROM mail_log WHERE key=?1").bind(key).first();
+  if (!row || !["pending", "failed"].includes(row.status) || row.attempts >= 5) return row ? row.status : "missing";
+  if (!env.RESEND_API_KEY) return "pending:no_sender"; // wait until the key exists; the cron picks it up
+  const ctx = JSON.parse(row.ctx), v = vars(env);
+  let unsub = "mailto:" + T.REPLY_TO + "?subject=Unsubscribe";
+  if (!ctx.sim && (MARKETING.has(ctx.kind) || ctx.kind === "care")) {
+    const c = await env.DB.prepare("SELECT token, unsubscribed_at FROM list_signups WHERE email=?1").bind(row.to_email).first();
+    if (c && c.unsubscribed_at) { await setStatus(env, key, "skipped", { error: "unsubscribed" }); return "skipped"; }
+    if (MARKETING.has(ctx.kind) && !c) { await setStatus(env, key, "skipped", { error: "no_consent" }); return "skipped"; }
+    if (c) unsub = (env.LIST_BASE || "https://list.ettorehouse.com") + "/unsubscribe?t=" + c.token;
+  } else if (ctx.sim) unsub = (env.LIST_BASE || "https://list.ettorehouse.com") + "/unsubscribe?t=preview";
+  const claimed = await env.DB.prepare("UPDATE mail_log SET status='sending', attempts=attempts+1, updated_at=?2 WHERE key=?1 AND status IN ('pending','failed')").bind(key, nowSql()).run();
+  if (!claimed.meta.changes) return "busy";
+  try {
+    const m = render(ctx, unsub, v);
+    const headers = {};
+    if (MARKETING.has(ctx.kind) || ctx.kind === "care") { headers["List-Unsubscribe"] = "<" + unsub + ">"; if (unsub.startsWith("http")) headers["List-Unsubscribe-Post"] = "List-Unsubscribe=One-Click"; }
+    const res = await fetch("https://api.resend.com/emails", { method: "POST", headers: { authorization: "Bearer " + env.RESEND_API_KEY, "content-type": "application/json", "idempotency-key": key.slice(0, 250) },
+      body: JSON.stringify({ from: T.FROM, to: [row.to_email], reply_to: T.REPLY_TO, subject: (ctx.sim ? "[Test] " : "") + m.subject, html: m.html, text: m.text, headers }) });
+    const body = await res.text();
+    if (!res.ok) throw new Error("resend_" + res.status + " " + body.slice(0, 200));
+    let id = null; try { id = JSON.parse(body).id; } catch {}
+    await setStatus(env, key, "sent", { id, sent: true });
+    return "sent";
+  } catch (e) {
+    await setStatus(env, key, "failed", { error: String(e.message || e).slice(0, 300) });
+    return "failed";
+  }
+}
+const sendAsync = (ctx_, env, key) => ctx_.waitUntil(attempt(env, key).catch((e) => console.error("attempt", key, e.message)));
+
+// ---------- orders ----------
+const loadOrder = async (env, sid) => { const r = await env.DB.prepare("SELECT * FROM mail_orders WHERE session_id=?1").bind(sid).first(); return r ? { row: r, order: JSON.parse(r.order_json) } : null; };
+async function sessionForPrintify(env, pid, event) {
+  const r = await env.DB.prepare("SELECT session_id FROM fulfil_orders WHERE printify_order_id=?1").bind(String(pid)).first().catch(() => null);
+  if (r) return { sid: r.session_id };
+  if (env.PRINTIFY_API_TOKEN) {
+    const res = await fetch("https://api.printify.com/v1/shops/" + (env.PRINTIFY_SHOP_ID || event.resource?.data?.shop_id) + "/orders/" + pid + ".json", { headers: { authorization: "Bearer " + env.PRINTIFY_API_TOKEN, "user-agent": "ETTORE-mail" } });
+    if (res.ok) { const o = await res.json(); return { sid: o.external_id, printify: o }; }
+  }
+  return null;
+}
+
+async function handleStripe(env, ctx_, event) {
+  const obj = event.data?.object || {};
+  if (event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") {
+    if (obj.payment_status !== "paid") return { waiting: obj.payment_status };
+    const order = orderFromSession(obj);
+    if (!order.email) return { skipped: "no_email" };
+    await env.DB.prepare("INSERT OR IGNORE INTO mail_orders (session_id, payment_intent, email, order_json, created_at, updated_at) VALUES (?1,?2,?3,?4,?5,?5)").bind(order.sessionId, order.paymentIntent, order.email.toLowerCase(), JSON.stringify(order), nowSql()).run();
+    const key = "confirmation:" + order.sessionId;
+    await enqueue(env, key, { kind: "confirmation", order }, order.email);
+    sendAsync(ctx_, env, key);
+    return { queued: key };
+  }
+  if (event.type === "checkout.session.expired") {
+    const order = orderFromSession(obj);
+    if (!order.email || !order.items.length) return { skipped: "no_email_or_items" };
+    const bought = await env.DB.prepare("SELECT 1 AS x FROM mail_orders WHERE email=?1 AND created_at > ?2").bind(order.email.toLowerCase(), nowSql(-DAY * 2)).first();
+    if (bought) return { skipped: "bought_since" };
+    const key = "abandoned:" + order.sessionId;
+    await enqueue(env, key, { kind: "abandoned", order }, order.email);
+    sendAsync(ctx_, env, key);
+    return { queued: key, note: "sent only if the address is a consenting List signup" };
+  }
+  if (event.type === "charge.refunded") {
+    const f = obj.payment_intent ? await env.DB.prepare("SELECT * FROM mail_orders WHERE payment_intent=?1").bind(typeof obj.payment_intent === "string" ? obj.payment_intent : obj.payment_intent.id).first() : null;
+    if (!f) return { skipped: "unknown_payment" };
+    const order = JSON.parse(f.order_json);
+    const prev = Number(event.data?.previous_attributes?.amount_refunded || 0);
+    const delta = (Number(obj.amount_refunded) - prev) / 100;
+    if (!(delta > 0)) return { skipped: "no_amount" };
+    await env.DB.prepare("UPDATE mail_orders SET refunded_cents=?2, updated_at=?3 WHERE session_id=?1").bind(f.session_id, Number(obj.amount_refunded) || 0, nowSql()).run();
+    const key = "refund:" + obj.id + ":" + obj.amount_refunded;
+    await enqueue(env, key, { kind: "refund", order, amount: delta, cancelled: obj.refunded === true && !f.shipped_at }, order.email);
+    sendAsync(ctx_, env, key);
+    return { queued: key };
+  }
+  return { ignored: event.type };
+}
+
+async function handlePrintify(env, ctx_, event) {
+  const type = event.type, rid = event.resource?.id, data = event.resource?.data || {};
+  if (!["order:sent-to-production", "order:shipment:created", "order:shipment:delivered"].includes(type)) return { ignored: type };
+  const found = await sessionForPrintify(env, rid, event);
+  const mo = found && (await loadOrder(env, found.sid));
+  if (!mo) return { skipped: "order_not_in_mail_db", printify_order: rid }; // e.g. placed before this worker existed
+  const { order, row } = mo;
+  if (type === "order:sent-to-production") {
+    const key = "production:" + order.sessionId;
+    await enqueue(env, key, { kind: "production", order }, order.email); sendAsync(ctx_, env, key); return { queued: key };
+  }
+  if (type === "order:shipment:created") {
+    let carrier = data.carrier?.code || data.carrier?.name, number = data.carrier?.tracking_number;
+    if (!number) { // fall back to the order's shipments list (we use only carrier + number, never Printify's own url)
+      const po = found.printify || (await (await fetch("https://api.printify.com/v1/shops/" + env.PRINTIFY_SHOP_ID + "/orders/" + rid + ".json", { headers: { authorization: "Bearer " + env.PRINTIFY_API_TOKEN, "user-agent": "ETTORE-mail" } })).json().catch(() => ({})));
+      const sh = (po.shipments || []).slice(-1)[0]; if (sh) { carrier = sh.carrier; number = sh.number; }
+    }
+    if (!number) return { skipped: "no_tracking_number" };
+    await env.DB.prepare("UPDATE mail_orders SET shipped_at=COALESCE(shipped_at,?2), updated_at=?2 WHERE session_id=?1").bind(order.sessionId, nowSql()).run();
+    const key = "shipped:" + order.sessionId + ":" + number;
+    await enqueue(env, key, { kind: "shipped", order, shipment: shipmentInfo(carrier, number) }, order.email); sendAsync(ctx_, env, key); return { queued: key };
+  }
+  const when = data.delivered_at ? nowSql(new Date(data.delivered_at).getTime() - Date.now()) : nowSql();
+  await env.DB.prepare("UPDATE mail_orders SET delivered_at=COALESCE(delivered_at,?2), updated_at=?2 WHERE session_id=?1").bind(order.sessionId, when).run();
+  const key = "delivered:" + order.sessionId;
+  await enqueue(env, key, { kind: "delivered", order, deliveredAt: isoOf(row.delivered_at || when) }, order.email); sendAsync(ctx_, env, key); return { queued: key };
+}
+
+// ---------- cron ----------
+async function lifecycle(env) {
+  const REF = "COALESCE(delivered_at, datetime(shipped_at,'+7 days'))";
+  const plans = [
+    ["care", "SELECT * FROM mail_orders WHERE refunded_cents=0 AND " + REF + " <= ?1 AND " + REF + " > ?2 AND NOT EXISTS (SELECT 1 FROM mail_log WHERE key='care:'||session_id) LIMIT 20", nowSql(-5 * DAY), nowSql(-45 * DAY)],
+    ["review", "SELECT * FROM mail_orders WHERE refunded_cents=0 AND " + REF + " <= ?1 AND " + REF + " > ?2 AND NOT EXISTS (SELECT 1 FROM mail_log WHERE key='review:'||session_id) LIMIT 20", nowSql(-10 * DAY), nowSql(-45 * DAY)],
+    ["winback", "SELECT * FROM mail_orders m WHERE refunded_cents=0 AND " + REF + " <= ?1 AND " + REF + " > ?2 AND NOT EXISTS (SELECT 1 FROM mail_orders n WHERE n.email=m.email AND n.created_at>m.created_at) AND NOT EXISTS (SELECT 1 FROM mail_log WHERE key='winback:'||session_id) LIMIT 20", nowSql(-150 * DAY), nowSql(-210 * DAY)],
+  ];
+  const out = {};
+  for (const [kind, sql, a, b] of plans) {
+    const rows = await env.DB.prepare(sql).bind(a, b).all();
+    for (const r of rows.results) {
+      const key = kind + ":" + r.session_id;
+      await enqueue(env, key, { kind, order: JSON.parse(r.order_json) }, r.email);
+      const res = await attempt(env, key);
+      out[res] = (out[res] || 0) + 1;
+    }
+  }
+  return out;
+}
+async function sweep(env) {
+  await env.DB.prepare("UPDATE mail_log SET status='failed', updated_at=?1 WHERE status='sending' AND updated_at < ?2").bind(nowSql(), nowSql(-10 * 60000)).run();
+  const rows = await env.DB.prepare("SELECT key FROM mail_log WHERE status IN ('pending','failed') AND attempts<5 AND created_at > ?1 ORDER BY created_at LIMIT 25").bind(nowSql(-3 * DAY)).all();
+  for (const r of rows.results) await attempt(env, r.key);
+}
+
+export default {
+  async fetch(request, env, ctx_) {
+    const url = new URL(request.url);
+    if (url.pathname === "/health") return json(200, { ok: true, sender: env.RESEND_API_KEY ? "resend" : "none (emails wait as pending)", stripe_webhook_secret: Boolean(env.STRIPE_WEBHOOK_SECRET), printify_webhook_secret: Boolean(env.PRINTIFY_WEBHOOK_SECRET), org_no: Boolean(env.ORG_NO), vat_no: Boolean(env.VAT_NO) });
+    const admin = env.ADMIN_TOKEN && request.headers.get("authorization") === "Bearer " + env.ADMIN_TOKEN;
+    if (url.pathname === "/admin/log") {
+      if (!admin) return json(401, { error: "unauthorized" });
+      return json(200, (await env.DB.prepare("SELECT key, kind, to_email, status, attempts, error, created_at, sent_at FROM mail_log ORDER BY created_at DESC LIMIT 40").all()).results);
+    }
+    if (url.pathname === "/admin/simulate" && request.method === "POST") {
+      if (!admin) return json(401, { error: "unauthorized" });
+      const b = await request.json().catch(() => ({}));
+      const to = String(b.to || "").toLowerCase();
+      if (!/^[^\s@]+@ettorehouse\.com$/.test(to)) return json(400, { error: "to must be an @ettorehouse.com address" });
+      const order = orderFromSession(sampleSession({ customer_details: { ...sampleSession().customer_details, email: to } }));
+      const kinds = {
+        confirmation: { kind: "confirmation", order }, production: { kind: "production", order },
+        shipped: { kind: "shipped", order, shipment: shipmentInfo("postnord", "00000000000000000") },
+        delivered: { kind: "delivered", order, deliveredAt: new Date().toISOString() }, refund: { kind: "refund", order, amount: order.total, cancelled: false },
+        abandoned: { kind: "abandoned", order }, care: { kind: "care", order }, review: { kind: "review", order }, winback: { kind: "winback", order },
+        backinstock: { kind: "backinstock", back: { item: order.items[0] } },
+      };
+      const c = kinds[b.kind]; if (!c) return json(400, { error: "kind must be one of " + Object.keys(kinds).join(", ") });
+      const key = "sim:" + b.kind + ":" + crypto.randomUUID();
+      await enqueue(env, key, { ...c, sim: true }, to);
+      return json(200, { key, result: await attempt(env, key) });
+    }
+    if (request.method !== "POST" || !["/stripe/webhook", "/printify/webhook"].includes(url.pathname)) return json(404, { error: "not_found" });
+    const raw = await request.text();
+    let event; 
+    if (url.pathname === "/stripe/webhook") {
+      if (!(await verifyStripe(raw, request.headers.get("stripe-signature"), env.STRIPE_WEBHOOK_SECRET))) return json(400, { error: "bad_signature" });
+    } else if (!(await verifyPrintify(raw, request.headers.get("x-pfy-signature"), env.PRINTIFY_WEBHOOK_SECRET))) return json(400, { error: "bad_signature" });
+    try { event = JSON.parse(raw); } catch { return json(400, { error: "bad_json" }); }
+    try { return json(200, url.pathname === "/stripe/webhook" ? await handleStripe(env, ctx_, event) : await handlePrintify(env, ctx_, event)); }
+    catch (e) { console.error("webhook", url.pathname, e.message); return json(500, { error: "internal" }); } // Stripe/Printify retry
+  },
+  async scheduled(event, env, ctx_) { await sweep(env); await lifecycle(env); },
+};

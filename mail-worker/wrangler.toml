@@ -1,0 +1,19 @@
+name = "ettore-mail"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PRINTIFY_SHOP_ID = "30049435"
+LIST_BASE = "https://list.ettorehouse.com"
+ORG_NO = ""   # organisation number: shown in the footer of every email once filled in
+VAT_NO = ""   # EU VAT number (SE...01): shown in the footer once filled in
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ettore-fulfil"   # shared D1: reads fulfil_orders + list_signups, owns mail_orders + mail_log
+database_id = "0487a88e-13bd-4508-a38e-6a3111e61de6"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+# Secrets (never commit): RESEND_API_KEY, STRIPE_WEBHOOK_SECRET (its own endpoint), PRINTIFY_WEBHOOK_SECRET, PRINTIFY_API_TOKEN, ADMIN_TOKEN
