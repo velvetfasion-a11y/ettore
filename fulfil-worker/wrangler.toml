@@ -4,7 +4,7 @@ compatibility_date = "2026-12-01"
 
 [vars]
 PRINTIFY_SHOP_ID = "30049435"
-SEND_TO_PRODUCTION = "false"   # orders stay as Printify drafts until this is "true"
+SEND_TO_PRODUCTION = "true"    # live orders are sent to Printify production; test-mode (livemode=false) events stay drafts
 DRY_RUN = "false"
 
 [[d1_databases]]

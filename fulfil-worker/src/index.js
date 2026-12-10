@@ -138,7 +138,15 @@ const record = (env, id, fields) => env.DB.prepare(
 ).bind(id, fields.status, fields.printify_order_id || null, JSON.stringify(fields.items || []), JSON.stringify(fields.unmapped || []), fields.error || null).run();
 
 // ---------- the flow ----------
-export async function fulfil(env, session, { dryRun = false } = {}) {
+// Production guard: the order is sent to production only when SEND_TO_PRODUCTION === "true" AND the
+// Stripe event (and the session) is live mode. Test-mode (livemode=false) events always stay drafts.
+export function productionAllowed(env, event) {
+  if (env.SEND_TO_PRODUCTION !== "true") return false;
+  if (!event || event.livemode !== true) return false;
+  if (event.data?.object?.livemode === false) return false;
+  return true;
+}
+export async function fulfil(env, session, { dryRun = false, allowProduction = false } = {}) {
   const items = itemsFromSession(session);
   const { printify: lineItems, unmapped } = mapItems(items);
   const order = lineItems.length ? buildOrder(session, lineItems) : null;
@@ -146,7 +154,8 @@ export async function fulfil(env, session, { dryRun = false } = {}) {
   if (dryRun || !order) return out;
   const created = await printify(env, "POST", `/shops/${env.PRINTIFY_SHOP_ID}/orders.json`, order);
   out.printify = { status: created.status, id: created.data?.id, error: created.ok ? undefined : created.data };
-  if (created.ok && env.SEND_TO_PRODUCTION === "true") {
+  out.production_allowed = Boolean(allowProduction);
+  if (created.ok && allowProduction) {
     const sent = await printify(env, "POST", `/shops/${env.PRINTIFY_SHOP_ID}/orders/${created.data.id}/send_to_production.json`);
     out.sent_to_production = sent.ok;
   }
@@ -157,7 +166,8 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === "GET" && url.pathname === "/health") {
-      return json(200, { ok: true, send_to_production: env.SEND_TO_PRODUCTION === "true", dry_run: env.DRY_RUN === "true",
+      return json(200, { ok: true, send_to_production: env.SEND_TO_PRODUCTION === "true",
+        test_mode_events: "draft only (never sent to production)", dry_run: env.DRY_RUN === "true",
         configured: { stripe_webhook_secret: Boolean(env.STRIPE_WEBHOOK_SECRET), printify_token: Boolean(env.PRINTIFY_API_TOKEN), shop: env.PRINTIFY_SHOP_ID } });
     }
     const admin = env.ADMIN_TOKEN && request.headers.get("authorization") === `Bearer ${env.ADMIN_TOKEN}`;
@@ -189,7 +199,8 @@ export default {
     if (!(await claim(env, session.id, event.type))) return json(200, { duplicate: session.id });
 
     try {
-      const out = await fulfil(env, session, { dryRun: env.DRY_RUN === "true" });
+      const allowProduction = productionAllowed(env, event);
+      const out = await fulfil(env, session, { dryRun: env.DRY_RUN === "true", allowProduction });
       if (out.unmapped.length) await alert(env, `items need manual ordering (not on Printify) for ${session.id}`, out.unmapped);
       if (out.printify && out.printify.error) {
         await record(env, session.id, { status: "failed", items: out.items, unmapped: out.unmapped, error: JSON.stringify(out.printify.error).slice(0, 2000) });

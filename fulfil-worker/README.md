@@ -6,7 +6,9 @@ Stripe `checkout.session.completed` / `checkout.session.async_payment_succeeded`
 - Stripe endpoint URL: `https://ettore-fulfil.velvetfasion.workers.dev/stripe/webhook`
 - D1 `ettore-fulfil` (table `fulfil_orders`, see schema.sql) gives idempotency per Stripe session id.
 - Orders are created as Printify drafts (`external_id` = Stripe session id, shipping_method 1).
-  `send_to_production` is only called when var `SEND_TO_PRODUCTION` is `"true"` (default `"false"`).
+  `send_to_production` is only called when var `SEND_TO_PRODUCTION` is `"true"` (set to `"true"` on
+  10 Dec 2026, approved by Julia) **and** the Stripe event is live mode (`event.livemode === true`,
+  and the session is not `livemode: false`). Test-mode events always stay Printify drafts.
 - Items not in `src/printify-map.json` are recorded as `manual_only` (Caspar/Shirtigo) and logged.
 
 ## Secrets (never commit)
