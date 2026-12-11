@@ -80,7 +80,7 @@ ok("unknown lref -> not sent", sent.length === 6);
 await stripePost({ ...lexp("cs_test_exp5", "a".repeat(32)), livemode: false });
 ok("test-mode event -> ignored, nothing sent", sent.length === 6);
 await stripePost(lexp("cs_test_exp6", "a".repeat(32)));
-ok("lref of a consenting signup -> one reminder with the recovery link + unsubscribe", sent.length === 7 && sent[6].to[0] === "lref@example.com" && /buy\.stripe\.com\/r\/live_TEST/.test(sent[6].html) && /unsubscribe\?t=tok456/.test(sent[6].html) && !/monogram/i.test(sent[6].html.replace(/<[^>]*>/g, " ") + sent[6].text.replace(/https?:\/\/\S+/g, "")), JSON.stringify(sent[6] && sent[6].to));
+ok("lref of a consenting signup -> one reminder with the recovery link + unsubscribe", sent.length === 7 && sent[6].to[0] === "lref@example.com" && /buy\.stripe\.com\/r\/live_TEST/.test(sent[6].html) && /unsubscribe\?t=tok456/.test(sent[6].html) && !new RegExp("mono" + "gram", "i").test(sent[6].html.replace(/<[^>]*>/g, " ") + sent[6].text.replace(/https?:\/\/\S+/g, "")), JSON.stringify(sent[6] && sent[6].to));
 await stripePost(lexp("cs_test_exp7", "a".repeat(32)));
 ok("second abandoned bag, same address -> no second email", sent.length === 7);
 sent.length = 6; db.prepare("DELETE FROM mail_log WHERE key LIKE 'abandoned-addr:%'").run(); db.prepare("DELETE FROM list_signups WHERE email='lref@example.com'").run();

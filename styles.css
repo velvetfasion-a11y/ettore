@@ -233,8 +233,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:.01em;line-heig
 .drawer{position:absolute;top:0;left:0;display:flex;flex-direction:column;height:100%;width:100%;max-width:24rem;background:#f6f1ea;padding:16px 24px;color:#3a2a22}
 .drawer-top{display:flex;align-items:center;justify-content:space-between}
 .drawer-mono{display:inline-block;width:2.25rem;height:1.5rem;background:#a68456;
-  -webkit-mask:url("assets/brand/monogram.png") center / contain no-repeat;
-  mask:url("assets/brand/monogram.png") center / contain no-repeat}
+  -webkit-mask:url("assets/brand/ee-mark.png") center / contain no-repeat;
+  mask:url("assets/brand/ee-mark.png") center / contain no-repeat}
 .drawer-close{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#3a2a22}
 .drawer-links{margin-top:40px;list-style:none}
 .drawer-links a{display:block;padding:8px 0;font-family:var(--serif);font-size:2.25rem;line-height:1.15;font-weight:400;color:#3a2a22}
@@ -925,7 +925,7 @@ h2,h3,.card h3,.look strong,.also h2,.section-head h2{font-family:var(--sans);fo
 .pdp-sticky button{height:44px;width:auto;flex:0 0 auto;padding:0 22px}
 @media(min-width:900px){.pdp-sticky{display:none}}
 
-/* Gold only on the monogram and the focus ring */
+/* Gold only on the ETTORE logo and the focus ring */
 :focus-visible{outline:1px solid #B08D57;outline-offset:3px}
 
 /* The List popup */

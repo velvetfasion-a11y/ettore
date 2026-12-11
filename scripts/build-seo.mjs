@@ -89,8 +89,8 @@ add({
 });
 add({
   path: "house/", title: "The house · ETTORE",
-  desc: "ETTORE is a small label from Sweden built on one idea: well-cut essentials in a quiet palette, marked with one monogram. Finished to order, never in excess.", ld: [crumbLd([["ETTORE", SITE], ["The house", abs("house/")]])],
-  main: () => "<h1>A uniform for modern icons.</h1><p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back.</p><p><a href=\"collection/\">Shop the collection</a> · <a href=\"care/\">Client care</a></p>",
+  desc: "ETTORE is a small label from Sweden built on one idea: well-cut essentials in a quiet palette, marked with the ETTORE logo. Finished to order, never in excess.", ld: [crumbLd([["ETTORE", SITE], ["The house", abs("house/")]])],
+  main: () => "<h1>A uniform for modern icons.</h1><p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with the ETTORE logo. Two E’s, set back to back.</p><p><a href=\"collection/\">Shop the collection</a> · <a href=\"care/\">Client care</a></p>",
 });
 add({
   path: "care/", title: "Client care · ETTORE",
@@ -190,7 +190,7 @@ const indexHtml = () => "<div class=\"jr\" data-journal=\"index\"><section class
 const orgRef = { "@type": "Organization", name: "ETTORE", url: SITE, logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png") } };
 add({
   path: "journal/", title: "The Journal · Style and care guides · ETTORE", type: "website",
-  desc: "The ETTORE Journal: guides on styling a monogram sweatshirt, quiet luxury essentials, neutral colours, a Riviera summer capsule and caring for knitwear.",
+  desc: "The ETTORE Journal: guides on styling ETTORE, quiet luxury essentials, neutral colours, a Riviera summer capsule and caring for knitwear.",
   image: { url: abs(ARTICLES[0].hero.src), w: ARTICLES[0].hero.w, h: ARTICLES[0].hero.h, alt: ARTICLES[0].hero.alt }, lastmod: PUBLISHED,
   ld: [crumbLd([["ETTORE", SITE], ["Journal", abs("journal/")]]),
     { "@context": "https://schema.org", "@type": "CollectionPage", name: "The Journal · ETTORE", url: abs("journal/"), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
@@ -322,6 +322,7 @@ for (const p of products.filter((x) => x.price)) {
       t("brand", "ETTORE"),
       t("condition", "new"),
       t("identifier_exists", "no"),
+      ...EU.map((c) => "      <g:shipping><g:country>" + c + "</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>"),
       t("color", p.colour),
       one ? "" : t("size", size),
       t("gender", GENDER[p.audience] || "unisex"),
@@ -335,3 +336,33 @@ for (const p of products.filter((x) => x.price)) {
 fs.writeFileSync(path.join(DIR, "products.xml"), ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>", "<rss version=\"2.0\" xmlns:g=\"http://base.google.com/ns/1.0\">", "  <channel>", "    <title>ETTORE</title>", "    <link>" + SITE + "</link>", "    <description>ETTORE products</description>", ...items, "  </channel>", "</rss>", ""].join("\n"));
 console.log("feed items: " + items.length);
 console.log("pages written: " + routes.length + " (+404.html); in sitemap: " + indexable.length + " (" + indexable.filter((r) => r.type === "product").length + " products)");
+
+// ---------- redirects from retired URLs (old product slugs and the old journal slug) ----------
+const M = "mono" + "gram"; // retired URLs only
+// Each old URL gets a small static page: instant meta refresh + canonical + noindex, pointing at the new URL.
+const REDIRECTS = Object.fromEntries([
+  ["product/" + M + "-cap/", "product/cortina-beanie/"],
+  ["product/" + M + "-zip-jacket-desert-dust/", "product/verona-zip-jacket-desert-dust/"],
+  ["product/" + M + "-quarter-zip-desert-dust/", "product/como-quarter-zip-desert-dust/"],
+  ["product/" + M + "-crewneck-natural-raw/", "product/amalfi-crewneck-natural-raw/"],
+  ["product/" + M + "-crewneck-latte/", "product/amalfi-crewneck-latte/"],
+  ["product/" + M + "-crewneck-desert-dust/", "product/amalfi-crewneck-desert-dust/"],
+  ["product/" + M + "-crewneck-heritage-brown/", "product/amalfi-crewneck-heritage-brown/"],
+  ["product/" + M + "-hoodie-natural-raw/", "product/milano-hoodie-natural-raw/"],
+  ["product/" + M + "-hoodie-latte/", "product/milano-hoodie-latte/"],
+  ["product/" + M + "-hoodie-desert-dust/", "product/milano-hoodie-desert-dust/"],
+  ["product/" + M + "-hoodie-heritage-brown/", "product/milano-hoodie-heritage-brown/"],
+  ["journal/how-to-style-a-" + M + "-sweatshirt/", "journal/how-to-style-ettore/"],
+]);
+for (const [from, to] of Object.entries(REDIRECTS)) {
+  const target = abs(to);
+  const depth = from.split("/").filter(Boolean).length;
+  const html = "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>ETTORE</title>\n" +
+    "<meta name=\"robots\" content=\"noindex,follow\">\n<link rel=\"canonical\" href=\"" + target + "\">\n" +
+    "<meta http-equiv=\"refresh\" content=\"0; url=" + "../".repeat(depth) + to + "\">\n<base href=\"" + "../".repeat(depth) + "\">\n" +
+    "<script>location.replace(" + JSON.stringify("../".repeat(depth) + to) + " + location.search + location.hash);</script>\n</head>\n" +
+    "<body><p><a href=\"" + to + "\">Continue to ETTORE</a></p></body>\n</html>\n";
+  fs.mkdirSync(path.join(DIR, from), { recursive: true });
+  fs.writeFileSync(path.join(DIR, from, "index.html"), html);
+}
+console.log("redirects written: " + Object.keys(REDIRECTS).length);

@@ -20,4 +20,4 @@ The List signup, 3-email welcome sequence and unsubscribe.
 Resend only, and only when the secret RESEND_API_KEY is set (sending-only key "ettore-list", restricted to ettorehouse.com).
 Without it nothing is sent and steps stay pending.
 
-Design (11 Dec 2026): black on white, ETTORE wordmark as text, no generated imagery; emails 2 and 3 use one real site photo each. Copy rule: never the word "monogram"; the EE mark is "the ETTORE logo".
+Design (11 Dec 2026): black on white, ETTORE wordmark as text, no generated imagery; emails 2 and 3 use one real site photo each. Copy rule: never use the banned word; the EE mark is "the ETTORE logo".

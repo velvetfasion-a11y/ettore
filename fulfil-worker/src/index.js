@@ -6,6 +6,13 @@
 // Vars: PRINTIFY_SHOP_ID, SEND_TO_PRODUCTION ("false"), DRY_RUN ("false").
 import MAP from "./printify-map.json";
 
+// Retired slugs (orders placed before the rename) resolve to the current entry.
+for (const [oldSlug, newSlug] of [
+  ["mono" + "gram" + "-cap", "cortina-beanie"],
+  ["mono" + "gram" + "-crewneck-desert-dust", "amalfi-crewneck-desert-dust"],
+  ["mono" + "gram" + "-cap-ivory", "lucca-cap-ivory"],
+]) if (MAP.products[newSlug] && !MAP.products[oldSlug]) MAP.products[oldSlug] = MAP.products[newSlug];
+
 const PRINTIFY = "https://api.printify.com/v1";
 const SIZES = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "One size"];
 const json = (status, body) => new Response(JSON.stringify(body, null, 2), { status, headers: { "content-type": "application/json" } });

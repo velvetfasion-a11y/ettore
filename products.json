@@ -41,17 +41,17 @@
       "audience": "women",
       "category": "tops",
       "price": 2290,
-      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram at the chest.",
+      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
       "details": [
         "100% organic cotton piqué, 240 g/m²",
         "Panel-washed fabric for a soft, stable finish",
         "Ribbed collar and cuffs, two-button placket, side slits",
-        "ETTORE monogram at the chest"
+        "ETTORE logo at the chest"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172215",
       "base_garment": "Stanley/Stella Prepster 2.0 polo",
-      "decoration": "House monogram at the chest",
+      "decoration": "ETTORE logo at the chest",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -66,7 +66,7 @@
         "assets/products/portofino-polo-ivory-front.jpg?v=5"
       ],
       "thumb": "assets/products/portofino-polo-ivory-front-sm.jpg?v=5",
-      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE monogram at the chest.",
+      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
       "fit": "Medium fit.",
@@ -79,17 +79,17 @@
       "audience": "women",
       "category": "tops",
       "price": 2490,
-      "summary": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
+      "summary": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
       "details": [
         "80% cotton, 20% polyester midweight fleece (about 290 g/m²), cocoa",
         "Gold-tone quarter zip",
         "Ribbed collar, cuff, and hem",
-        "Monogram printed at the chest"
+        "ETTORE logo at the chest"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b16d2359036a054c40c0339",
       "base_garment": "Independent Trading Co. quarter-zip pullover",
-      "decoration": "Monogram printed at the chest",
+      "decoration": "ETTORE logo at the chest",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -103,7 +103,7 @@
         "assets/products/curve-quarter-zip.jpg"
       ],
       "thumb": "assets/products/curve-quarter-zip-sm.jpg",
-      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the monogram at the chest.",
+      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05",
       "old_name": "Curve Quarter Zip"
     },
@@ -149,7 +149,7 @@
       "old_name": "Signature Sweatpants"
     },
     {
-      "slug": "monogram-cap",
+      "slug": "cortina-beanie",
       "name": "Cortina Beanie",
       "colour": "Ivory",
       "audience": "all",
@@ -158,19 +158,19 @@
       "sizes": [
         "One size"
       ],
-      "summary": "An ivory ribbed beanie. The monogram sits on the cuff.",
+      "summary": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
       "details": [
         "100% acrylic, mid-weight rib knit",
         "Ribbed knit",
         "Folded cuff",
-        "Monogram printed on the cuff",
+        "ETTORE logo on the cuff",
         "One size"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b1a87fcd547ab7e5e0a64a7",
       "base_garment": "AS Colour cuff beanie",
-      "decoration": "Monogram printed on the cuff",
-      "note": "Printify product 'ETTORE Cortina Beanie - Ivory' (unpublished draft, front cuff monogram).",
+      "decoration": "ETTORE logo on the cuff",
+      "note": "Printify product 'ETTORE Cortina Beanie - Ivory' (unpublished draft, front cuff logo).",
       "currency": "SEK",
       "status": "available",
       "signature": false,
@@ -178,7 +178,7 @@
         "assets/products/cortina-beanie-ivory-front.jpg?v=8"
       ],
       "thumb": "assets/products/cortina-beanie-ivory-front-sm.jpg?v=8",
-      "description": "An ivory ribbed beanie. The monogram sits on the cuff.",
+      "description": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
       "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
       "old_name": "Beanie"
     },
@@ -336,7 +336,7 @@
       "old_name": "Signature Sweatpants"
     },
     {
-      "slug": "monogram-zip-jacket-desert-dust",
+      "slug": "verona-zip-jacket-desert-dust",
       "name": "Verona Zip Jacket",
       "colour": "Desert Dust",
       "audience": "all",
@@ -344,9 +344,9 @@
       "supplier": "caspar",
       "supplier_product_id": "2172224",
       "base_garment": "Stanley/Stella Trailer 2.0 zip-through",
-      "decoration": "ETTORE monogram, left chest",
-      "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
-      "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown monogram on the chest.",
+      "decoration": "ETTORE logo, left chest",
+      "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
+      "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
       "images": [
         "assets/products/verona-zip-jacket-desert-dust-front.jpg?v=6"
       ],
@@ -367,15 +367,15 @@
         "Mock-neck collar and a full-length metal zip",
         "Welt pockets",
         "Ribbed cuffs and hem",
-        "ETTORE monogram on the left chest"
+        "ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
       "chart": "sweat280",
       "fit": "Medium fit.",
-      "old_name": "Monogram Zip Jacket"
+      "old_name": "Zip Jacket"
     },
     {
-      "slug": "monogram-quarter-zip-desert-dust",
+      "slug": "como-quarter-zip-desert-dust",
       "name": "Como Quarter-Zip",
       "colour": "Desert Dust",
       "audience": "all",
@@ -383,13 +383,13 @@
       "supplier": "caspar",
       "supplier_product_id": "2172217",
       "base_garment": "Stanley/Stella Trucker 2.0 quarter-zip",
-      "decoration": "ETTORE monogram, left chest",
-      "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE monogram on the left chest.",
-      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE monogram on the left chest.",
+      "decoration": "ETTORE logo, left chest",
+      "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
+      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-quarter-zip-desert-dust.jpg"
+        "assets/products/como-quarter-zip-desert-dust.jpg"
       ],
-      "thumb": "assets/products/monogram-quarter-zip-desert-dust-sm.jpg",
+      "thumb": "assets/products/como-quarter-zip-desert-dust-sm.jpg",
       "price": 2290,
       "currency": "SEK",
       "status": "available",
@@ -405,12 +405,12 @@
         "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
         "Mock-neck collar with a quarter zip",
         "Ribbed cuffs and hem",
-        "ETTORE monogram on the left chest"
+        "ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
       "chart": "sweat280",
       "fit": "Medium fit.",
-      "old_name": "Monogram Quarter-Zip"
+      "old_name": "Quarter-Zip"
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -421,9 +421,9 @@
       "supplier": "printify",
       "supplier_product_id": "6b1a8804d547ab7e5e0a64c8",
       "base_garment": "Lane Seven cropped zip hoodie (Printify)",
-      "decoration": "Gold ETTORE monogram, left chest (preview)",
-      "description": "A cropped zip hoodie in deep coffee with a gold monogram. Design preview.",
-      "summary": "A cropped zip hoodie in deep coffee with a gold monogram. Design preview.",
+      "decoration": "Gold ETTORE logo, left chest (preview)",
+      "description": "A cropped zip hoodie in deep coffee with a gold ETTORE logo. Design preview.",
+      "summary": "A cropped zip hoodie in deep coffee with a gold ETTORE logo. Design preview.",
       "images": [
         "assets/products/cropped-zip-hoodie-coffee.jpg"
       ],
@@ -446,7 +446,7 @@
       "old_name": "Cropped Zip Hoodie"
     },
     {
-      "slug": "monogram-crewneck-natural-raw",
+      "slug": "amalfi-crewneck-natural-raw",
       "name": "Amalfi Crewneck",
       "colour": "Natural Raw",
       "audience": "all",
@@ -454,9 +454,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
         "assets/products/amalfi-crewneck-natural-raw-front.jpg?v=7",
         "assets/products/amalfi-crewneck-natural-raw-detail.jpg?v=7"
@@ -476,15 +476,15 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Crewneck"
+      "old_name": "Crewneck"
     },
     {
-      "slug": "monogram-crewneck-latte",
+      "slug": "amalfi-crewneck-latte",
       "name": "Amalfi Crewneck",
       "colour": "Latte",
       "audience": "all",
@@ -492,13 +492,13 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in latte, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE crewneck in latte, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-crewneck-latte.jpg"
+        "assets/products/amalfi-crewneck-latte.jpg"
       ],
-      "thumb": "assets/products/monogram-crewneck-latte-sm.jpg",
+      "thumb": "assets/products/amalfi-crewneck-latte-sm.jpg",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -513,15 +513,15 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Crewneck"
+      "old_name": "Crewneck"
     },
     {
-      "slug": "monogram-crewneck-desert-dust",
+      "slug": "amalfi-crewneck-desert-dust",
       "name": "Amalfi Crewneck",
       "colour": "Desert Dust",
       "audience": "all",
@@ -529,14 +529,14 @@
       "supplier": "printify",
       "supplier_product_id": "6b15e5151dc2407ff9079967",
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Printed gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in desert dust, with a small gold monogram printed on the left chest.",
-      "summary": "The ETTORE crewneck in desert dust, with a small gold monogram printed on the left chest.",
+      "decoration": "Printed gold ETTORE logo, left chest",
+      "description": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-crewneck-desert-dust.jpg",
+        "assets/products/amalfi-crewneck-desert-dust.jpg",
         "assets/products/printify/amalfi-crewneck-desert-dust-front.jpg"
       ],
-      "thumb": "assets/products/monogram-crewneck-desert-dust-sm.jpg",
+      "thumb": "assets/products/amalfi-crewneck-desert-dust-sm.jpg",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -550,15 +550,15 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram printed on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sasu004",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Crewneck"
+      "old_name": "Crewneck"
     },
     {
-      "slug": "monogram-crewneck-heritage-brown",
+      "slug": "amalfi-crewneck-heritage-brown",
       "name": "Amalfi Crewneck",
       "colour": "Heritage Brown",
       "audience": "all",
@@ -566,13 +566,13 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-crewneck-heritage-brown.jpg"
+        "assets/products/amalfi-crewneck-heritage-brown.jpg"
       ],
-      "thumb": "assets/products/monogram-crewneck-heritage-brown-sm.jpg",
+      "thumb": "assets/products/amalfi-crewneck-heritage-brown-sm.jpg",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -587,15 +587,15 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Crewneck"
+      "old_name": "Crewneck"
     },
     {
-      "slug": "monogram-hoodie-natural-raw",
+      "slug": "milano-hoodie-natural-raw",
       "name": "Milano Hoodie",
       "colour": "Natural Raw",
       "audience": "all",
@@ -603,13 +603,13 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-hoodie-natural-raw.jpg"
+        "assets/products/milano-hoodie-natural-raw.jpg"
       ],
-      "thumb": "assets/products/monogram-hoodie-natural-raw-sm.jpg",
+      "thumb": "assets/products/milano-hoodie-natural-raw-sm.jpg",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -625,15 +625,15 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Hoodie"
+      "old_name": "Hoodie"
     },
     {
-      "slug": "monogram-hoodie-latte",
+      "slug": "milano-hoodie-latte",
       "name": "Milano Hoodie",
       "colour": "Latte",
       "audience": "all",
@@ -641,13 +641,13 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in latte, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE hoodie in latte, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-hoodie-latte.jpg"
+        "assets/products/milano-hoodie-latte.jpg"
       ],
-      "thumb": "assets/products/monogram-hoodie-latte-sm.jpg",
+      "thumb": "assets/products/milano-hoodie-latte-sm.jpg",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -663,15 +663,15 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Hoodie"
+      "old_name": "Hoodie"
     },
     {
-      "slug": "monogram-hoodie-desert-dust",
+      "slug": "milano-hoodie-desert-dust",
       "name": "Milano Hoodie",
       "colour": "Desert Dust",
       "audience": "all",
@@ -679,9 +679,9 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
       "images": [
         "assets/products/milano-hoodie-desert-dust-front.jpg?v=6",
         "assets/products/milano-hoodie-desert-dust-detail.jpg?v=6"
@@ -702,15 +702,15 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Hoodie"
+      "old_name": "Hoodie"
     },
     {
-      "slug": "monogram-hoodie-heritage-brown",
+      "slug": "milano-hoodie-heritage-brown",
       "name": "Milano Hoodie",
       "colour": "Heritage Brown",
       "audience": "all",
@@ -718,13 +718,13 @@
       "supplier": "caspar",
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
-      "decoration": "Gold ETTORE monogram, left chest",
-      "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE monogram on the left chest.",
-      "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE monogram on the left chest.",
+      "decoration": "Gold ETTORE logo, left chest",
+      "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
+      "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/monogram-hoodie-heritage-brown.jpg"
+        "assets/products/milano-hoodie-heritage-brown.jpg"
       ],
-      "thumb": "assets/products/monogram-hoodie-heritage-brown-sm.jpg",
+      "thumb": "assets/products/milano-hoodie-heritage-brown-sm.jpg",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -740,15 +740,15 @@
         "100% organic cotton, brushed, 350 g/m²",
         "Double-layered hood with drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE monogram on the left chest"
+        "Gold ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Monogram Hoodie"
+      "old_name": "Hoodie"
     },
     {
-      "slug": "monogram-cap-ivory",
+      "slug": "lucca-cap-ivory",
       "name": "Lucca Cap",
       "colour": "Ivory",
       "audience": "all",
@@ -756,22 +756,22 @@
       "supplier": "printify",
       "supplier_product_id": "6b171bbc14e2ac1d7e09648d",
       "base_garment": "Printify cap",
-      "decoration": "ETTORE monogram, front",
-      "description": "An ivory six-panel cap with the ETTORE double-E monogram on the front.",
-      "summary": "An ivory six-panel cap with the ETTORE double-E monogram on the front.",
+      "decoration": "ETTORE logo, front",
+      "description": "An ivory six-panel cap with the ETTORE logo on the front.",
+      "summary": "An ivory six-panel cap with the ETTORE logo on the front.",
       "images": [
-        "assets/products/monogram-cap-ivory.jpg"
+        "assets/products/lucca-cap-ivory.jpg"
       ],
-      "thumb": "assets/products/monogram-cap-ivory-sm.jpg",
+      "thumb": "assets/products/lucca-cap-ivory-sm.jpg",
       "price": null,
       "currency": "SEK",
       "status": "coming-soon",
       "signature": false,
       "sizes": [],
       "details": [],
-      "note": "Printify draft 'ETTORE Monogram Cap'; product id to be filled in by sync.",
+      "note": "Printify draft 'ETTORE Cap'; product id to be filled in by sync.",
       "hidden": true,
-      "old_name": "Monogram Cap"
+      "old_name": "Cap"
     },
     {
       "slug": "signature-tote-natural",
@@ -782,9 +782,9 @@
       "supplier": "printify",
       "supplier_product_id": "6b1a8800a7eec772fe008b64",
       "base_garment": "Printify tote bag",
-      "decoration": "ETTORE monogram and wordmark",
-      "description": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
-      "summary": "A natural canvas tote carrying the ETTORE monogram and wordmark.",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A natural canvas tote carrying the ETTORE logo and wordmark.",
+      "summary": "A natural canvas tote carrying the ETTORE logo and wordmark.",
       "images": [
         "assets/products/signature-tote-natural.jpg",
         "assets/products/printify/firenze-tote-natural-front.jpg",
@@ -800,7 +800,7 @@
       ],
       "details": [
         "100% certified organic cotton canvas, 305 g/m², natural",
-        "ETTORE monogram and wordmark",
+        "ETTORE logo and wordmark",
         "One size"
       ],
       "stripe_link": "https://buy.stripe.com/fZu7sN0hxb4v5LJ8Fz8Zq0k",
@@ -1013,5 +1013,5 @@
       }
     }
   },
-  "care": "Wash similar colours together, inside out. Do not iron directly on the monogram. Follow the care label inside the garment."
+  "care": "Wash similar colours together, inside out. Do not iron directly on the ETTORE logo. Follow the care label inside the garment."
 }

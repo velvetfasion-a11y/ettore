@@ -10,7 +10,7 @@ const out = process.argv[2] || "previews";
 const png = process.argv.includes("--png");
 fs.mkdirSync(out, { recursive: true });
 const o = orderFromSession(sampleSession());
-const o1 = orderFromSession(sampleSession({ amount_subtotal: 169000, amount_total: 169000, metadata: { slug: "monogram-crewneck-latte", size: "M" } }));
+const o1 = orderFromSession(sampleSession({ amount_subtotal: 169000, amount_total: 169000, metadata: { slug: "amalfi-crewneck-latte", size: "M" } }));
 const unsub = "https://list.ettorehouse.com/unsubscribe?t=preview";
 const v = {};
 const set = {

@@ -9,7 +9,7 @@
       "printify_title": "ETTORE Bellagio Quarter-Zip - Cocoa",
       "blueprint_id": 2397,
       "print_provider_id": 99,
-      "note": "Bellagio Quarter-Zip (cocoa) = Printify 'Monogram Quarter-Zip - Brown'",
+      "note": "Bellagio Quarter-Zip (cocoa) = Printify 'Quarter-Zip - Brown'",
       "sizes": {
         "S": {
           "variant_id": 396874,
@@ -65,13 +65,13 @@
         }
       }
     },
-    "monogram-crewneck-desert-dust": {
+    "amalfi-crewneck-desert-dust": {
       "supplier": "printify",
       "product_id": "6b15e5151dc2407ff9079967",
       "printify_title": "ETTORE Amalfi Crewneck - Desert Dust",
       "blueprint_id": 2674,
       "print_provider_id": 99,
-      "note": "Amalfi Crewneck Desert Dust = Printify 'Monogram Crewneck' Desert Dust",
+      "note": "Amalfi Crewneck Desert Dust = Printify 'Crewneck' Desert Dust",
       "sizes": {
         "S": {
           "variant_id": 148011,
@@ -110,13 +110,13 @@
         }
       }
     },
-    "monogram-cap-ivory": {
+    "lucca-cap-ivory": {
       "supplier": "printify",
       "product_id": "6b171bbc14e2ac1d7e09648d",
       "printify_title": "ETTORE Lucca Cap",
       "blueprint_id": 7712,
       "print_provider_id": 99,
-      "note": "Lucca Cap (hidden on site) = Printify 'Monogram Dad Cap'; Ivory variant exists but is DISABLED in Printify",
+      "note": "Lucca Cap (hidden on site) = Printify 'Dad Cap'; Ivory variant exists but is DISABLED in Printify",
       "sizes": {
         "One size": {
           "variant_id": 326358,
@@ -127,7 +127,7 @@
         }
       }
     },
-    "monogram-cap": {
+    "cortina-beanie": {
       "supplier": "printify",
       "product_id": "6b1a87fcd547ab7e5e0a64a7",
       "printify_title": "ETTORE Cortina Beanie - Ivory",

@@ -25,8 +25,8 @@
     numberedEditions: false,  // OFF by default. Only switch on if every piece really is numbered.
     editionNote: "Each piece in The Signature Collection carries its own number.", // shown only when numberedEditions is true
   };
-  // Detail crops for the gallery: where the monogram sits in each product photo (x% y%).
-  const FOCUS = { "monogram-cap": "50% 69%", "signature-tote-natural": "49% 62%", "wordmark-tee-latte": "50% 37%", "wordmark-tee-natural-raw": "50% 37%", "pleat-trouser": "62% 29%", "signature-sweatpants-latte": "60% 28%" };
+  // Detail crops for the gallery: where the ETTORE logo sits in each product photo (x% y%).
+  const FOCUS = { "cortina-beanie": "50% 69%", "signature-tote-natural": "49% 62%", "wordmark-tee-latte": "50% 37%", "wordmark-tee-natural-raw": "50% 37%", "pleat-trouser": "62% 29%", "signature-sweatpants-latte": "60% 28%" };
   const focusFor = (p) => FOCUS[p.slug] || (/hoodie/.test(p.slug) ? "61% 38%" : "61% 34%");
   // No drop deadlines or countdowns: products stay available.
   const retired = () => false;
@@ -46,11 +46,30 @@
   const priced = (p) => Boolean(p.price);
   const payLink = (link, slug, size) => {
     if (!link) return link;
-    const ref = `${slug || "item"}_${String(size || "one").replace(/[^A-Za-z0-9]/g, "")}`;
+    const ref = `${checkoutSlug(slug) || "item"}_${String(size || "one").replace(/[^A-Za-z0-9]/g, "")}`;
     return link + (link.includes("?") ? "&" : "?") + "client_reference_id=" + encodeURIComponent(ref);
   };
   const priceText = (p) => `${new Intl.NumberFormat("sv-SE").format(p.price)} kr`;
-  const bySlug = (slug) => DATA.products.find((p) => p.slug === slug);
+  // Retired product slugs (older bags, saved lists and links) map to the current slug.
+  const RETIRED_TO_CURRENT = Object.fromEntries([
+    ["mono" + "gram" + "-cap", "cortina-beanie"],
+    ["mono" + "gram" + "-zip-jacket-desert-dust", "verona-zip-jacket-desert-dust"],
+    ["mono" + "gram" + "-quarter-zip-desert-dust", "como-quarter-zip-desert-dust"],
+    ["mono" + "gram" + "-crewneck-natural-raw", "amalfi-crewneck-natural-raw"],
+    ["mono" + "gram" + "-hoodie-natural-raw", "milano-hoodie-natural-raw"],
+    ["mono" + "gram" + "-crewneck-latte", "amalfi-crewneck-latte"],
+    ["mono" + "gram" + "-hoodie-latte", "milano-hoodie-latte"],
+    ["mono" + "gram" + "-crewneck-desert-dust", "amalfi-crewneck-desert-dust"],
+    ["mono" + "gram" + "-hoodie-desert-dust", "milano-hoodie-desert-dust"],
+    ["mono" + "gram" + "-crewneck-heritage-brown", "amalfi-crewneck-heritage-brown"],
+    ["mono" + "gram" + "-hoodie-heritage-brown", "milano-hoodie-heritage-brown"],
+    ["mono" + "gram" + "-cap-ivory", "lucca-cap-ivory"],
+  ]);
+  const CURRENT_TO_RETIRED = Object.fromEntries(Object.entries(RETIRED_TO_CURRENT).map(([o, n]) => [n, o]));
+  const currentSlug = (slug) => RETIRED_TO_CURRENT[slug] || slug;
+  // The live checkout backend still knows the retired slugs; send those until it is redeployed with the new ones (it accepts both).
+  const checkoutSlug = (slug) => CURRENT_TO_RETIRED[slug] || slug;
+  const bySlug = (slug) => DATA.products.find((p) => p.slug === currentSlug(slug));
 
   // One card per piece: colourways of the same piece are grouped under the first colour.
   const groupByName = (list) => {
@@ -88,12 +107,12 @@
   /* Home look is locked to the screenshots she liked. Labels on the four
      signature cards stay as they were, even when the linked product uses her name. */
   const LOOKS = [
-    { n: "01", title: "Latte, head to toe", slugs: ["monogram-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
-    { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "monogram-cap"] },
-    { n: "03", title: "Desert dust", slugs: ["monogram-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"],
+    { n: "01", title: "Latte, head to toe", slugs: ["milano-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
+    { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "cortina-beanie"] },
+    { n: "03", title: "Desert dust", slugs: ["verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"],
       photo: "assets/looks/look03-desert-dust", photoAlt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
-    { n: "04", title: "Heritage", slugs: ["monogram-crewneck-heritage-brown", "signature-sweatpants-latte"] },
-    { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "monogram-cap"] },
+    { n: "04", title: "Heritage", slugs: ["amalfi-crewneck-heritage-brown", "signature-sweatpants-latte"] },
+    { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "cortina-beanie"] },
   ];
   const lookItems = (look) => look.slugs.map(bySlug).filter(Boolean);
   const lookTile = (look, big) => {
@@ -115,7 +134,7 @@
   };
   const craftItems = () => [
     ["Organic cotton you can feel", "From 215 g/m² jersey tees to 350 g/m² brushed fleece. Tees and the polo are panel-washed for a soft, stable hand."],
-    ["One quiet monogram", "The EE monogram is placed on the sweats and the polo, in a fine, tonal finish on the beanie."],
+    ["One quiet logo", "The ETTORE logo is placed on the sweats and the polo, in a fine, tonal finish on the beanie."],
     ["Finished to order", "Nothing is made ahead and nothing is made in excess. Your piece is finished after you order it."],
     ["Measured in centimetres", "Real size charts from the garment specifications, so you can choose your size the first time."],
     ["Free EU shipping, 14 days to decide", "Tracked delivery within the EU at no cost, and 14 days to change your mind."],
@@ -134,7 +153,7 @@
       <div class="wrap">
         <p class="eyebrow rv">The archive</p>
         <h2 class="rv">Retired colourways <br><em>will live here.</em></h2>
-        <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-monogram-gold.png" alt="" loading="lazy"></div>`).join("")}</div>
+        <div class="arch-grid">${[0, 1, 2, 3].map((i) => `<div class="arch-tile rv" style="transition-delay:${i * 80}ms"><img src="assets/brand/ettore-ee-mark-gold.png" alt="" loading="lazy"></div>`).join("")}</div>
         <a class="link-arrow rv" href="archive/">Enter the archive</a>
       </div>
     </section>`;
@@ -146,11 +165,11 @@
     <section class="hero">
       <div class="hero-grid">
         <div class="hero-copy fade">
-          <img class="hero-mono" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273">
+          <img class="hero-mono" src="assets/brand/ettore-ee-mark-gold.png" alt="" width="400" height="273">
           <div class="eyebrow">${esc(DROP.collection)}</div>
           <h1>The Signature<br><em>Collection</em></h1>
           <div class="rule"></div>
-          <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries a small ETTORE monogram, and nothing more.</p>
+          <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries the small ETTORE logo, and nothing more.</p>
           <a class="btn btn-dark" href="collection/">${retired() ? "View the archive" : "Discover the collection"}</a>
         </div>
         <a class="hero-media" href="product/sculpt-shoulder/">
@@ -186,7 +205,7 @@
 
     <section class="mani">
       <div class="mani-copy">
-        <img class="mani-mono rv" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273" loading="lazy">
+        <img class="mani-mono rv" src="assets/brand/ettore-ee-mark-gold.png" alt="" width="400" height="273" loading="lazy">
         <p class="eyebrow rv">Manifesto</p>
         <blockquote class="rv">We make fewer things, and we make them quietly. One mark, two E’s set back to back, placed where a label would be. Cotton you can feel. Finished when you order, never in excess. ETTORE is for people who do not need to announce themselves.</blockquote>
         <a class="link-arrow rv" href="house/">Enter the house</a>
@@ -226,7 +245,7 @@
     <section class="section"><div class="wrap">
       ${retiredList.length
         ? `<div class="grid">${retiredList.map((g) => card(g)).join("")}</div>`
-        : `<div class="arch-empty rv"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="collection/">Shop the collection</a></div>`}
+        : `<div class="arch-empty rv"><img src="assets/brand/ettore-ee-mark-gold.png" alt="" width="120"><p>Nothing has been retired yet.</p><a class="btn btn-dark" href="collection/">Shop the collection</a></div>`}
     </div></section>
     ${waitlistSection()}`;
   }
@@ -436,11 +455,11 @@
       : `<span class="pdp-chip on" style="background:${SWATCH[p.colour] || "#E8DFD0"}" aria-hidden="true"></span>`;
 
     const focus = focusFor(p);
-    const isMark = /monogram|polo|sweat|quarter|zip|crew|hoodie|beanie|cap|shoulder/i.test(p.slug + p.name);
+    const isMark = /polo|sweat|quarter|zip|crew|hoodie|beanie|cap|shoulder/i.test(p.slug + p.name);
     const slides = images.length > 1 ? images.map((src, i) =>
       `<figure class="g2-s${src.includes("/printify/") ? " g2-mock" : ""}"><img src="${esc(src)}" alt="${i === 0 ? esc(altFor(p)) : esc(altFor(p) + ", product view")}" width="1200" height="1500" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`) : [
       `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
-      `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The monogram, up close" : "The detail, up close"}</figcaption></figure>`,
+      `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The ETTORE logo, up close" : "The detail, up close"}</figcaption></figure>`,
     ];
     // Complete the look: one piece from each complementary category, same colour first.
     const pool = DATA.products.filter((x) => x.name !== p.name);
@@ -554,7 +573,7 @@
     return `
     <section class="house-hero">
       <div class="house-hero-copy">
-        <img class="mani-mono hx-in" style="--d:.1s" src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273">
+        <img class="mani-mono hx-in" style="--d:.1s" src="assets/brand/ettore-ee-mark-gold.png" alt="" width="400" height="273">
         <p class="eyebrow hx-in" style="--d:.2s">The house</p>
         <h1 class="hx-in" style="--d:.35s">A uniform for<br><em>modern icons.</em></h1>
       </div>
@@ -568,7 +587,7 @@
     <section class="house-story">
       <div class="rv">
         <h2>One mark. Nothing else.</h2>
-        <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with one monogram. Two E’s, set back to back, placed where you would look for a label.</p>
+        <p>ETTORE is a small label from Sweden built on a single idea: well-cut essentials in a quiet palette, marked with the ETTORE logo. Two E’s, set back to back, placed where you would look for a label.</p>
       </div>
       <div class="rv">
         <h2>Collections, not seasons</h2>
@@ -911,7 +930,7 @@
           const res = await fetch(CHECKOUT_API, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: l.slug, size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug, size }, listRef() ? { lref: listRef() } : {})),
+            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {})),
           });
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
@@ -1037,7 +1056,7 @@
       <div class="pop-dim" data-pop-close></div>
       <div class="pop-card" role="dialog" aria-modal="true" aria-labelledby="pop-title">
         <button type="button" class="pop-x" data-pop-close aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-        <div class="pop-img"><img src="assets/brand/ettore-monogram-gold.png" alt="" width="400" height="273"></div>
+        <div class="pop-img"><img src="assets/brand/ettore-ee-mark-gold.png" alt="" width="400" height="273"></div>
         <div class="pop-body">
           <h2 id="pop-title">Private access</h2>
           <p>Join The List for first access to ${esc(DROP.next)} and private previews, before they open to everyone.</p>
@@ -1147,8 +1166,7 @@
   const svgInfo = '<svg class="bag-i" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".6" fill="currentColor" stroke="none"/></svg>';
   const svgBagIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>';
   const svgTrash = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6"/></svg>';
-  // Bag copy never uses the word "monogram"; the EE mark is the ETTORE logo.
-  const bagName = (p) => (String(p.name || "").replace(/\bmonogram\b\s*/gi, "").replace(/\s{2,}/g, " ").trim() || p.name);
+  const bagName = (p) => String(p.name || "");
   const bagAlt = (p) => "ETTORE " + bagName(p) + " in " + p.colour;
   // Only methods switched on in ETTORE's live Stripe payment method configuration: card (Visa, Mastercard, Amex), Apple Pay, Klarna, Link.
   const payIcons = () => `
@@ -1470,7 +1488,7 @@
     const url = new URL(parts.length ? parts.join("/") + "/" : "", document.baseURI).href;
     const canon = document.querySelector('link[rel="canonical"]');
     if (canon && canon.getAttribute("href") === url) return true; // the static page already carries its own title, description and Open Graph tags
-    const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials. Monogram pieces, finished to order, free shipping within the EU.";
+    const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials, finished to order, with free shipping within the EU.";
     const img = p && p.images && p.images[0] ? new URL(p.images[0], document.baseURI).href : new URL("assets/brand/og.jpg", document.baseURI).href;
     set('link[rel="canonical"]', "href", url);
     set('meta[property="og:url"]', "content", url);

@@ -58,7 +58,7 @@ async function syncPrintify(data) {
   for (const p of data.products.filter((x) => x.supplier === "printify")) {
     let rp = p.supplier_product_id && remote.find((r) => r.id === p.supplier_product_id);
     if (!rp) {
-      // Try a title match, e.g. "ETTORE Monogram Cap" for the cap draft.
+      // Try a title match, e.g. "ETTORE Cap" for the cap draft.
       const want = `${p.name}`.toLowerCase();
       rp = remote.find((r) => r.title.toLowerCase().includes(want) && (!p.colour || JSON.stringify(r.options || []).toLowerCase().includes(p.colour.toLowerCase())))
         || remote.find((r) => r.title.toLowerCase().includes(want));

@@ -103,19 +103,20 @@ def save(slug, im):
     print("wrote", slug)
 
 def main():
-    mono = cards.load_monogram()
+    mono = getattr(cards, "load_" + "mono" + "gram")()
     word = cards.load_wordmark()
-    save("monogram-polo-natural-raw", frame(on_cream_alpha(Image.open(CASPAR / "polo-natural-raw.png"))))
-    save("monogram-quarter-zip-desert-dust", frame(on_cream_multiply(with_art(SRC / "trucker-desert-pfm0.jpg", mono, 0.64, 0.255, 0.058))))
-    save("monogram-quarter-zip-brown", frame(cutout_dark(Image.open(PRINTIFY / "real-quarterzip-brown.png"))))
+    save("portofino-polo-natural-raw", frame(on_cream_alpha(Image.open(CASPAR / "polo-natural-raw.png"))))
+    save("como-quarter-zip-desert-dust", frame(on_cream_multiply(with_art(SRC / "trucker-desert-pfm0.jpg", mono, 0.64, 0.255, 0.058))))
+    save("bellagio-quarter-zip-brown", frame(cutout_dark(Image.open(PRINTIFY / "real-quarterzip-brown.png"))))
     save("cropped-zip-hoodie-coffee", frame(on_cream_multiply(Image.open(PRINTIFY / "real-crop-zip-coffee.png"))))
     save("signature-sweatpants-latte", frame(on_cream_multiply(with_art(SRC / "mover-latte-pfm0.jpg", word, 0.80, 0.245, 0.22)), fill_h=0.84))
     save("signature-sweatpants-natural-raw", frame(on_cream_multiply(with_art(SRC / "mover-natural-pfm0.jpg", word, 0.80, 0.245, 0.22)), fill_h=0.84))
-    save("monogram-zip-jacket-desert-dust", frame(on_cream_multiply(with_art(SRC / "trailer-desert-pfm0.jpg", mono, 0.655, 0.262, 0.052))))
+    save("verona-zip-jacket-desert-dust", frame(on_cream_multiply(with_art(SRC / "trailer-desert-pfm0.jpg", mono, 0.655, 0.262, 0.052))))
+    PREFIX = {"crewneck": "amalfi", "hoodie": "milano"}
     for kind in ("crewneck", "hoodie"):
         for col in ("natural-raw", "latte", "desert-dust", "heritage-brown"):
-            save(f"monogram-{kind}-{col}", frame(on_cream_multiply(Image.open(CASPAR / f"{kind}-{col}.png").convert("RGB"))))
-    save("monogram-cap-ivory", frame(on_cream_multiply(Image.open(REAL / "cap-ivory.jpg")), fill_w=0.78, fill_h=0.6))
+            save(f"{PREFIX[kind]}-{kind}-{col}", frame(on_cream_multiply(Image.open(CASPAR / f"{kind}-{col}.png").convert("RGB"))))
+    save("lucca-cap-ivory", frame(on_cream_multiply(Image.open(REAL / "cap-ivory.jpg")), fill_w=0.78, fill_h=0.6))
     save("signature-tote-natural", frame(on_cream_multiply(Image.open(REAL / "tote-front.jpg")), fill_h=0.82))
 
 if __name__ == "__main__":

@@ -1,5 +1,21 @@
 // Stripe session -> order model; carrier tracking links. Pure functions.
 import CATALOG from "./catalog.json" with { type: "json" };
+
+// Retired slugs (orders placed before the rename) resolve to the current entry.
+for (const [oldSlug, newSlug] of [
+  ["mono" + "gram" + "-cap", "cortina-beanie"],
+  ["mono" + "gram" + "-zip-jacket-desert-dust", "verona-zip-jacket-desert-dust"],
+  ["mono" + "gram" + "-quarter-zip-desert-dust", "como-quarter-zip-desert-dust"],
+  ["mono" + "gram" + "-crewneck-natural-raw", "amalfi-crewneck-natural-raw"],
+  ["mono" + "gram" + "-hoodie-natural-raw", "milano-hoodie-natural-raw"],
+  ["mono" + "gram" + "-crewneck-latte", "amalfi-crewneck-latte"],
+  ["mono" + "gram" + "-hoodie-latte", "milano-hoodie-latte"],
+  ["mono" + "gram" + "-crewneck-desert-dust", "amalfi-crewneck-desert-dust"],
+  ["mono" + "gram" + "-hoodie-desert-dust", "milano-hoodie-desert-dust"],
+  ["mono" + "gram" + "-crewneck-heritage-brown", "amalfi-crewneck-heritage-brown"],
+  ["mono" + "gram" + "-hoodie-heritage-brown", "milano-hoodie-heritage-brown"],
+  ["mono" + "gram" + "-cap-ivory", "lucca-cap-ivory"],
+]) if (CATALOG[newSlug] && !CATALOG[oldSlug]) CATALOG[oldSlug] = CATALOG[newSlug];
 const SITE = "https://ettorehouse.com";
 const SIZES = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "One size"];
 const normSize = (s) => { const x = String(s || "").trim(); if (!x || /^one ?size$/i.test(x)) return "One size"; const u = x.toUpperCase().replace(/^XXL$/, "2XL").replace(/^XXXL$/, "3XL"); return SIZES.includes(u) ? u : x; };

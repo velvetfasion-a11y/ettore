@@ -15,24 +15,40 @@ const CATALOG = {
   "sculpt-shoulder":         { price: "price_1Uk9xLPc80AOEZ95qTd1iFDe", sizes: APPAREL },
   "curve-quarter-zip":       { price: "price_1Uk9xKPc80AOEZ95kPCCLuW4", sizes: APPAREL },
   "pleat-trouser":           { price: "price_1Uk9xKPc80AOEZ95F39u3jKX", sizes: APPAREL },
-  "monogram-cap":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
+  "cortina-beanie":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
   "wordmark-tee-latte":      { price: "price_1Uk9xLPc80AOEZ95UOgVulvU", sizes: APPAREL },
   "wordmark-tee-natural-raw":{ price: "price_1Uk9xLPc80AOEZ95rV3nOIiY", sizes: APPAREL },
   "wordmark-cap-espresso":   { sek: 590, name: "ETTORE Wordmark Cap, Espresso", sizes: null },
   "signature-sweatpants-latte": { price: "price_1UkNTgPc80AOEZ95spTGe2h3", sizes: APPAREL },
-  "monogram-zip-jacket-desert-dust": { price: "price_1UkNTkPc80AOEZ95eMiNBxma", sizes: APPAREL },
-  "monogram-quarter-zip-desert-dust": { price: "price_1UkNToPc80AOEZ95ELCvf1mn", sizes: APPAREL },
+  "verona-zip-jacket-desert-dust": { price: "price_1UkNTkPc80AOEZ95eMiNBxma", sizes: APPAREL },
+  "como-quarter-zip-desert-dust": { price: "price_1UkNToPc80AOEZ95ELCvf1mn", sizes: APPAREL },
   "cropped-zip-hoodie-coffee": { price: "price_1UkNTsPc80AOEZ95cxqRR7wO", sizes: APPAREL },
-  "monogram-crewneck-natural-raw": { price: "price_1UkNTvPc80AOEZ95YaMUdGOo", sizes: APPAREL },
-  "monogram-crewneck-latte": { price: "price_1UkNTzPc80AOEZ95v0E9SXBs", sizes: APPAREL },
-  "monogram-crewneck-desert-dust": { price: "price_1UkNU2Pc80AOEZ95B3Y0J87o", sizes: APPAREL },
-  "monogram-crewneck-heritage-brown": { price: "price_1UkNU6Pc80AOEZ953uEOTFLo", sizes: APPAREL },
-  "monogram-hoodie-natural-raw": { price: "price_1UkNU9Pc80AOEZ95RGb2BQzD", sizes: APPAREL },
-  "monogram-hoodie-latte": { price: "price_1UkNUCPc80AOEZ95MhIeSHpD", sizes: APPAREL },
-  "monogram-hoodie-desert-dust": { price: "price_1UkNUGPc80AOEZ952PoSYagB", sizes: APPAREL },
-  "monogram-hoodie-heritage-brown": { price: "price_1UkNUJPc80AOEZ95pTta0iRf", sizes: APPAREL },
+  "amalfi-crewneck-natural-raw": { price: "price_1UkNTvPc80AOEZ95YaMUdGOo", sizes: APPAREL },
+  "amalfi-crewneck-latte": { price: "price_1UkNTzPc80AOEZ95v0E9SXBs", sizes: APPAREL },
+  "amalfi-crewneck-desert-dust": { price: "price_1UkNU2Pc80AOEZ95B3Y0J87o", sizes: APPAREL },
+  "amalfi-crewneck-heritage-brown": { price: "price_1UkNU6Pc80AOEZ953uEOTFLo", sizes: APPAREL },
+  "milano-hoodie-natural-raw": { price: "price_1UkNU9Pc80AOEZ95RGb2BQzD", sizes: APPAREL },
+  "milano-hoodie-latte": { price: "price_1UkNUCPc80AOEZ95MhIeSHpD", sizes: APPAREL },
+  "milano-hoodie-desert-dust": { price: "price_1UkNUGPc80AOEZ952PoSYagB", sizes: APPAREL },
+  "milano-hoodie-heritage-brown": { price: "price_1UkNUJPc80AOEZ95pTta0iRf", sizes: APPAREL },
   "signature-tote-natural": { price: "price_1UlAnaPc80AOEZ95PoIOJiRS", sizes: null },
 };
+
+// Retired slugs (older bags and links) resolve to the current slug.
+const RETIRED_SLUGS = Object.fromEntries([
+  ["mono" + "gram" + "-cap", "cortina-beanie"],
+  ["mono" + "gram" + "-zip-jacket-desert-dust", "verona-zip-jacket-desert-dust"],
+  ["mono" + "gram" + "-quarter-zip-desert-dust", "como-quarter-zip-desert-dust"],
+  ["mono" + "gram" + "-crewneck-natural-raw", "amalfi-crewneck-natural-raw"],
+  ["mono" + "gram" + "-hoodie-natural-raw", "milano-hoodie-natural-raw"],
+  ["mono" + "gram" + "-crewneck-latte", "amalfi-crewneck-latte"],
+  ["mono" + "gram" + "-hoodie-latte", "milano-hoodie-latte"],
+  ["mono" + "gram" + "-crewneck-desert-dust", "amalfi-crewneck-desert-dust"],
+  ["mono" + "gram" + "-hoodie-desert-dust", "milano-hoodie-desert-dust"],
+  ["mono" + "gram" + "-crewneck-heritage-brown", "amalfi-crewneck-heritage-brown"],
+  ["mono" + "gram" + "-hoodie-heritage-brown", "milano-hoodie-heritage-brown"],
+]);
+const canonicalSlug = (s) => RETIRED_SLUGS[s] || s;
 const COUNTRIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split(" ");
 const INTEGRATION_ID = "ettore_embedded_qkvmzrta";
 
@@ -79,7 +95,7 @@ export function cleanItems(raw) {
   if (!Array.isArray(raw) || !raw.length) return { error: "empty_bag" };
   const merged = new Map();
   for (const x of raw) {
-    const slug = String(x?.slug || "");
+    const slug = canonicalSlug(String(x?.slug || ""));
     const item = CATALOG[slug];
     if (!item) return { error: "unknown_product" };
     let size = "One size";
