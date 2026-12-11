@@ -1192,3 +1192,8 @@ p.wl-consent a{white-space:nowrap}
 .jr-also-list{list-style:none;margin:1.5rem 0 0;padding:0;text-align:center}.jr-also-list li{margin-top:10px}
 .jr-also-list a{border-bottom:1px solid var(--gold);color:var(--text)}
 .jr img{max-width:100%}
+/* Studio shots (white, generous margin): show the whole piece in the tile, no zoom */
+.card .ph img[src*="/studio/"]{transform:none}
+.card:hover .ph img[src*="/studio/"]:first-child{transform:scale(1.03)}
+.card .ph img.alt.zoom[src*="/studio/"]{transform:scale(2)}
+.also-card .ph img[src*="/studio/"]{transform:none}
