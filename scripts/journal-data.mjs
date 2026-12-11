@@ -12,7 +12,7 @@ export const ARTICLES = [
     lede: "A sweatshirt with one small ETTORE logo on the chest is the easiest piece to wear well, and the easiest to wear badly. These are the rules we use, and five outfits that follow them.",
     hero: { src: "assets/editorial/worn-women-amalfi-crewneck.jpg", w: 1049, h: 1312, alt: "Woman wearing the ETTORE Amalfi Crewneck with a black hat and leather jacket" },
     products: ["amalfi-crewneck-latte", "amalfi-crewneck-natural-raw", "milano-hoodie-latte", "milano-hoodie-desert-dust", "signature-sweatpants-latte", "verona-zip-jacket-desert-dust"],
-    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "how-to-style-ettore-sweatpants"],
     sections: [
       { h: "Start with the fabric and the fit", p: [
         "A sweatshirt looks expensive when it holds its shape. The {{p:amalfi-crewneck-latte|Amalfi Crewneck}} and the {{p:milano-hoodie-latte|Milano Hoodie}} are cut from brushed organic cotton at 350 g/m², a weight that drapes instead of clinging, with ribbed cuffs and hem that keep the line clean at the wrist and waist. Both have a relaxed medium fit: roomy through the body, never shapeless.",
@@ -44,7 +44,7 @@ export const ARTICLES = [
     lede: "Quiet luxury is not a label on the outside. It is fabric, cut and colour, chosen so carefully that nobody needs to be told. Here is a capsule of six pieces that work together.",
     hero: { src: "assets/looks/look03-desert-dust.jpg", w: 1122, h: 1402, alt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-heritage-brown", "cortina-beanie"],
-    related: ["how-to-wear-neutral-colours", "how-to-style-ettore"],
+    related: ["how-to-wear-neutral-colours", "how-to-style-ettore", "old-money-outfits-for-men", "how-to-style-ettore-quarter-zip"],
     sections: [
       { h: "What quiet luxury actually means", p: [
         "Quiet luxury is dressing in a way that rewards a second look. The signs are consistent: a restrained palette, natural fibres, clean construction, and branding so small it is easy to miss. If you can read the logo from across the street, it is not quiet.",
@@ -80,7 +80,7 @@ export const ARTICLES = [
     lede: "A capsule wardrobe in soft ivory and deep cocoa: the pieces to buy once, wear often, and combine without thinking.",
     hero: { src: "assets/products/portofino-polo-ivory-front.jpg", w: 1200, h: 1500, alt: "ETTORE Portofino Polo in ivory, front view" },
     products: ["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "cortina-beanie", "amalfi-crewneck-natural-raw", "signature-tote-natural"],
-    related: ["how-to-wear-neutral-colours", "an-amalfi-and-portofino-summer-wardrobe"],
+    related: ["how-to-wear-neutral-colours", "an-amalfi-and-portofino-summer-wardrobe", "how-to-style-ettore-sweatpants"],
     sections: [
       { h: "Less, in better fabric", p: [
         "The women who dress best in quiet luxury own fewer things and wear each one more. The rule is simple: fabric first, cut second, colour third, branding last. Ivory and cocoa are the two tones that make the rest easy, one soft and light, the other deep and grounded."
@@ -150,7 +150,7 @@ export const ARTICLES = [
     lede: "The Italian Riviera has a way of dressing that is easy to copy: soft colours, natural cotton, nothing stiff. Here is how to build a summer capsule around it, small enough for a carry-on.",
     hero: { src: "assets/editorial/worn-men-positano-tee.jpg", w: 1086, h: 1357, alt: "Man wearing the ETTORE Positano Tee in latte, in sunlight" },
     products: ["wordmark-tee-latte", "wordmark-tee-natural-raw", "sculpt-shoulder", "pleat-trouser", "amalfi-crewneck-latte", "signature-tote-natural"],
-    related: ["quiet-luxury-essentials-for-women", "how-to-wear-neutral-colours"],
+    related: ["quiet-luxury-essentials-for-women", "how-to-wear-neutral-colours", "what-to-wear-winter-weekend-cortina"],
     sections: [
       { h: "The Riviera palette", p: [
         "Walk along the harbour at Portofino or the stairs of Positano and the palette repeats: sand, cream, stone, a little warm brown. It looks right in strong sun, it hides a day of travel, and everything matches everything. It is also the palette our collection is built on."
@@ -179,7 +179,7 @@ export const ARTICLES = [
     lede: "Neutrals are not boring. They are the quickest way to look put together. Here are five rules for wearing them, using the four tones in our collection.",
     hero: { src: "assets/products/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1500, alt: "ETTORE Milano Hoodie in desert dust, front view" },
     products: ["milano-hoodie-desert-dust", "amalfi-crewneck-heritage-brown", "amalfi-crewneck-latte", "pleat-trouser", "signature-sweatpants-latte", "cortina-beanie"],
-    related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore", "old-money-outfits-for-men"],
     sections: [
       { h: "The four tones", list: [
         "Ivory: a soft, warm white. The lightest tone, and the easiest to wear near the face.",
@@ -204,6 +204,211 @@ export const ARTICLES = [
       ] },
       { h: "Where to begin", p: [
         "Start with the crewneck in the tone you already wear most, and add one piece a season. {{p:amalfi-crewneck-latte|The Amalfi Crewneck in Latte}} is the easiest to wear with everything. For more outfit ideas, read {{c:journal/how-to-style-ettore/|how to style the ETTORE sweatshirt}}, or browse the {{c:collection/|full collection}}."
+      ] }
+    ]
+  },
+  {
+    slug: "old-money-outfits-for-men",
+    seoTitle: "Old Money Outfits for Men",
+    title: "Old money outfits for men: six quiet looks that never date",
+    desc: "Old money outfits for men, made simple: the rules behind the look and six quiet outfits built from a zip jacket, quarter-zip, crewneck, tee and sweatpants.",
+    lede: "Old money is less a costume than a habit: clothes in soft colours and good cotton, worn until they look like they belong to you. Here are the rules, and six outfits that follow them.",
+    hero: { src: "assets/products/studio/verona-zip-jacket-desert-dust-hanger.jpg", w: 1200, h: 1500, alt: "The ETTORE Verona Zip Jacket in desert dust, hanging against a warm plaster wall" },
+    products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "amalfi-crewneck-heritage-brown", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-latte"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours"],
+    sections: [
+      { h: "What “old money” really looks like", p: [
+        "Search for old money outfits and you will find the same few ideas repeated: muted colours, natural fabrics, clothes that fit properly, and nothing that announces a price. It is the same instinct behind quiet luxury, and it is easier to follow than it sounds. You are not copying a uniform. You are removing everything that shouts.",
+        "In practice that means three decisions. Choose a narrow palette, choose fabrics that look better as they soften, and choose branding small enough that you have to look for it."
+      ] },
+      { h: "Rule one: a narrow palette", p: [
+        "Old money wardrobes are built on a handful of tones that all sit together: cream, sand, stone, camel, chocolate. Every ETTORE piece lives in that range, in ivory, latte, natural raw, desert dust and heritage brown, so any two pieces from the collection will work together without effort. Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} explains how to vary the depth within it."
+      ] },
+      { h: "Rule two: fabric that ages well", p: [
+        "Look at the label before the logo. The {{p:amalfi-crewneck-heritage-brown|Amalfi Crewneck}} is 100% organic cotton, brushed, at 350 g/m², with a ribbed neckline, cuffs and hem. The {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket}} is 85% organic cotton and 15% recycled polyester at 280 g/m², with a mock-neck collar and a full-length metal zip. Heavier cotton hangs rather than clings, and that drape is most of what people read as quality."
+      ], fig: { src: "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Amalfi Crewneck in heritage brown, laid flat on white" } },
+      { h: "Rule three: one small mark, or none", p: [
+        "The ETTORE logo is small and sits on the left chest, which is exactly where it should be: noticeable up close, invisible across a room. Do not add a second logo anywhere else in the outfit, whether a belt, a watch face or a bag. Restraint is the point."
+      ] },
+      { h: "Six outfits", list: [
+        "The morning walk: {{p:como-quarter-zip-desert-dust|the Como Quarter-Zip}} in desert dust, stone-coloured chinos of your own and clean white leather trainers.",
+        "The long lunch: {{p:wordmark-tee-natural-raw|the Positano Tee in Natural Raw}} under {{p:verona-zip-jacket-desert-dust|the Verona Zip Jacket}}, with dark tailored trousers and suede loafers.",
+        "The weekend in town: {{p:amalfi-crewneck-heritage-brown|a heritage brown crewneck}} with a pale shirt collar showing at the neck and mid-grey trousers.",
+        "The airport: {{p:milano-hoodie-latte|the Milano Hoodie in Latte}}, {{p:signature-sweatpants-latte|Capri Sweatpants in Latte}} and a plain leather bag. Same colour, two textures, no effort.",
+        "The terrace dinner: the zip jacket open over a white shirt, with {{p:signature-sweatpants-latte|latte sweatpants}} swapped for tailored trousers of your own.",
+        "The country weekend: a crewneck under a waxed or wool jacket you already own, with brown boots."
+      ] },
+      { h: "Fit matters more than price", p: [
+        "A medium fit is the safest ground. Shoulders should land at the shoulder seam, sleeves should end at the wrist bone and the hem should sit at the belt line. Every product page lists its measurements in centimetres, so measure a favourite piece at home and compare before you order."
+      ], fig: { src: "assets/products/studio/capri-sweatpant-latte-folded.jpg", w: 1200, h: 1500, alt: "ETTORE Capri Sweatpants in latte, folded on a travertine shelf" } },
+      { h: "Colours to wear, colours to skip", p: [
+        "Start with the lightest tone you can wear near your face, such as ivory or natural raw, and add one deeper tone for balance: latte, desert dust or heritage brown. Black works as an anchor in shoes or a belt, but a head-to-toe black outfit is a different look. Skip bright primary colours, large graphics and anything glossy.",
+        "If you are unsure, take a photo of the outfit before you leave the house. If the first thing you notice is a single item, simplify. If the first thing you notice is that it all fits together, you are done."
+      ] },
+      { h: "Shoes, watches and the small things", p: [
+        "Old money outfits are finished with plain, well-kept accessories. Choose white or cream leather trainers, suede loafers or brown leather boots, a simple watch on a leather or metal strap, and a belt that matches your shoes. Carry one bag, and let it be leather or natural canvas, such as {{p:signature-tote-natural|the Firenze Tote}}. Keep sunglasses classic and keep jewellery to one ring or none."
+      ] },
+      { h: "Mistakes to avoid", list: [
+        "Mixing three or more colours from different families. Stay in warm neutrals and the outfit will take care of itself.",
+        "Wearing everything oversized. Relaxed is good; shapeless is not.",
+        "Adding a second statement piece. The outfit should have a quiet centre, not two competing ones.",
+        "Letting pieces get tired. Wash them gently, store them folded and replace them when the cuffs or hem lose their shape."
+      ] },
+      { h: "Keep it simple", p: [
+        "Old money is not about owning more. Pick the outfit above that suits your week, buy the one piece it needs, and wear it often. Browse the full range in {{c:collection/men/|the men’s collection}}, and if you are building from scratch, begin with the capsule in {{c:journal/quiet-luxury-essentials-for-men/|quiet luxury essentials for men}}."
+      ] }
+    ]
+  },
+  {
+    slug: "how-to-style-ettore-quarter-zip",
+    seoTitle: "How to Style ETTORE Quarter-Zips",
+    title: "How to Style ETTORE Quarter-Zips: five outfits that look polished, not sporty",
+    desc: "How to style ETTORE quarter-zips: five outfits that look polished rather than sporty, with tailored trousers, tonal sweatpants, a jacket layer and a tee.",
+    lede: "A quarter-zip sits between a sweatshirt and a knit. Worn well it looks sharp and relaxed in one go; worn badly it looks like sportswear. These five outfits keep it on the right side.",
+    hero: { src: "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Como Quarter-Zip in desert dust, laid flat on white" },
+    products: ["como-quarter-zip-desert-dust", "curve-quarter-zip", "signature-sweatpants-latte", "verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "cortina-beanie"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore"],
+    sections: [
+      { h: "Why the quarter-zip works", p: [
+        "A quarter-zip is a pullover with a short zip at the neck. The mock-neck collar frames the face, the zip lets you adjust the neckline, and the shape is cleaner than a hoodie with none of the fuss of a collared shirt. That is why it appears in so many searches for smart casual outfits: it solves the question of what to wear when a tee is too little and a jacket too much.",
+        "ETTORE makes two. {{p:como-quarter-zip-desert-dust|The Como Quarter-Zip}} is 85% organic cotton and 15% recycled polyester, brushed, at 280 g/m², with a mock-neck collar and ribbed cuffs and hem, in a medium fit. {{p:curve-quarter-zip|The Bellagio Quarter-Zip}} is a midweight fleece of 80% cotton and 20% polyester, about 290 g/m², in cocoa, with a gold-tone zip."
+      ] },
+      { h: "Three rules before the outfits", list: [
+        "Zip it to the height of your collarbone, not to the chin. Fully closed it looks like a tracksuit top.",
+        "Keep the hem at the belt line. Anything longer reads as a sweatshirt.",
+        "Pair it with something that is not also sporty. Tailored trousers or a clean tonal bottom, not shorts and not running shoes."
+      ] },
+      { h: "Outfit one: the smart-casual default", p: [
+        "The Como in desert dust, stone or dark-grey trousers of your own, and white leather trainers. It is a simple formula and it works in most rooms."
+      ] },
+      { h: "Outfit two: tonal and soft", p: [
+        "Wear the Como with {{p:signature-sweatpants-latte|Capri Sweatpants in Latte}}. The two sit in the same warm family, so the eye reads one long line rather than two pieces. Finish with plain trainers and nothing else."
+      ], fig: { src: "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Bellagio Quarter-Zip in cocoa, laid flat on white" } },
+      { h: "Outfit three: the dark anchor", p: [
+        "Cocoa is the deepest tone in the range. Wear the Bellagio with sand or ivory trousers for contrast, and keep the bag and shoes in a matching tan or brown. It looks richer than black and softer than navy."
+      ] },
+      { h: "Outfit four: under a jacket", p: [
+        "A quarter-zip layers better than a hoodie because the neckline is flat. Put the Como under {{p:verona-zip-jacket-desert-dust|the Verona Zip Jacket}} for a three-layer outfit in one colour family, or under a coat you already own. Leave the jacket open and let the zip show."
+      ] },
+      { h: "Outfit five: over a tee", p: [
+        "On a mild day, wear {{p:wordmark-tee-natural-raw|the Positano Tee}} under the quarter-zip with the zip open. When the sun comes out you can take the quarter-zip off and tie it over your shoulders, and the outfit still works."
+      ] },
+      { h: "Fabric, fit and sizing", p: [
+        "Both quarter-zips are cut in a medium fit rather than a slim one, so they sit comfortably over a tee without clinging. If you want a clean line at the waist, stay with your usual size; if you prefer a looser, more relaxed shape, size up one. Every product page lists measurements in centimetres, so you can lay a favourite pullover flat, measure it and compare before you order.",
+        "Brushed cotton has a soft face that shows pilling where it rubs. Wash it inside out on a cool, gentle cycle and dry it flat. Our {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|care guide}} covers the details."
+      ] },
+      { h: "When to choose which", list: [
+        "Choose the Como in desert dust when you want a pale, easy layer that goes with everything, and when you wear mostly blue, grey or black.",
+        "Choose the Bellagio in cocoa when you want depth, or you are building from ivory and sand and need a darker anchor.",
+        "Choose either over a collared shirt only if the collar sits flat inside the mock neck; otherwise wear a tee."
+      ] },
+      { h: "What to avoid", p: [
+        "Skip a second logo, a printed T-shirt underneath and bright accessories. In cold weather add {{p:cortina-beanie|the Cortina Beanie}} rather than a cap, which keeps the palette quiet."
+      ] },
+      { h: "Dressing it up, dressing it down", p: [
+        "To dress a quarter-zip up, keep the trousers tailored and the shoes leather, and let the zip sit high. To dress it down, wear it with sweatpants and trainers and push the sleeves to the forearm. The same pullover covers both, which is the real argument for owning one: it earns its place in a small wardrobe because it works on a Monday and on a Sunday."
+      ] },
+      { h: "Choosing your colour", p: [
+        "If you wear mostly blue, grey or black, start with the desert dust. If your wardrobe is already warm, the cocoa is the richer buy. For more ideas, see {{c:journal/how-to-style-ettore/|how to style the ETTORE sweatshirt}} or browse the {{c:collection/tops/|tops}}."
+      ] }
+    ]
+  },
+  {
+    slug: "how-to-style-ettore-sweatpants",
+    seoTitle: "How to Style ETTORE Sweatpants",
+    title: "How to Style ETTORE Sweatpants: elevated outfits you can leave the house in",
+    desc: "How to style ETTORE sweatpants so they look elevated, not lazy: five outfits with a polo, crewneck, zip jacket and hoodie, plus the fit rules that matter.",
+    lede: "Sweatpants only look lazy when everything around them is lazy. Choose heavy cotton, keep the colours tonal and put one considered piece on top, and they become the most comfortable smart outfit you own.",
+    hero: { src: "assets/products/studio/capri-sweatpant-ivory-folded.jpg", w: 1200, h: 1500, alt: "ETTORE Capri Sweatpants in ivory, folded on a travertine shelf beside a soft cream throw" },
+    products: ["pleat-trouser", "signature-sweatpants-latte", "sculpt-shoulder", "amalfi-crewneck-latte", "verona-zip-jacket-desert-dust", "milano-hoodie-heritage-brown"],
+    related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women"],
+    sections: [
+      { h: "What makes sweatpants look elevated", p: [
+        "Three things: fabric, colour and fit. The {{p:signature-sweatpants-latte|Capri Sweatpant}} is 100% organic cotton, brushed, at 350 g/m². That weight matters, because a heavier fabric falls straight instead of clinging to the leg. It has an elasticated drawcord waist, side pockets, a back welt pocket and ribbed cuffs, in a medium fit. The ETTORE wordmark sits high on the left leg, spaced wide and set small.",
+        "Colour does the rest. Ivory and latte look intentional because they read as a neutral trouser, not as sportswear. Grey marl is what most people picture when they hear the word sweatpants; avoid it if you want the elevated look."
+      ] },
+      { h: "Five outfits", list: [
+        "Tone on tone, ivory: {{p:pleat-trouser|Capri Sweatpants in Ivory}} with an ivory top and a long camel coat. Nothing competes, so the outfit looks considered.",
+        "Polo and sweatpants: {{p:sculpt-shoulder|the Portofino Polo}} tucked loosely into the ivory sweatpants, with leather loafers or minimal sandals. It is the smartest option and works for a long lunch.",
+        "Crewneck and sweatpants: {{p:amalfi-crewneck-latte|the Amalfi Crewneck in Latte}} with latte sweatpants, then white trainers. The easiest weekend outfit in the collection.",
+        "Jacket on top: {{p:verona-zip-jacket-desert-dust|the Verona Zip Jacket}} over a plain tee with latte sweatpants. The structured collar sharpens the soft trouser.",
+        "Dark top, light bottom: {{p:milano-hoodie-heritage-brown|the Milano Hoodie in Heritage Brown}} with ivory sweatpants. The contrast gives the outfit shape, and it is the one to choose when you want a bit more weight."
+      ], fig: { src: "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg", w: 1200, h: 1500, alt: "ETTORE Capri Sweatpants in latte, laid flat on white" } },
+      { h: "Fit rules that matter", list: [
+        "Wear them at the natural waist, with the drawcord tied flat and tucked in.",
+        "Let the ribbed cuff sit just above the shoe, or push it up slightly for a cleaner line.",
+        "Keep the top either close to the body or cropped to the hip. A long, oversized top over a soft trouser makes the whole outfit look shapeless. Check yourself in a mirror from the side: you want one clean vertical line from shoulder to cuff."
+      ] },
+      { h: "Shoes and bags", p: [
+        "Shoes decide the mood. White leather trainers keep it casual; loafers or a flat leather sandal make it smart. Carry {{c:product/signature-tote-natural/|the Firenze Tote}} or a plain leather bag, and skip anything with a visible second logo."
+      ] },
+      { h: "Ivory or latte?", p: [
+        "Ivory is the lighter, more graphic choice. It looks best with other creams and with one deep tone, and it shows marks sooner, so wear it for dry days and wash it gently. Latte is the practical one: a warm sand that hides a day of travel and sits well with brown, white and stone. If you can have only one pair, choose latte and wear it three ways: with a white tee, with a dark crewneck and with a jacket on top."
+      ] },
+      { h: "Make them seasonal", p: [
+        "In summer, wear them with a tee or a polo and open shoes. In winter, add a crewneck or hoodie and a coat on top, and finish with {{p:cortina-beanie|the Cortina Beanie}}. The 350 g/m² cotton is a substantial fabric, so on the hottest days a lighter trouser of your own will be more comfortable."
+      ] },
+      { h: "Dressing them up with the right top", p: [
+        "The top is where the outfit is won. A polo or a fine tee makes sweatpants look like a deliberate trouser; a heavy graphic hoodie makes them look like loungewear. Keep the top plain and in the same colour family, tuck or half-tuck it, and add one layer that has structure, such as a zip jacket with a collar. With those three decisions made, the sweatpants stop being the subject of the outfit and become the quiet foundation under it."
+      ] },
+      { h: "Where not to wear them", p: [
+        "Be honest about the occasion. They suit travel, errands, lunch, a gallery, a casual dinner and working from home. They are not a replacement for tailoring at the office or a formal event, and nothing in this article will change that."
+      ] },
+      { h: "Caring for heavy cotton", p: [
+        "Wash inside out on a cool, gentle cycle and dry flat, so the brushed surface stays soft. Our {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|care guide}} has the full routine. To see every size and measurement, open the {{c:collection/bottoms/|bottoms collection}}."
+      ] }
+    ]
+  },
+  {
+    slug: "what-to-wear-winter-weekend-cortina",
+    seoTitle: "What to Wear on a Winter Weekend in Cortina",
+    title: "What to wear on a winter weekend in Cortina: a quiet mountain capsule",
+    desc: "What to wear on a winter weekend in Cortina: a quiet capsule of beanie, crewneck, hoodie, zip jacket and sweatpants, and what to layer over it.",
+    lede: "Cortina d’Ampezzo, in the Dolomites, is a place for long walks, long lunches and clean, simple clothes. Here is how to pack for a winter weekend there in six pieces, and what to add from your own wardrobe.",
+    hero: { src: "assets/products/studio/cortina-beanie-ivory-still-life.jpg", w: 1200, h: 1500, alt: "The ETTORE Cortina Beanie in ivory resting on a stone ledge beside a folded cream knit" },
+    products: ["cortina-beanie", "amalfi-crewneck-natural-raw", "milano-hoodie-desert-dust", "verona-zip-jacket-desert-dust", "signature-sweatpants-latte", "signature-tote-natural"],
+    related: ["an-amalfi-and-portofino-summer-wardrobe", "how-to-wear-neutral-colours"],
+    sections: [
+      { h: "Dress for the mountain, then for the table", p: [
+        "A winter weekend in the mountains asks two things of your clothes. Outdoors they have to layer well. Indoors, in a warm restaurant or a hotel lounge, they have to look as though you meant them. Neutral colours do both: against snow, ivory, latte and desert dust look soft and deliberate, and nothing clashes with the stone and timber of an Alpine town."
+      ] },
+      { h: "The six pieces", list: [
+        "The hat: {{p:cortina-beanie|the Cortina Beanie}}, a mid-weight rib knit in ivory with a folded cuff, named for the town. It is 100% acrylic and one size. Pack it in your coat pocket.",
+        "The base layer: {{p:amalfi-crewneck-natural-raw|the Amalfi Crewneck in Natural Raw}}, 100% organic cotton, brushed, at 350 g/m². It is soft enough to wear all day and tidy enough for dinner.",
+        "The mid layer: {{p:milano-hoodie-desert-dust|the Milano Hoodie in Desert Dust}}, with a double-layered hood, a kangaroo pocket and ribbed cuffs and hem. Wear it under a coat for a long walk.",
+        "The smart layer: {{p:verona-zip-jacket-desert-dust|the Verona Zip Jacket}}, a structured full-zip with a mock-neck collar, welt pockets and a metal zip. It replaces a blazer in the evening.",
+        "The comfortable trouser: {{p:signature-sweatpants-latte|Capri Sweatpants in Latte}}, brushed organic cotton at 350 g/m², for the hotel, the train and the flight home.",
+        "The bag: {{p:signature-tote-natural|the Firenze Tote}}, in natural organic cotton canvas, for a book, a scarf and whatever you pick up in the shops."
+      ], fig: { src: "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Cortina Beanie in ivory with its folded cuff, on white" } },
+      { h: "What to bring from your own wardrobe", p: [
+        "Be realistic about the weather. ETTORE pieces are everyday cotton layers, not technical outerwear. You will want a proper winter coat or ski jacket, waterproof boots with a good grip, gloves, and thermal base layers if you plan to spend hours outside. Our pieces sit comfortably between those, and they are what you wear when you take the coat off."
+      ] },
+      { h: "Layering, in order", list: [
+        "Next to the skin: a thermal or merino base layer of your own, if it is very cold.",
+        "Then the crewneck or the hoodie. Choose one, not both.",
+        "Then the zip jacket for the evening, or your coat for the day.",
+        "Finally the beanie, gloves and scarf."
+      ] },
+      { h: "Three outfits for the weekend", list: [
+        "Saturday walk: hoodie, sweatpants, your coat, boots and the beanie.",
+        "Saturday dinner: crewneck, zip jacket open over it, dark tailored trousers of your own and leather shoes.",
+        "Sunday travel: the crewneck, sweatpants, the beanie and the tote, with your coat over your arm."
+      ] },
+      { h: "Why neutrals suit the mountains", p: [
+        "Snow is bright and the light is flat on cloudy days, and strong colours can look harsh against it. Soft tones such as ivory, desert dust and latte sit comfortably in that light and photograph well. They also make packing easy: any top works with any bottom, and one jacket serves every outfit. If you only own a few pieces, wear them repeatedly across the weekend; nobody will notice, and you will travel lighter. Pack the beanie last and put it on first when you step outside; it is the smallest item and the one you will reach for most."
+      ] },
+      { h: "A simple packing list", list: [
+        "Five tops: the crewneck, the hoodie, two tees of your own and a thermal layer.",
+        "Two bottoms: the sweatpants and one pair of dark trousers or jeans.",
+        "Outerwear: your coat, plus the zip jacket for indoors.",
+        "Accessories: the beanie, gloves, a scarf and the tote for day trips.",
+        "Shoes: waterproof boots for outside and clean leather shoes for the evening."
+      ] },
+      { h: "Dressing for dinner", p: [
+        "Mountain restaurants tend to be warm, so remove the outer layers when you arrive. The crewneck or zip jacket should be something you are happy to be seen in. Keep the palette tonal, choose shoes that are dry and clean, and leave the hat in your pocket at the table."
+      ] },
+      { h: "Keep the palette small", p: [
+        "Everything above sits in one warm family, so you can pack five pieces and make nine outfits. If you want to see how the tones work together, read {{c:journal/how-to-wear-neutral-colours/|how to wear neutral colours}}. For a warmer climate, our {{c:journal/an-amalfi-and-portofino-summer-wardrobe/|Amalfi and Portofino summer capsule}} uses the same palette."
       ] }
     ]
   }

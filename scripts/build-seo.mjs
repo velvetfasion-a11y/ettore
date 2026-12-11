@@ -164,7 +164,7 @@ const plain = (t) => t.replace(TOKEN, (m, k, target, text) => text);
 for (const a of ARTICLES) {
   for (const sl of a.products) if (!byProduct[sl]) throw new Error("journal: unknown product " + sl);
   for (const sl of a.related) if (!artBySlug[sl]) throw new Error("journal: unknown related " + sl);
-  if (!fs.existsSync(path.join(DIR, a.hero.src))) throw new Error("journal: missing image " + a.hero.src);
+  for (const im of [a.hero, ...a.sections.map((s) => s.fig).filter(Boolean)]) if (!fs.existsSync(path.join(DIR, im.src))) throw new Error("journal: missing image " + im.src);
   a.text = [a.lede, ...a.sections.flatMap((s) => [s.h, ...(s.p || []), ...(s.list || [])])].map(plain).join(" ");
   a.minutes = Math.max(2, Math.round(a.text.split(/\s+/).length / 210));
   for (const m of JSON.stringify(a).matchAll(TOKEN)) if (m[1] === "c" && !routes.some((r) => r.path === m[2]) && !/^journal\//.test(m[2])) throw new Error("journal: unknown path " + m[2]);
@@ -178,7 +178,7 @@ const articleHtml = (a) => "<div class=\"jr\" data-journal=\"article\"><article 
   "<header class=\"jr-head\"><p class=\"eyebrow\">Journal</p><h1>" + esc(a.title) + "</h1><p class=\"jr-lede\">" + esc(a.lede) + "</p>" +
   "<p class=\"jr-meta\"><time datetime=\"" + PUBLISHED + "\">" + longDate(PUBLISHED) + "</time> · " + a.minutes + " min read · By ETTORE</p></header>" +
   "<figure class=\"jr-hero\"><img src=\"" + esc(a.hero.src) + "\" alt=\"" + esc(a.hero.alt) + "\" width=\"" + a.hero.w + "\" height=\"" + a.hero.h + "\" fetchpriority=\"high\" decoding=\"async\"></figure>" +
-  "<div class=\"jr-body\">" + a.sections.map((s) => "<section><h2>" + esc(s.h) + "</h2>" + (s.p || []).map((t) => "<p>" + inline(t) + "</p>").join("") + (s.list ? "<ul>" + s.list.map((t) => "<li>" + inline(t) + "</li>").join("") + "</ul>" : "") + "</section>").join("") + "</div>" +
+  "<div class=\"jr-body\">" + a.sections.map((s) => "<section><h2>" + esc(s.h) + "</h2>" + (s.fig ? "<figure class=\"jr-fig\"><img src=\"" + esc(s.fig.src) + "\" alt=\"" + esc(s.fig.alt) + "\" width=\"" + s.fig.w + "\" height=\"" + s.fig.h + "\" loading=\"lazy\" decoding=\"async\"></figure>" : "") + (s.p || []).map((t) => "<p>" + inline(t) + "</p>").join("") + (s.list ? "<ul>" + s.list.map((t) => "<li>" + inline(t) + "</li>").join("") + "</ul>" : "") + "</section>").join("") + "</div>" +
   "<aside class=\"jr-shop\" aria-labelledby=\"jr-shop-h\"><h2 id=\"jr-shop-h\">The pieces in this article</h2><ul class=\"jr-cards\">" + a.products.map((s) => productCard(byProduct[s])).join("") + "</ul></aside>" +
   "<nav class=\"jr-more\" aria-label=\"More from the journal\"><h2>Keep reading</h2><ul>" + a.related.map((s) => "<li><a href=\"journal/" + s + "/\">" + esc(artBySlug[s].title) + "</a></li>").join("") + "<li><a href=\"journal/\">All journal articles</a></li></ul></nav>" +
   "</article></div>";
@@ -190,7 +190,7 @@ const indexHtml = () => "<div class=\"jr\" data-journal=\"index\"><section class
 const orgRef = { "@type": "Organization", name: "ETTORE", url: SITE, logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png") } };
 add({
   path: "journal/", title: "The Journal · Style and care guides · ETTORE", type: "website",
-  desc: "The ETTORE Journal: guides on styling ETTORE, quiet luxury essentials, neutral colours, a Riviera summer capsule and caring for knitwear.",
+  desc: "The ETTORE Journal: guides on styling ETTORE, old money outfits, quarter-zips and sweatpants, neutral colours, a winter weekend in Cortina and caring for knitwear.",
   image: { url: abs(ARTICLES[0].hero.src), w: ARTICLES[0].hero.w, h: ARTICLES[0].hero.h, alt: ARTICLES[0].hero.alt }, lastmod: PUBLISHED,
   ld: [crumbLd([["ETTORE", SITE], ["Journal", abs("journal/")]]),
     { "@context": "https://schema.org", "@type": "CollectionPage", name: "The Journal · ETTORE", url: abs("journal/"), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
@@ -201,9 +201,9 @@ for (const a of ARTICLES) {
   const url = abs("journal/" + a.slug + "/");
   add({
     path: "journal/" + a.slug + "/", title: (a.seoTitle || a.title) + " · ETTORE", type: "article", desc: a.desc, published: PUBLISHED, lastmod: PUBLISHED,
-    image: { url: abs(a.hero.src), w: a.hero.w, h: a.hero.h, alt: a.hero.alt }, images: [a.hero.src],
+    image: { url: abs(a.hero.src), w: a.hero.w, h: a.hero.h, alt: a.hero.alt }, images: [a.hero, ...a.sections.map((s) => s.fig).filter(Boolean)].map((im) => im.src),
     ld: [crumbLd([["ETTORE", SITE], ["Journal", abs("journal/")], [a.title, url]]),
-      { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.desc, url, mainEntityOfPage: url, image: [abs(a.hero.src)],
+      { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.desc, url, mainEntityOfPage: url, image: [a.hero, ...a.sections.map((s) => s.fig).filter(Boolean)].map((im) => abs(im.src)),
         datePublished: PUBLISHED, dateModified: PUBLISHED, inLanguage: "en", author: orgRef, publisher: orgRef, wordCount: a.text.split(/\s+/).length,
         about: a.products.map((s) => ({ "@type": "Product", name: byProduct[s].name + ", " + byProduct[s].colour, url: abs("product/" + s + "/") })) }],
     main: () => articleHtml(a),
@@ -353,6 +353,7 @@ const REDIRECTS = Object.fromEntries([
   ["product/" + M + "-hoodie-desert-dust/", "product/milano-hoodie-desert-dust/"],
   ["product/" + M + "-hoodie-heritage-brown/", "product/milano-hoodie-heritage-brown/"],
   ["journal/how-to-style-a-" + M + "-sweatshirt/", "journal/how-to-style-ettore/"],
+  ["collection/sets/", "collection/"], // linked from the hidden Sets menu item; the build wipes collection/, so it is regenerated here
 ]);
 for (const [from, to] of Object.entries(REDIRECTS)) {
   const target = abs(to);
