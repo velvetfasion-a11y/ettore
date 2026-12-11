@@ -116,23 +116,26 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/bellagio-quarter-zip-cocoa-front.jpg?v=s4",
-        "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay.jpg?v=s4",
-        "assets/products/studio/bellagio-quarter-zip-cocoa-hanger.jpg?v=s4",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-front.jpg?v=s7",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay.jpg?v=s7",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-ghost.jpg?v=s7",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-still.jpg?v=s7",
         "assets/products/gallery/curve-quarter-zip.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg?v=s7",
       "description": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05",
       "old_name": "Curve Quarter Zip",
       "image_alts": [
         "Bellagio Quarter-Zip in Cocoa, front view on white",
-        "Bellagio Quarter-Zip in Cocoa, flat lay",
-        "Bellagio Quarter-Zip in Cocoa, on an oak hanger against warm plaster",
+        "Bellagio Quarter-Zip in Cocoa, flat lay on white",
+        "Bellagio Quarter-Zip in Cocoa, ghost-style front view on white",
+        "Bellagio Quarter-Zip in Cocoa, folded on white",
         "Bellagio Quarter-Zip in Cocoa, studio photograph"
       ],
-      "thumb2": "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay-sm.jpg?v=s7",
       "image_sources": [
+        "ai-product-only",
         "ai-product-only",
         "ai-product-only",
         "ai-product-only",
@@ -227,22 +230,22 @@
       "status": "available",
       "signature": false,
       "images": [
-        "assets/products/studio/cortina-beanie-ivory-front.jpg?v=s4",
-        "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg?v=s4",
-        "assets/products/studio/cortina-beanie-ivory-still-life.jpg?v=s4",
+        "assets/products/studio/cortina-beanie-ivory-front.jpg?v=s7",
+        "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg?v=s7",
+        "assets/products/studio/cortina-beanie-ivory-ghost.jpg?v=s7",
         "assets/products/gallery/cortina-beanie-ivory-front.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=s7",
       "description": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
       "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
       "old_name": "Beanie",
       "image_alts": [
         "Cortina Beanie in Ivory, front view on white",
-        "Cortina Beanie in Ivory, flat lay",
-        "Cortina Beanie in Ivory, still life on travertine",
+        "Cortina Beanie in Ivory, flat lay on white",
+        "Cortina Beanie in Ivory, ghost-style front view on white",
         "Cortina Beanie in Ivory, studio photograph"
       ],
-      "thumb2": "assets/products/studio/cortina-beanie-ivory-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/cortina-beanie-ivory-flat-lay-sm.jpg?v=s7",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -692,10 +695,11 @@
       "description": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=s4",
-        "assets/products/studio/amalfi-crewneck-desert-dust-hanger.jpg?v=s4"
+        "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=s7",
+        "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=s7",
+        "assets/products/studio/amalfi-crewneck-desert-dust-ghost.jpg?v=s7"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg?v=s7",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -717,12 +721,15 @@
       "old_name": "Crewneck",
       "image_alts": [
         "Amalfi Crewneck in Desert Dust, front view on white",
-        "Amalfi Crewneck in Desert Dust, on an oak hanger against warm plaster"
+        "Amalfi Crewneck in Desert Dust, flat lay on white",
+        "Amalfi Crewneck in Desert Dust, ghost-style front view on white"
       ],
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "thumb2": "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay-sm.jpg?v=s7"
     },
     {
       "slug": "amalfi-crewneck-heritage-brown",
@@ -1011,12 +1018,10 @@
       "description": "A natural canvas tote carrying the ETTORE logo and wordmark.",
       "summary": "A natural canvas tote carrying the ETTORE logo and wordmark.",
       "images": [
-        "assets/products/studio/firenze-tote-natural-front.jpg?v=s4",
-        "assets/products/studio/firenze-tote-natural-flat-lay.jpg?v=s4",
-        "assets/products/studio/firenze-tote-natural-still-life.jpg?v=s4",
-        "assets/products/studio/firenze-tote-natural-still-life-flat.jpg?v=s4"
+        "assets/products/studio/firenze-tote-natural-front.jpg?v=s7",
+        "assets/products/studio/firenze-tote-natural-flat-lay.jpg?v=s7"
       ],
-      "thumb": "assets/products/studio/firenze-tote-natural-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/firenze-tote-natural-front-sm.jpg?v=s7",
       "price": 990,
       "currency": "SEK",
       "status": "available",
@@ -1033,14 +1038,10 @@
       "old_name": "Signature Tote",
       "image_alts": [
         "Firenze Tote in Natural, front view on white",
-        "Firenze Tote in Natural, flat lay",
-        "Firenze Tote in Natural, still life on travertine",
-        "Firenze Tote in Natural, laid flat on travertine"
+        "Firenze Tote in Natural, flat lay on white"
       ],
-      "thumb2": "assets/products/studio/firenze-tote-natural-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/firenze-tote-natural-flat-lay-sm.jpg?v=s7",
       "image_sources": [
-        "ai-product-only",
-        "ai-product-only",
         "ai-product-only",
         "ai-product-only"
       ]

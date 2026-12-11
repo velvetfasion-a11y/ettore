@@ -365,7 +365,7 @@ export const ARTICLES = [
     title: "What to wear on a winter weekend in Cortina: a quiet mountain capsule",
     desc: "What to wear on a winter weekend in Cortina: a quiet capsule of beanie, crewneck, hoodie, zip jacket and sweatpants, and what to layer over it.",
     lede: "Cortina d’Ampezzo, in the Dolomites, is a place for long walks, long lunches and clean, simple clothes. Here is how to pack for a winter weekend there in six pieces, and what to add from your own wardrobe.",
-    hero: { src: "assets/products/studio/cortina-beanie-ivory-still-life.jpg", w: 1200, h: 1500, alt: "The ETTORE Cortina Beanie in ivory resting on a stone ledge beside a folded cream knit" },
+    hero: { src: "assets/products/studio/cortina-beanie-ivory-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Cortina Beanie in ivory, front view on white" },
     products: ["cortina-beanie", "amalfi-crewneck-natural-raw", "milano-hoodie-desert-dust", "verona-zip-jacket-desert-dust", "signature-sweatpants-latte", "signature-tote-natural"],
     related: ["an-amalfi-and-portofino-summer-wardrobe", "how-to-wear-neutral-colours"],
     sections: [
