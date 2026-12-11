@@ -654,9 +654,9 @@
       "supplier": "printify",
       "supplier_product_id": "6b15e5151dc2407ff9079967",
       "base_garment": "Stanley/Stella crewneck sweatshirt",
-      "decoration": "Printed gold ETTORE logo, left chest",
-      "description": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
+      "decoration": "Printed dark brown ETTORE logo, left chest",
+      "description": "The ETTORE crewneck in desert dust, with a small dark brown ETTORE logo on the left chest.",
+      "summary": "The ETTORE crewneck in desert dust, with a small dark brown ETTORE logo on the left chest.",
       "images": [
         "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=s1",
         "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=s1",
@@ -678,7 +678,7 @@
       "details": [
         "100% organic cotton, brushed, 350 g/m²",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "Dark brown ETTORE logo on the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sasu004",
