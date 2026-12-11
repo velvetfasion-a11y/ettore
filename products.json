@@ -63,12 +63,11 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/portofino-polo-ivory-front.jpg?v=s4",
-        "assets/products/studio/portofino-polo-ivory-flat-lay.jpg?v=s4",
-        "assets/products/studio/portofino-polo-ivory-hanger.jpg?v=s4",
+        "assets/products/studio/portofino-polo-ivory-front.jpg?v=s10",
+        "assets/products/studio/portofino-polo-ivory-flat-lay.jpg?v=s10",
         "assets/products/gallery/portofino-polo-ivory-front.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/portofino-polo-ivory-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/portofino-polo-ivory-front-sm.jpg?v=s10",
       "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
@@ -76,13 +75,11 @@
       "old_name": "Polo",
       "image_alts": [
         "Portofino Polo in Ivory, front view on white",
-        "Portofino Polo in Ivory, flat lay",
-        "Portofino Polo in Ivory, on an oak hanger against warm plaster",
+        "Portofino Polo in Ivory, flat lay on white",
         "Portofino Polo in Ivory, studio photograph"
       ],
-      "thumb2": "assets/products/studio/portofino-polo-ivory-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/portofino-polo-ivory-flat-lay-sm.jpg?v=s10",
       "image_sources": [
-        "ai-product-only",
         "ai-product-only",
         "ai-product-only",
         "julia"
@@ -169,14 +166,14 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/capri-sweatpant-ivory-front.jpg?v=s4",
-        "assets/products/studio/capri-sweatpant-ivory-flat-lay.jpg?v=s4",
-        "assets/products/studio/capri-sweatpant-ivory-folded.jpg?v=s4",
+        "assets/products/studio/capri-sweatpant-ivory-front.jpg?v=s10",
+        "assets/products/studio/capri-sweatpant-ivory-flat-lay.jpg?v=s10",
+        "assets/products/studio/capri-sweatpant-ivory-ghost.jpg?v=s10",
         "assets/products/gallery/capri-sweatpant-ivory-front.jpg?v=s4",
         "assets/products/gallery/capri-sweatpant-ivory-folded.jpg?v=s4",
         "assets/products/gallery/capri-sweatpant-ivory-detail.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=s10",
       "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
@@ -184,13 +181,13 @@
       "old_name": "Signature Sweatpants",
       "image_alts": [
         "Capri Sweatpant in Ivory, front view on white",
-        "Capri Sweatpant in Ivory, flat lay",
-        "Capri Sweatpant in Ivory, folded on travertine",
+        "Capri Sweatpant in Ivory, flat lay on white",
+        "Capri Sweatpant in Ivory, ghost-style front view on white",
         "Capri Sweatpant in Ivory, studio photograph",
         "Capri Sweatpant in Ivory, folded",
         "Capri Sweatpant in Ivory, close-up"
       ],
-      "thumb2": "assets/products/studio/capri-sweatpant-ivory-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/capri-sweatpant-ivory-flat-lay-sm.jpg?v=s10",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -281,6 +278,8 @@
       ],
       "images": [
         "assets/products/studio/positano-tee-latte-front.jpg?v=s4",
+        "assets/products/studio/positano-tee-latte-flat-lay.jpg?v=s10",
+        "assets/products/studio/positano-tee-latte-ghost.jpg?v=s10",
         "assets/products/gallery/positano-tee-latte-front.jpg?v=s5",
         "assets/products/gallery/positano-tee-latte-folded.jpg?v=s4",
         "assets/products/gallery/positano-tee-latte-detail.jpg?v=s4"
@@ -293,16 +292,21 @@
       "old_name": "Wordmark Tee",
       "image_alts": [
         "Positano Tee in Latte, front view on white",
+        "Positano Tee in Latte, flat lay on white",
+        "Positano Tee in Latte, ghost-style front view on white",
         "Positano Tee in Latte, studio photograph",
         "Positano Tee in Latte, folded",
         "Positano Tee in Latte, close-up"
       ],
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
+        "ai-product-only",
         "julia",
         "julia",
         "julia"
-      ]
+      ],
+      "thumb2": "assets/products/studio/positano-tee-latte-flat-lay-sm.jpg?v=s10"
     },
     {
       "slug": "wordmark-tee-natural-raw",
@@ -334,13 +338,13 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/positano-tee-natural-raw-front.jpg?v=s4",
-        "assets/products/studio/positano-tee-natural-raw-flat-lay.jpg?v=s4",
-        "assets/products/studio/positano-tee-natural-raw-hanger.jpg?v=s4",
+        "assets/products/studio/positano-tee-natural-raw-front.jpg?v=s10",
+        "assets/products/studio/positano-tee-natural-raw-flat-lay.jpg?v=s10",
+        "assets/products/studio/positano-tee-natural-raw-ghost.jpg?v=s10",
         "assets/products/gallery/positano-tee-natural-front.jpg?v=s4",
         "assets/products/gallery/positano-tee-natural-flat.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/positano-tee-natural-raw-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/positano-tee-natural-raw-front-sm.jpg?v=s10",
       "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
       "chart": "tee",
@@ -348,12 +352,12 @@
       "old_name": "Wordmark Tee",
       "image_alts": [
         "Positano Tee in Natural Raw, front view on white",
-        "Positano Tee in Natural Raw, flat lay",
-        "Positano Tee in Natural Raw, on an oak hanger against warm plaster",
+        "Positano Tee in Natural Raw, flat lay on white",
+        "Positano Tee in Natural Raw, ghost-style front view on white",
         "Positano Tee in Natural Raw, studio photograph",
         "Positano Tee in Natural Raw, flat lay"
       ],
-      "thumb2": "assets/products/studio/positano-tee-natural-raw-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/positano-tee-natural-raw-flat-lay-sm.jpg?v=s10",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -408,11 +412,11 @@
       "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "images": [
-        "assets/products/studio/capri-sweatpant-latte-front.jpg?v=s4",
-        "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=s4",
-        "assets/products/studio/capri-sweatpant-latte-folded.jpg?v=s4"
+        "assets/products/studio/capri-sweatpant-latte-front.jpg?v=s10",
+        "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=s10",
+        "assets/products/studio/capri-sweatpant-latte-ghost.jpg?v=s10"
       ],
-      "thumb": "assets/products/studio/capri-sweatpant-latte-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/capri-sweatpant-latte-front-sm.jpg?v=s10",
       "price": 1790,
       "currency": "SEK",
       "status": "available",
@@ -437,10 +441,10 @@
       "old_name": "Signature Sweatpants",
       "image_alts": [
         "Capri Sweatpant in Latte, front view on white",
-        "Capri Sweatpant in Latte, flat lay",
-        "Capri Sweatpant in Latte, folded on travertine"
+        "Capri Sweatpant in Latte, flat lay on white",
+        "Capri Sweatpant in Latte, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/capri-sweatpant-latte-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/capri-sweatpant-latte-flat-lay-sm.jpg?v=s10",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -505,11 +509,11 @@
       "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
       "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/como-quarter-zip-desert-dust-front.jpg?v=s4",
-        "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg?v=s4",
-        "assets/products/studio/como-quarter-zip-desert-dust-hanger.jpg?v=s4"
+        "assets/products/studio/como-quarter-zip-desert-dust-front.jpg?v=s10",
+        "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg?v=s10",
+        "assets/products/studio/como-quarter-zip-desert-dust-ghost.jpg?v=s10"
       ],
-      "thumb": "assets/products/studio/como-quarter-zip-desert-dust-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/como-quarter-zip-desert-dust-front-sm.jpg?v=s10",
       "price": 2290,
       "currency": "SEK",
       "status": "available",
@@ -533,10 +537,10 @@
       "old_name": "Quarter-Zip",
       "image_alts": [
         "Como Quarter-Zip in Desert Dust, front view on white",
-        "Como Quarter-Zip in Desert Dust, flat lay",
-        "Como Quarter-Zip in Desert Dust, on an oak hanger against warm plaster"
+        "Como Quarter-Zip in Desert Dust, flat lay on white",
+        "Como Quarter-Zip in Desert Dust, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/como-quarter-zip-desert-dust-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/como-quarter-zip-desert-dust-flat-lay-sm.jpg?v=s10",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",

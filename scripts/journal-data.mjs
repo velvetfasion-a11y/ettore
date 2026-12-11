@@ -240,7 +240,7 @@ export const ARTICLES = [
       ] },
       { h: "Fit matters more than price", p: [
         "A medium fit is the safest ground. Shoulders should land at the shoulder seam, sleeves should end at the wrist bone and the hem should sit at the belt line. Every product page lists its measurements in centimetres, so measure a favourite piece at home and compare before you order."
-      ], fig: { src: "assets/products/studio/capri-sweatpant-latte-folded.jpg", w: 1200, h: 1500, alt: "ETTORE Capri Sweatpants in latte, folded on a travertine shelf" } },
+      ], fig: { src: "assets/products/studio/capri-sweatpant-latte-ghost.jpg", w: 1200, h: 1600, alt: "ETTORE Capri Sweatpants in latte, ghost-style front view on white" } },
       { h: "Colours to wear, colours to skip", p: [
         "Start with the lightest tone you can wear near your face, such as ivory or natural raw, and add one deeper tone for balance: latte, desert dust or heritage brown. Black works as an anchor in shoes or a belt, but a head-to-toe black outfit is a different look. Skip bright primary colours, large graphics and anything glossy.",
         "If you are unsure, take a photo of the outfit before you leave the house. If the first thing you notice is a single item, simplify. If the first thing you notice is that it all fits together, you are done."
@@ -319,7 +319,7 @@ export const ARTICLES = [
     title: "How to Style ETTORE Sweatpants: elevated outfits you can leave the house in",
     desc: "How to style ETTORE sweatpants so they look elevated, not lazy: five outfits with a polo, crewneck, zip jacket and hoodie, plus the fit rules that matter.",
     lede: "Sweatpants only look lazy when everything around them is lazy. Choose heavy cotton, keep the colours tonal and put one considered piece on top, and they become the most comfortable smart outfit you own.",
-    hero: { src: "assets/products/studio/capri-sweatpant-ivory-folded.jpg", w: 1200, h: 1500, alt: "ETTORE Capri Sweatpants in ivory, folded on a travertine shelf beside a soft cream throw" },
+    hero: { src: "assets/products/studio/capri-sweatpant-ivory-ghost.jpg", w: 1200, h: 1600, alt: "ETTORE Capri Sweatpants in ivory, ghost-style front view on white" },
     products: ["pleat-trouser", "signature-sweatpants-latte", "sculpt-shoulder", "amalfi-crewneck-latte", "verona-zip-jacket-desert-dust", "milano-hoodie-heritage-brown"],
     related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women"],
     sections: [
