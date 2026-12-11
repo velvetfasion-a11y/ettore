@@ -9,7 +9,7 @@ import { shipmentInfo } from "../src/order.js";
 
 const db = new DatabaseSync(":memory:");
 db.exec(fs.readFileSync(new URL("../schema.sql", import.meta.url), "utf8"));
-db.exec("CREATE TABLE fulfil_orders (session_id TEXT PRIMARY KEY, status TEXT, printify_order_id TEXT); CREATE TABLE list_signups (id INTEGER PRIMARY KEY, email TEXT UNIQUE, token TEXT, unsubscribed_at TEXT);");
+db.exec("CREATE TABLE fulfil_orders (session_id TEXT PRIMARY KEY, status TEXT, printify_order_id TEXT); CREATE TABLE list_signups (id INTEGER PRIMARY KEY, email TEXT UNIQUE, token TEXT, unsubscribed_at TEXT, ref TEXT);");
 const D1 = { prepare(sql) { let args = []; const st = db.prepare(sql); const o = {
   bind(...a) { args = a; return o; },
   async run() { const r = st.run(...args); return { meta: { changes: Number(r.changes) } }; },
@@ -31,7 +31,7 @@ const pfyPost = async (event, secret = env.PRINTIFY_WEBHOOK_SECRET) => { const r
   const r = await worker.fetch(new Request("https://x/printify/webhook", { method: "POST", body: raw, headers: { "x-pfy-signature": "sha256=" + hmac(secret, raw) } }), env, ctx); await flush(); return [r.status, await r.json()]; };
 let fails = 0; const ok = (name, cond, extra = "") => { console.log((cond ? "PASS " : "FAIL ") + name + (cond ? "" : " " + extra)); if (!cond) fails++; };
 
-const S = sampleSession();
+const S = sampleSession({ livemode: true }); // the fixture is test-mode data; real events are livemode
 // 1. bad signature rejected
 ok("stripe bad signature -> 400", (await stripePost({ type: "x" }, "wrong"))[0] === 400);
 // 2. confirmation
@@ -72,9 +72,21 @@ ok("abandoned with consent -> sent with unsubscribe", sent.length === 6 && /unsu
 db.prepare("UPDATE list_signups SET unsubscribed_at='2026-12-01 00:00:00'").run();
 await stripePost(exp("cs_test_exp3", "listmember@example.com"));
 ok("abandoned after unsubscribe -> not sent", sent.length === 6);
+db.prepare("INSERT INTO list_signups (email, token, ref) VALUES ('lref@example.com','tok456',?)").run("a".repeat(32));
+// the abandoned email for a signup is tied by metadata.lref even when the payload has no email; the recovery link is used
+const lexp = (id, lref, extra = {}) => ({ type: "checkout.session.expired", data: { object: { ...S, id, payment_status: "unpaid", customer_details: null, payment_intent: null, metadata: { ...S.metadata, lref }, after_expiration: { recovery: { enabled: true, url: "https://buy.stripe.com/r/live_TEST" } }, ...extra } } });
+await stripePost(lexp("cs_test_exp4", "b".repeat(32)));
+ok("unknown lref -> not sent", sent.length === 6);
+await stripePost({ ...lexp("cs_test_exp5", "a".repeat(32)), livemode: false });
+ok("test-mode event -> ignored, nothing sent", sent.length === 6);
+await stripePost(lexp("cs_test_exp6", "a".repeat(32)));
+ok("lref of a consenting signup -> one reminder with the recovery link + unsubscribe", sent.length === 7 && sent[6].to[0] === "lref@example.com" && /buy\.stripe\.com\/r\/live_TEST/.test(sent[6].html) && /unsubscribe\?t=tok456/.test(sent[6].html) && !/monogram/i.test(sent[6].html.replace(/<[^>]*>/g, " ") + sent[6].text.replace(/https?:\/\/\S+/g, "")), JSON.stringify(sent[6] && sent[6].to));
+await stripePost(lexp("cs_test_exp7", "a".repeat(32)));
+ok("second abandoned bag, same address -> no second email", sent.length === 7);
+sent.length = 6; db.prepare("DELETE FROM mail_log WHERE key LIKE 'abandoned-addr:%'").run(); db.prepare("DELETE FROM list_signups WHERE email='lref@example.com'").run();
 // 8. no sender configured: stays pending, sent later by cron
 const env2 = { ...env, RESEND_API_KEY: "" };
-const S2 = sampleSession({ id: "cs_test_nokey00000000000000000000000000", payment_intent: "pi_2" });
+const S2 = sampleSession({ livemode: true, id: "cs_test_nokey00000000000000000000000000", payment_intent: "pi_2" });
 const raw2 = JSON.stringify({ type: "checkout.session.completed", data: { object: S2 } }), t2 = Math.floor(Date.now() / 1000);
 await worker.fetch(new Request("https://x/stripe/webhook", { method: "POST", body: raw2, headers: { "stripe-signature": "t=" + t2 + ",v1=" + hmac(env.STRIPE_WEBHOOK_SECRET, t2 + "." + raw2) } }), env2, ctx); await flush();
 ok("without RESEND_API_KEY the email waits as pending", sent.length === 6 && db.prepare("SELECT status FROM mail_log WHERE key=?").get("confirmation:" + S2.id).status === "pending");

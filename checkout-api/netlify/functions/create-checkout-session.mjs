@@ -173,6 +173,9 @@ async function handle(req) {
     const items = bag.items;
     const single = items.length === 1 && items[0].qty === 1;
     const meta = single ? { slug: items[0].slug, size: items[0].size, items: bag.meta } : { items: bag.meta };
+    // Opaque reference of a consenting List signup (kept by the site in the visitor's own browser). It only lets the
+    // abandoned-checkout reminder find that signup if this session expires unpaid. It never carries an address.
+    const lref = /^[a-f0-9]{32}$/.test(String(body.lref || "")) ? String(body.lref) : null;
     const params = {
       ui_mode: "embedded_page",
       mode: "payment",
@@ -188,7 +191,10 @@ async function handle(req) {
       // Checkout sessions expire after 2 hours (Stripe allows 30 minutes to 24 hours; default 24 hours), so the
       // checkout.session.expired webhook, and the abandoned-checkout email, come sooner.
       expires_at: Math.floor(Date.now() / 1000) + 2 * 60 * 60,
-      metadata: meta,
+      metadata: lref ? { ...meta, lref } : meta,
+      // On expiry Stripe adds a recovery link that reopens a copy of this bag (promotion codes allowed). The reminder email
+      // (ettore-mail, checkout.session.expired) uses it, and only for a consenting List signup.
+      after_expiration: { recovery: { enabled: true, allow_promotion_codes: true } },
       payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
       return_url: siteFor(origin) + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
     };

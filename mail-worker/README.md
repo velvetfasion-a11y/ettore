@@ -15,7 +15,7 @@ Research and sources: /workspace/ettore-work/emails/RESEARCH.md (copy in this fo
 | Shipped, with carrier + tracking | Printify `order:shipment:created` | no |
 | Delivered (states the last day to withdraw) | Printify `order:shipment:delivered` | no |
 | Refund / cancellation | Stripe `charge.refunded` | no |
-| Abandoned checkout | Stripe `checkout.session.expired` | List signup only |
+| Abandoned checkout | Stripe `checkout.session.expired` (live mode only) | List signup only; ONE reminder per address, ever |
 | Care guide | cron, 5 days after delivery | skipped if unsubscribed |
 | Review request | cron, 10 days after delivery | List signup only |
 | Win-back | cron, 150 days after delivery, no newer order | List signup only |
@@ -39,3 +39,9 @@ Secrets: RESEND_API_KEY, STRIPE_WEBHOOK_SECRET, PRINTIFY_WEBHOOK_SECRET, PRINTIF
 ## Build / test
 `node scripts/build-catalog.mjs` (src/catalog.json from ../products.json), `node scripts/render-previews.mjs <dir> --png`, `node --no-warnings scripts/test-local.mjs` (in-memory SQLite, mocked fetch, no network).
 Bundle: `npx esbuild src/index.js --bundle --format=esm --platform=neutral --outfile=/workspace/ettore-work/mail-build/index.js`, uploaded through the Cloudflare API.
+
+## Abandoned-checkout reminder (11 Dec 2026)
+- Stripe's own promotional-consent checkbox (consent_collection.promotions) is US-only, so it is NOT used. The legal basis is the explicit List opt-in (consent text stored in list_signups).
+- The site keeps an opaque ref in the visitor's browser (localStorage ettore_lref, returned once by ettore-list when someone joins) and sends it with checkout; it is stored as session metadata.lref. On expiry the webhook finds the signup by that ref (or by a matching email in the payload). No signup, or unsubscribed: nothing is sent.
+- Sessions are created with after_expiration.recovery (enabled, promotion codes allowed); the email's button uses recovery.url (reopens a copy of the bag), else the shop.
+- mail_log key = abandoned-addr:<email>: one reminder per address ever. Skipped if the address ordered in the last 2 days. Test-mode events (livemode false) are ignored.

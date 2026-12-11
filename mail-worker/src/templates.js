@@ -6,7 +6,7 @@ export const FROM = "ETTORE <hello@ettorehouse.com>";
 export const REPLY_TO = "hello@ettorehouse.com";
 export const SELLER_NAME = "Rensé Advisory (sole proprietorship, enskild firma)";
 export const SELLER_ADDRESS = "Brommavägen 7, 872 30 Kramfors, Sweden";
-const INK = "#2b2420", MUTED = "#8a7f76", RULE = "#eee7e0";
+const INK = "#111111", MUTED = "#767676", RULE = "#e6e6e6";
 const SERIF = "Georgia,'Times New Roman',serif", SANS = "Arial,Helvetica,sans-serif";
 
 export const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -33,7 +33,7 @@ export function layout({ title, preheader, body, footer }) {
     '<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#ffffff;">' + esc(preheader) + "&#847;&zwnj;&nbsp;".repeat(30) + "</div>" +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;"><tr><td align="center" style="padding:0 16px;">' +
     '<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;">' +
-    '<tr><td align="center" style="padding:44px 0 36px;"><a href="' + SITE + '/"><img src="' + SITE + '/assets/brand/ettore-wordmark-brown.png" width="180" alt="ETTORE" style="display:block;border:0;width:180px;height:auto;"></a></td></tr>' +
+    '<tr><td align="center" style="padding:48px 0 40px;"><a href="' + SITE + '/" style="font-family:Georgia,\'Times New Roman\',serif;font-size:22px;letter-spacing:.46em;padding-left:.46em;color:' + INK + ';text-decoration:none;">ETTORE</a></td></tr>' +
     body + rule + '<tr><td style="padding:28px 8px 56px;">' + footer + "</td></tr></table></td></tr></table></body></html>";
 }
 
@@ -149,12 +149,15 @@ export function refund(r, v = {}) {
 const one = (o) => o.items[0];
 const piece = (o) => o.items.length > 1 ? "your pieces" : one(o).name;
 export function abandonedCheckout(o, unsub, v = {}) {
-  const subject = "Your order at ETTORE is waiting";
-  const preheader = "You left before finishing. It is still here.";
-  const body = section(h1("You left before finishing.") + p("You started an order and did not complete it. If you would like to return to it, " + (o.items.length > 1 ? "your pieces are" : "it is") + " here.") + itemsTable(o, { prices: false }) + button(o.resumeUrl || SITE + "/", "Return to your order") +
+  const subject = "Your bag at ETTORE";
+  const preheader = "You left before finishing. " + (o.items.length > 1 ? "Your pieces are" : "It is") + " still here.";
+  const url = o.resumeUrl || SITE + "/collection/";
+  const body = section(h1("You left before finishing.") + p("You started an order and did not complete it. If you would like to return to it, " + (o.items.length > 1 ? "your pieces are" : "it is") + " here.") + itemsTable(o, { prices: false }) + button(url, "Return to your bag") +
+      p("Or " + link(SITE + "/collection/", "return to the shop") + ".", "margin:12px 0 0;font-size:14px;") +
       p("If you had a question about size or delivery, reply to this email and we will answer personally.", "margin:16px 0 0;")) + rule + section(sign);
-  const text = "You left before finishing.\n\nYou started an order and did not complete it. If you would like to return to it:\n" + (o.resumeUrl || SITE + "/") + "\n\n" + itemsText(o, false) + "\n\nIf you had a question about size or delivery, reply to this email and we will answer personally.\n\nWith care,\nETTORE\n\n" + textFooterMarketing(v, unsub);
-  return make({ subject, preheader, body, footer: footerMarketing(v, unsub), text });
+  const why = "You are receiving this one reminder because you joined the ETTORE list and started an order.";
+  const text = "You left before finishing.\n\nYou started an order and did not complete it. If you would like to return to it:\n" + url + "\n\n" + itemsText(o, false) + "\n\nOr return to the shop: " + SITE + "/collection/\n\nIf you had a question about size or delivery, reply to this email and we will answer personally.\n\nWith care,\nETTORE\n\n" + textFooterMarketing(v, unsub, why);
+  return make({ subject, preheader, body, footer: footerMarketing(v, unsub, why), text });
 }
 export function careGuide(o, unsub, v = {}) {
   const subject = "Looking after " + (o.items.length > 1 ? "your ETTORE pieces" : "your " + one(o).name);

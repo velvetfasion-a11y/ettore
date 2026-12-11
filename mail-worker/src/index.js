@@ -14,6 +14,7 @@ const MARKETING = new Set(["abandoned", "review", "winback", "backinstock"]); //
 const nowSql = (ms = 0) => new Date(Date.now() + ms).toISOString().replace("T", " ").slice(0, 19);
 const isoOf = (sql) => (sql ? String(sql).replace(" ", "T") + (String(sql).endsWith("Z") ? "" : "Z") : new Date().toISOString());
 const DAY = 86400000;
+const SITE = "https://ettorehouse.com";
 const vars = (env) => ({ orgNo: env.ORG_NO || "", vatNo: env.VAT_NO || "" });
 
 // ---------- signatures ----------
@@ -110,6 +111,7 @@ async function sessionForPrintify(env, pid, event) {
 
 async function handleStripe(env, ctx_, event) {
   const obj = event.data?.object || {};
+  if (event.livemode === false || obj.livemode === false) return { ignored: "test_mode" }; // test-mode events never trigger emails or production work
   if (event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") {
     if (obj.payment_status !== "paid") return { waiting: obj.payment_status };
     const order = orderFromSession(obj);
@@ -121,14 +123,26 @@ async function handleStripe(env, ctx_, event) {
     return { queued: key };
   }
   if (event.type === "checkout.session.expired") {
+    // Abandoned-checkout reminder: ONE email per address, ever, and only to a consenting, still-subscribed List signup.
+    // Stripe's own promotional-consent checkbox is US-only, so for a Swedish shop the consent is the List sign-up (consent text stored in list_signups).
+    // The session is tied to that signup by metadata.lref (opaque ref the site keeps in the visitor's browser), or by a matching email in the payload.
+    const lref = String(obj.metadata?.lref || "");
+    let sub = /^[a-f0-9]{32}$/.test(lref) ? await env.DB.prepare("SELECT email, unsubscribed_at FROM list_signups WHERE ref=?1").bind(lref).first() : null;
+    const typed = String(obj.customer_details?.email || obj.customer_email || "").trim().toLowerCase();
+    if (!sub && typed) sub = await env.DB.prepare("SELECT email, unsubscribed_at FROM list_signups WHERE email=?1").bind(typed).first();
+    if (!sub) return { skipped: "no_consenting_signup" };
+    if (sub.unsubscribed_at) return { skipped: "unsubscribed" };
     const order = orderFromSession(obj);
-    if (!order.email || !order.items.length) return { skipped: "no_email_or_items" };
-    const bought = await env.DB.prepare("SELECT 1 AS x FROM mail_orders WHERE email=?1 AND created_at > ?2").bind(order.email.toLowerCase(), nowSql(-DAY * 2)).first();
+    if (!order.items.length) return { skipped: "no_items" };
+    order.email = sub.email;
+    order.resumeUrl = obj.after_expiration?.recovery?.url || SITE + "/collection/";
+    const bought = await env.DB.prepare("SELECT 1 AS x FROM mail_orders WHERE email=?1 AND created_at > ?2").bind(sub.email, nowSql(-DAY * 2)).first();
     if (bought) return { skipped: "bought_since" };
-    const key = "abandoned:" + order.sessionId;
-    await enqueue(env, key, { kind: "abandoned", order }, order.email);
+    const key = "abandoned-addr:" + sub.email; // one per address: the key is the address, so a second abandoned bag never sends again
+    const fresh = await enqueue(env, key, { kind: "abandoned", order }, sub.email);
+    if (!fresh) return { skipped: "already_reminded" };
     sendAsync(ctx_, env, key);
-    return { queued: key, note: "sent only if the address is a consenting List signup" };
+    return { queued: "abandoned-addr" };
   }
   if (event.type === "charge.refunded") {
     const f = obj.payment_intent ? await env.DB.prepare("SELECT * FROM mail_orders WHERE payment_intent=?1").bind(typeof obj.payment_intent === "string" ? obj.payment_intent : obj.payment_intent.id).first() : null;

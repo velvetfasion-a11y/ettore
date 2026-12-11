@@ -20,27 +20,30 @@ const token = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b
 const unsubUrl = (env, t) => (env.PUBLIC_BASE || "https://list.ettorehouse.com") + "/unsubscribe?t=" + t;
 
 // ---------- the three welcome emails ----------
-// hero: one real photo from the site for each email (no generated or composited imagery)
+// Black on white, the ETTORE wordmark as text, no generated imagery. Email 1 carries the welcome code; emails 2 and 3 use one
+// real photo from the site each. The EE mark is always called "the ETTORE logo".
+export const WELCOME_CODE = "WELCOME10";
 export const EMAILS = {
   1: {
     subject: "Welcome to ETTORE",
-    preview: "Quiet, considered essentials, finished to order.",
-    hero: { src: "/assets/editorial/worn-men-positano-tee.jpg", alt: "ETTORE Positano Tee" },
+    preview: "Your welcome code for 10% off your first order is inside.",
+    hero: null,
     blocks: [
       { t: "p", s: "Welcome." },
-      { t: "p", s: "ETTORE is a small house for quiet, considered essentials. One monogram. A palette of warm neutrals taken from stone, milk coffee and dry earth: Ivory, Latte, Natural Raw, Desert Dust, Heritage Brown, Cocoa and Espresso." },
-      { t: "p", s: "We keep the range small on purpose. Each piece is named for a place we return to (Amalfi, Positano, Capri, Milano, Portofino, Como, Verona, Firenze), and each is finished to order." },
-      { t: "p", s: "You will hear from us twice more in the coming days: once about the fabric and the monogram, and once about where to begin. After that, only when there is something worth saying." },
+      { t: "p", s: "ETTORE is a small house for quiet, considered essentials, in a palette of warm neutrals taken from stone, milk coffee and dry earth. Each piece is named for a place we return to, and each is finished to order." },
+      { t: "code", label: "Your welcome code", code: WELCOME_CODE, note: "10% off your first order. Add it in your bag, or at checkout. One use, for first orders only." },
+      { t: "link", s: "Explore the collection", href: SITE + "/collection/", button: true },
+      { t: "p", s: "You will hear from us twice more in the coming days: once about the fabric, and once about where to begin. After that, only when there is something worth saying." },
     ],
   },
   2: {
     subject: "The fabric, and the mark",
-    preview: "Brushed organic cotton, and one small monogram.",
-    hero: { src: "/assets/products/positano-tee-latte-detail.jpg", alt: "Detail of the ETTORE collar and monogram" },
+    preview: "Brushed organic cotton, and one small logo.",
+    hero: { src: "/assets/products/positano-tee-latte-detail.jpg", alt: "Detail of the ETTORE collar" },
     blocks: [
       { t: "p", s: "Two details, and little else." },
       { t: "p", s: "The fabric. The Amalfi Crewneck and the Milano Hoodie are cut from brushed organic cotton at 350 g/m², with a ribbed neckline, cuffs and hem and a relaxed, medium fit. The Positano Tee is a loose-knit single jersey in organic cotton at 215 g/m², panel-washed for a soft, stable finish." },
-      { t: "p", s: "The mark. A single small monogram on the left chest of the Amalfi Crewneck and the Milano Hoodie, in gold. On the Verona Zip Jacket it is brown. On the Positano Tee, the ETTORE wordmark sits at the chest in brown, with the label printed inside the neck." },
+      { t: "p", s: "The mark. The ETTORE logo appears once on a piece, small and placed with restraint. Each product page shows exactly where it sits, and the label is printed inside the neck." },
       { t: "p", s: "Care is simple. Wash similar colours together, inside out, and follow the care label inside the garment." },
     ],
   },
@@ -63,28 +66,34 @@ export const EMAILS = {
   },
 };
 
-const SERIF = "font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.7;color:#2b2420;";
+const INK = "#111111", MUTED = "#767676", RULE = "#e6e6e6";
+const SERIF = "font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.7;color:" + INK + ";";
 export function buildEmail(env, n, t) {
   const e = EMAILS[n];
   const u = unsubUrl(env, t);
   const html_ = (b) => {
     if (b.t === "paras") return b.items.map((s) => '<p style="margin:0 0 14px;' + SERIF + '">' + esc(s) + "</p>").join("");
-    if (b.t === "link") return '<p style="margin:4px 0 24px;' + SERIF + '"><a href="' + b.href + '" style="color:#2b2420;text-decoration:underline;text-underline-offset:4px;">' + esc(b.s) + "</a></p>";
+    if (b.t === "code") return '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px;border:1px solid ' + INK + ';"><tr><td align="center" style="padding:30px 16px;">' +
+      '<p style="margin:0 0 12px;font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:' + MUTED + ';">' + esc(b.label) + "</p>" +
+      '<p style="margin:0 0 14px;font-family:Georgia,serif;font-size:28px;letter-spacing:.24em;padding-left:.24em;color:' + INK + ';">' + esc(b.code) + "</p>" +
+      '<p style="margin:0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:' + MUTED + ';">' + esc(b.note) + "</p></td></tr></table>";
+    if (b.t === "link" && b.button) return '<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 32px;"><tr><td style="background:' + INK + ';"><a href="' + b.href + '" style="display:inline-block;padding:15px 34px;font-family:Georgia,serif;font-size:14px;letter-spacing:.12em;color:#ffffff;text-decoration:none;">' + esc(b.s) + "</a></td></tr></table>";
+    if (b.t === "link") return '<p style="margin:4px 0 24px;' + SERIF + '"><a href="' + b.href + '" style="color:' + INK + ';text-decoration:underline;text-underline-offset:4px;">' + esc(b.s) + "</a></p>";
     return '<p style="margin:0 0 20px;' + SERIF + '">' + esc(b.s) + "</p>";
   };
-  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>' + esc(e.subject) + '</title></head>' +
+  const hero = e.hero ? '<tr><td><img src="' + SITE + e.hero.src + '" width="600" alt="' + esc(e.hero.alt) + '" style="display:block;border:0;width:100%;height:auto;"></td></tr>' : "";
+  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>' + esc(e.subject) + '</title></head>' +
     '<body style="margin:0;padding:0;background:#ffffff;">' +
     '<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#ffffff;">' + esc(e.preview) + "&#847;&zwnj;&nbsp;".repeat(30) + "</div>" +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;"><tr><td align="center" style="padding:0 16px;">' +
     '<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;">' +
-    '<tr><td align="center" style="padding:44px 0 32px;"><img src="' + SITE + '/assets/brand/ettore-wordmark-brown.png" width="180" alt="ETTORE" style="display:block;border:0;width:180px;height:auto;"></td></tr>' +
-    '<tr><td><img src="' + SITE + e.hero.src + '" width="600" alt="' + esc(e.hero.alt) + '" style="display:block;border:0;width:100%;height:auto;"></td></tr>' +
+    '<tr><td align="center" style="padding:48px 0 40px;"><a href="' + SITE + '/" style="font-family:Georgia,\'Times New Roman\',serif;font-size:22px;letter-spacing:.46em;padding-left:.46em;color:' + INK + ';text-decoration:none;">ETTORE</a></td></tr>' + hero +
     '<tr><td style="padding:40px 8px 8px;">' + e.blocks.map(html_).join("") +
     '<p style="margin:12px 0 8px;' + SERIF + '">With care,<br>ETTORE</p></td></tr>' +
-    '<tr><td style="padding:40px 8px 48px;border-top:1px solid #eee7e0;"><p style="margin:24px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:#8a7f76;">You are receiving this because you joined the ETTORE list. <a href="' + u + '" style="color:#8a7f76;text-decoration:underline;">Unsubscribe</a> at any time.<br>' + esc(SELLER) + "</p></td></tr>" +
+    '<tr><td style="padding:40px 8px 48px;border-top:1px solid ' + RULE + ';"><p style="margin:24px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:' + MUTED + ';">You are receiving this because you joined the ETTORE list. <a href="' + u + '" style="color:' + MUTED + ';text-decoration:underline;">Unsubscribe</a> at any time.<br>' + esc(SELLER) + "</p></td></tr>" +
     "</table></td></tr></table></body></html>";
-  const textBlocks = e.blocks.map((b) => b.t === "paras" ? b.items.join("\n") : b.t === "link" ? b.s + ": " + b.href : b.s);
-  const text = textBlocks.join("\n\n") + "\n\nWith care,\nETTORE\n\n--\nYou are receiving this because you joined the ETTORE list. Unsubscribe at any time: " + u + "\n" + SELLER + "\n";
+  const textBlocks = e.blocks.map((b) => b.t === "paras" ? b.items.join("\n") : b.t === "code" ? b.label + ": " + b.code + "\n" + b.note : b.t === "link" ? b.s + ": " + b.href : b.s);
+  const text = "ETTORE\n\n" + textBlocks.join("\n\n") + "\n\nWith care,\nETTORE\n\n--\nYou are receiving this because you joined the ETTORE list. Unsubscribe at any time: " + u + "\n" + SELLER + "\n";
   return { subject: e.subject, html, text };
 }
 export const welcomeEmail = (env, t) => buildEmail(env, 1, t); // kept for previews
@@ -162,12 +171,12 @@ export default {
         if (existing.unsubscribed_at) await env.DB.prepare("UPDATE list_signups SET unsubscribed_at=NULL, consent_text=?2, resubscribed_at=datetime('now') WHERE id=?1").bind(existing.id, String(b.consentText || "").slice(0, 400)).run();
         return json(200, { status: "exists" }, h);
       }
-      const t = token();
-      await env.DB.prepare("INSERT INTO list_signups (email, token, consent_text, source, created_at, welcome_status, welcome_attempts) VALUES (?1,?2,?3,?4,datetime('now'),'pending',0)")
-        .bind(email, t, String(b.consentText || "").slice(0, 400), String(b.source || "site").slice(0, 40)).run();
+      const t = token(), ref = token().slice(0, 32); // ref: opaque id kept in the visitor's own browser; lets an abandoned checkout be tied to this consenting signup without exposing the address
+      await env.DB.prepare("INSERT INTO list_signups (email, token, consent_text, source, created_at, welcome_status, welcome_attempts, ref) VALUES (?1,?2,?3,?4,datetime('now'),'pending',0,?5)")
+        .bind(email, t, String(b.consentText || "").slice(0, 400), String(b.source || "site").slice(0, 40), ref).run();
       const row = await env.DB.prepare("SELECT id, email, token FROM list_signups WHERE email=?1").bind(email).first();
       ctx.waitUntil(deliverStep(env, row, 1));
-      return json(200, { status: "joined" }, h);
+      return json(200, { status: "joined", ref }, h);
     }
 
     if (url.pathname === "/unsubscribe") {

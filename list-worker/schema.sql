@@ -22,3 +22,7 @@ ALTER TABLE list_signups ADD COLUMN email3_status TEXT NOT NULL DEFAULT 'pending
 ALTER TABLE list_signups ADD COLUMN email3_attempts INTEGER NOT NULL DEFAULT 0;
 ALTER TABLE list_signups ADD COLUMN email3_sent_at TEXT;
 ALTER TABLE list_signups ADD COLUMN imported_from TEXT;   -- e.g. firestore:rense-shop/waitlist
+
+-- Added 11 Dec 2026: opaque checkout reference (returned once to the joining browser; used by ettore-mail's abandoned-checkout reminder)
+ALTER TABLE list_signups ADD COLUMN ref TEXT;
+CREATE UNIQUE INDEX IF NOT EXISTS list_signups_ref ON list_signups (ref);

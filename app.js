@@ -277,6 +277,7 @@
             const out = await res.json().catch(() => ({}));
             if (out.status === "exists") return done("You are already on the list. We will write when the next drop opens.");
             markListSeen();
+            if (out.ref) { try { localStorage.setItem("ettore_lref", String(out.ref)); } catch (e) { /* ignore */ } }
             return done("You are on the list. We will write when the next drop opens.");
           }
           throw new Error("http_" + res.status);
@@ -910,7 +911,7 @@
           const res = await fetch(CHECKOUT_API, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(slug === "bag" ? { items: bagLines().map((l) => ({ slug: l.slug, size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug, size }),
+            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: l.slug, size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug, size }, listRef() ? { lref: listRef() } : {})),
           });
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
@@ -1016,6 +1017,8 @@
   // ---- The List: one quiet invitation per visitor (after 20 s or 40% scroll, once per 30 days) ----
   const POP_KEY = "ettore_list_popup";
   const POP_DAYS = 30;
+  // Opaque reference of this browser's List signup, sent with checkout so an abandoned bag can get one reminder (consenting signups only).
+  function listRef() { try { const r = localStorage.getItem("ettore_lref") || ""; return /^[a-f0-9]{32}$/.test(r) ? r : ""; } catch (e) { return ""; } }
   function markListSeen() { try { localStorage.setItem(POP_KEY, String(Date.now())); } catch (e) { /* ignore */ } }
   function listPopupDue() {
     try { const t = Number(localStorage.getItem(POP_KEY) || 0); return !t || Date.now() - t > POP_DAYS * 864e5; } catch (e) { return false; }
