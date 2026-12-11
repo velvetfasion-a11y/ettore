@@ -78,7 +78,7 @@ export const ARTICLES = [
     title: "Quiet luxury essentials for women: building a capsule in ivory and cocoa",
     desc: "A quiet luxury capsule for women: an ivory polo, quarter-zip, sweatpants, beanie and tote, and how to wear them together, day to evening.",
     lede: "A capsule wardrobe in soft ivory and deep cocoa: the pieces to buy once, wear often, and combine without thinking.",
-    hero: { src: "assets/products/portofino-polo-ivory-front.jpg", w: 1200, h: 1500, alt: "ETTORE Portofino Polo in ivory, front view" },
+    hero: { src: "assets/products/studio/portofino-polo-ivory-front.jpg", w: 1200, h: 1600, alt: "ETTORE Portofino Polo in ivory, front view" },
     products: ["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "cortina-beanie", "amalfi-crewneck-natural-raw", "signature-tote-natural"],
     related: ["how-to-wear-neutral-colours", "an-amalfi-and-portofino-summer-wardrobe", "how-to-style-ettore-sweatpants"],
     sections: [
@@ -177,7 +177,7 @@ export const ARTICLES = [
     title: "How to wear neutral colours: latte, ivory, desert dust and heritage brown",
     desc: "How to wear neutral colours well: five simple rules for building tonal outfits in latte, ivory, desert dust and heritage brown.",
     lede: "Neutrals are not boring. They are the quickest way to look put together. Here are five rules for wearing them, using the four tones in our collection.",
-    hero: { src: "assets/products/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1500, alt: "ETTORE Milano Hoodie in desert dust, front view" },
+    hero: { src: "assets/products/studio/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1600, alt: "ETTORE Milano Hoodie in desert dust, front view" },
     products: ["milano-hoodie-desert-dust", "amalfi-crewneck-heritage-brown", "amalfi-crewneck-latte", "pleat-trouser", "signature-sweatpants-latte", "cortina-beanie"],
     related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore", "old-money-outfits-for-men"],
     sections: [
