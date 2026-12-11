@@ -63,14 +63,25 @@
         "XL"
       ],
       "images": [
+        "assets/products/studio/portofino-polo-ivory-front.jpg?v=s1",
+        "assets/products/studio/portofino-polo-ivory-flat-lay.jpg?v=s1",
+        "assets/products/studio/portofino-polo-ivory-hanger.jpg?v=s1",
+        "assets/products/studio/portofino-polo-ivory-worn.jpg?v=s1",
         "assets/products/portofino-polo-ivory-front.jpg?v=5"
       ],
-      "thumb": "assets/products/portofino-polo-ivory-front-sm.jpg?v=5",
+      "thumb": "assets/products/studio/portofino-polo-ivory-front-sm.jpg?v=s1",
       "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
       "fit": "Medium fit.",
-      "old_name": "Polo"
+      "old_name": "Polo",
+      "image_alts": [
+        "Portofino Polo in Ivory, front view on white",
+        "Portofino Polo in Ivory, flat lay",
+        "Portofino Polo in Ivory, on an oak hanger against warm plaster",
+        "Portofino Polo in Ivory, worn in Portofino",
+        "Portofino Polo in Ivory, studio view"
+      ]
     },
     {
       "slug": "curve-quarter-zip",
@@ -100,12 +111,23 @@
         "XL"
       ],
       "images": [
+        "assets/products/studio/bellagio-quarter-zip-cocoa-front.jpg?v=s1",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay.jpg?v=s1",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-hanger.jpg?v=s1",
+        "assets/products/studio/bellagio-quarter-zip-cocoa-worn.jpg?v=s1",
         "assets/products/curve-quarter-zip.jpg"
       ],
-      "thumb": "assets/products/curve-quarter-zip-sm.jpg",
+      "thumb": "assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg?v=s1",
       "description": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
       "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05",
-      "old_name": "Curve Quarter Zip"
+      "old_name": "Curve Quarter Zip",
+      "image_alts": [
+        "Bellagio Quarter-Zip in Cocoa, front view on white",
+        "Bellagio Quarter-Zip in Cocoa, flat lay",
+        "Bellagio Quarter-Zip in Cocoa, on an oak hanger against warm plaster",
+        "Bellagio Quarter-Zip in Cocoa, worn by Lake Como",
+        "Bellagio Quarter-Zip in Cocoa, studio view"
+      ]
     },
     {
       "slug": "pleat-trouser",
@@ -137,16 +159,29 @@
         "XL"
       ],
       "images": [
+        "assets/products/studio/capri-sweatpant-ivory-front.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-ivory-flat-lay.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-ivory-folded.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-ivory-worn.jpg?v=s1",
         "assets/products/capri-sweatpant-ivory-front.jpg?v=5",
         "assets/products/capri-sweatpant-ivory-folded.jpg?v=5",
         "assets/products/capri-sweatpant-ivory-detail.jpg?v=5"
       ],
-      "thumb": "assets/products/capri-sweatpant-ivory-front-sm.jpg?v=5",
+      "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=s1",
       "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
       "fit": "Medium fit, with an elasticated drawcord waist.",
-      "old_name": "Signature Sweatpants"
+      "old_name": "Signature Sweatpants",
+      "image_alts": [
+        "Capri Sweatpant in Ivory, front view on white",
+        "Capri Sweatpant in Ivory, flat lay",
+        "Capri Sweatpant in Ivory, folded on travertine",
+        "Capri Sweatpant in Ivory, worn on Capri",
+        "Capri Sweatpant in Ivory, studio view",
+        "Capri Sweatpant in Ivory, folded",
+        "Capri Sweatpant in Ivory, detail"
+      ]
     },
     {
       "slug": "cortina-beanie",
@@ -175,12 +210,21 @@
       "status": "available",
       "signature": false,
       "images": [
-        "assets/products/cortina-beanie-ivory-front.jpg?v=8"
+        "assets/products/studio/cortina-beanie-ivory-front.jpg?v=s1",
+        "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg?v=s1",
+        "assets/products/studio/cortina-beanie-ivory-still-life.jpg?v=s1",
+        "assets/products/studio/cortina-beanie-ivory-worn.jpg?v=s1"
       ],
-      "thumb": "assets/products/cortina-beanie-ivory-front-sm.jpg?v=8",
+      "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=s1",
       "description": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
       "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
-      "old_name": "Beanie"
+      "old_name": "Beanie",
+      "image_alts": [
+        "Cortina Beanie in Ivory, front view on white",
+        "Cortina Beanie in Ivory, flat lay",
+        "Cortina Beanie in Ivory, still life on travertine",
+        "Cortina Beanie in Ivory, worn in Cortina"
+      ]
     },
     {
       "slug": "wordmark-tee-latte",
@@ -212,16 +256,29 @@
         "XL"
       ],
       "images": [
+        "assets/products/studio/positano-tee-latte-front.jpg?v=s1",
+        "assets/products/studio/positano-tee-latte-flat-lay.jpg?v=s1",
+        "assets/products/studio/positano-tee-latte-hanger.jpg?v=s1",
+        "assets/products/studio/positano-tee-latte-worn.jpg?v=s1",
         "assets/products/positano-tee-latte-front.jpg?v=6",
         "assets/products/positano-tee-latte-folded.jpg?v=6",
         "assets/products/positano-tee-latte-detail.jpg?v=6"
       ],
-      "thumb": "assets/products/positano-tee-latte-front-sm.jpg?v=6",
+      "thumb": "assets/products/studio/positano-tee-latte-front-sm.jpg?v=s1",
       "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
       "chart": "tee",
       "fit": "Relaxed fit.",
-      "old_name": "Wordmark Tee"
+      "old_name": "Wordmark Tee",
+      "image_alts": [
+        "Positano Tee in Latte, front view on white",
+        "Positano Tee in Latte, flat lay",
+        "Positano Tee in Latte, on an oak hanger against warm plaster",
+        "Positano Tee in Latte, worn in Positano",
+        "Positano Tee in Latte, studio view",
+        "Positano Tee in Latte, folded",
+        "Positano Tee in Latte, detail"
+      ]
     },
     {
       "slug": "wordmark-tee-natural-raw",
@@ -253,15 +310,27 @@
         "XL"
       ],
       "images": [
+        "assets/products/studio/positano-tee-natural-raw-front.jpg?v=s1",
+        "assets/products/studio/positano-tee-natural-raw-flat-lay.jpg?v=s1",
+        "assets/products/studio/positano-tee-natural-raw-hanger.jpg?v=s1",
+        "assets/products/studio/positano-tee-natural-raw-worn.jpg?v=s1",
         "assets/products/positano-tee-natural-front.jpg?v=5",
         "assets/products/positano-tee-natural-flat.jpg?v=5"
       ],
-      "thumb": "assets/products/positano-tee-natural-front-sm.jpg?v=5",
+      "thumb": "assets/products/studio/positano-tee-natural-raw-front-sm.jpg?v=s1",
       "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
       "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
       "chart": "tee",
       "fit": "Relaxed fit.",
-      "old_name": "Wordmark Tee"
+      "old_name": "Wordmark Tee",
+      "image_alts": [
+        "Positano Tee in Natural Raw, front view on white",
+        "Positano Tee in Natural Raw, flat lay",
+        "Positano Tee in Natural Raw, on an oak hanger against warm plaster",
+        "Positano Tee in Natural Raw, worn in Positano",
+        "Positano Tee in Natural Raw, studio view",
+        "Positano Tee in Natural Raw, flat lay"
+      ]
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -309,9 +378,13 @@
       "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "images": [
+        "assets/products/studio/capri-sweatpant-latte-front.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-latte-folded.jpg?v=s1",
+        "assets/products/studio/capri-sweatpant-latte-worn.jpg?v=s1",
         "assets/products/signature-sweatpants-latte.jpg"
       ],
-      "thumb": "assets/products/signature-sweatpants-latte-sm.jpg",
+      "thumb": "assets/products/studio/capri-sweatpant-latte-front-sm.jpg?v=s1",
       "price": 1790,
       "currency": "SEK",
       "status": "available",
@@ -333,7 +406,14 @@
       "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07",
       "chart": "jogger",
       "fit": "Medium fit, with an elasticated drawcord waist.",
-      "old_name": "Signature Sweatpants"
+      "old_name": "Signature Sweatpants",
+      "image_alts": [
+        "Capri Sweatpant in Latte, front view on white",
+        "Capri Sweatpant in Latte, flat lay",
+        "Capri Sweatpant in Latte, folded on travertine",
+        "Capri Sweatpant in Latte, worn on Capri",
+        "Capri Sweatpant in Latte, studio view"
+      ]
     },
     {
       "slug": "verona-zip-jacket-desert-dust",
@@ -348,9 +428,13 @@
       "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
       "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
       "images": [
+        "assets/products/studio/verona-zip-jacket-desert-dust-front.jpg?v=s1",
+        "assets/products/studio/verona-zip-jacket-desert-dust-flat-lay.jpg?v=s1",
+        "assets/products/studio/verona-zip-jacket-desert-dust-hanger.jpg?v=s1",
+        "assets/products/studio/verona-zip-jacket-desert-dust-worn.jpg?v=s1",
         "assets/products/verona-zip-jacket-desert-dust-front.jpg?v=6"
       ],
-      "thumb": "assets/products/verona-zip-jacket-desert-dust-front-sm.jpg?v=6",
+      "thumb": "assets/products/studio/verona-zip-jacket-desert-dust-front-sm.jpg?v=s1",
       "price": 2490,
       "currency": "SEK",
       "status": "available",
@@ -372,7 +456,14 @@
       "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
       "chart": "sweat280",
       "fit": "Medium fit.",
-      "old_name": "Zip Jacket"
+      "old_name": "Zip Jacket",
+      "image_alts": [
+        "Verona Zip Jacket in Desert Dust, front view on white",
+        "Verona Zip Jacket in Desert Dust, flat lay",
+        "Verona Zip Jacket in Desert Dust, on an oak hanger against warm plaster",
+        "Verona Zip Jacket in Desert Dust, worn in Verona",
+        "Verona Zip Jacket in Desert Dust, studio view"
+      ]
     },
     {
       "slug": "como-quarter-zip-desert-dust",
@@ -387,9 +478,13 @@
       "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
       "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/como-quarter-zip-desert-dust-front.jpg?v=s1",
+        "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg?v=s1",
+        "assets/products/studio/como-quarter-zip-desert-dust-hanger.jpg?v=s1",
+        "assets/products/studio/como-quarter-zip-desert-dust-worn.jpg?v=s1",
         "assets/products/como-quarter-zip-desert-dust.jpg"
       ],
-      "thumb": "assets/products/como-quarter-zip-desert-dust-sm.jpg",
+      "thumb": "assets/products/studio/como-quarter-zip-desert-dust-front-sm.jpg?v=s1",
       "price": 2290,
       "currency": "SEK",
       "status": "available",
@@ -410,7 +505,14 @@
       "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
       "chart": "sweat280",
       "fit": "Medium fit.",
-      "old_name": "Quarter-Zip"
+      "old_name": "Quarter-Zip",
+      "image_alts": [
+        "Como Quarter-Zip in Desert Dust, front view on white",
+        "Como Quarter-Zip in Desert Dust, flat lay",
+        "Como Quarter-Zip in Desert Dust, on an oak hanger against warm plaster",
+        "Como Quarter-Zip in Desert Dust, worn by Lake Como",
+        "Como Quarter-Zip in Desert Dust, studio view"
+      ]
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -458,10 +560,14 @@
       "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-natural-raw-hanger.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-natural-raw-worn.jpg?v=s1",
         "assets/products/amalfi-crewneck-natural-raw-front.jpg?v=7",
         "assets/products/amalfi-crewneck-natural-raw-detail.jpg?v=7"
       ],
-      "thumb": "assets/products/amalfi-crewneck-natural-raw-front-sm.jpg?v=7",
+      "thumb": "assets/products/studio/amalfi-crewneck-natural-raw-front-sm.jpg?v=s1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -481,7 +587,15 @@
       "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Crewneck"
+      "old_name": "Crewneck",
+      "image_alts": [
+        "Amalfi Crewneck in Natural Raw, front view on white",
+        "Amalfi Crewneck in Natural Raw, flat lay",
+        "Amalfi Crewneck in Natural Raw, on an oak hanger against warm plaster",
+        "Amalfi Crewneck in Natural Raw, worn on the Amalfi coast",
+        "Amalfi Crewneck in Natural Raw, studio view",
+        "Amalfi Crewneck in Natural Raw, detail"
+      ]
     },
     {
       "slug": "amalfi-crewneck-latte",
@@ -496,9 +610,13 @@
       "description": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-latte-hanger.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-latte-worn.jpg?v=s1",
         "assets/products/amalfi-crewneck-latte.jpg"
       ],
-      "thumb": "assets/products/amalfi-crewneck-latte-sm.jpg",
+      "thumb": "assets/products/studio/amalfi-crewneck-latte-front-sm.jpg?v=s1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -518,7 +636,14 @@
       "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Crewneck"
+      "old_name": "Crewneck",
+      "image_alts": [
+        "Amalfi Crewneck in Latte, front view on white",
+        "Amalfi Crewneck in Latte, flat lay",
+        "Amalfi Crewneck in Latte, on an oak hanger against warm plaster",
+        "Amalfi Crewneck in Latte, worn on the Amalfi coast",
+        "Amalfi Crewneck in Latte, studio view"
+      ]
     },
     {
       "slug": "amalfi-crewneck-desert-dust",
@@ -533,10 +658,13 @@
       "description": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in desert dust, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/amalfi-crewneck-desert-dust.jpg",
+        "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-desert-dust-hanger.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-desert-dust-worn.jpg?v=s1",
         "assets/products/printify/amalfi-crewneck-desert-dust-front.jpg"
       ],
-      "thumb": "assets/products/amalfi-crewneck-desert-dust-sm.jpg",
+      "thumb": "assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg?v=s1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -555,7 +683,14 @@
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sasu004",
       "fit": "Relaxed medium fit.",
-      "old_name": "Crewneck"
+      "old_name": "Crewneck",
+      "image_alts": [
+        "Amalfi Crewneck in Desert Dust, front view on white",
+        "Amalfi Crewneck in Desert Dust, flat lay",
+        "Amalfi Crewneck in Desert Dust, on an oak hanger against warm plaster",
+        "Amalfi Crewneck in Desert Dust, worn on the Amalfi coast",
+        "Amalfi Crewneck in Desert Dust, Printify product view"
+      ]
     },
     {
       "slug": "amalfi-crewneck-heritage-brown",
@@ -570,9 +705,13 @@
       "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/amalfi-crewneck-heritage-brown-front.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-heritage-brown-hanger.jpg?v=s1",
+        "assets/products/studio/amalfi-crewneck-heritage-brown-worn.jpg?v=s1",
         "assets/products/amalfi-crewneck-heritage-brown.jpg"
       ],
-      "thumb": "assets/products/amalfi-crewneck-heritage-brown-sm.jpg",
+      "thumb": "assets/products/studio/amalfi-crewneck-heritage-brown-front-sm.jpg?v=s1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -592,7 +731,14 @@
       "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Crewneck"
+      "old_name": "Crewneck",
+      "image_alts": [
+        "Amalfi Crewneck in Heritage Brown, front view on white",
+        "Amalfi Crewneck in Heritage Brown, flat lay",
+        "Amalfi Crewneck in Heritage Brown, on an oak hanger against warm plaster",
+        "Amalfi Crewneck in Heritage Brown, worn on the Amalfi coast",
+        "Amalfi Crewneck in Heritage Brown, studio view"
+      ]
     },
     {
       "slug": "milano-hoodie-natural-raw",
@@ -607,9 +753,13 @@
       "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/milano-hoodie-natural-raw-front.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-natural-raw-flat-lay.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-natural-raw-hanger.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-natural-raw-worn.jpg?v=s1",
         "assets/products/milano-hoodie-natural-raw.jpg"
       ],
-      "thumb": "assets/products/milano-hoodie-natural-raw-sm.jpg",
+      "thumb": "assets/products/studio/milano-hoodie-natural-raw-front-sm.jpg?v=s1",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -630,7 +780,14 @@
       "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Hoodie"
+      "old_name": "Hoodie",
+      "image_alts": [
+        "Milano Hoodie in Natural Raw, front view on white",
+        "Milano Hoodie in Natural Raw, flat lay",
+        "Milano Hoodie in Natural Raw, on an oak hanger against warm plaster",
+        "Milano Hoodie in Natural Raw, worn in Milan",
+        "Milano Hoodie in Natural Raw, studio view"
+      ]
     },
     {
       "slug": "milano-hoodie-latte",
@@ -645,9 +802,13 @@
       "description": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/milano-hoodie-latte-front.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-latte-flat-lay.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-latte-hanger.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-latte-worn.jpg?v=s1",
         "assets/products/milano-hoodie-latte.jpg"
       ],
-      "thumb": "assets/products/milano-hoodie-latte-sm.jpg",
+      "thumb": "assets/products/studio/milano-hoodie-latte-front-sm.jpg?v=s1",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -668,7 +829,14 @@
       "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Hoodie"
+      "old_name": "Hoodie",
+      "image_alts": [
+        "Milano Hoodie in Latte, front view on white",
+        "Milano Hoodie in Latte, flat lay",
+        "Milano Hoodie in Latte, on an oak hanger against warm plaster",
+        "Milano Hoodie in Latte, worn in Milan",
+        "Milano Hoodie in Latte, studio view"
+      ]
     },
     {
       "slug": "milano-hoodie-desert-dust",
@@ -683,10 +851,14 @@
       "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/milano-hoodie-desert-dust-front.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-desert-dust-flat-lay.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-desert-dust-hanger.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-desert-dust-worn.jpg?v=s1",
         "assets/products/milano-hoodie-desert-dust-front.jpg?v=6",
         "assets/products/milano-hoodie-desert-dust-detail.jpg?v=6"
       ],
-      "thumb": "assets/products/milano-hoodie-desert-dust-front-sm.jpg?v=6",
+      "thumb": "assets/products/studio/milano-hoodie-desert-dust-front-sm.jpg?v=s1",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -707,7 +879,15 @@
       "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Hoodie"
+      "old_name": "Hoodie",
+      "image_alts": [
+        "Milano Hoodie in Desert Dust, front view on white",
+        "Milano Hoodie in Desert Dust, flat lay",
+        "Milano Hoodie in Desert Dust, on an oak hanger against warm plaster",
+        "Milano Hoodie in Desert Dust, worn in Milan",
+        "Milano Hoodie in Desert Dust, studio view",
+        "Milano Hoodie in Desert Dust, detail"
+      ]
     },
     {
       "slug": "milano-hoodie-heritage-brown",
@@ -722,9 +902,13 @@
       "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
+        "assets/products/studio/milano-hoodie-heritage-brown-front.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-heritage-brown-hanger.jpg?v=s1",
+        "assets/products/studio/milano-hoodie-heritage-brown-worn.jpg?v=s1",
         "assets/products/milano-hoodie-heritage-brown.jpg"
       ],
-      "thumb": "assets/products/milano-hoodie-heritage-brown-sm.jpg",
+      "thumb": "assets/products/studio/milano-hoodie-heritage-brown-front-sm.jpg?v=s1",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -745,7 +929,14 @@
       "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
       "chart": "sweat350",
       "fit": "Relaxed medium fit.",
-      "old_name": "Hoodie"
+      "old_name": "Hoodie",
+      "image_alts": [
+        "Milano Hoodie in Heritage Brown, front view on white",
+        "Milano Hoodie in Heritage Brown, flat lay",
+        "Milano Hoodie in Heritage Brown, on an oak hanger against warm plaster",
+        "Milano Hoodie in Heritage Brown, worn in Milan",
+        "Milano Hoodie in Heritage Brown, studio view"
+      ]
     },
     {
       "slug": "lucca-cap-ivory",
@@ -786,11 +977,13 @@
       "description": "A natural canvas tote carrying the ETTORE logo and wordmark.",
       "summary": "A natural canvas tote carrying the ETTORE logo and wordmark.",
       "images": [
-        "assets/products/signature-tote-natural.jpg",
+        "assets/products/studio/firenze-tote-natural-front.jpg?v=s1",
+        "assets/products/studio/firenze-tote-natural-flat-lay.jpg?v=s1",
+        "assets/products/studio/firenze-tote-natural-worn.jpg?v=s1",
         "assets/products/printify/firenze-tote-natural-front.jpg",
         "assets/products/printify/firenze-tote-natural-back.jpg"
       ],
-      "thumb": "assets/products/signature-tote-natural-sm.jpg",
+      "thumb": "assets/products/studio/firenze-tote-natural-front-sm.jpg?v=s1",
       "price": 990,
       "currency": "SEK",
       "status": "available",
@@ -804,7 +997,14 @@
         "One size"
       ],
       "stripe_link": "https://buy.stripe.com/fZu7sN0hxb4v5LJ8Fz8Zq0k",
-      "old_name": "Signature Tote"
+      "old_name": "Signature Tote",
+      "image_alts": [
+        "Firenze Tote in Natural, front view on white",
+        "Firenze Tote in Natural, flat lay",
+        "Firenze Tote in Natural, worn in Florence",
+        "Firenze Tote in Natural, Printify product view",
+        "Firenze Tote in Natural, Printify product view"
+      ]
     }
   ],
   "size_charts": {

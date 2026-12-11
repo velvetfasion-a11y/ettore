@@ -457,7 +457,7 @@
     const focus = focusFor(p);
     const isMark = /polo|sweat|quarter|zip|crew|hoodie|beanie|cap|shoulder/i.test(p.slug + p.name);
     const slides = images.length > 1 ? images.map((src, i) =>
-      `<figure class="g2-s${src.includes("/printify/") ? " g2-mock" : ""}"><img src="${esc(src)}" alt="${i === 0 ? esc(altFor(p)) : esc(altFor(p) + ", product view")}" width="1200" height="1500" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`) : [
+      `<figure class="g2-s${src.includes("/printify/") ? " g2-mock" : ""}"><img src="${esc(src)}" alt="${esc((p.image_alts && p.image_alts[i]) || (i === 0 ? altFor(p) : altFor(p) + ", product view"))}" width="1200" height="1500" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`) : [
       `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
       `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The ETTORE logo, up close" : "The detail, up close"}</figcaption></figure>`,
     ];
