@@ -111,8 +111,7 @@
   const LOOKS = [
     { n: "01", title: "Latte, head to toe", slugs: ["milano-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
     { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "cortina-beanie"] },
-    { n: "03", title: "Desert dust", slugs: ["verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"],
-      photo: "assets/looks/look03-desert-dust", photoAlt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
+    { n: "03", title: "Desert dust", slugs: ["verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"] },
     { n: "04", title: "Heritage", slugs: ["amalfi-crewneck-heritage-brown", "signature-sweatpants-latte"] },
     { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "cortina-beanie"] },
   ];
@@ -174,10 +173,6 @@
           <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries the small ETTORE logo, and nothing more.</p>
           <a class="btn btn-dark" href="collection/">${retired() ? "View the archive" : "Discover the collection"}</a>
         </div>
-        <a class="hero-media" href="product/sculpt-shoulder/">
-          <img src="assets/products/studio/portofino-polo-ivory-front.jpg?v=s4" alt="ETTORE Portofino Polo in Ivory, front view on white" width="1200" height="1600" fetchpriority="high">
-          <span class="hero-tag">Portofino Polo · Ivory</span>
-        </a>
       </div>
     </section>
 
@@ -191,11 +186,11 @@
 
     <section class="worn">
       <a class="worn-tile rv" href="collection/men/">
-        <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" loading="lazy" decoding="async" width="614" height="767">
+        <img src="assets/products/studio/positano-tee-latte-front.jpg?v=s5" alt="ETTORE Positano Tee in Latte, front view on white" loading="lazy" decoding="async" width="1200" height="1600">
         <span class="worn-cap"><span class="eyebrow">Men</span><span class="worn-link">Shop men</span></span>
       </a>
       <a class="worn-tile rv" href="collection/women/">
-        <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" loading="lazy" decoding="async" width="524" height="655">
+        <img src="assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s5" alt="ETTORE Amalfi Crewneck in Natural Raw, front view on white" loading="lazy" decoding="async" width="1200" height="1600">
         <span class="worn-cap"><span class="eyebrow">Women</span><span class="worn-link">Shop women</span></span>
       </a>
     </section>
@@ -458,7 +453,7 @@
 
     const focus = focusFor(p);
     const isMark = /polo|sweat|quarter|zip|crew|hoodie|beanie|cap|shoulder/i.test(p.slug + p.name);
-    const slides = images.length > 1 ? images.map((src, i) =>
+    const slides = images.length >= 1 ? images.map((src, i) =>
       `<figure class="g2-s${src.includes("/printify/") ? " g2-mock" : ""}"><img src="${esc(src)}" alt="${esc((p.image_alts && p.image_alts[i]) || (i === 0 ? altFor(p) : altFor(p) + ", product view"))}" width="1200" height="1500" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`) : [
       `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
       `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The ETTORE logo, up close" : "The detail, up close"}</figcaption></figure>`,

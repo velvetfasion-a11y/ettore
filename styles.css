@@ -1217,3 +1217,30 @@ p.wl-consent a{white-space:nowrap}
 .hero-media{background:#fff}
 .hero-media img{object-fit:contain;aspect-ratio:3/4;background:#fff}
 @media (min-width:900px){.hero-media img{aspect-ratio:auto}}
+
+/* Delivery line: separators stay attached to the item before them, never a stray dot at the start of a line */
+.pdp-promise li+li::before{content:none}
+.pdp-promise li:not(:last-child)::after{content:" b7";margin:0 10px}
+
+/* Home Men/Women tiles: studio product shots, whole garment, dark caption on light */
+.worn-tile{background:#fff}
+.worn-tile img{aspect-ratio:3/4;object-fit:contain;background:#fff}
+.worn-tile:hover img{transform:none}
+.worn-cap{color:var(--brown,#4a3a2c);background:none;padding-top:20px}
+.worn-cap .eyebrow{color:var(--brown,#4a3a2c)}
+.worn-link{border-bottom-color:currentColor}
+/* Lookbook: even grid, every look the same card size, product-only */
+.lb-grid{align-items:start}
+.lb-grid .look{margin:0}
+.look-photos{aspect-ratio:3/2;align-items:stretch;background:#fff}
+.look-photos a{aspect-ratio:auto;height:100%;background:#fff}
+.look-photos.n2{grid-template-columns:1fr 1fr}
+
+/* Home hero: text only, centred on white (image block removed) */
+.hero{background:#fff}
+.hero-grid{grid-template-columns:1fr;min-height:0}
+.hero-copy{text-align:center;padding:64px var(--pad) 72px;max-width:760px;margin:0 auto}
+.hero-mono{margin:0 auto 22px}
+.hero-copy .rule{margin:24px auto}
+.hero p{margin:0 auto 30px}
+@media (min-width:900px){.hero-grid{grid-template-columns:1fr;min-height:0}.hero-copy{text-align:center;padding:96px var(--pad) 104px}.hero-mono{margin:0 auto 28px}.hero-copy .rule{margin:28px auto}.hero p{margin:0 auto 36px}}
