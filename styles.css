@@ -1244,3 +1244,7 @@ p.wl-consent a{white-space:nowrap}
 .hero-copy .rule{margin:24px auto}
 .hero p{margin:0 auto 30px}
 @media (min-width:900px){.hero-grid{grid-template-columns:1fr;min-height:0}.hero-copy{text-align:center;padding:96px var(--pad) 104px}.hero-mono{margin:0 auto 28px}.hero-copy .rule{margin:28px auto}.hero p{margin:0 auto 36px}}
+
+/* Size row: no outline on the size buttons */
+.pdp-sizes button,.pdp-sizes .size,.size{border-color:transparent!important;box-shadow:none!important}
+.pdp-sizes button[aria-pressed=true],.size[aria-pressed=true]{border-color:transparent!important;text-decoration:underline;text-underline-offset:4px}
