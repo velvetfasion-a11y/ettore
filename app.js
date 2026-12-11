@@ -1093,7 +1093,8 @@
 
   // ---- The bag: a slide-out drawer, stored on this device. The checkout backend re-prices every line. ----
   const BAG_KEY = "ettore_bag", CODE_KEY = "ettore_bag_code", PENDING_KEY = "ettore_bag_pending";
-  const FREE_SHIP_SEK = 0; // 0 = shipping is complimentary within the EU on every order (set a SEK amount to show progress)
+  const FREE_SHIP_SEK = 0; // 0 = shipping is free within the EU on every order, so there is no threshold to progress towards.
+  const SHOW_SHIP_BAR = false; // Set FREE_SHIP_SEK to a real SEK threshold and this to true to show the free-shipping progress bar.
   const BAG_MAX_LINES = 8, BAG_MAX_QTY = 5;
   const kr = (n) => `${new Intl.NumberFormat("sv-SE").format(n)} kr`;
   const ONE = "One size";
@@ -1138,58 +1139,69 @@
     }
     return { subtotal, discount, total: subtotal - discount };
   }
-  const svgX = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M6 6l12 12M18 6L6 18"/></svg>`;
-  const svgLock = `<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>`;
+  const svgX = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  const svgLock = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  const svgInfo = '<svg class="bag-i" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".6" fill="currentColor" stroke="none"/></svg>';
+  const svgBagIcon = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>';
+  const svgTrash = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v6M14 11v6"/></svg>';
+  // Bag copy never uses the word "monogram"; the EE mark is the ETTORE logo.
+  const bagName = (p) => (String(p.name || "").replace(/\bmonogram\b\s*/gi, "").replace(/\s{2,}/g, " ").trim() || p.name);
+  const bagAlt = (p) => "ETTORE " + bagName(p) + " in " + p.colour;
+  // Only methods switched on in ETTORE's live Stripe payment method configuration: card (Visa, Mastercard, Amex), Apple Pay, Klarna, Link.
   const payIcons = () => `
     <ul class="bag-pay" aria-label="Payment methods">
-      <li title="Visa"><svg viewBox="0 0 38 24" aria-label="Visa"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="16" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9.5" font-weight="700" font-style="italic" letter-spacing=".5">VISA</text></svg></li>
-      <li title="Mastercard"><svg viewBox="0 0 38 24" aria-label="Mastercard"><rect x=".5" y=".5" width="37" height="23" rx="3"/><circle cx="15.5" cy="12" r="6" class="f"/><circle cx="22.5" cy="12" r="6" class="f2"/></svg></li>
-      <li title="Apple Pay"><svg viewBox="0 0 38 24" aria-label="Apple Pay"><rect x=".5" y=".5" width="37" height="23" rx="3"/><path class="f" d="M12.6 8.3c.4-.5.7-1.1.6-1.8-.6 0-1.3.4-1.7.9-.4.4-.7 1.1-.6 1.7.7.1 1.3-.3 1.7-.8Zm.6 1c-.9-.1-1.7.5-2.2.5-.4 0-1.1-.5-1.8-.5-1 0-1.8.6-2.3 1.4-1 1.7-.3 4.2.7 5.6.5.7 1 1.4 1.7 1.4s.9-.4 1.8-.4c.8 0 1 .4 1.8.4s1.2-.7 1.6-1.4c.5-.8.7-1.5.7-1.6 0 0-1.4-.5-1.4-2.1 0-1.3 1.1-2 1.2-2-.6-1-1.6-1.1-2-1.1Z"/><text x="25" y="15.6" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="8.5" font-weight="500">Pay</text></svg></li>
-      <li title="Google Pay"><svg viewBox="0 0 38 24" aria-label="Google Pay"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="500">G Pay</text></svg></li>
-      <li title="Klarna"><svg viewBox="0 0 38 24" aria-label="Klarna"><rect x=".5" y=".5" width="37" height="23" rx="3"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="700">Klarna.</text></svg></li>
+      <li title="Visa"><svg viewBox="0 0 38 24" role="img" aria-label="Visa"><rect x=".5" y=".5" width="37" height="23" rx="2"/><text x="19" y="15.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="800" font-style="italic" fill="#1A1F71" letter-spacing=".3">VISA</text></svg></li>
+      <li title="Mastercard"><svg viewBox="0 0 38 24" role="img" aria-label="Mastercard"><rect x=".5" y=".5" width="37" height="23" rx="2"/><circle cx="15.5" cy="12" r="6" fill="#EB001B"/><circle cx="22.5" cy="12" r="6" fill="#F79E1B"/><path d="M19 7.26a6 6 0 0 1 0 9.48 6 6 0 0 1 0-9.48Z" fill="#FF5F00"/></svg></li>
+      <li title="American Express"><svg viewBox="0 0 38 24" role="img" aria-label="American Express"><rect x=".5" y=".5" width="37" height="23" rx="2" class="amex"/><text x="19" y="14.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="7.4" font-weight="800" fill="#fff" letter-spacing=".3">AMEX</text></svg></li>
+      <li title="Apple Pay"><svg viewBox="0 0 38 24" role="img" aria-label="Apple Pay"><rect x=".5" y=".5" width="37" height="23" rx="2"/><path fill="#000" d="M12.6 8.3c.4-.5.7-1.1.6-1.8-.6 0-1.3.4-1.7.9-.4.4-.7 1.1-.6 1.7.7.1 1.3-.3 1.7-.8Zm.6 1c-.9-.1-1.7.5-2.2.5-.4 0-1.1-.5-1.8-.5-1 0-1.8.6-2.3 1.4-1 1.7-.3 4.2.7 5.6.5.7 1 1.4 1.7 1.4s.9-.4 1.8-.4c.8 0 1 .4 1.8.4s1.2-.7 1.6-1.4c.5-.8.7-1.5.7-1.6 0 0-1.4-.5-1.4-2.1 0-1.3 1.1-2 1.2-2-.6-1-1.6-1.1-2-1.1Z"/><text x="25" y="15.6" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="8.5" font-weight="600" fill="#000">Pay</text></svg></li>
+      <li title="Klarna"><svg viewBox="0 0 38 24" role="img" aria-label="Klarna"><rect x=".5" y=".5" width="37" height="23" rx="2" class="klarna"/><text x="19" y="15.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.2" font-weight="800" fill="#0B051D">Klarna.</text></svg></li>
+      <li title="Link"><svg viewBox="0 0 38 24" role="img" aria-label="Link"><rect x=".5" y=".5" width="37" height="23" rx="2" class="link"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="800" fill="#011E0F">link</text></svg></li>
     </ul>`;
+  // "Add a little extra": real ETTORE pieces not already in the bag, one per name, one-size pieces first.
   function bagExtras(lines) {
     const inBag = new Set(lines.map((l) => l.slug));
     const names = new Set(lines.map((l) => l.p.name));
     const cats = new Set(lines.map((l) => l.p.category));
-    const colours = new Set(lines.map((l) => l.p.colour));
     const pool = DATA.products.filter((p) => buyable(p) && !inBag.has(p.slug) && !names.has(p.name));
-    const score = (p) => (cats.has(p.category) ? 0 : 3) + (isOne(p) ? 2 : 0) + (colours.has(p.colour) ? 1 : 0);
+    const score = (p) => (isOne(p) ? 4 : 0) + (cats.has(p.category) ? 0 : 2);
     const ranked = pool.map((p, i) => ({ p, s: score(p), i })).sort((a, b) => b.s - a.s || a.i - b.i).map((x) => x.p);
-    const first = ranked[0];
-    if (!first) return [];
-    const second = ranked.find((p) => p !== first && p.name !== first.name && p.category !== first.category) || ranked.find((p) => p !== first && p.name !== first.name);
-    return second ? [first, second] : [first];
+    const out = [], seen = new Set();
+    for (const p of ranked) { if (seen.has(p.name)) continue; seen.add(p.name); out.push(p); if (out.length >= 6) break; }
+    return out;
   }
+  const sizeText = (s) => (/^one size$/i.test(s) ? "One size" : "Size " + s);
   const lineHtml = (l, i, saved) => `
     <li class="bag-line">
-      <a class="bag-img" href="product/${esc(l.slug)}/"><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(altFor(l.p))}" width="96" height="120" loading="lazy" decoding="async"></a>
+      <a class="bag-img" href="product/${esc(l.slug)}/"><img src="${esc(l.p.thumb || l.p.images[0])}" alt="${esc(bagAlt(l.p))}" width="80" height="100" loading="lazy" decoding="async"></a>
       <div class="bag-info">
-        <div class="bag-top">
-          <a class="bag-name" href="product/${esc(l.slug)}/">${esc(l.p.name)}</a>
-          <span class="bag-price">${esc(kr(l.p.price * l.qty))}</span>
-        </div>
-        <p class="bag-meta">${esc(l.p.colour)} · ${/^one size$/i.test(l.size) ? "One size" : "Size " + esc(l.size)}</p>
-        <div class="bag-row">
-          <div class="bag-qty" role="group" aria-label="Quantity of ${esc(l.p.name)}">
-            <button type="button" data-bag-q="-1" data-i="${i}" aria-label="One less" ${l.qty <= 1 ? "disabled" : ""}>−</button>
-            <span aria-live="polite">${l.qty}</span>
-            <button type="button" data-bag-q="1" data-i="${i}" aria-label="One more" ${l.qty >= BAG_MAX_QTY ? "disabled" : ""}>+</button>
-          </div>
-          <button type="button" class="bag-heart" data-bag-save="${esc(l.slug)}" aria-pressed="${saved.has(l.slug)}" aria-label="Save ${esc(l.p.name)}">${heartSvg()}</button>
-          <button type="button" class="bag-rm" data-bag-rm="${i}">Remove</button>
+        <span class="bag-tag">New</span>
+        <a class="bag-name" href="product/${esc(l.slug)}/">${esc(bagName(l.p))}</a>
+        <p class="bag-meta">${esc(l.p.colour)} | ${esc(sizeText(l.size))}</p>
+        <p class="bag-price">${esc(kr(l.p.price * l.qty))}</p>
+      </div>
+      <div class="bag-side">
+        <button type="button" class="bag-heart" data-bag-save="${esc(l.slug)}" aria-pressed="${saved.has(l.slug)}" aria-label="Save ${esc(bagName(l.p))}">${heartSvg()}</button>
+        <div class="bag-qty" role="group" aria-label="Quantity of ${esc(bagName(l.p))}">
+          ${l.qty <= 1
+            ? `<button type="button" data-bag-rm="${i}" aria-label="Remove ${esc(bagName(l.p))}">${svgTrash}</button>`
+            : `<button type="button" data-bag-q="-1" data-i="${i}" aria-label="One less">−</button>`}
+          <span aria-live="polite">${l.qty}</span>
+          <button type="button" data-bag-q="1" data-i="${i}" aria-label="One more" ${l.qty >= BAG_MAX_QTY ? "disabled" : ""}>+</button>
         </div>
       </div>
     </li>`;
   const extraHtml = (p) => `
     <div class="bag-xcard">
-      <a href="product/${esc(p.slug)}/"><img src="${esc(p.thumb || p.images[0])}" alt="${esc(altFor(p))}" width="300" height="375" loading="lazy" decoding="async"></a>
-      <p class="bag-xname">${esc(p.name)}</p>
-      <p class="bag-xmeta">${esc(p.colour)} · ${esc(kr(p.price))}</p>
+      <a class="bag-ximg" href="product/${esc(p.slug)}/"><img src="${esc(p.thumb || p.images[0])}" alt="${esc(bagAlt(p))}" width="64" height="80" loading="lazy" decoding="async"></a>
+      <div class="bag-xinfo">
+        <span class="bag-tag">New</span>
+        <p class="bag-xname">${esc(bagName(p))}</p>
+        <p class="bag-xprice">${esc(kr(p.price))}</p>
+        ${isOne(p) ? "" : `<div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}">${esc(s)}</button>`).join("")}</div>`}
+      </div>
       ${isOne(p)
-        ? `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}">+ Add</button>`
-        : `<button type="button" class="bag-xadd" data-bag-pick>+ Add</button>
-           <div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}">${esc(s)}</button>`).join("")}</div>`}
+        ? `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}" aria-label="Add ${esc(bagName(p))}">+ Add</button>`
+        : `<button type="button" class="bag-xadd" data-bag-pick aria-label="Add ${esc(bagName(p))}, choose a size">+ Add</button>`}
     </div>`;
   let bagCaps = { ready: false, multi: false, promo: false };
   function renderBag() {
@@ -1198,7 +1210,7 @@
     const body = bagRoot.querySelector("[data-bag-body]");
     const foot = bagRoot.querySelector("[data-bag-foot]");
     if (!lines.length) {
-      body.innerHTML = `<div class="bag-empty"><p>Your bag is empty.</p><a class="btn btn-dark" href="collection/">Explore the collection</a></div>`;
+      body.innerHTML = `<div class="bag-empty"><p>Your bag is empty.</p><a class="bag-go" href="collection/">Explore the collection</a></div>`;
       foot.innerHTML = "";
       foot.hidden = true;
       return;
@@ -1210,15 +1222,17 @@
     const extras = bagExtras(lines);
     const oneAtATime = bagCaps.ready && !bagCaps.multi && (lines.length > 1 || lines[0].qty > 1);
     body.innerHTML = `
-      <div class="bag-ship">
-        <p>${left ? `You are ${esc(kr(left))} away from complimentary shipping` : "Your order ships complimentary within the EU"}</p>
-        <div class="bag-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
-      </div>
+      ${SHOW_SHIP_BAR && FREE_SHIP_SEK ? `<section class="bag-ship">
+        <p class="bag-ship-line">${left ? `You're ${esc(kr(left))} away from Free Standard Shipping` : "You've unlocked Free Standard Shipping"} ${svgInfo}</p>
+        <div class="bag-bar" role="progressbar" aria-label="Progress to free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
+        <div class="bag-bar-ends"><span>0</span><span>${esc(kr(FREE_SHIP_SEK))}</span></div>
+      </section>` : ""}
+      <p class="bag-reserve">${svgInfo}<span>Your items aren't reserved, checkout quickly to make sure you don't miss out.</span></p>
       <ul class="bag-lines">${lines.map((l, i) => lineHtml(l, i, saved)).join("")}</ul>
-      ${extras.length ? `<section class="bag-extra"><h3>Complete the look</h3><div class="bag-xrow">${extras.map(extraHtml).join("")}</div></section>` : ""}
+      ${extras.length ? `<section class="bag-extra"><h3>Add a little extra</h3><p class="bag-sub">Add one or more of these items to your order</p><div class="bag-xrow">${extras.map(extraHtml).join("")}</div></section>` : ""}
       ${bagCaps.promo ? `
       <form class="bag-code" data-bag-code novalidate>
-        <label for="bag-code-in">Discount code</label>
+        <h3><label for="bag-code-in">Discount code</label></h3>
         ${bagPromo
           ? `<p class="bag-code-on"><span>${esc(bagPromo.code)}</span> applied <button type="button" class="linkish" data-bag-code-off>Remove</button></p>`
           : `<div class="bag-code-row"><input id="bag-code-in" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter code"><button type="submit">Apply</button></div>`}
@@ -1228,8 +1242,8 @@
         <h3>Order summary</h3>
         <dl>
           <div><dt>Subtotal</dt><dd>${esc(kr(t.subtotal))}</dd></div>
-          ${t.discount ? `<div><dt>Discount</dt><dd>−${esc(kr(t.discount))}</dd></div>` : ""}
-          <div><dt>Shipping</dt><dd>Complimentary</dd></div>
+          ${t.discount ? `<div><dt>Discount${bagPromo ? " (" + esc(bagPromo.code) + ")" : ""}</dt><dd>−${esc(kr(t.discount))}</dd></div>` : ""}
+          <div><dt>Shipping</dt><dd>Free</dd></div>
           <div class="bag-total"><dt>Total</dt><dd>${esc(kr(t.total))}</dd></div>
         </dl>
       </section>`;
@@ -1250,8 +1264,12 @@
       <button type="button" class="bag-dim" data-bag-close aria-label="Close bag" tabindex="-1"></button>
       <aside class="bag" role="dialog" aria-modal="true" aria-labelledby="bag-title">
         <header class="bag-head">
-          <h2 id="bag-title">Your bag <span class="bag-n" data-bag-count hidden></span></h2>
-          <button type="button" class="bag-x" data-bag-close aria-label="Close bag">${svgX}</button>
+          <h2 id="bag-title">Your bag</h2>
+          <div class="bag-head-tools">
+            <button type="button" class="bag-tab" aria-current="true" aria-label="Your bag" tabindex="-1">${svgBagIcon}<span class="bag-n" data-bag-count hidden></span></button>
+            <button type="button" class="bag-tab-heart" data-bag-saved aria-label="Saved pieces">${heartSvg()}</button>
+            <button type="button" class="bag-x" data-bag-close aria-label="Close bag">${svgX}</button>
+          </div>
         </header>
         <div class="bag-body" data-bag-body></div>
         <footer class="bag-foot" data-bag-foot hidden></footer>
@@ -1305,8 +1323,14 @@
       document.querySelectorAll(`[data-save="${slug}"]`).forEach((b) => b.setAttribute("aria-pressed", String(set.has(slug))));
       return;
     }
+    if (t.hasAttribute("data-bag-saved")) {
+      closeBag();
+      openDrawer();
+      document.getElementById("saved-btn")?.click();
+      return;
+    }
     if (t.hasAttribute("data-bag-pick")) {
-      const sz = t.nextElementSibling;
+      const sz = t.closest(".bag-xcard").querySelector(".bag-xsizes");
       t.hidden = true;
       sz.hidden = false;
       sz.querySelector("button")?.focus();
