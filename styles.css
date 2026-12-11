@@ -1126,4 +1126,4 @@ p.wl-consent a{white-space:nowrap}
 @media (max-width:520px){.wd-review{grid-template-columns:1fr;gap:4px}.wd-review dd{margin-bottom:10px}}
 
 /* Welcome offer line in the single list popup */
-.pop-body>p.pop-offer{margin:-6px auto 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#000;line-height:1.5}
+.pop-body>p.pop-offer{margin:-6px auto 18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#000;line-height:1.5}

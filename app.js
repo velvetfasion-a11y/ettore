@@ -1030,7 +1030,7 @@
         <div class="pop-body">
           <h2 id="pop-title">Private access</h2>
           <p>Join The List for first access to ${esc(DROP.next)} and private previews, before they open to everyone.</p>
-          <p class="pop-offer">10% off your first order — code WELCOME10</p>
+          <p class="pop-offer">10% off your first order —&nbsp;code&nbsp;WELCOME10</p>
           <form class="wl-form" novalidate>
             <label class="skip" for="pop-email">Email address</label>
             <input id="pop-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
