@@ -391,6 +391,12 @@
       </article>`;
   }
 
+  function journalLinks(slug) {
+    const list = (window.ETTORE_JOURNAL || []).filter((a) => a.products.includes(slug)).slice(0, 3);
+    if (!list.length) return "";
+    return `<section class="also jr-also"><h2>From the journal</h2><span class="rule"></span><ul class="jr-also-list">${list.map((a) => `<li><a href="journal/${esc(a.slug)}/">${esc(a.title)}</a></li>`).join("")}</ul></section>`;
+  }
+
   function product(slug) {
     const p = bySlug(slug);
     if (!p) return notFound();
@@ -526,6 +532,7 @@
         <span class="rule"></span>
         <div class="also-grid four">${more.map((x) => alsoCard(x, saved)).join("")}</div>
       </section>` : ""}
+      ${journalLinks(p.slug)}
       <nav class="pdp-crumbs" aria-label="Breadcrumb">
         <a href="${crumbFirst[1]}">${esc(crumbFirst[0])}</a>
         <span aria-hidden="true">|</span>
@@ -944,6 +951,7 @@
   function structuredData(p) {
     let el = document.getElementById("ld-product");
     if (!p || !priced(p)) { if (el) el.remove(); return; }
+    if (el && el.textContent.includes('"sku":"' + p.slug + '"') && el.textContent.includes("shippingDetails")) return; // static JSON-LD from the SEO build is already complete
     const base = new URL(document.baseURI).href;
     const abs = (u) => new URL(u, base).href;
     const ld = {
@@ -1433,6 +1441,8 @@
     const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el && val != null) el.setAttribute(attr, val); };
     const page = parts[0], p = page === "product" ? bySlug(parts[1]) : null;
     const url = new URL(parts.length ? parts.join("/") + "/" : "", document.baseURI).href;
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon && canon.getAttribute("href") === url) return true; // the static page already carries its own title, description and Open Graph tags
     const desc = p ? (p.summary || p.description || "") : "Quiet, considered essentials. Monogram pieces, finished to order, free shipping within the EU.";
     const img = p && p.images && p.images[0] ? new URL(p.images[0], document.baseURI).href : new URL("assets/brand/og.jpg", document.baseURI).href;
     set('link[rel="canonical"]', "href", url);
@@ -1454,7 +1464,16 @@
   function render() {
     const parts = routeParts();
     const [page, arg, arg2] = parts;
-    let html, title = "ETTORE · The Signature Collection";
+    if (page === "journal") {
+      // Journal pages are static HTML from the SEO build: keep them as they are, or load them from the server.
+      if (!main.querySelector("[data-journal]")) { location.reload(); return; }
+      closeDrawer(); closeBag();
+      document.body.classList.remove("is-home");
+      const ld = document.getElementById("loader");
+      if (ld && !ld.classList.contains("done")) setTimeout(() => ld.classList.add("done"), 350);
+      return;
+    }
+    let html, title = "ETTORE · Quiet luxury essentials for men and women";
     if (!page) html = home();
     else if (page === "collection") {
       const { audience, cat } = parseFilters(arg, arg2);
@@ -1489,8 +1508,7 @@
     } else html = notFound();
     destroyCheckout();
     main.innerHTML = html;
-    document.title = title;
-    syncHead(parts, title);
+    if (!syncHead(parts, title)) document.title = title;
     structuredData(page === "product" ? bySlug(arg) : null);
     closeDrawer();
     closeBag();
@@ -1553,6 +1571,7 @@
     let u;
     try { u = new URL(a.href, document.baseURI); } catch (err) { return; }
     if (u.origin !== location.origin || !u.pathname.startsWith(ROOT) || /\.[a-z0-9]+$/i.test(u.pathname) || !DATA) return;
+    if (u.pathname.slice(ROOT.length).startsWith("journal")) return; // static pages: let the browser load them
     e.preventDefault();
     if (u.pathname === location.pathname && u.search === location.search) { window.scrollTo(0, 0); return; }
     history.pushState(null, "", u.pathname + u.search);

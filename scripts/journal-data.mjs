@@ -6,10 +6,11 @@ export const PUBLISHED = "2026-12-11";
 export const ARTICLES = [
   {
     slug: "how-to-style-a-monogram-sweatshirt",
+    seoTitle: "How to Style a Monogram Sweatshirt",
     title: "How to style a monogram sweatshirt",
     desc: "How to style a monogram sweatshirt: five quiet ways to wear a crewneck or hoodie, from tonal sweatpants to tailored trousers and a zip jacket.",
     lede: "A sweatshirt with one small monogram on the chest is the easiest piece to wear well, and the easiest to wear badly. These are the rules we use, and five outfits that follow them.",
-    hero: { src: "assets/editorial/worn-women-amalfi-crewneck.jpg", w: 1049, h: 1312, alt: "Woman wearing the ETTORE Amalfi Crewneck under a black leather jacket" },
+    hero: { src: "assets/editorial/worn-women-amalfi-crewneck.jpg", w: 1049, h: 1312, alt: "Woman wearing the ETTORE Amalfi Crewneck with a black hat and leather jacket" },
     products: ["monogram-crewneck-latte", "monogram-crewneck-natural-raw", "monogram-hoodie-latte", "monogram-hoodie-desert-dust", "signature-sweatpants-latte", "monogram-zip-jacket-desert-dust"],
     related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours"],
     sections: [
@@ -37,10 +38,11 @@ export const ARTICLES = [
   },
   {
     slug: "quiet-luxury-essentials-for-men",
+    seoTitle: "Quiet Luxury Essentials for Men",
     title: "Quiet luxury essentials for men: a capsule of six",
     desc: "Quiet luxury for men, made simple: six essentials in a quiet palette, from a zip jacket and quarter-zip to a tee, sweatpants and a beanie.",
     lede: "Quiet luxury is not a label on the outside. It is fabric, cut and colour, chosen so carefully that nobody needs to be told. Here is a capsule of six pieces that work together.",
-    hero: { src: "assets/looks/look03-desert-dust.jpg", w: 1122, h: 1402, alt: "Man wearing the ETTORE Verona Zip Jacket in desert dust over a Positano Tee, with ivory trousers" },
+    hero: { src: "assets/looks/look03-desert-dust.jpg", w: 1122, h: 1402, alt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
     products: ["monogram-zip-jacket-desert-dust", "monogram-quarter-zip-desert-dust", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "monogram-hoodie-heritage-brown", "monogram-cap"],
     related: ["how-to-wear-neutral-colours", "how-to-style-a-monogram-sweatshirt"],
     sections: [
@@ -72,6 +74,7 @@ export const ARTICLES = [
   },
   {
     slug: "quiet-luxury-essentials-for-women",
+    seoTitle: "Quiet Luxury Essentials for Women",
     title: "Quiet luxury essentials for women: building a capsule in ivory and cocoa",
     desc: "A quiet luxury capsule for women: an ivory polo, quarter-zip, sweatpants, beanie and tote, and how to wear them together, day to evening.",
     lede: "A capsule wardrobe in soft ivory and deep cocoa: the pieces to buy once, wear often, and combine without thinking.",
@@ -100,6 +103,7 @@ export const ARTICLES = [
   },
   {
     slug: "how-to-care-for-knitwear-and-sweatshirts",
+    seoTitle: "How to Care for Knitwear and Sweatshirts",
     title: "How to care for knitwear, sweatshirts and hoodies",
     desc: "How to care for knitwear, sweatshirts and hoodies: washing, drying, storing and de-pilling, so brushed cotton and rib knit keep their shape.",
     lede: "Good fabric lasts for years if it is washed gently and stored properly. This guide covers brushed cotton sweatshirts and hoodies, and rib-knit beanies.",
@@ -140,6 +144,7 @@ export const ARTICLES = [
   },
   {
     slug: "an-amalfi-and-portofino-summer-wardrobe",
+    seoTitle: "Amalfi and Portofino Summer Wardrobe",
     title: "An Amalfi and Portofino summer wardrobe: a Riviera capsule in seven pieces",
     desc: "Pack a Riviera summer capsule in seven pieces, inspired by Amalfi and Portofino: tees, a polo, an evening layer and a tote, all in sand and ivory.",
     lede: "The Italian Riviera has a way of dressing that is easy to copy: soft colours, natural cotton, nothing stiff. Here is how to build a summer capsule around it, small enough for a carry-on.",
@@ -168,6 +173,7 @@ export const ARTICLES = [
   },
   {
     slug: "how-to-wear-neutral-colours",
+    seoTitle: "How to Wear Neutral Colours",
     title: "How to wear neutral colours: latte, ivory, desert dust and heritage brown",
     desc: "How to wear neutral colours well: five simple rules for building tonal outfits in latte, ivory, desert dust and heritage brown.",
     lede: "Neutrals are not boring. They are the quickest way to look put together. Here are five rules for wearing them, using the four tones in our collection.",
