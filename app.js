@@ -1124,6 +1124,10 @@
   const buyable = (p) => Boolean(p && priced(p) && p.stripe_link && !retired() && p.status !== "coming-soon");
   const sizeSeg = (size) => (/^one size$/i.test(size) ? "one" : size);
   let bagPromo = null;
+  let bagCopied = false;
+  const promoOff = (p) => p.percent_off ? p.percent_off + "%" : kr(p.amount_off || 0);
+  // Copies the code during the Apply click, so it can be pasted into the code field at secure checkout. Silent if the browser refuses.
+  async function copyCode(code) { try { await navigator.clipboard.writeText(code); return true; } catch (e) { return false; } }
   let bagRoot = null;
   let bagPrevFocus = null;
   function readBag() {
@@ -1156,7 +1160,8 @@
   function bagTotals(lines) {
     const subtotal = lines.reduce((a, l) => a + l.p.price * l.qty, 0);
     let discount = 0;
-    if (bagPromo && (!bagPromo.minimum || subtotal >= bagPromo.minimum)) {
+    // A first-order-only code is entered by the customer in Stripe Checkout, so the bag never subtracts it: the bag total always matches what Stripe charges.
+    if (bagPromo && !bagPromo.first_order && (!bagPromo.minimum || subtotal >= bagPromo.minimum)) {
       discount = bagPromo.percent_off ? Math.round((subtotal * bagPromo.percent_off) / 100) : Math.min(subtotal, Math.round(bagPromo.amount_off || 0));
     }
     return { subtotal, discount, total: subtotal - discount };
@@ -1255,7 +1260,7 @@
       <form class="bag-code" data-bag-code novalidate>
         <h3><label for="bag-code-in">Discount code</label></h3>
         ${bagPromo
-          ? `<p class="bag-code-on"><span>${esc(bagPromo.code)}</span> applied <button type="button" class="linkish" data-bag-code-off>Remove</button></p>`
+          ? `<p class="bag-code-on"><span>${esc(bagPromo.code)}</span>${bagPromo.first_order ? "" : " applied"} <button type="button" class="linkish" data-bag-code-off>Remove</button></p>${bagPromo.first_order ? `<p class="bag-code-note">${esc(bagPromo.code)} — ${esc(promoOff(bagPromo))} off your first order, applied when you enter it at secure checkout.${bagCopied ? " Copied, so you can paste it there." : ""}</p>` : ""}`
           : `<div class="bag-code-row"><input id="bag-code-in" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter code"><button type="submit">Apply</button></div>`}
         <p class="bag-code-msg" role="status" aria-live="polite"></p>
       </form>` : ""}
@@ -1360,6 +1365,7 @@
     if (t.dataset.bagAdd) { addToBag(t.dataset.bagAdd, t.dataset.size || ONE); renderBag(); return; }
     if (t.hasAttribute("data-bag-code-off")) {
       bagPromo = null;
+      bagCopied = false;
       try { localStorage.removeItem(CODE_KEY); } catch (err) { /* ignore */ }
       renderBag();
       return;
@@ -1381,6 +1387,7 @@
     btn.disabled = false;
     if (!p) { msg.textContent = "This code is not valid."; return; }
     bagPromo = p;
+    bagCopied = p.first_order ? await copyCode(p.code) : false;
     try { localStorage.setItem(CODE_KEY, p.code); } catch (err) { /* ignore */ }
     renderBag();
   }

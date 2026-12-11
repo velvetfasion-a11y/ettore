@@ -143,6 +143,7 @@ async function findPromo(code) {
     percent_off: coupon.percent_off || null,
     amount_off: coupon.amount_off && String(coupon.currency).toLowerCase() === "sek" ? coupon.amount_off / 100 : null,
     minimum: pc.restrictions?.minimum_amount ? pc.restrictions.minimum_amount / 100 : null,
+    first_order: pc.restrictions?.first_time_transaction === true,
   };
 }
 
@@ -216,7 +217,9 @@ async function handle(req) {
     };
     // A code applied in the bag is checked again here; otherwise Checkout shows its own code field.
     const promo = body.promo ? await findPromo(cleanCode(body.promo)) : null;
-    if (promo) params.discounts = { 0: { promotion_code: promo.id } };
+    // A first-order-only code cannot be pre-applied (Stripe needs to know the customer), so it is never put in discounts:
+    // the customer enters it in Stripe Checkout, and the bag shows the full total until then.
+    if (promo && !promo.first_order) params.discounts = { 0: { promotion_code: promo.id } };
     else params.allow_promotion_codes = true;
     let session;
     try {
