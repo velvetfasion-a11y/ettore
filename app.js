@@ -86,7 +86,9 @@
     const multi = g.all.length > 1;
     const alt = multi
       ? `<img class="alt" src="${esc(g.all[1].thumb)}" alt="" loading="lazy" decoding="async">`
-      : `<img class="alt zoom" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async" style="transform-origin:${focusFor(p)}">`;
+      : (p.thumb2
+        ? `<img class="alt" src="${esc(p.thumb2)}" alt="" loading="lazy" decoding="async">`
+        : `<img class="alt zoom" src="${esc(p.thumb)}" alt="" loading="lazy" decoding="async" style="transform-origin:${focusFor(p)}">`);
     return `
     <a class="card rv" href="product/${esc(p.slug)}/">
       <div class="ph">
@@ -173,7 +175,7 @@
           <a class="btn btn-dark" href="collection/">${retired() ? "View the archive" : "Discover the collection"}</a>
         </div>
         <a class="hero-media" href="product/sculpt-shoulder/">
-          <img src="assets/products/portofino-polo-ivory-front.jpg?v=5" alt="ETTORE Portofino Polo in Ivory" width="1200" height="1500" fetchpriority="high">
+          <img src="assets/products/studio/portofino-polo-ivory-front.jpg?v=s4" alt="ETTORE Portofino Polo in Ivory, front view on white" width="1200" height="1600" fetchpriority="high">
           <span class="hero-tag">Portofino Polo · Ivory</span>
         </a>
       </div>

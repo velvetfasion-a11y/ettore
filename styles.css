@@ -1198,3 +1198,22 @@ p.wl-consent a{white-space:nowrap}
 .card:hover .ph img[src*="/studio/"]:first-child{transform:scale(1.03)}
 .card .ph img.alt.zoom[src*="/studio/"]{transform:scale(2)}
 .also-card .ph img[src*="/studio/"]{transform:none}
+
+/* ===== Full-frame product photography (3:4), nothing cropped or zoomed ===== */
+.card .ph{aspect-ratio:3/4;background:#fff}
+.card .ph img,.card .ph img.alt,.card .ph img.alt.zoom{object-fit:cover;transform:none}
+.card:hover .ph img:first-child,.card[href$="curve-quarter-zip"]:hover .ph img:first-child,.card[href$="curve-quarter-zip"] .ph img{transform:none}
+.also-card .ph{aspect-ratio:3/4;background:#fff}
+.also-card .ph img,.also-card:has(a[href$="curve-quarter-zip"]) .ph img{aspect-ratio:3/4;object-fit:contain;transform:none}
+.look-photos a{aspect-ratio:3/4;background:#fff}
+.look-photos img,.look-photos a:hover img{object-fit:contain;transform:none}
+.g2,.g2-s{background:#fff}
+.g2-s{aspect-ratio:3/4}
+.g2-s img,.g2.g2 .g2-s:not(.g2-detail) img,.g2:has([src$="curve-quarter-zip.jpg"]) .g2-s:not(.g2-detail) img{object-fit:contain;transform:none}
+.bag-img img,.bag-ximg img{object-fit:contain;background:#fff}
+.jr-cards img[src*="/studio/"]{aspect-ratio:3/4}
+
+/* Home hero: whole garment, no crop */
+.hero-media{background:#fff}
+.hero-media img{object-fit:contain;aspect-ratio:3/4;background:#fff}
+@media (min-width:900px){.hero-media img{aspect-ratio:auto}}

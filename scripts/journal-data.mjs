@@ -107,7 +107,7 @@ export const ARTICLES = [
     title: "How to care for knitwear, sweatshirts and hoodies",
     desc: "How to care for knitwear, sweatshirts and hoodies: washing, drying, storing and de-pilling, so brushed cotton and rib knit keep their shape.",
     lede: "Good fabric lasts for years if it is washed gently and stored properly. This guide covers brushed cotton sweatshirts and hoodies, and rib-knit beanies.",
-    hero: { src: "assets/products/amalfi-crewneck-natural-raw-detail.jpg", w: 1200, h: 1500, alt: "Close-up of the ribbed neckline and gold ETTORE logo on the Amalfi Crewneck in natural raw" },
+    hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-hanger.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in natural raw, hanging on an oak hanger against warm plaster" },
     products: ["amalfi-crewneck-natural-raw", "milano-hoodie-natural-raw", "cortina-beanie", "milano-hoodie-latte"],
     related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women"],
     sections: [
@@ -226,7 +226,7 @@ export const ARTICLES = [
       ] },
       { h: "Rule two: fabric that ages well", p: [
         "Look at the label before the logo. The {{p:amalfi-crewneck-heritage-brown|Amalfi Crewneck}} is 100% organic cotton, brushed, at 350 g/m², with a ribbed neckline, cuffs and hem. The {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket}} is 85% organic cotton and 15% recycled polyester at 280 g/m², with a mock-neck collar and a full-length metal zip. Heavier cotton hangs rather than clings, and that drape is most of what people read as quality."
-      ], fig: { src: "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Amalfi Crewneck in heritage brown, laid flat on white" } },
+      ], fig: { src: "assets/products/studio/amalfi-crewneck-heritage-brown-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in heritage brown, front view on white" } },
       { h: "Rule three: one small mark, or none", p: [
         "The ETTORE logo is small and sits on the left chest, which is exactly where it should be: noticeable up close, invisible across a room. Do not add a second logo anywhere else in the outfit, whether a belt, a watch face or a bag. Restraint is the point."
       ] },
