@@ -1097,7 +1097,7 @@
   // ---- The bag: a slide-out drawer, stored on this device. The checkout backend re-prices every line. ----
   const BAG_KEY = "ettore_bag", CODE_KEY = "ettore_bag_code", PENDING_KEY = "ettore_bag_pending";
   const FREE_SHIP_SEK = 0; // 0 = shipping is free within the EU on every order, so there is no threshold to progress towards.
-  const SHOW_SHIP_BAR = false; // Set FREE_SHIP_SEK to a real SEK threshold and this to true to show the free-shipping progress bar.
+  const SHOW_SHIP_BAR = true; // true = show the shipping bar. With FREE_SHIP_SEK 0 (EU shipping always free) it shows the reached state: "You've unlocked Free Standard Shipping" and a full bar, no end labels.
   const BAG_MAX_LINES = 8, BAG_MAX_QTY = 5;
   const kr = (n) => `${new Intl.NumberFormat("sv-SE").format(n)} kr`;
   const ONE = "One size";
@@ -1225,10 +1225,10 @@
     const extras = bagExtras(lines);
     const oneAtATime = bagCaps.ready && !bagCaps.multi && (lines.length > 1 || lines[0].qty > 1);
     body.innerHTML = `
-      ${SHOW_SHIP_BAR && FREE_SHIP_SEK ? `<section class="bag-ship">
+      ${SHOW_SHIP_BAR ? `<section class="bag-ship">
         <p class="bag-ship-line">${left ? `You're ${esc(kr(left))} away from Free Standard Shipping` : "You've unlocked Free Standard Shipping"} ${svgInfo}</p>
         <div class="bag-bar" role="progressbar" aria-label="Progress to free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
-        <div class="bag-bar-ends"><span>0</span><span>${esc(kr(FREE_SHIP_SEK))}</span></div>
+        ${FREE_SHIP_SEK ? `<div class="bag-bar-ends"><span>0</span><span>${esc(kr(FREE_SHIP_SEK))}</span></div>` : ""}
       </section>` : ""}
       <p class="bag-reserve">${svgInfo}<span>Your items aren't reserved, checkout quickly to make sure you don't miss out.</span></p>
       <ul class="bag-lines">${lines.map((l, i) => lineHtml(l, i, saved)).join("")}</ul>
@@ -1269,7 +1269,7 @@
         <header class="bag-head">
           <h2 id="bag-title">Your bag</h2>
           <div class="bag-head-tools">
-            <button type="button" class="bag-tab" aria-current="true" aria-label="Your bag" tabindex="-1">${svgBagIcon}<span class="bag-n" data-bag-count hidden></span></button>
+            <span class="bag-tab" aria-hidden="true">${svgBagIcon}<span class="bag-n" data-bag-count hidden></span></span>
             <button type="button" class="bag-tab-heart" data-bag-saved aria-label="Saved pieces">${heartSvg()}</button>
             <button type="button" class="bag-x" data-bag-close aria-label="Close bag">${svgX}</button>
           </div>

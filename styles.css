@@ -1038,9 +1038,9 @@ body.bag-open{overflow:hidden}
 .bag-tab-heart svg{width:20px;height:20px}
 .bag-body{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .bag-i{flex:none;width:14px;height:14px;color:#1a1a1a;vertical-align:-2px}
-.bag-ship{padding:18px 24px 14px;border-bottom:1px solid #e6e6e6}
-.bag-ship-line{font-size:13px;margin:0 0 10px;color:#000;display:flex;align-items:center;gap:6px}
-.bag-bar{height:4px;background:#e6e6e6;overflow:hidden}
+.bag-ship{padding:14px 24px 16px;border-bottom:1px solid #e6e6e6}
+.bag-ship-line{font-size:12.5px;margin:0 0 9px;color:#1a1a1a;display:flex;align-items:center;gap:6px}
+.bag-bar{height:3px;background:#e6e6e6;overflow:hidden}
 .bag-bar i{display:block;height:100%;background:#000;transition:width .4s ease}
 .bag-bar-ends{display:flex;justify-content:space-between;font-size:10.5px;color:#757575;margin-top:5px}
 .bag-reserve{display:flex;align-items:flex-start;gap:8px;margin:0;padding:14px 24px;font-size:12px;line-height:1.45;color:#1a1a1a;border-bottom:1px solid #e6e6e6}
