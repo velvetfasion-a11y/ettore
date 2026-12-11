@@ -1222,13 +1222,6 @@ p.wl-consent a{white-space:nowrap}
 .pdp-promise li+li::before{content:none}
 .pdp-promise li:not(:last-child)::after{content:" b7";margin:0 10px}
 
-/* Home Men/Women tiles: studio product shots, whole garment, dark caption on light */
-.worn-tile{background:#fff}
-.worn-tile img{aspect-ratio:3/4;object-fit:contain;background:#fff}
-.worn-tile:hover img{transform:none}
-.worn-cap{color:var(--brown,#4a3a2c);background:none;padding-top:20px}
-.worn-cap .eyebrow{color:var(--brown,#4a3a2c)}
-.worn-link{border-bottom-color:currentColor}
 /* Lookbook: even grid, every look the same card size, product-only */
 .lb-grid{align-items:start}
 .lb-grid .look{margin:0}

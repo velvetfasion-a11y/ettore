@@ -119,8 +119,7 @@
         "assets/products/studio/bellagio-quarter-zip-cocoa-front.jpg?v=s7",
         "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay.jpg?v=s7",
         "assets/products/studio/bellagio-quarter-zip-cocoa-ghost.jpg?v=s7",
-        "assets/products/studio/bellagio-quarter-zip-cocoa-still.jpg?v=s7",
-        "assets/products/gallery/curve-quarter-zip.jpg?v=s4"
+        "assets/products/studio/bellagio-quarter-zip-cocoa-still.jpg?v=s7"
       ],
       "thumb": "assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg?v=s7",
       "description": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
@@ -130,16 +129,14 @@
         "Bellagio Quarter-Zip in Cocoa, front view on white",
         "Bellagio Quarter-Zip in Cocoa, flat lay on white",
         "Bellagio Quarter-Zip in Cocoa, ghost-style front view on white",
-        "Bellagio Quarter-Zip in Cocoa, folded on white",
-        "Bellagio Quarter-Zip in Cocoa, studio photograph"
+        "Bellagio Quarter-Zip in Cocoa, folded on white"
       ],
       "thumb2": "assets/products/studio/bellagio-quarter-zip-cocoa-flat-lay-sm.jpg?v=s7",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
         "ai-product-only",
-        "ai-product-only",
-        "julia"
+        "ai-product-only"
       ]
     },
     {
@@ -463,9 +460,9 @@
       "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
       "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
       "images": [
-        "assets/products/gallery/verona-zip-jacket-desert-dust-front.jpg?v=s6"
+        "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg?v=s8"
       ],
-      "thumb": "assets/products/gallery/verona-zip-jacket-desert-dust-front-sm.jpg?v=s6",
+      "thumb": "assets/products/gallery/verona-zip-jacket-desert-dust-original-sm.jpg?v=s8",
       "price": 2490,
       "currency": "SEK",
       "status": "available",

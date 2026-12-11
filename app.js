@@ -111,7 +111,8 @@
   const LOOKS = [
     { n: "01", title: "Latte, head to toe", slugs: ["milano-hoodie-latte", "signature-sweatpants-latte", "signature-tote-natural"] },
     { n: "02", title: "Ivory, worn quietly", slugs: ["sculpt-shoulder", "pleat-trouser", "cortina-beanie"] },
-    { n: "03", title: "Desert dust", slugs: ["verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"] },
+    { n: "03", title: "Desert dust", slugs: ["verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "pleat-trouser"],
+      photo: "assets/looks/look03-desert-dust", photoAlt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
     { n: "04", title: "Heritage", slugs: ["amalfi-crewneck-heritage-brown", "signature-sweatpants-latte"] },
     { n: "05", title: "Cocoa evening", slugs: ["curve-quarter-zip", "pleat-trouser", "cortina-beanie"] },
   ];
@@ -176,21 +177,14 @@
       </div>
     </section>
 
-    <section class="chap" id="chapter">
-      <div class="chap-inner">
-        <h2 class="rv">${esc(DROP.collection)}</h2>
-        <p class="chap-fine rv">${pieces} pieces · ${colourways} colourways${DROP.numberedEditions ? ` · ${esc(DROP.editionNote)}` : ""}</p>
-        <a class="btn btn-light rv" href="collection/">${retired() ? "View the archive" : "Shop the collection"}</a>
-      </div>
-    </section>
 
     <section class="worn">
       <a class="worn-tile rv" href="collection/men/">
-        <img src="assets/products/studio/positano-tee-latte-front.jpg?v=s5" alt="ETTORE Positano Tee in Latte, front view on white" loading="lazy" decoding="async" width="1200" height="1600">
+        <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" loading="lazy" decoding="async" width="614" height="767">
         <span class="worn-cap"><span class="eyebrow">Men</span><span class="worn-link">Shop men</span></span>
       </a>
       <a class="worn-tile rv" href="collection/women/">
-        <img src="assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s5" alt="ETTORE Amalfi Crewneck in Natural Raw, front view on white" loading="lazy" decoding="async" width="1200" height="1600">
+        <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" loading="lazy" decoding="async" width="524" height="655">
         <span class="worn-cap"><span class="eyebrow">Women</span><span class="worn-link">Shop women</span></span>
       </a>
     </section>

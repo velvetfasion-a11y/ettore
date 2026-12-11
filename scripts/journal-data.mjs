@@ -10,7 +10,7 @@ export const ARTICLES = [
     title: "How to Style the ETTORE Sweatshirt",
     desc: "How to Style the ETTORE Sweatshirt: five quiet ways to wear a crewneck or hoodie, from tonal sweatpants to tailored trousers and a zip jacket.",
     lede: "A sweatshirt with one small ETTORE logo on the chest is the easiest piece to wear well, and the easiest to wear badly. These are the rules we use, and five outfits that follow them.",
-    hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in natural raw, front view on white" },
+    hero: { src: "assets/editorial/worn-women-amalfi-crewneck.jpg", w: 1049, h: 1312, alt: "Woman wearing the ETTORE Amalfi Crewneck with a black hat and leather jacket" },
     products: ["amalfi-crewneck-latte", "amalfi-crewneck-natural-raw", "milano-hoodie-latte", "milano-hoodie-desert-dust", "signature-sweatpants-latte", "verona-zip-jacket-desert-dust"],
     related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "how-to-style-ettore-sweatpants"],
     sections: [
@@ -42,7 +42,7 @@ export const ARTICLES = [
     title: "Quiet luxury essentials for men: a capsule of six",
     desc: "Quiet luxury for men, made simple: six essentials in a quiet palette, from a zip jacket and quarter-zip to a tee, sweatpants and a beanie.",
     lede: "Quiet luxury is not a label on the outside. It is fabric, cut and colour, chosen so carefully that nobody needs to be told. Here is a capsule of six pieces that work together.",
-    hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
+    hero: { src: "assets/looks/look03-desert-dust.jpg", w: 1122, h: 1402, alt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-heritage-brown", "cortina-beanie"],
     related: ["how-to-wear-neutral-colours", "how-to-style-ettore", "old-money-outfits-for-men", "how-to-style-ettore-quarter-zip"],
     sections: [
@@ -148,7 +148,7 @@ export const ARTICLES = [
     title: "An Amalfi and Portofino summer wardrobe: a Riviera capsule in seven pieces",
     desc: "Pack a Riviera summer capsule in seven pieces, inspired by Amalfi and Portofino: tees, a polo, an evening layer and a tote, all in sand and ivory.",
     lede: "The Italian Riviera has a way of dressing that is easy to copy: soft colours, natural cotton, nothing stiff. Here is how to build a summer capsule around it, small enough for a carry-on.",
-    hero: { src: "assets/products/studio/positano-tee-latte-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Positano Tee in latte, front view on white" },
+    hero: { src: "assets/editorial/worn-men-positano-tee.jpg", w: 1086, h: 1357, alt: "Man wearing the ETTORE Positano Tee in latte, in sunlight" },
     products: ["wordmark-tee-latte", "wordmark-tee-natural-raw", "sculpt-shoulder", "pleat-trouser", "amalfi-crewneck-latte", "signature-tote-natural"],
     related: ["quiet-luxury-essentials-for-women", "how-to-wear-neutral-colours", "what-to-wear-winter-weekend-cortina"],
     sections: [
@@ -213,7 +213,7 @@ export const ARTICLES = [
     title: "Old money outfits for men: six quiet looks that never date",
     desc: "Old money outfits for men, made simple: the rules behind the look and six quiet outfits built from a zip jacket, quarter-zip, crewneck, tee and sweatpants.",
     lede: "Old money is less a costume than a habit: clothes in soft colours and good cotton, worn until they look like they belong to you. Here are the rules, and six outfits that follow them.",
-    hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-front.jpg", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
+    hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "amalfi-crewneck-heritage-brown", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-latte"],
     related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours"],
     sections: [
