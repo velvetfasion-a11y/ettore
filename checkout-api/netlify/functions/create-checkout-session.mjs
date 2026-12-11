@@ -218,7 +218,17 @@ async function handle(req) {
     const promo = body.promo ? await findPromo(cleanCode(body.promo)) : null;
     if (promo) params.discounts = { 0: { promotion_code: promo.id } };
     else params.allow_promotion_codes = true;
-    const session = await stripe("POST", "/v1/checkout/sessions", params);
+    let session;
+    try {
+      session = await stripe("POST", "/v1/checkout/sessions", params);
+    } catch (e) {
+      // Stripe can refuse a pre-applied code (for example a first-order-only code, with no customer yet). Checkout must never fail
+      // because of a code: retry without the discount and let the customer enter it in Stripe Checkout (allow_promotion_codes).
+      if (!params.discounts) throw e;
+      delete params.discounts;
+      params.allow_promotion_codes = true;
+      session = await stripe("POST", "/v1/checkout/sessions", params);
+    }
     return json(200, { clientSecret: session.client_secret });
   } catch (e) {
     return json(e.status || 500, { error: e.message === "not_configured" ? "not_configured" : "checkout_unavailable" });
