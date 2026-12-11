@@ -589,13 +589,13 @@
       "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s4",
+        "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-natural-raw-ghost.jpg?v=s9",
         "assets/products/gallery/amalfi-crewneck-natural-raw-detail.jpg?v=s5",
-        "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay.jpg?v=s4",
-        "assets/products/studio/amalfi-crewneck-natural-raw-hanger.jpg?v=s4",
         "assets/products/gallery/amalfi-crewneck-natural-raw-front.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-natural-raw-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/amalfi-crewneck-natural-raw-front-sm.jpg?v=s9",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -618,17 +618,17 @@
       "old_name": "Crewneck",
       "image_alts": [
         "Amalfi Crewneck in Natural Raw, front view on white",
+        "Amalfi Crewneck in Natural Raw, flat lay on white",
+        "Amalfi Crewneck in Natural Raw, ghost-style front view on white",
         "Amalfi Crewneck in Natural Raw, close-up",
-        "Amalfi Crewneck in Natural Raw, flat lay",
-        "Amalfi Crewneck in Natural Raw, on an oak hanger against warm plaster",
         "Amalfi Crewneck in Natural Raw, studio photograph"
       ],
-      "thumb2": "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay-sm.jpg?v=s9",
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
+        "ai-product-only",
         "julia",
-        "ai-product-only",
-        "ai-product-only",
         "julia"
       ]
     },
@@ -645,10 +645,11 @@
       "description": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=s4",
-        "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=s4"
+        "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-latte-ghost.jpg?v=s9"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-latte-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/amalfi-crewneck-latte-front-sm.jpg?v=s9",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -671,10 +672,12 @@
       "old_name": "Crewneck",
       "image_alts": [
         "Amalfi Crewneck in Latte, front view on white",
-        "Amalfi Crewneck in Latte, flat lay"
+        "Amalfi Crewneck in Latte, flat lay on white",
+        "Amalfi Crewneck in Latte, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/amalfi-crewneck-latte-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/amalfi-crewneck-latte-flat-lay-sm.jpg?v=s9",
       "image_sources": [
+        "ai-product-only",
         "ai-product-only",
         "ai-product-only"
       ]
@@ -741,10 +744,11 @@
       "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-heritage-brown-front.jpg?v=s4",
-        "assets/products/studio/amalfi-crewneck-heritage-brown-hanger.jpg?v=s4"
+        "assets/products/studio/amalfi-crewneck-heritage-brown-front.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay.jpg?v=s9",
+        "assets/products/studio/amalfi-crewneck-heritage-brown-ghost.jpg?v=s9"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-heritage-brown-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/amalfi-crewneck-heritage-brown-front-sm.jpg?v=s9",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -767,12 +771,15 @@
       "old_name": "Crewneck",
       "image_alts": [
         "Amalfi Crewneck in Heritage Brown, front view on white",
-        "Amalfi Crewneck in Heritage Brown, on an oak hanger against warm plaster"
+        "Amalfi Crewneck in Heritage Brown, flat lay on white",
+        "Amalfi Crewneck in Heritage Brown, ghost-style front view on white"
       ],
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "thumb2": "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay-sm.jpg?v=s9"
     },
     {
       "slug": "milano-hoodie-natural-raw",
@@ -787,11 +794,11 @@
       "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/milano-hoodie-natural-raw-front.jpg?v=s4",
-        "assets/products/studio/milano-hoodie-natural-raw-flat-lay.jpg?v=s4",
-        "assets/products/studio/milano-hoodie-natural-raw-hanger.jpg?v=s4"
+        "assets/products/studio/milano-hoodie-natural-raw-front.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-natural-raw-flat-lay.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-natural-raw-ghost.jpg?v=s9"
       ],
-      "thumb": "assets/products/studio/milano-hoodie-natural-raw-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/milano-hoodie-natural-raw-front-sm.jpg?v=s9",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -815,10 +822,10 @@
       "old_name": "Hoodie",
       "image_alts": [
         "Milano Hoodie in Natural Raw, front view on white",
-        "Milano Hoodie in Natural Raw, flat lay",
-        "Milano Hoodie in Natural Raw, on an oak hanger against warm plaster"
+        "Milano Hoodie in Natural Raw, flat lay on white",
+        "Milano Hoodie in Natural Raw, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/milano-hoodie-natural-raw-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/milano-hoodie-natural-raw-flat-lay-sm.jpg?v=s9",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -838,10 +845,11 @@
       "description": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/milano-hoodie-latte-front.jpg?v=s4",
-        "assets/products/studio/milano-hoodie-latte-hanger.jpg?v=s4"
+        "assets/products/studio/milano-hoodie-latte-front.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-latte-flat-lay.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-latte-ghost.jpg?v=s9"
       ],
-      "thumb": "assets/products/studio/milano-hoodie-latte-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/milano-hoodie-latte-front-sm.jpg?v=s9",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -865,12 +873,15 @@
       "old_name": "Hoodie",
       "image_alts": [
         "Milano Hoodie in Latte, front view on white",
-        "Milano Hoodie in Latte, on an oak hanger against warm plaster"
+        "Milano Hoodie in Latte, flat lay on white",
+        "Milano Hoodie in Latte, ghost-style front view on white"
       ],
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "thumb2": "assets/products/studio/milano-hoodie-latte-flat-lay-sm.jpg?v=s9"
     },
     {
       "slug": "milano-hoodie-desert-dust",
@@ -885,12 +896,13 @@
       "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/milano-hoodie-desert-dust-front.jpg?v=s4",
+        "assets/products/studio/milano-hoodie-desert-dust-front.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-desert-dust-flat-lay.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-desert-dust-ghost.jpg?v=s9",
         "assets/products/gallery/milano-hoodie-desert-dust-front.jpg?v=s5",
-        "assets/products/gallery/milano-hoodie-desert-dust-detail.jpg?v=s5",
-        "assets/products/studio/milano-hoodie-desert-dust-hanger.jpg?v=s4"
+        "assets/products/gallery/milano-hoodie-desert-dust-detail.jpg?v=s5"
       ],
-      "thumb": "assets/products/studio/milano-hoodie-desert-dust-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/milano-hoodie-desert-dust-front-sm.jpg?v=s9",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -914,16 +926,19 @@
       "old_name": "Hoodie",
       "image_alts": [
         "Milano Hoodie in Desert Dust, front view on white",
+        "Milano Hoodie in Desert Dust, flat lay on white",
+        "Milano Hoodie in Desert Dust, ghost-style front view on white",
         "Milano Hoodie in Desert Dust, studio photograph",
-        "Milano Hoodie in Desert Dust, close-up",
-        "Milano Hoodie in Desert Dust, on an oak hanger against warm plaster"
+        "Milano Hoodie in Desert Dust, close-up"
       ],
       "image_sources": [
         "ai-product-only",
+        "ai-product-only",
+        "ai-product-only",
         "julia",
-        "julia",
-        "ai-product-only"
-      ]
+        "julia"
+      ],
+      "thumb2": "assets/products/studio/milano-hoodie-desert-dust-flat-lay-sm.jpg?v=s9"
     },
     {
       "slug": "milano-hoodie-heritage-brown",
@@ -938,11 +953,11 @@
       "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/milano-hoodie-heritage-brown-front.jpg?v=s4",
-        "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg?v=s4",
-        "assets/products/studio/milano-hoodie-heritage-brown-hanger.jpg?v=s4"
+        "assets/products/studio/milano-hoodie-heritage-brown-front.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg?v=s9",
+        "assets/products/studio/milano-hoodie-heritage-brown-ghost.jpg?v=s9"
       ],
-      "thumb": "assets/products/studio/milano-hoodie-heritage-brown-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/milano-hoodie-heritage-brown-front-sm.jpg?v=s9",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -966,10 +981,10 @@
       "old_name": "Hoodie",
       "image_alts": [
         "Milano Hoodie in Heritage Brown, front view on white",
-        "Milano Hoodie in Heritage Brown, flat lay",
-        "Milano Hoodie in Heritage Brown, on an oak hanger against warm plaster"
+        "Milano Hoodie in Heritage Brown, flat lay on white",
+        "Milano Hoodie in Heritage Brown, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/milano-hoodie-heritage-brown-flat-lay-sm.jpg?v=s4",
+      "thumb2": "assets/products/studio/milano-hoodie-heritage-brown-flat-lay-sm.jpg?v=s9",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",

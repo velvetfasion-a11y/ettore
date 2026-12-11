@@ -107,7 +107,7 @@ export const ARTICLES = [
     title: "How to care for knitwear, sweatshirts and hoodies",
     desc: "How to care for knitwear, sweatshirts and hoodies: washing, drying, storing and de-pilling, so brushed cotton and rib knit keep their shape.",
     lede: "Good fabric lasts for years if it is washed gently and stored properly. This guide covers brushed cotton sweatshirts and hoodies, and rib-knit beanies.",
-    hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-hanger.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in natural raw, hanging on an oak hanger against warm plaster" },
+    hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-ghost.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in natural raw, ghost-style front view on white" },
     products: ["amalfi-crewneck-natural-raw", "milano-hoodie-natural-raw", "cortina-beanie", "milano-hoodie-latte"],
     related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women"],
     sections: [
