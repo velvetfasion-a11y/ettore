@@ -224,12 +224,12 @@
       "status": "available",
       "signature": false,
       "images": [
-        "assets/products/studio/cortina-beanie-ivory-front.jpg?v=s7",
-        "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg?v=s7",
-        "assets/products/studio/cortina-beanie-ivory-ghost.jpg?v=s7",
-        "assets/products/gallery/cortina-beanie-ivory-front.jpg?v=s4"
+        "assets/products/studio/cortina-beanie-ivory-front.jpg?v=bz1",
+        "assets/products/studio/cortina-beanie-ivory-flat-lay.jpg?v=bz1",
+        "assets/products/studio/cortina-beanie-ivory-ghost.jpg?v=bz1",
+        "assets/products/gallery/cortina-beanie-ivory-front.jpg?v=bz1"
       ],
-      "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=s7",
+      "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=bz1",
       "description": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
       "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
       "old_name": "Beanie",
@@ -239,7 +239,7 @@
         "Cortina Beanie in Ivory, ghost-style front view on white",
         "Cortina Beanie in Ivory, studio photograph"
       ],
-      "thumb2": "assets/products/studio/cortina-beanie-ivory-flat-lay-sm.jpg?v=s7",
+      "thumb2": "assets/products/studio/cortina-beanie-ivory-flat-lay-sm.jpg?v=bz1",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -260,12 +260,12 @@
       "description": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
       "summary": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
       "images": [
-        "assets/products/studio/bormio-cap-dark-brown-front.jpg?v=np1",
-        "assets/products/studio/bormio-cap-dark-brown-side.jpg?v=np1",
-        "assets/products/studio/bormio-cap-dark-brown-back.jpg?v=np1"
+        "assets/products/studio/bormio-cap-dark-brown-front.jpg?v=bz1",
+        "assets/products/studio/bormio-cap-dark-brown-side.jpg?v=bz1",
+        "assets/products/studio/bormio-cap-dark-brown-back.jpg?v=bz1"
       ],
-      "thumb": "assets/products/studio/bormio-cap-dark-brown-front-sm.jpg?v=np1",
-      "thumb2": "assets/products/studio/bormio-cap-dark-brown-side-sm.jpg?v=np1",
+      "thumb": "assets/products/studio/bormio-cap-dark-brown-front-sm.jpg?v=bz1",
+      "thumb2": "assets/products/studio/bormio-cap-dark-brown-side-sm.jpg?v=bz1",
       "price": 890,
       "currency": "SEK",
       "status": "available",
