@@ -605,7 +605,9 @@
       const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => /Ivory|Natural/.test(x.colour)) || cands[0];
       if (pick) complete.push(pick);
     });
-    const more = rest.filter((x) => !complete.some((c) => c.name === x.name)).slice(0, 4);
+    // You may also like: related pieces first (same category, then the same audience), never the piece itself or the Complete the look picks.
+    const relScore = (x) => (x.category === p.category ? 0 : 2) + (x.audience === p.audience || x.audience === "all" || p.audience === "all" ? 0 : 1);
+    const more = rest.filter((x) => !complete.some((c) => c.name === x.name)).map((x, i) => ({ x, i })).sort((a, b) => relScore(a.x) - relScore(b.x) || a.i - b.i).map((o) => o.x).slice(0, 4);
     const whyItems = [...details.slice(0, 4), "Finished to order after you buy it: nothing is made in excess", "Free tracked shipping within the EU and 14 days to change your mind"];
 
     return `
@@ -685,7 +687,7 @@
       </section>` : ""}
       ${more.length ? `
       <section class="also">
-        <h2>More from the collection</h2>
+        <h2>You may also like</h2>
         <span class="rule"></span>
         <div class="also-grid four">${more.map((x) => alsoCard(x, saved)).join("")}</div>
       </section>` : ""}
