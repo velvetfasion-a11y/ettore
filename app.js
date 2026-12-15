@@ -641,8 +641,7 @@
               ? `<button type="button" class="pdp-apple" data-checkout="${esc(checkoutUrl)}" data-slug="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" aria-label="Buy with Apple Pay">${appleMark()} Pay</button>`
               : `<button type="button" class="pdp-apple" disabled aria-disabled="true" tabindex="-1">${appleMark()} Pay</button>`}
           </div>
-          ${checkoutUrl ? `<p class="pdp-note">Secure checkout with Stripe: card, Apple Pay, Klarna and Link.</p>
-          <ul class="pdp-promise"><li>Finished to order · 1–3 weeks</li><li>Free EU shipping</li><li>14-day returns</li></ul>` : ""}
+          ${checkoutUrl ? trustList("pdp-trust") : ""}
           <div class="pdp-acc">
             <div class="pdp-acc-item open" data-acc="details">
               <button type="button" class="acc" aria-expanded="true">Product details ${plusSvg()}</button>
@@ -1344,6 +1343,27 @@
       <li title="Klarna"><svg viewBox="0 0 38 24" role="img" aria-label="Klarna"><rect x=".5" y=".5" width="37" height="23" rx="2" class="klarna"/><text x="19" y="15.4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.2" font-weight="800" fill="#0B051D">Klarna.</text></svg></li>
       <li title="Link"><svg viewBox="0 0 38 24" role="img" aria-label="Link"><rect x=".5" y=".5" width="37" height="23" rx="2" class="link"/><text x="19" y="15.6" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="9" font-weight="800" fill="#011E0F">link</text></svg></li>
     </ul>`;
+  // Service promises on every product page and above the footer: shipping, returns, secure payment and the accepted payment marks.
+  const svgTruck = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg>';
+  const svgReturn = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M8 7h8a4.5 4.5 0 0 1 0 9H6"/><path d="M11 4 8 7l3 3"/></svg>';
+  const svgShield = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  const trustList = (cls) => `
+    <div class="trust ${cls}">
+      <ul class="trust-list">
+        <li>${svgTruck}<span><strong>Complimentary EU shipping</strong><em>Tracked, finished to order in 1–3 weeks</em></span></li>
+        <li>${svgReturn}<span><strong>14-day returns</strong><em>Change your mind within 14 days</em></span></li>
+        <li>${svgShield}<span><strong>Secure payment</strong><em>Encrypted checkout by Stripe</em></span></li>
+      </ul>
+      ${payIcons()}
+    </div>`;
+  function decorateFooter() {
+    const f = document.querySelector(".site-footer");
+    if (!f || f.querySelector(".foot-trust")) return;
+    const d = document.createElement("div");
+    d.className = "foot-trust";
+    d.innerHTML = trustList("foot-service") + '<p class="foot-care">Client care · <a href="mailto:hello@ettorehouse.com">hello@ettorehouse.com</a></p>';
+    f.insertBefore(d, f.firstChild);
+  }
   // "Add a little extra": real ETTORE pieces not already in the bag, one per name, one-size pieces first.
   function bagExtras(lines) {
     const inBag = new Set(lines.map((l) => l.slug));
@@ -1795,6 +1815,7 @@
     render();
   });
   document.getElementById("yr").textContent = new Date().getFullYear();
+  decorateFooter();
   fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); loadStock().then(refreshSoldTags); })
     .catch((e) => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; showError("Catalogue (products.json) failed to load", e); });
 })();
