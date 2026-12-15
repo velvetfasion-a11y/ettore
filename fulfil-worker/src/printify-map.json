@@ -923,6 +923,511 @@
           "cost_cents": 2108
         }
       }
+    },
+    "procida-crewneck-light-heather": {
+      "supplier": "printify",
+      "product_id": "6b2186f63cf75e971b0b72c0",
+      "printify_title": "ETTORE Procida Crewneck",
+      "blueprint_id": 1953,
+      "print_provider_id": 99,
+      "note": "Procida Crewneck Light Heather = Printify ETTORE Procida Crewneck (Cool Heather Grey)",
+      "sizes": {
+        "S": {
+          "variant_id": 120915,
+          "variant_title": "S / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "M": {
+          "variant_id": 120916,
+          "variant_title": "M / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "L": {
+          "variant_id": 120917,
+          "variant_title": "L / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "XL": {
+          "variant_id": 120918,
+          "variant_title": "XL / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "2XL": {
+          "variant_id": 120919,
+          "variant_title": "2XL / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4023
+        }
+      }
+    },
+    "procida-crewneck-navy": {
+      "supplier": "printify",
+      "product_id": "6b2186f63cf75e971b0b72c0",
+      "printify_title": "ETTORE Procida Crewneck",
+      "blueprint_id": 1953,
+      "print_provider_id": 99,
+      "note": "Procida Crewneck Navy = Printify ETTORE Procida Crewneck (French Navy)",
+      "sizes": {
+        "S": {
+          "variant_id": 120920,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "M": {
+          "variant_id": 120921,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "L": {
+          "variant_id": 120922,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "XL": {
+          "variant_id": 120923,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "2XL": {
+          "variant_id": 120924,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4023
+        }
+      }
+    },
+    "procida-crewneck-black": {
+      "supplier": "printify",
+      "product_id": "6b2186f63cf75e971b0b72c0",
+      "printify_title": "ETTORE Procida Crewneck",
+      "blueprint_id": 1953,
+      "print_provider_id": 99,
+      "note": "Procida Crewneck Black = Printify ETTORE Procida Crewneck (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 120905,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "M": {
+          "variant_id": 120906,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "L": {
+          "variant_id": 120907,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "XL": {
+          "variant_id": 120908,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3794
+        },
+        "2XL": {
+          "variant_id": 120909,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4023
+        }
+      }
+    },
+    "lerici-cropped-tee-bone": {
+      "supplier": "printify",
+      "product_id": "6b218587ad2d4b122c0407a0",
+      "printify_title": "ETTORE Lerici Cropped Tee",
+      "blueprint_id": 1912,
+      "print_provider_id": 217,
+      "note": "Lerici Cropped Tee Bone = Printify ETTORE Lerici Cropped Tee (Faded Bone)",
+      "sizes": {
+        "XS": {
+          "variant_id": 119336,
+          "variant_title": "XS / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "S": {
+          "variant_id": 119330,
+          "variant_title": "S / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "M": {
+          "variant_id": 119327,
+          "variant_title": "M / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "L": {
+          "variant_id": 119324,
+          "variant_title": "L / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "XL": {
+          "variant_id": 119333,
+          "variant_title": "XL / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "2XL": {
+          "variant_id": 119321,
+          "variant_title": "2XL / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        }
+      }
+    },
+    "lerici-cropped-tee-washed-black": {
+      "supplier": "printify",
+      "product_id": "6b218587ad2d4b122c0407a0",
+      "printify_title": "ETTORE Lerici Cropped Tee",
+      "blueprint_id": 1912,
+      "print_provider_id": 217,
+      "note": "Lerici Cropped Tee Washed Black = Printify ETTORE Lerici Cropped Tee (Faded Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 119329,
+          "variant_title": "S / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "M": {
+          "variant_id": 119326,
+          "variant_title": "M / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "L": {
+          "variant_id": 119323,
+          "variant_title": "L / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "XL": {
+          "variant_id": 119332,
+          "variant_title": "XL / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        },
+        "2XL": {
+          "variant_id": 119320,
+          "variant_title": "2XL / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2924
+        }
+      }
+    },
+    "camogli-rib-baby-tee-black": {
+      "supplier": "printify",
+      "product_id": "6b218590b49127ffa209b7a6",
+      "printify_title": "ETTORE Camogli Rib Baby Tee",
+      "blueprint_id": 1504,
+      "print_provider_id": 217,
+      "note": "Camogli Rib Baby Tee Black = Printify ETTORE Camogli Rib Baby Tee (Black)",
+      "sizes": {
+        "XS": {
+          "variant_id": 108242,
+          "variant_title": "XS / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2588
+        },
+        "S": {
+          "variant_id": 108244,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2588
+        },
+        "M": {
+          "variant_id": 108246,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2588
+        },
+        "L": {
+          "variant_id": 108248,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2588
+        },
+        "XL": {
+          "variant_id": 108250,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2588
+        }
+      }
+    },
+    "sirmione-zip-hoodie-washed-black": {
+      "supplier": "printify",
+      "product_id": "6b2186fbff83889b870e3de0",
+      "printify_title": "ETTORE Sirmione Zip Hoodie",
+      "blueprint_id": 5646,
+      "print_provider_id": 217,
+      "note": "Sirmione Zip Hoodie Washed Black = Printify ETTORE Sirmione Zip Hoodie (Faded Black)",
+      "sizes": {
+        "L": {
+          "variant_id": 252299,
+          "variant_title": "Faded Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4934
+        },
+        "XL": {
+          "variant_id": 252300,
+          "variant_title": "Faded Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5016
+        },
+        "2XL": {
+          "variant_id": 252301,
+          "variant_title": "Faded Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5428
+        }
+      }
+    },
+    "sirmione-zip-hoodie-washed-grey": {
+      "supplier": "printify",
+      "product_id": "6b2186fbff83889b870e3de0",
+      "printify_title": "ETTORE Sirmione Zip Hoodie",
+      "blueprint_id": 5646,
+      "print_provider_id": 217,
+      "note": "Sirmione Zip Hoodie Washed Grey = Printify ETTORE Sirmione Zip Hoodie (Faded Grey)",
+      "sizes": {
+        "S": {
+          "variant_id": 252303,
+          "variant_title": "Faded Grey / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4934
+        },
+        "M": {
+          "variant_id": 252304,
+          "variant_title": "Faded Grey / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4934
+        },
+        "L": {
+          "variant_id": 252305,
+          "variant_title": "Faded Grey / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5016
+        },
+        "XL": {
+          "variant_id": 252306,
+          "variant_title": "Faded Grey / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4934
+        },
+        "2XL": {
+          "variant_id": 252307,
+          "variant_title": "Faded Grey / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5345
+        }
+      }
+    },
+    "tropea-sweatpant-ivory": {
+      "supplier": "printify",
+      "product_id": "6b21858dc63a76b21b09a831",
+      "printify_title": "ETTORE Tropea Sweatpant",
+      "blueprint_id": 1588,
+      "print_provider_id": 217,
+      "note": "Tropea Sweatpant Ivory = Printify ETTORE Tropea Sweatpant (Ivory)",
+      "sizes": {
+        "S": {
+          "variant_id": 111469,
+          "variant_title": "S / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "M": {
+          "variant_id": 111473,
+          "variant_title": "M / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "L": {
+          "variant_id": 111477,
+          "variant_title": "L / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "XL": {
+          "variant_id": 111481,
+          "variant_title": "XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "2XL": {
+          "variant_id": 111485,
+          "variant_title": "2XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4484
+        }
+      }
+    },
+    "tropea-sweatpant-espresso": {
+      "supplier": "printify",
+      "product_id": "6b21858dc63a76b21b09a831",
+      "printify_title": "ETTORE Tropea Sweatpant",
+      "blueprint_id": 1588,
+      "print_provider_id": 217,
+      "note": "Tropea Sweatpant Espresso = Printify ETTORE Tropea Sweatpant (Espresso)",
+      "sizes": {
+        "S": {
+          "variant_id": 110783,
+          "variant_title": "S / Espresso",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "M": {
+          "variant_id": 110784,
+          "variant_title": "M / Espresso",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "L": {
+          "variant_id": 110785,
+          "variant_title": "L / Espresso",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "XL": {
+          "variant_id": 110786,
+          "variant_title": "XL / Espresso",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "2XL": {
+          "variant_id": 110787,
+          "variant_title": "2XL / Espresso",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4484
+        }
+      }
+    },
+    "tropea-sweatpant-charcoal": {
+      "supplier": "printify",
+      "product_id": "6b21858dc63a76b21b09a831",
+      "printify_title": "ETTORE Tropea Sweatpant",
+      "blueprint_id": 1588,
+      "print_provider_id": 217,
+      "note": "Tropea Sweatpant Charcoal = Printify ETTORE Tropea Sweatpant (Pepper)",
+      "sizes": {
+        "S": {
+          "variant_id": 111472,
+          "variant_title": "S / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "M": {
+          "variant_id": 111476,
+          "variant_title": "M / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "L": {
+          "variant_id": 111480,
+          "variant_title": "L / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "XL": {
+          "variant_id": 111484,
+          "variant_title": "XL / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3967
+        },
+        "2XL": {
+          "variant_id": 111488,
+          "variant_title": "2XL / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4484
+        }
+      }
+    },
+    "gaeta-tote-black": {
+      "supplier": "printify",
+      "product_id": "6b21859485d1fdff2c0300ed",
+      "printify_title": "ETTORE Gaeta Tote - Black",
+      "blueprint_id": 609,
+      "print_provider_id": 74,
+      "note": "Gaeta Tote Black = Printify ETTORE Gaeta Tote - Black (Black)",
+      "sizes": {
+        "One size": {
+          "variant_id": 71925,
+          "variant_title": "One size / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2813
+        }
+      }
     }
   }
 }

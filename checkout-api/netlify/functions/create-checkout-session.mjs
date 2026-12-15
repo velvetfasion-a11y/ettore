@@ -52,6 +52,18 @@ const CATALOG = {
   "ischia-bucket-hat-bone": { price: "price_1UmzZlPc80AOEZ95IqWvnSip", sizes: null }, // Ischia Bucket Hat 890 kr
   "ischia-bucket-hat-black": { price: "price_1UmzZtPc80AOEZ95G85Hrd0w", sizes: null }, // Ischia Bucket Hat 890 kr
   "ischia-bucket-hat-walnut": { price: "price_1UmzZyPc80AOEZ953ZORlHKk", sizes: null }, // Ischia Bucket Hat 890 kr
+  "procida-crewneck-light-heather": { price: "price_1Un0hlPc80AOEZ954sKcSjHk", sizes: ["S", "M", "L", "XL", "2XL"] }, // Procida Crewneck 1690 kr
+  "procida-crewneck-navy": { price: "price_1Un0hpPc80AOEZ955y6feriq", sizes: ["S", "M", "L", "XL", "2XL"] }, // Procida Crewneck 1690 kr
+  "procida-crewneck-black": { price: "price_1Un0huPc80AOEZ95IzAztOKQ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Procida Crewneck 1690 kr
+  "lerici-cropped-tee-bone": { price: "price_1Un0hyPc80AOEZ954BZ7oJ0S", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Lerici Cropped Tee 1190 kr
+  "lerici-cropped-tee-washed-black": { price: "price_1Un0i2Pc80AOEZ95gYBKEAB1", sizes: ["S", "M", "L", "XL", "2XL"] }, // Lerici Cropped Tee 1190 kr
+  "camogli-rib-baby-tee-black": { price: "price_1Un0iIPc80AOEZ95ksq4S6kC", sizes: ["XS", "S", "M", "L", "XL"] }, // Camogli Rib Baby Tee 1090 kr
+  "sirmione-zip-hoodie-washed-black": { price: "price_1Un0iMPc80AOEZ95FolP0XRG", sizes: ["L", "XL", "2XL"] }, // Sirmione Zip Hoodie 2190 kr
+  "sirmione-zip-hoodie-washed-grey": { price: "price_1Un0iRPc80AOEZ95flKQwrw7", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sirmione Zip Hoodie 2190 kr
+  "tropea-sweatpant-ivory": { price: "price_1Un0iYPc80AOEZ95mRXtTU1F", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tropea Sweatpant 1590 kr
+  "tropea-sweatpant-espresso": { price: "price_1Un0icPc80AOEZ95ezn6B9ag", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tropea Sweatpant 1590 kr
+  "tropea-sweatpant-charcoal": { price: "price_1Un0iiPc80AOEZ958D1AwfAG", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tropea Sweatpant 1590 kr
+  "gaeta-tote-black": { price: "price_1Un0ioPc80AOEZ95ewLyAq9T", sizes: null }, // Gaeta Tote 990 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

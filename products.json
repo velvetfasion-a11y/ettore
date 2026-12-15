@@ -202,6 +202,304 @@
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
+      "slug": "procida-crewneck-light-heather",
+      "name": "Procida Crewneck",
+      "colour": "Light Heather",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2186f63cf75e971b0b72c0",
+      "base_garment": "Stanley/Stella Stella Alma organic crewneck sweatshirt (STSW212)",
+      "decoration": "Printed brown ETTORE logo, left chest",
+      "description": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In light heather, and clean on the back.",
+      "summary": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In light heather, and clean on the back.",
+      "images": [
+        "assets/products/studio/procida-crewneck-light-heather-front.jpg?v=r2a",
+        "assets/products/studio/procida-crewneck-light-heather-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/procida-crewneck-light-heather-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/procida-crewneck-light-heather-back-sm.jpg?v=r2a",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Organic cotton, brushed inside, 300 g/m²",
+        "Medium fit with dropped shoulders",
+        "1×1 ribbed neckline, cuffs and hem",
+        "A small brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe14p5BR7SjdebcVP8Zq0G",
+      "chart": "stsw212",
+      "fit": "Medium fit with dropped shoulders.",
+      "image_alts": [
+        "Procida Crewneck in Light Heather, front view on white",
+        "Procida Crewneck in Light Heather, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "procida-crewneck-navy",
+      "name": "Procida Crewneck",
+      "colour": "Navy",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2186f63cf75e971b0b72c0",
+      "base_garment": "Stanley/Stella Stella Alma organic crewneck sweatshirt (STSW212)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In navy, and clean on the back.",
+      "summary": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In navy, and clean on the back.",
+      "images": [
+        "assets/products/studio/procida-crewneck-navy-front.jpg?v=r2a",
+        "assets/products/studio/procida-crewneck-navy-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/procida-crewneck-navy-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/procida-crewneck-navy-back-sm.jpg?v=r2a",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Organic cotton, brushed inside, 300 g/m²",
+        "Medium fit with dropped shoulders",
+        "1×1 ribbed neckline, cuffs and hem",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY5kF0hxgoPeif9JD8Zq0H",
+      "chart": "stsw212",
+      "fit": "Medium fit with dropped shoulders.",
+      "image_alts": [
+        "Procida Crewneck in Navy, front view on white",
+        "Procida Crewneck in Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "procida-crewneck-black",
+      "name": "Procida Crewneck",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2186f63cf75e971b0b72c0",
+      "base_garment": "Stanley/Stella Stella Alma organic crewneck sweatshirt (STSW212)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In black, and clean on the back.",
+      "summary": "A crewneck in brushed organic cotton fleece at 300 g/m², with dropped shoulders and a soft, easy length. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/procida-crewneck-black-front.jpg?v=r2a",
+        "assets/products/studio/procida-crewneck-black-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/procida-crewneck-black-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/procida-crewneck-black-back-sm.jpg?v=r2a",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Organic cotton, brushed inside, 300 g/m²",
+        "Medium fit with dropped shoulders",
+        "1×1 ribbed neckline, cuffs and hem",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x26oJaWbb4v4HF2hb8Zq0I",
+      "chart": "stsw212",
+      "fit": "Medium fit with dropped shoulders.",
+      "image_alts": [
+        "Procida Crewneck in Black, front view on white",
+        "Procida Crewneck in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "lerici-cropped-tee-bone",
+      "name": "Lerici Cropped Tee",
+      "colour": "Bone",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b218587ad2d4b122c0407a0",
+      "base_garment": "AS Colour Women's Heavy Faded Crop Tee (4089)",
+      "decoration": "Printed brown ETTORE logo, left chest",
+      "description": "A cropped tee in heavyweight, garment-dyed cotton, soft and faded, with a relaxed fit and a wide ribbed neck. In bone, and clean on the back.",
+      "summary": "A cropped tee in heavyweight, garment-dyed cotton, soft and faded, with a relaxed fit and a wide ribbed neck. In bone, and clean on the back.",
+      "images": [
+        "assets/products/studio/lerici-cropped-tee-bone-front.jpg?v=r2a",
+        "assets/products/studio/lerici-cropped-tee-bone-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/lerici-cropped-tee-bone-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/lerici-cropped-tee-bone-back-sm.jpg?v=r2a",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% carded cotton, 240 g/m²",
+        "Garment-dyed, with a soft, faded finish",
+        "Cropped, relaxed fit with shoulder-to-shoulder tape",
+        "Wide, twin-stitched ribbed neck",
+        "A small brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU8wR0hxb4v0rp4pj8Zq0J",
+      "chart": "as4089",
+      "fit": "Cropped, relaxed fit.",
+      "image_alts": [
+        "Lerici Cropped Tee in Bone, front view on white",
+        "Lerici Cropped Tee in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "lerici-cropped-tee-washed-black",
+      "name": "Lerici Cropped Tee",
+      "colour": "Washed Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b218587ad2d4b122c0407a0",
+      "base_garment": "AS Colour Women's Heavy Faded Crop Tee (4089)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A cropped tee in heavyweight, garment-dyed cotton, soft and faded, with a relaxed fit and a wide ribbed neck. In washed black, and clean on the back.",
+      "summary": "A cropped tee in heavyweight, garment-dyed cotton, soft and faded, with a relaxed fit and a wide ribbed neck. In washed black, and clean on the back.",
+      "images": [
+        "assets/products/studio/lerici-cropped-tee-washed-black-front.jpg?v=r2a",
+        "assets/products/studio/lerici-cropped-tee-washed-black-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/lerici-cropped-tee-washed-black-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/lerici-cropped-tee-washed-black-back-sm.jpg?v=r2a",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% carded cotton, 240 g/m²",
+        "Garment-dyed, with a soft, faded finish",
+        "Cropped, relaxed fit with shoulder-to-shoulder tape",
+        "Wide, twin-stitched ribbed neck",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi5kFd4ja0r8XVdZT8Zq0K",
+      "chart": "as4089",
+      "fit": "Cropped, relaxed fit.",
+      "image_alts": [
+        "Lerici Cropped Tee in Washed Black, front view on white",
+        "Lerici Cropped Tee in Washed Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "camogli-rib-baby-tee-black",
+      "name": "Camogli Rib Baby Tee",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b218590b49127ffa209b7a6",
+      "base_garment": "AS Colour Women's Organic Rib Baby Tee (4074)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A fitted baby tee in organic cotton rib, cut short and close to the body. In black, and clean on the back.",
+      "summary": "A fitted baby tee in organic cotton rib, cut short and close to the body. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/camogli-rib-baby-tee-black-front.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/camogli-rib-baby-tee-black-front-sm.jpg?v=r2a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "100% organic cotton rib, 200 g/m²",
+        "Slim, cropped fit",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFa7sNfcr3C3gqn2hb8Zq0L",
+      "chart": "as4074",
+      "fit": "Slim, cropped fit.",
+      "image_alts": [
+        "Camogli Rib Baby Tee in Black, front view on white"
+      ],
+      "image_sources": [
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
       "slug": "cortina-beanie",
       "name": "Cortina Beanie",
       "colour": "Ivory",
@@ -1284,6 +1582,156 @@
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
     },
     {
+      "slug": "tropea-sweatpant-ivory",
+      "name": "Tropea Sweatpant",
+      "colour": "Ivory",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b21858dc63a76b21b09a831",
+      "base_garment": "Comfort Colors garment-dyed lightweight fleece sweatpants (1469)",
+      "decoration": "Printed brown ETTORE logo, high on the left leg",
+      "description": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In ivory.",
+      "summary": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In ivory.",
+      "images": [
+        "assets/products/studio/tropea-sweatpant-ivory-front.jpg?v=r2a",
+        "assets/products/studio/tropea-sweatpant-ivory-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/tropea-sweatpant-ivory-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/tropea-sweatpant-ivory-back-sm.jpg?v=r2a",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, 220 g/m²",
+        "Garment-dyed, with a soft, lived-in finish",
+        "Relaxed fit with a flat, natural-colour drawcord",
+        "Jersey-lined side pockets",
+        "A small brown ETTORE logo, printed high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B66oJggvgoPdebg818Zq0O",
+      "chart": "cc1469",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Tropea Sweatpant in Ivory, front view on white",
+        "Tropea Sweatpant in Ivory, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "tropea-sweatpant-espresso",
+      "name": "Tropea Sweatpant",
+      "colour": "Espresso",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b21858dc63a76b21b09a831",
+      "base_garment": "Comfort Colors garment-dyed lightweight fleece sweatpants (1469)",
+      "decoration": "Printed cream ETTORE logo, high on the left leg",
+      "description": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In espresso.",
+      "summary": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In espresso.",
+      "images": [
+        "assets/products/studio/tropea-sweatpant-espresso-front.jpg?v=r2a",
+        "assets/products/studio/tropea-sweatpant-espresso-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/tropea-sweatpant-espresso-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/tropea-sweatpant-espresso-back-sm.jpg?v=r2a",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, 220 g/m²",
+        "Garment-dyed, with a soft, lived-in finish",
+        "Relaxed fit with a flat, natural-colour drawcord",
+        "Jersey-lined side pockets",
+        "A small cream ETTORE logo, printed high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sYfZj3tJgoP0rp1d78Zq0P",
+      "chart": "cc1469",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Tropea Sweatpant in Espresso, front view on white",
+        "Tropea Sweatpant in Espresso, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "tropea-sweatpant-charcoal",
+      "name": "Tropea Sweatpant",
+      "colour": "Charcoal",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b21858dc63a76b21b09a831",
+      "base_garment": "Comfort Colors garment-dyed lightweight fleece sweatpants (1469)",
+      "decoration": "Printed cream ETTORE logo, high on the left leg",
+      "description": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In charcoal.",
+      "summary": "A garment-dyed sweatpant in soft, lightweight cotton fleece, with a relaxed fit and a washed, lived-in colour. In charcoal.",
+      "images": [
+        "assets/products/studio/tropea-sweatpant-charcoal-front.jpg?v=r2a",
+        "assets/products/studio/tropea-sweatpant-charcoal-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/tropea-sweatpant-charcoal-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/tropea-sweatpant-charcoal-back-sm.jpg?v=r2a",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, 220 g/m²",
+        "Garment-dyed, with a soft, lived-in finish",
+        "Relaxed fit with a flat, natural-colour drawcord",
+        "Jersey-lined side pockets",
+        "A small cream ETTORE logo, printed high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/00wdRb4xN8Wn5LJcVP8Zq0Q",
+      "chart": "cc1469",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Tropea Sweatpant in Charcoal, front view on white",
+        "Tropea Sweatpant in Charcoal, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
       "slug": "verona-zip-jacket-desert-dust",
       "name": "Verona Zip Jacket",
       "colour": "Desert Dust",
@@ -1996,6 +2444,106 @@
       "care": "Wash at 30 °C, inside out, with similar colours. The pigment dye softens a little with every wash. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
     },
     {
+      "slug": "sirmione-zip-hoodie-washed-black",
+      "name": "Sirmione Zip Hoodie",
+      "colour": "Washed Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2186fbff83889b870e3de0",
+      "base_garment": "AS Colour Relax Faded Zip Hood (5170)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A relaxed full-zip hoodie in garment-dyed cotton fleece at 320 g/m², washed to a soft, faded colour. In washed black, and clean on the back.",
+      "summary": "A relaxed full-zip hoodie in garment-dyed cotton fleece at 320 g/m², washed to a soft, faded colour. In washed black, and clean on the back.",
+      "images": [
+        "assets/products/studio/sirmione-zip-hoodie-washed-black-front.jpg?v=r2a",
+        "assets/products/studio/sirmione-zip-hoodie-washed-black-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/sirmione-zip-hoodie-washed-black-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/sirmione-zip-hoodie-washed-black-back-sm.jpg?v=r2a",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m²",
+        "Garment-dyed, with a soft, faded finish",
+        "Full zip, self-fabric lined hood, drop shoulder",
+        "Kangaroo pocket, with ribbed cuffs and hem",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/5kQfZj8O33C3eiff3X8Zq0M",
+      "chart": "as5170",
+      "fit": "Relaxed, oversized fit.",
+      "image_alts": [
+        "Sirmione Zip Hoodie in Washed Black, front view on white",
+        "Sirmione Zip Hoodie in Washed Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "sirmione-zip-hoodie-washed-grey",
+      "name": "Sirmione Zip Hoodie",
+      "colour": "Washed Grey",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2186fbff83889b870e3de0",
+      "base_garment": "AS Colour Relax Faded Zip Hood (5170)",
+      "decoration": "Printed brown ETTORE logo, left chest",
+      "description": "A relaxed full-zip hoodie in garment-dyed cotton fleece at 320 g/m², washed to a soft, faded colour. In washed grey, and clean on the back.",
+      "summary": "A relaxed full-zip hoodie in garment-dyed cotton fleece at 320 g/m², washed to a soft, faded colour. In washed grey, and clean on the back.",
+      "images": [
+        "assets/products/studio/sirmione-zip-hoodie-washed-grey-front.jpg?v=r2a",
+        "assets/products/studio/sirmione-zip-hoodie-washed-grey-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/sirmione-zip-hoodie-washed-grey-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/sirmione-zip-hoodie-washed-grey-back-sm.jpg?v=r2a",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m²",
+        "Garment-dyed, with a soft, faded finish",
+        "Full zip, self-fabric lined hood, drop shoulder",
+        "Kangaroo pocket, with ribbed cuffs and hem",
+        "A small brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/28EbJ3fcr3C31vt3lf8Zq0N",
+      "chart": "as5170",
+      "fit": "Relaxed, oversized fit.",
+      "image_alts": [
+        "Sirmione Zip Hoodie in Washed Grey, front view on white",
+        "Sirmione Zip Hoodie in Washed Grey, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
       "slug": "lucca-cap-ivory",
       "name": "Lucca Cap",
       "colour": "Ivory",
@@ -2064,6 +2612,50 @@
       ],
       "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
       "chart": "tote8040"
+    },
+    {
+      "slug": "gaeta-tote-black",
+      "name": "Gaeta Tote",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b21859485d1fdff2c0300ed",
+      "base_garment": "Econscious organic canvas tote (EC8040)",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A sturdy tote in black organic cotton canvas, with long web handles that sit easily on the shoulder. Roomy enough for the day, and soft enough to fold away.",
+      "summary": "A sturdy tote in black organic cotton canvas, with long web handles that sit easily on the shoulder. Roomy enough for the day, and soft enough to fold away.",
+      "images": [
+        "assets/products/studio/gaeta-tote-black-front.jpg?v=r2a",
+        "assets/products/studio/gaeta-tote-black-back.jpg?v=r2a"
+      ],
+      "thumb": "assets/products/studio/gaeta-tote-black-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/gaeta-tote-black-back-sm.jpg?v=r2a",
+      "price": 990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% certified organic cotton canvas, 305 g/m²",
+        "Open main compartment with organic cotton web handles",
+        "About 32 × 37 × 18 cm, handles about 62 cm",
+        "The ETTORE logo and wordmark, printed on the front, with a small logo on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU6oJ4xNc8z1vt6xr8Zq0R",
+      "chart": "tote8040",
+      "image_alts": [
+        "Gaeta Tote in Black, front view on white",
+        "Gaeta Tote in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print."
     }
   ],
   "size_charts": {
@@ -2549,6 +3141,156 @@
         "One size": [
           61,
           9
+        ]
+      }
+    },
+    "stsw212": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          60,
+          57,
+          47.5
+        ],
+        "M": [
+          63,
+          59,
+          49
+        ],
+        "L": [
+          66,
+          61,
+          50.5
+        ],
+        "XL": [
+          69,
+          63,
+          52
+        ],
+        "2XL": [
+          73,
+          65,
+          52
+        ]
+      }
+    },
+    "as4089": {
+      "columns": [
+        "Body width",
+        "Body length"
+      ],
+      "rows": {
+        "XS": [
+          47.5,
+          46
+        ],
+        "S": [
+          50,
+          47
+        ],
+        "M": [
+          52.5,
+          48
+        ],
+        "L": [
+          55,
+          49
+        ],
+        "XL": [
+          57.5,
+          50
+        ],
+        "2XL": [
+          60,
+          51
+        ]
+      }
+    },
+    "as5170": {
+      "columns": [
+        "Body width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          57,
+          70
+        ],
+        "M": [
+          60,
+          72.5
+        ],
+        "L": [
+          63,
+          75
+        ],
+        "XL": [
+          66,
+          77.5
+        ],
+        "2XL": [
+          69,
+          80
+        ]
+      }
+    },
+    "as4074": {
+      "columns": [
+        "Body width",
+        "Body length"
+      ],
+      "rows": {
+        "XS": [
+          36,
+          52
+        ],
+        "S": [
+          38.5,
+          53
+        ],
+        "M": [
+          41,
+          54
+        ],
+        "L": [
+          43.5,
+          55
+        ],
+        "XL": [
+          46,
+          56
+        ]
+      }
+    },
+    "cc1469": {
+      "columns": [
+        "Waist, relaxed (flat)",
+        "Inseam"
+      ],
+      "rows": {
+        "S": [
+          38.1,
+          70.5
+        ],
+        "M": [
+          40.6,
+          71.8
+        ],
+        "L": [
+          43.2,
+          73.0
+        ],
+        "XL": [
+          45.7,
+          74.3
+        ],
+        "2XL": [
+          49.5,
+          75.6
         ]
       }
     }
