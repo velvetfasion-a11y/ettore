@@ -321,11 +321,11 @@
 
     <section class="worn">
       <a class="worn-tile rv" href="collection/men/">
-        <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" loading="lazy" decoding="async" width="614" height="767">
+        <img src="assets/editorial/worn-men-positano-tee.jpg" alt="Man wearing the ETTORE Positano Tee in Latte" fetchpriority="high" decoding="async" width="614" height="767">
         <span class="worn-cap"><span class="eyebrow">Men</span><span class="worn-link">Shop men</span></span>
       </a>
       <a class="worn-tile rv" href="collection/women/">
-        <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" loading="lazy" decoding="async" width="524" height="655">
+        <img src="assets/editorial/worn-women-amalfi-crewneck.jpg" alt="Woman wearing the ETTORE Amalfi Crewneck" decoding="async" width="524" height="655">
         <span class="worn-cap"><span class="eyebrow">Women</span><span class="worn-link">Shop women</span></span>
       </a>
     </section>
