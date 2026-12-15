@@ -48,23 +48,6 @@
         }
       }
     },
-    "wordmark-cap-espresso": {
-      "supplier": "printify",
-      "product_id": "6b1716bd2bb5cb4aa4094d6a",
-      "printify_title": "ETTORE Siena Cap - Espresso",
-      "blueprint_id": 7712,
-      "print_provider_id": 99,
-      "note": "Siena Cap (hidden on site) = Printify 'Wordmark Dad Cap' Espresso",
-      "sizes": {
-        "One size": {
-          "variant_id": 326347,
-          "variant_title": "One size / Espresso",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2700
-        }
-      }
-    },
     "amalfi-crewneck-desert-dust": {
       "supplier": "printify",
       "product_id": "6b15e5151dc2407ff9079967",
@@ -110,23 +93,6 @@
         }
       }
     },
-    "lucca-cap-ivory": {
-      "supplier": "printify",
-      "product_id": "6b171bbc14e2ac1d7e09648d",
-      "printify_title": "ETTORE Lucca Cap",
-      "blueprint_id": 7712,
-      "print_provider_id": 99,
-      "note": "Lucca Cap (hidden on site) = Printify 'Dad Cap'; Ivory variant exists but is DISABLED in Printify",
-      "sizes": {
-        "One size": {
-          "variant_id": 326358,
-          "variant_title": "One size / Ivory",
-          "enabled": false,
-          "available": true,
-          "cost_cents": 2700
-        }
-      }
-    },
     "cortina-beanie": {
       "supplier": "printify",
       "product_id": "6b1a87fcd547ab7e5e0a64a7",
@@ -158,51 +124,6 @@
           "enabled": true,
           "available": true,
           "cost_cents": 2072
-        }
-      }
-    },
-    "cropped-zip-hoodie-coffee": {
-      "supplier": "printify",
-      "product_id": "6b1a8804d547ab7e5e0a64c8",
-      "printify_title": "ETTORE Ravello Cropped Zip - Coffee",
-      "blueprint_id": 11440,
-      "print_provider_id": 217,
-      "note": "Ravello Cropped Zip (coffee) = Printify 'ETTORE Ravello Cropped Zip - Coffee' (Lane Seven relaxed crop zip), Fulfill Engine",
-      "sizes": {
-        "XS": {
-          "variant_id": 422312,
-          "variant_title": "XS / Coffee",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2544
-        },
-        "S": {
-          "variant_id": 422313,
-          "variant_title": "S / Coffee",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2544
-        },
-        "M": {
-          "variant_id": 422314,
-          "variant_title": "M / Coffee",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2544
-        },
-        "L": {
-          "variant_id": 422315,
-          "variant_title": "L / Coffee",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2544
-        },
-        "XL": {
-          "variant_id": 422316,
-          "variant_title": "XL / Coffee",
-          "enabled": true,
-          "available": true,
-          "cost_cents": 2544
         }
       }
     },
