@@ -115,7 +115,7 @@ async function stripe(method, path, params) {
     body: method === "POST" ? form(params) : undefined,
   });
   const data = await res.json();
-  if (!res.ok) throw Object.assign(new Error(data?.error?.message || "stripe_error"), { status: 502 });
+  if (!res.ok) throw Object.assign(new Error(data?.error?.message || "stripe_error"), { status: 502, stripeStatus: res.status });
   return data;
 }
 
@@ -206,7 +206,9 @@ async function handle(req) {
       // Session status for the thanks page: returns only status + email.
       const id = q.get("session_id") || "";
       if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(id)) return json(400, { error: "bad_session" });
-      const s = await stripe("GET", "/v1/checkout/sessions/" + id);
+      let s;
+      try { s = await stripe("GET", "/v1/checkout/sessions/" + id); }
+      catch (e) { if (e.stripeStatus === 404) return json(404, { error: "unknown_session" }); throw e; } // a wrong or old id is not a server failure
       return json(200, { status: s.status, payment_status: s.payment_status, email: s.customer_details?.email || null });
     }
     if (req.method !== "POST") return json(405, { error: "method_not_allowed" });
