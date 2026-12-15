@@ -1265,3 +1265,45 @@ p.wl-consent a{white-space:nowrap}
 
 /* one-size label stays on one line (beanie, cap) */
 .pdp-sizes button{white-space:nowrap}
+
+/* ===== Refinement, 15 Dec 2026: quieter filters, product cards, gallery, service promises ===== */
+/* Collection filters: understated text tabs, the selected one underlined; rows wrap, so no sideways scroll on mobile. */
+.filters-wrap{padding:22px var(--pad) 10px}
+.filters-row{flex-wrap:wrap;justify-content:center;overflow:visible;gap:4px 28px;padding:4px 0}
+.filters-row + .filters-row{padding:2px 0 26px}
+.filters-row .chip{padding:7px 0 5px;border:0;border-bottom:1px solid transparent;background:none;color:#8C8178;font-size:10.5px;letter-spacing:.22em}
+.filters-row .chip:hover{color:var(--espresso);border-color:transparent;border-bottom-color:#d8d0c6}
+.filters-row .chip.active{background:none;color:var(--espresso);border-color:transparent;border-bottom-color:var(--espresso)}
+.filters-row:first-child .chip{font-size:11.5px;letter-spacing:.24em}
+/* Product cards: clearer hierarchy, name and price in ink, colour in a soft grey. */
+.card .meta{padding-top:16px;min-height:0}
+.card h3{font-size:13px;font-weight:400;letter-spacing:.03em;color:var(--espresso)}
+.card .col{font-size:12px;font-weight:300;color:#8C8178;letter-spacing:.02em;margin-top:3px}
+.card .price{font-size:13px;font-weight:400;color:var(--espresso);letter-spacing:.02em;margin-top:6px}
+@media(min-width:900px){.grid{gap:64px 28px}}
+/* Product gallery: white gutters instead of cream lines between images. */
+.g2,.g2-track{background:#fff}
+@media(min-width:900px){.g2-track{gap:10px}}
+/* Size label reads like the Colour row. */
+.pdp-size-label{font-size:14px;letter-spacing:normal;text-transform:none}
+/* Service promises and payment marks (product page and footer). */
+.trust-list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.trust-list li{display:flex;gap:14px;align-items:flex-start}
+.trust-list svg{flex:none;margin-top:1px;color:var(--espresso)}
+.trust-list strong{display:block;font-weight:400;font-size:12.5px;letter-spacing:.03em;color:var(--espresso)}
+.trust-list em{display:block;font-style:normal;font-size:12px;font-weight:300;color:#8C8178;margin-top:2px}
+.trust .bag-pay{justify-content:flex-start;margin-top:20px}
+.trust .bag-pay li{filter:none;opacity:1}
+.trust .bag-pay rect,.trust .bag-pay rect.amex,.trust .bag-pay rect.klarna,.trust .bag-pay rect.link{fill:#fff;stroke:#dcdcdc}
+.trust .bag-pay text{fill:#4a4a4a}
+.trust .bag-pay circle,.trust .bag-pay path{filter:grayscale(1)}
+.pdp-trust{margin-top:24px;padding-top:22px;border-top:1px solid #ececec}
+.foot-trust{max-width:1080px;margin:0 auto 48px;padding:0 0 44px;border-bottom:1px solid var(--line)}
+.foot-service .trust-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.foot-service .trust-list li{flex-direction:column;align-items:center;text-align:center;gap:10px}
+.foot-service .bag-pay{justify-content:center;margin-top:30px}
+.foot-care{margin-top:16px;font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.foot-care a{border-bottom:1px solid transparent}.foot-care a:hover{border-bottom-color:var(--gold)}
+@media(max-width:700px){.foot-service .trust-list{grid-template-columns:1fr;gap:22px}.foot-trust{margin-bottom:40px;padding-bottom:36px}}
+/* Sign-up form stays a calm, centred width on wide screens. */
+.waitlist .wl-form{max-width:32rem!important;margin-left:auto;margin-right:auto}
