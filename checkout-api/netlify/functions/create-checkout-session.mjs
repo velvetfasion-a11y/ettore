@@ -176,6 +176,8 @@ export function lineItems(items) {
   return out;
 }
 
+// Optional email typed in the bag: it only prefills Stripe Checkout (customer_email). It is never logged, alerted or put in metadata.
+const cleanEmail = (v) => { const e = String(v || "").trim().toLowerCase(); return e.length <= 254 && /^[^\s@,;<>"'()]+@[^\s@,;<>"'()]+\.[a-z]{2,}$/.test(e) ? e : null; };
 const cleanCode = (c) => String(c || "").trim().toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 40);
 // Looks up an active promotion code and its coupon. Returns null when the code does not exist or is inactive.
 async function findPromo(code) {
@@ -249,6 +251,7 @@ async function handle(req) {
     // Opaque reference of a consenting List signup (kept by the site in the visitor's own browser). It only lets the
     // abandoned-checkout reminder find that signup if this session expires unpaid. It never carries an address.
     const lref = /^[a-f0-9]{32}$/.test(String(body.lref || "")) ? String(body.lref) : null;
+    const email = cleanEmail(body.email);
     const params = {
       ui_mode: "embedded_page",
       mode: "payment",
@@ -271,6 +274,7 @@ async function handle(req) {
       payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
       return_url: siteFor(origin) + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
     };
+    if (email) params.customer_email = email;
     // A code applied in the bag is checked again here; otherwise Checkout shows its own code field.
     const promo = body.promo ? await findPromo(cleanCode(body.promo)) : null;
     // A first-order-only code cannot be pre-applied (Stripe needs to know the customer), so it is never put in discounts:
