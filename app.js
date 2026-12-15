@@ -1111,7 +1111,7 @@
           const res = await coFetch("", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {})),
+            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {}, checkoutEmail() ? { email: checkoutEmail() } : {})),
           });
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
@@ -1296,6 +1296,57 @@
 
   // ---- The bag: a slide-out drawer, stored on this device. The checkout backend re-prices every line. ----
   const BAG_KEY = "ettore_bag", CODE_KEY = "ettore_bag_code", PENDING_KEY = "ettore_bag_pending";
+  // ---- Optional email in the bag: prefills Stripe Checkout, and joins The List only when the box is ticked. ----
+  const BAG_MAIL_KEY = "ettore_bag_email"; // session storage: this tab only
+  const BAG_CONSENT = "list-v2-bag: Yes, email me about new pieces and offers from ETTORE. Unsubscribe anytime.";
+  const MAIL_RE = /^[^\s@,;<>"'()]+@[^\s@,;<>"'()]+\.[a-z]{2,}$/i;
+  let bagEmail = (() => { try { return sessionStorage.getItem(BAG_MAIL_KEY) || ""; } catch (e) { return ""; } })();
+  let bagOptin = false;
+  function checkoutEmail() { const e = String(bagEmail || "").trim().toLowerCase(); return MAIL_RE.test(e) && e.length <= 254 ? e : ""; }
+  function bagMailHtml() {
+    return '<section class="bag-mail">' +
+      '<h3><label for="bag-mail-in">Email <span>(optional)</span></label></h3>' +
+      '<input id="bag-mail-in" type="email" name="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Your email address" value="' + esc(bagEmail) + '">' +
+      '<label class="bag-optin"><input type="checkbox" data-bag-optin' + (bagOptin ? " checked" : "") + '><span>Yes, email me about new pieces and offers from ETTORE. Unsubscribe anytime.</span></label>' +
+      '<p class="bag-mail-note">Your email is filled in at secure checkout for you. See our <a href="legal/privacy/">privacy notice</a>.</p>' +
+      '<p class="bag-mail-msg" role="status" aria-live="polite"></p>' +
+      "</section>";
+  }
+  function onBagInput(e) {
+    const t = e.target;
+    if (t.id === "bag-mail-in") {
+      bagEmail = t.value;
+      try { if (bagEmail.trim()) sessionStorage.setItem(BAG_MAIL_KEY, bagEmail.trim()); else sessionStorage.removeItem(BAG_MAIL_KEY); } catch (err) { /* ignore */ }
+      const m = bagRoot.querySelector(".bag-mail-msg");
+      if (m) m.textContent = "";
+    }
+    if (t.hasAttribute && t.hasAttribute("data-bag-optin")) bagOptin = t.checked;
+  }
+  // Checks the email before checkout. Returns false (and says why) when it cannot go on.
+  async function bagMailReady() {
+    const raw = String(bagEmail || "").trim();
+    const m = bagRoot && bagRoot.querySelector(".bag-mail-msg");
+    const input = bagRoot && bagRoot.querySelector("#bag-mail-in");
+    const stop = (text) => { if (m) m.textContent = text; if (input) input.focus(); return false; };
+    if (raw && !checkoutEmail()) return stop("Please check your email address.");
+    if (bagOptin && !raw) return stop("Add your email address to join The List.");
+    if (bagOptin) await joinListFromBag(checkoutEmail());
+    return true;
+  }
+  async function joinListFromBag(email) {
+    const ctl = typeof AbortController === "function" ? new AbortController() : null;
+    const timer = setTimeout(() => ctl && ctl.abort(), 4000);
+    try {
+      const res = await fetch(WAITLIST.endpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, consentText: BAG_CONSENT, source: "bag", website: "" }), signal: ctl ? ctl.signal : undefined });
+      if (!res.ok) throw new Error("http_" + res.status);
+      const out = await res.json().catch(() => ({}));
+      markListSeen();
+      if (out.ref) { try { localStorage.setItem("ettore_lref", String(out.ref)); } catch (e) { /* ignore */ } }
+    } catch (e) {
+      // Never stand in the way of checkout: report quietly, no popup.
+      reportError("List signup from the bag failed: " + (e.message || e), e.stack);
+    } finally { clearTimeout(timer); }
+  }
   const FREE_SHIP_SEK = 0; // 0 = shipping is free within the EU on every order, so there is no threshold to progress towards.
   const SHOW_SHIP_BAR = true; // true = show the shipping bar. With FREE_SHIP_SEK 0 (EU shipping always free) it shows the reached state: "You've unlocked Free Standard Shipping" and a full bar, no end labels.
   const BAG_MAX_LINES = 8, BAG_MAX_QTY = 5;
@@ -1467,6 +1518,7 @@
           : `<div class="bag-code-row"><input id="bag-code-in" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter code"><button type="submit">Apply</button></div>`}
         <p class="bag-code-msg" role="status" aria-live="polite"></p>
       </form>` : ""}
+      ${bagMailHtml()}
       <section class="bag-sum">
         <h3>Order summary</h3>
         <dl>
@@ -1506,6 +1558,8 @@
     document.body.appendChild(bagRoot);
     bagRoot.addEventListener("click", onBagClick);
     bagRoot.addEventListener("submit", onBagSubmit);
+    bagRoot.addEventListener("input", onBagInput);
+    bagRoot.addEventListener("change", onBagInput);
   }
   function openBag() {
     if (!DATA) return;
@@ -1637,6 +1691,7 @@
     const lines = bagLines();
     if (!lines.length) return;
     btn.disabled = true;
+    if (!(await bagMailReady())) { btn.disabled = false; return; }
     const caps = await checkoutCaps();
     bagCaps = caps;
     btn.disabled = false;
