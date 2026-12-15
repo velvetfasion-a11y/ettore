@@ -24,6 +24,7 @@ import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "products.json");
+const PRINTIFY_MAP = JSON.parse(await readFile(path.join(ROOT, "fulfil-worker/src/printify-map.json"), "utf8"));
 const env = process.env;
 const log = (...a) => console.log("[sync]", ...a);
 
@@ -66,6 +67,13 @@ async function syncPrintify(data) {
     }
     if (!rp) { log(`Printify: ${p.slug} not found remotely, left unchanged`); continue; }
     p.supplier_title = rp.title;
+    // Sold-out sizes: a mapped Printify variant that is unavailable (out of stock) or disabled.
+    const sizeMap = PRINTIFY_MAP.products?.[p.slug]?.sizes;
+    if (sizeMap) {
+      const sold = (p.sizes || []).filter((s) => { const m = sizeMap[s]; const v = m && (rp.variants || []).find((x) => x.id === m.variant_id); return !v || v.is_available === false || v.is_enabled === false; });
+      if (sold.length) p.sold_out_sizes = sold; else delete p.sold_out_sizes;
+      if (sold.length) log("Printify: " + p.slug + " sold out: " + sold.join(", "));
+    }
     p.supplier_visible = !!rp.visible;
     // Keep the curated cream site photos; store Printify mockups as references only.
     p.supplier_images = (rp.images || []).filter((i) => i.is_default || i.position === "front").slice(0, 4).map((i) => i.src);

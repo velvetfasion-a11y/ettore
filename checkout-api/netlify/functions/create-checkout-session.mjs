@@ -73,6 +73,18 @@ function form(obj, prefix = "", out = new URLSearchParams()) {
 }
 
 const env = () => (globalThis.process && process.env) || {};
+// Sold-out sizes come live from ettore-fulfil (Printify variant availability). If it cannot be reached, the last known list is used.
+const STOCK_API = "https://ettore-fulfil.velvetfasion.workers.dev/availability";
+const SOLD_OUT_FALLBACK = { "amalfi-crewneck-desert-dust": ["M"] };
+async function soldOutNow() {
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), 2500);
+  try {
+    const r = await fetch(STOCK_API, { signal: ctl.signal });
+    if (r.ok) { const d = await r.json(); if (d && d.products) return d.products; }
+  } catch { /* fall back */ } finally { clearTimeout(t); }
+  return SOLD_OUT_FALLBACK;
+}
 // Server failures email the owner through ettore-mail ("ETTORE ORDER FAILURE: ..."). ALERT_TOKEN is a Netlify env secret.
 const ALERT_API = "https://ettore-mail.velvetfasion.workers.dev/api/alert";
 async function alertOwner(subject, fields) {
@@ -201,6 +213,9 @@ async function handle(req) {
     const bag = cleanItems(raw);
     if (bag.error) return json(400, { error: bag.error });
     bagForAlert = bag.meta;
+    const sold = await soldOutNow();
+    const gone = bag.items.find((it) => (sold[it.slug] || []).includes(it.size));
+    if (gone) return json(409, { error: "sold_out", slug: gone.slug, size: gone.size });
     const items = bag.items;
     const single = items.length === 1 && items[0].qty === 1;
     const meta = single ? { slug: items[0].slug, size: items[0].size, items: bag.meta } : { items: bag.meta };

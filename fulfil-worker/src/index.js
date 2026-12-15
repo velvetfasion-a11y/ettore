@@ -7,6 +7,7 @@
 import MAP from "./printify-map.json";
 import { sendAlert } from "../../mail-worker/src/alerts.js";
 
+const CANON_SLUGS = Object.keys(MAP.products); // before the retired aliases below are added
 // Retired slugs (orders placed before the rename) resolve to the current entry.
 for (const [oldSlug, newSlug] of [
   ["mono" + "gram" + "-cap", "cortina-beanie"],
@@ -121,6 +122,56 @@ async function printify(env, method, path, body) {
   return { ok: res.ok, status: res.status, data };
 }
 
+// ---------- live stock (Printify variant availability) ----------
+// GET /availability -> { updated, products: { slug: [sold-out sizes] } }. Read by the site (greys out sizes) and the checkout
+// function (refuses them). Cached 10 minutes in memory and in D1 (stock_cache), so Printify is asked at most every 10 minutes.
+const STOCK_TTL = 10 * 60 * 1000;
+let stockMem = null;
+export function soldOutFrom(map, productsById, slugs = Object.keys(map.products)) {
+  const out = {};
+  for (const slug of slugs) {
+    const p = map.products[slug], pr = productsById[p.product_id];
+    if (!pr) continue;
+    out[slug] = Object.entries(p.sizes).filter(([, v]) => { const pv = (pr.variants || []).find((x) => x.id === v.variant_id); return !pv || pv.is_available === false || pv.is_enabled === false; }).map(([s]) => s);
+  }
+  return out;
+}
+export async function liveStock(env, { fresh = false } = {}) {
+  if (!fresh && stockMem && Date.now() - stockMem.at < STOCK_TTL) return stockMem.data;
+  if (!fresh) {
+    const row = await env.DB.prepare("SELECT value, updated_ms FROM stock_cache WHERE key='printify'").first().catch(() => null);
+    if (row && Date.now() - row.updated_ms < STOCK_TTL) { stockMem = { at: row.updated_ms, data: JSON.parse(row.value) }; return stockMem.data; }
+  }
+  const ids = [...new Set(CANON_SLUGS.map((s) => MAP.products[s].product_id))];
+  const byId = {};
+  await Promise.all(ids.map(async (id) => { const r = await printify(env, "GET", `/shops/${env.PRINTIFY_SHOP_ID}/products/${id}.json`); if (r.ok) byId[id] = r.data; }));
+  if (!Object.keys(byId).length) throw new Error("printify_unreachable");
+  const data = { updated: new Date().toISOString(), products: soldOutFrom(MAP, byId, CANON_SLUGS) };
+  stockMem = { at: Date.now(), data };
+  await env.DB.prepare("INSERT INTO stock_cache (key, value, updated_ms) VALUES ('printify', ?1, ?2) ON CONFLICT(key) DO UPDATE SET value=?1, updated_ms=?2").bind(JSON.stringify(data), Date.now()).run().catch(() => {});
+  return data;
+}
+// Hourly: if Printify stock no longer matches sold_out_sizes in the live products.json (which also feeds products.xml), email once per change.
+async function stockWatch(env) {
+  const live = await liveStock(env, { fresh: true });
+  const site = await (await fetch("https://ettorehouse.com/products.json", { cf: { cacheTtl: 0 } })).json();
+  const diffs = [];
+  for (const p of site.products || []) {
+    if (p.hidden || !live.products[p.slug]) continue;
+    const want = live.products[p.slug].filter((s) => (p.sizes || []).includes(s)).sort().join(",");
+    const have = [...(p.sold_out_sizes || [])].sort().join(",");
+    if (want !== have) diffs.push({ slug: p.slug, printify_sold_out: want || "none", site_sold_out: have || "none" });
+  }
+  const sig = JSON.stringify(diffs);
+  const last = await env.DB.prepare("SELECT value FROM stock_cache WHERE key='last_alert'").first().catch(() => null);
+  if (!diffs.length || (last && last.value === sig)) { if (!diffs.length && last) await env.DB.prepare("DELETE FROM stock_cache WHERE key='last_alert'").run(); return { diffs }; }
+  await sendAlert(env, "ETTORE stock alert: " + diffs.map((d) => d.slug + " sold out now " + d.printify_sold_out).join("; ").slice(0, 110), {
+    Changes: diffs, Note: "Checkout and product pages already follow Printify live. To update products.json and products.xml, run scripts/sync-products.mjs (with PRINTIFY_API_TOKEN), then node scripts/build-seo.mjs, and commit.",
+  });
+  await env.DB.prepare("INSERT INTO stock_cache (key, value, updated_ms) VALUES ('last_alert', ?1, ?2) ON CONFLICT(key) DO UPDATE SET value=?1, updated_ms=?2").bind(sig, Date.now()).run();
+  return { diffs, alerted: true };
+}
+
 // ---------- alerts ----------
 // Every order problem emails the owner ("ETTORE ORDER FAILURE: ...") so it can be fixed the same day.
 async function alert(env, subject, detail) {
@@ -175,6 +226,11 @@ export async function fulfil(env, session, { dryRun = false, allowProduction = f
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (request.method === "GET" && url.pathname === "/availability") {
+      const cors = { "access-control-allow-origin": "*", "cache-control": "public, max-age=300", "content-type": "application/json" };
+      try { return new Response(JSON.stringify(await liveStock(env)), { headers: cors }); }
+      catch (e) { return new Response(JSON.stringify({ error: "unavailable" }), { status: 503, headers: cors }); }
+    }
     if (request.method === "GET" && url.pathname === "/health") {
       return json(200, { ok: true, send_to_production: env.SEND_TO_PRODUCTION === "true",
         test_mode_events: "draft only (never sent to production)", dry_run: env.DRY_RUN === "true",
@@ -192,6 +248,10 @@ export default {
         out.printify_shipping_quote = { status: q.status, data: q.data };
       }
       return json(200, out);
+    }
+    if (request.method === "POST" && url.pathname === "/admin/stock-watch") {
+      if (!admin) return json(401, { error: "unauthorized" });
+      return json(200, await stockWatch(env));
     }
     if (request.method === "GET" && url.pathname === "/admin/recent") {
       if (!admin) return json(401, { error: "unauthorized" });
@@ -212,7 +272,10 @@ export default {
       const allowProduction = productionAllowed(env, event);
       const out = await fulfil(env, session, { dryRun: env.DRY_RUN === "true", allowProduction });
       if (out.unmapped.length) await alert(env, `paid order needs manual ordering (not on Printify) ${session.id}`, out.unmapped);
-      const unavailable = lineItemsOf(out).filter((li) => li._available === false);
+      const stock = await liveStock(env, { fresh: true }).catch(() => null);
+      const unavailable = stock
+        ? out.items.filter((it) => (stock.products[MAP.products[it.slug] ? CANON_SLUGS.find((s) => MAP.products[s] === MAP.products[it.slug]) : it.slug] || []).includes(it.size))
+        : lineItemsOf(out).filter((li) => li._available === false);
       if (unavailable.length) await alert(env, `Printify variant out of stock in paid order ${session.id}`, unavailable);
       if (out.printify && out.printify.error) {
         await record(env, session.id, { status: "failed", items: out.items, unmapped: out.unmapped, error: JSON.stringify(out.printify.error).slice(0, 2000) });
@@ -228,5 +291,8 @@ export default {
       await alert(env, `fulfilment crashed for ${session.id}`, { error: String(e.message || e) });
       return json(500, { error: "internal" });
     }
+  },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(stockWatch(env).catch((e) => console.error("stock watch", e.message)));
   },
 };

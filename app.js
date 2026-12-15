@@ -92,6 +92,30 @@
     if (isNoise(r) || !String((r && r.stack) || "").includes(location.origin)) return;
     showError("Unhandled promise rejection", r);
   });
+  // ---- Sold-out sizes: products.json carries them (sold_out_sizes); the ettore-fulfil worker reports Printify stock live. ----
+  const STOCK_API = "https://ettore-fulfil.velvetfasion.workers.dev/availability";
+  let liveStock = null, stockReq = null;
+  function soldOut(p) {
+    const live = liveStock && liveStock[p.slug];
+    return new Set(Array.isArray(live) ? live : (p.sold_out_sizes || []));
+  }
+  function loadStock() {
+    if (!stockReq) stockReq = fetch(STOCK_API).then((r) => (r.ok ? r.json() : null)).then((d) => { if (d && d.products) liveStock = d.products; return liveStock; }).catch(() => null);
+    return stockReq;
+  }
+  // Greys out sold-out size buttons (not selectable). Returns true if a selected size had to be cleared.
+  function markSoldOut(root, p) {
+    const so = soldOut(p);
+    let cleared = false;
+    root.querySelectorAll(".pdp-sizes .size").forEach((b) => {
+      const s = b.textContent.trim(), off = so.has(s);
+      b.disabled = off;
+      b.classList.toggle("soldout", off);
+      if (off) { b.title = "Sold out"; b.setAttribute("aria-label", s + ", sold out"); if (b.getAttribute("aria-pressed") === "true") { b.setAttribute("aria-pressed", "false"); cleared = true; } }
+      else { b.removeAttribute("title"); b.removeAttribute("aria-label"); }
+    });
+    return cleared;
+  }
   // ================= DROP CONFIG: change the drop here, in one place =================
   const DROP = {
     collection: "The Signature Collection",
@@ -864,6 +888,13 @@
       });
     });
 
+    const stockProduct = bySlug(page.querySelector("[data-add]")?.dataset.add || "");
+    if (stockProduct) {
+      const refresh = () => { if (markSoldOut(page, stockProduct) && sizeLabel) sizeLabel.textContent = "Size"; updateCtaLabels(); };
+      refresh();
+      loadStock().then(() => { if (document.contains(page)) refresh(); });
+    }
+
     function updateCtaLabels() {
       const chosen = Boolean(selectedSize());
       page.querySelectorAll("[data-cta-label]").forEach((b) => {
@@ -1294,7 +1325,7 @@
         <span class="bag-tag">New</span>
         <p class="bag-xname">${esc(bagName(p))}</p>
         <p class="bag-xprice">${esc(kr(p.price))}</p>
-        ${isOne(p) ? "" : `<div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}">${esc(s)}</button>`).join("")}</div>`}
+        ${isOne(p) ? "" : `<div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}"${soldOut(p).has(s) ? ' disabled title="Sold out"' : ""}>${esc(s)}</button>`).join("")}</div>`}
       </div>
       ${isOne(p)
         ? `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}" aria-label="Add ${esc(bagName(p))}">+ Add</button>`

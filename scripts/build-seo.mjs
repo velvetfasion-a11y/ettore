@@ -320,7 +320,7 @@ for (const p of products.filter((x) => x.price)) {
       t("image_link", abs(images[0])),
       ...images.slice(1, 10).map((i) => t("additional_image_link", abs(i))),
       t("price", p.price + ".00 " + (p.currency || "SEK")),
-      t("availability", buyable ? "in_stock" : "preorder"),
+      t("availability", !buyable ? "preorder" : (p.sold_out_sizes || []).includes(size || "One size") ? "out_of_stock" : "in_stock"),
       t("brand", "ETTORE"),
       t("condition", "new"),
       t("identifier_exists", "no"),

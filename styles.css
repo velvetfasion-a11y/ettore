@@ -1247,3 +1247,6 @@ p.wl-consent a{white-space:nowrap}
 .pop-err .pop-body{padding:48px 28px 28px}
 .pop-err .pop-body>p{margin:12px auto 24px;color:#555}
 .pop-err .pop-body h2{color:#000}
+/* Sold-out sizes: greyed out and not selectable. */
+.pdp-sizes .size.soldout,.pdp-sizes .size:disabled{color:#BDBDBD;cursor:not-allowed;text-decoration:line-through;text-decoration-thickness:1px}
+.bag-xsizes button:disabled{color:#BDBDBD;border-color:#eee;cursor:not-allowed;text-decoration:line-through}

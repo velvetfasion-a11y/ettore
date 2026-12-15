@@ -9,3 +9,6 @@ CREATE TABLE IF NOT EXISTS fulfil_orders (
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );
+
+-- Printify stock cache (key 'printify') and the last stock alert sent (key 'last_alert').
+CREATE TABLE IF NOT EXISTS stock_cache (key TEXT PRIMARY KEY, value TEXT, updated_ms INTEGER);

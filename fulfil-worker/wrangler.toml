@@ -14,3 +14,6 @@ database_id = "0487a88e-13bd-4508-a38e-6a3111e61de6"
 
 [observability]
 enabled = true
+
+[triggers]
+crons = ["17 * * * *"]   # hourly stock watch
