@@ -50,7 +50,7 @@ add({
   path: "", title: "ETTORE · Quiet luxury kläder i ekologisk bomull",
   desc: "Quiet luxury kläder för dam och herr i ekologisk bomull: hoodies, sweatshirts, polotröjor och mjukisbyxor. Quiet luxury essentials. Fri frakt inom EU.",
   main: () => mainList("ETTORE", "Quiet, considered essentials, finished to order.", products, [["collection/men/", "Men"], ["collection/women/", "Women"], ["collection/", "The collection"], ["lookbook/", "Lookbook"], ["house/", "The house"], ["journal/", "Journal"]]),
-  preload: products[0] && products[0].images[0] ? products[0].images[0] : null,
+  preload: "assets/editorial/worn-men-positano-tee.jpg", // the Men photograph is the first image in the home screen (the hero has no product image)
 });
 
 const collDesc = (label, n) => fit(label + " from ETTORE: " + n + " considered " + (n === 1 ? "piece" : "pieces") + " in quiet colours, finished to order, with free shipping within the EU.", label + " from ETTORE: " + n + " pieces in quiet colours. Free shipping within the EU.");
