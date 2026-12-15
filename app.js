@@ -465,6 +465,8 @@
     return p.audience === audience || p.audience === "all";
   }
 
+  // Men and Women lead with knitwear and layers, then tees, trousers, and accessories last.
+  const collRank = (p) => p.category === "accessories" ? 4 : p.category === "bottoms" ? 3 : /tee/i.test(p.name) ? 2 : /zip|jacket/i.test(p.name) ? 0 : 1;
   function collection(a, b) {
     const { audience, cat } = parseFilters(a, b);
     const list = DATA.products.filter((p) => matchesAudience(p, audience) && (!cat || p.category === cat));
@@ -485,7 +487,7 @@
     </div>
     <section class="coll"><div class="wrap">${
       list.length
-        ? `<div class="grid">${groupByName(list).map((g, i) => card(g, i < 4)).join("")}</div>`
+        ? `<div class="grid">${(audience === "all" ? groupByName(list) : groupByName(list).map((g, i) => ({ g, i })).sort((a, b) => collRank(a.g.p) - collRank(b.g.p) || a.i - b.i).map((o) => o.g)).map((g, i) => card(g, i < 4)).join("")}</div>`
         : `<p class="empty">Nothing in this selection yet.</p>`
     }</div></section>`;
   }
