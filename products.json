@@ -41,12 +41,12 @@
       "audience": "women",
       "category": "tops",
       "price": 2290,
-      "summary": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
+      "summary": "A polo in organic cotton piqué, washed for a soft, settled hand. In ivory, with a ribbed collar and a clean two-button placket, from a summer lunch to a late dinner.",
       "details": [
-        "100% organic cotton piqué, 240 g/m²",
-        "Panel-washed fabric for a soft, stable finish",
-        "Ribbed collar and cuffs, two-button placket, side slits",
-        "ETTORE logo at the chest"
+        "100% organic cotton piqué, 240 g/m², panel-washed",
+        "Medium fit, with side slits at the hem",
+        "Ribbed collar and cuffs, two-button placket",
+        "The ETTORE logo, small at the chest"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172215",
@@ -68,7 +68,7 @@
         "assets/products/gallery/portofino-polo-ivory-front.jpg?v=s4"
       ],
       "thumb": "assets/products/studio/portofino-polo-ivory-front-sm.jpg?v=s10",
-      "description": "An ivory piqué polo. A soft ribbed collar, a two-button placket and the ETTORE logo at the chest.",
+      "description": "A polo in organic cotton piqué, washed for a soft, settled hand. In ivory, with a ribbed collar and a clean two-button placket, from a summer lunch to a late dinner.",
       "stripe_link": "https://buy.stripe.com/cNicN76FV5Kba1Z5tn8Zq06",
       "chart": "polo",
       "fit": "Medium fit.",
@@ -83,7 +83,8 @@
         "ai-product-only",
         "ai-product-only",
         "julia"
-      ]
+      ],
+      "care": "Wash at 30 °C with similar colours. Reshape and dry flat; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "curve-quarter-zip",
@@ -92,12 +93,12 @@
       "audience": "women",
       "category": "tops",
       "price": 2490,
-      "summary": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
+      "summary": "A midweight quarter-zip in deep cocoa, brushed soft on the inside, with a smooth cotton face. The metal zip opens to a relaxed collar; wear it over a tee or a fine shirt.",
       "details": [
-        "80% cotton, 20% polyester midweight fleece (about 290 g/m²), cocoa",
-        "Gold-tone quarter zip",
-        "Ribbed collar, cuff, and hem",
-        "ETTORE logo at the chest"
+        "80% cotton, 20% polyester midweight fleece, 280 g/m², with a 100% cotton face",
+        "Standard fit, with ribbed collar, cuffs and hem",
+        "Metal quarter zip and twill neck tape",
+        "The ETTORE logo, printed at the left chest"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b16d2359036a054c40c0339",
@@ -119,7 +120,7 @@
         "assets/products/studio/bellagio-quarter-zip-cocoa-still.jpg?v=s7"
       ],
       "thumb": "assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg?v=s7",
-      "description": "A cocoa quarter zip. Gold pull, a quiet collar, the ETTORE logo at the chest.",
+      "description": "A midweight quarter-zip in deep cocoa, brushed soft on the inside, with a smooth cotton face. The metal zip opens to a relaxed collar; wear it over a tee or a fine shirt.",
       "stripe_link": "https://buy.stripe.com/7sYeVf5BR4G75LJdZT8Zq05",
       "old_name": "Curve Quarter Zip",
       "image_alts": [
@@ -134,7 +135,10 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "fit": "Standard fit.",
+      "chart": "ss4600qz"
     },
     {
       "slug": "pleat-trouser",
@@ -143,13 +147,12 @@
       "audience": "women",
       "category": "bottoms",
       "price": 1790,
-      "summary": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
+      "summary": "Sweatpants in brushed organic cotton, heavy enough to hold their line. In ivory, with an easy drawcord waist and ribbed cuffs, for slow mornings and long journeys.",
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Elasticated waistband with drawcord",
-        "Side pockets and a back welt pocket",
-        "Ribbed cuffs",
-        "ETTORE wordmark high on the left leg"
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Medium fit, with an elasticated drawcord waist",
+        "Side pockets, a back welt pocket and ribbed cuffs",
+        "A fine dark brown ETTORE wordmark, high on the left leg"
       ],
       "supplier": "caspar",
       "supplier_product_id": "2172222",
@@ -174,7 +177,7 @@
         "assets/products/gallery/capri-sweatpant-ivory-detail.jpg?v=dk1"
       ],
       "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=dk1",
-      "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
+      "description": "Sweatpants in brushed organic cotton, heavy enough to hold their line. In ivory, with an easy drawcord waist and ribbed cuffs, for slow mornings and long journeys.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
       "fit": "Medium fit, with an elasticated drawcord waist.",
@@ -195,7 +198,8 @@
         "julia",
         "julia",
         "julia"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "cortina-beanie",
@@ -207,13 +211,12 @@
       "sizes": [
         "One size"
       ],
-      "summary": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
+      "summary": "A rib-knit beanie with a deep folded cuff, in soft ivory. Wear it snug with the cuff turned, or a little slouched.",
       "details": [
-        "100% acrylic, mid-weight rib knit",
-        "Ribbed knit",
-        "Folded cuff",
-        "ETTORE logo on the cuff",
-        "One size"
+        "100% acrylic, tight mid-weight rib knit",
+        "Double-layer construction with a folded cuff",
+        "One size, with a stretch that fits most heads",
+        "The ETTORE logo, embroidered on the cuff"
       ],
       "supplier": "printify",
       "supplier_product_id": "6b1a87fcd547ab7e5e0a64a7",
@@ -230,7 +233,7 @@
         "assets/products/gallery/cortina-beanie-ivory-front.jpg?v=bz1"
       ],
       "thumb": "assets/products/studio/cortina-beanie-ivory-front-sm.jpg?v=bz1",
-      "description": "An ivory ribbed beanie. The ETTORE logo sits on the cuff.",
+      "description": "A rib-knit beanie with a deep folded cuff, in soft ivory. Wear it snug with the cuff turned, or a little slouched.",
       "stripe_link": "https://buy.stripe.com/9B69AV1lB7Sjdeb7Bv8Zq03",
       "old_name": "Beanie",
       "image_alts": [
@@ -245,7 +248,9 @@
         "ai-product-only",
         "ai-product-only",
         "julia"
-      ]
+      ],
+      "care": "Hand wash cold and dry flat. Do not tumble dry, and do not iron the embroidery.",
+      "chart": "beanie1107"
     },
     {
       "slug": "bormio-cap-dark-brown",
@@ -257,8 +262,8 @@
       "supplier_product_id": "6b20bd01272e20025100de94",
       "base_garment": "Big Accessories corduroy cap (BA703)",
       "decoration": "Embroidered ETTORE logo in old-gold thread, centre front",
-      "description": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
-      "summary": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
+      "description": "A low-profile cap in soft cotton corduroy, dark brown and unstructured, so it settles into shape as you wear it. Closed with a gold-coloured metal buckle.",
+      "summary": "A low-profile cap in soft cotton corduroy, dark brown and unstructured, so it settles into shape as you wear it. Closed with a gold-coloured metal buckle.",
       "images": [
         "assets/products/studio/bormio-cap-dark-brown-front.jpg?v=bz1",
         "assets/products/studio/bormio-cap-dark-brown-side.jpg?v=bz1",
@@ -274,11 +279,11 @@
         "One size"
       ],
       "details": [
-        "100% cotton corduroy",
-        "Unstructured six-panel cap with a low-profile crown",
-        "ETTORE logo embroidered at the front in old-gold thread",
-        "Adjustable strap with a gold-tone buckle",
-        "One size, head circumference about 51–56 cm"
+        "100% cotton corduroy, with a cotton twill sweatband",
+        "Unstructured six-panel crown with a low profile and embroidered eyelets",
+        "Adjustable strap with a gold-coloured metal buckle",
+        "The ETTORE logo, embroidered at the front in old-gold thread",
+        "One size, for a head circumference of about 51–56 cm"
       ],
       "stripe_link": "https://buy.stripe.com/6oU4gB3tJ6Ofgqn3lf8Zq0o",
       "image_alts": [
@@ -291,7 +296,9 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": []
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "chart": "capba703"
     },
     {
       "slug": "wordmark-tee-latte",
@@ -300,12 +307,12 @@
       "audience": "all",
       "category": "tops",
       "price": 990,
-      "summary": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "summary": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In latte, with a fine brown ETTORE wordmark across the chest.",
       "details": [
-        "100% organic cotton, loose-knit single jersey, 215 g/m²",
-        "Panel-washed fabric",
+        "100% organic cotton single jersey, 215 g/m², panel-washed",
+        "Relaxed fit",
         "Ribbed neckline with a back neck tape",
-        "Brown ETTORE wordmark on the chest",
+        "Brown ETTORE wordmark, printed on the chest",
         "ETTORE label printed inside the neck"
       ],
       "supplier": "shirtigo",
@@ -331,7 +338,7 @@
         "assets/products/gallery/positano-tee-latte-detail.jpg?v=s4"
       ],
       "thumb": "assets/products/studio/positano-tee-latte-front-sm.jpg?v=s4",
-      "description": "A latte tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "description": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In latte, with a fine brown ETTORE wordmark across the chest.",
       "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
       "chart": "tee",
       "fit": "Relaxed fit.",
@@ -352,7 +359,8 @@
         "julia",
         "julia"
       ],
-      "thumb2": "assets/products/studio/positano-tee-latte-flat-lay-sm.jpg?v=s10"
+      "thumb2": "assets/products/studio/positano-tee-latte-flat-lay-sm.jpg?v=s10",
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "wordmark-tee-natural-raw",
@@ -361,12 +369,12 @@
       "audience": "all",
       "category": "tops",
       "price": 990,
-      "summary": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "summary": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In natural raw, with a fine brown ETTORE wordmark across the chest.",
       "details": [
-        "100% organic cotton, loose-knit single jersey, 215 g/m²",
-        "Panel-washed fabric",
+        "100% organic cotton single jersey, 215 g/m², panel-washed",
+        "Relaxed fit",
         "Ribbed neckline with a back neck tape",
-        "Brown ETTORE wordmark on the chest",
+        "Brown ETTORE wordmark, printed on the chest",
         "ETTORE label printed inside the neck"
       ],
       "supplier": "shirtigo",
@@ -391,7 +399,7 @@
         "assets/products/gallery/positano-tee-natural-flat.jpg?v=s4"
       ],
       "thumb": "assets/products/studio/positano-tee-natural-raw-front-sm.jpg?v=s10",
-      "description": "A natural raw tee in organic cotton, with the brown ETTORE wordmark on the chest and the ETTORE label printed inside the neck.",
+      "description": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In natural raw, with a fine brown ETTORE wordmark across the chest.",
       "stripe_link": "https://buy.stripe.com/aFa14p2pFgoPb63cVP8Zq01",
       "chart": "tee",
       "fit": "Relaxed fit.",
@@ -410,7 +418,8 @@
         "ai-product-only",
         "julia",
         "julia"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "sorrento-tee-desert-dust",
@@ -422,8 +431,8 @@
       "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
       "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
       "decoration": "Printed dark brown ETTORE logo, left chest",
-      "description": "A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.",
-      "summary": "A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.",
+      "description": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In desert dust, and clean on the back.",
+      "summary": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In desert dust, and clean on the back.",
       "images": [
         "assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1",
         "assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1"
@@ -442,10 +451,10 @@
         "2XL"
       ],
       "details": [
-        "100% organic cotton, 240 g/m²",
+        "100% organic cotton heavyweight jersey, 240 g/m²",
         "Relaxed fit with set-in sleeves",
-        "1×1 rib collar, self-fabric back neck tape",
-        "Dark brown ETTORE logo printed on the left chest",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small dark brown ETTORE logo, printed at the left chest",
         "Nothing on the back"
       ],
       "stripe_link": "https://buy.stripe.com/8x25kF7JZgoP7TR2hb8Zq0l",
@@ -459,7 +468,8 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": []
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "sorrento-tee-natural-raw",
@@ -471,8 +481,8 @@
       "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
       "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
       "decoration": "Printed dark brown ETTORE logo, left chest",
-      "description": "A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.",
-      "summary": "A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.",
+      "description": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In natural raw: minimally processed fibres give the cotton a gentle, textured surface, and clean on the back.",
+      "summary": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In natural raw: minimally processed fibres give the cotton a gentle, textured surface, and clean on the back.",
       "images": [
         "assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1",
         "assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1"
@@ -491,11 +501,11 @@
         "2XL"
       ],
       "details": [
-        "100% organic cotton, 240 g/m²",
+        "100% organic cotton heavyweight jersey, 240 g/m²",
         "Minimally processed carded fibres, so a slightly textured surface is part of the fabric",
         "Relaxed fit with set-in sleeves",
-        "1×1 rib collar, self-fabric back neck tape",
-        "Dark brown ETTORE logo printed on the left chest",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small dark brown ETTORE logo, printed at the left chest",
         "Nothing on the back"
       ],
       "stripe_link": "https://buy.stripe.com/6oUeVf1lB8Wn6PN7Bv8Zq0m",
@@ -509,7 +519,8 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": []
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "sorrento-tee-black",
@@ -521,8 +532,8 @@
       "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
       "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
       "decoration": "Printed cream ETTORE logo, left chest",
-      "description": "A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.",
-      "summary": "A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.",
+      "description": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In black, and clean on the back.",
+      "summary": "A heavyweight tee in organic cotton jersey, with a relaxed, generous fall and a dense, matte hand. In black, and clean on the back.",
       "images": [
         "assets/products/studio/sorrento-tee-black-front.jpg?v=np1",
         "assets/products/studio/sorrento-tee-black-back.jpg?v=np1"
@@ -541,10 +552,10 @@
         "2XL"
       ],
       "details": [
-        "100% organic cotton, 240 g/m²",
+        "100% organic cotton heavyweight jersey, 240 g/m²",
         "Relaxed fit with set-in sleeves",
-        "1×1 rib collar, self-fabric back neck tape",
-        "Cream ETTORE logo printed on the left chest",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small cream ETTORE logo, printed at the left chest",
         "Nothing on the back"
       ],
       "stripe_link": "https://buy.stripe.com/9B6eVf9S7a0r1vt4pj8Zq0n",
@@ -558,7 +569,8 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": []
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -603,8 +615,8 @@
       "supplier_product_id": "2172221",
       "base_garment": "Stanley/Stella Mover 2.0 jogger",
       "decoration": "ETTORE wordmark, front left leg",
-      "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
-      "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
+      "description": "Sweatpants in brushed organic cotton, heavy enough to hold their line. In latte, with an easy drawcord waist and ribbed cuffs, for slow mornings and long journeys.",
+      "summary": "Sweatpants in brushed organic cotton, heavy enough to hold their line. In latte, with an easy drawcord waist and ribbed cuffs, for slow mornings and long journeys.",
       "images": [
         "assets/products/studio/capri-sweatpant-latte-front.jpg?v=dk1",
         "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=dk1",
@@ -623,11 +635,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Elasticated waistband with drawcord",
-        "Side pockets and a back welt pocket",
-        "Ribbed cuffs",
-        "ETTORE wordmark high on the left leg"
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Medium fit, with an elasticated drawcord waist",
+        "Side pockets, a back welt pocket and ribbed cuffs",
+        "A fine dark brown ETTORE wordmark, high on the left leg"
       ],
       "stripe_link": "https://buy.stripe.com/cNi14p3tJ1tVa1ZdZT8Zq07",
       "chart": "jogger",
@@ -643,7 +654,8 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "verona-zip-jacket-desert-dust",
@@ -655,8 +667,8 @@
       "supplier_product_id": "2172224",
       "base_garment": "Stanley/Stella Trailer 2.0 zip-through",
       "decoration": "ETTORE logo, left chest",
-      "description": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
-      "summary": "A structured full-zip jacket in desert dust with a stand collar and a small brown ETTORE logo on the chest.",
+      "description": "A structured zip-through in brushed organic cotton, in desert dust, with a clean stand collar. Light enough to layer, sharp enough to wear on its own.",
+      "summary": "A structured zip-through in brushed organic cotton, in desert dust, with a clean stand collar. Light enough to layer, sharp enough to wear on its own.",
       "images": [
         "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg?v=s8"
       ],
@@ -673,11 +685,10 @@
         "XL"
       ],
       "details": [
-        "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
-        "Mock-neck collar and a full-length metal zip",
-        "Welt pockets",
-        "Ribbed cuffs and hem",
-        "ETTORE logo on the left chest"
+        "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m²",
+        "Medium fit, with a stand collar and a full-length metal zip",
+        "Welt pockets, ribbed cuffs and hem",
+        "A small brown ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa4gB2pF8Wn3DB9JD8Zq08",
       "chart": "sweat280",
@@ -688,7 +699,8 @@
       ],
       "image_sources": [
         "julia"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "como-quarter-zip-desert-dust",
@@ -700,8 +712,8 @@
       "supplier_product_id": "2172217",
       "base_garment": "Stanley/Stella Trucker 2.0 quarter-zip",
       "decoration": "ETTORE logo, left chest",
-      "description": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
-      "summary": "The ETTORE quarter-zip in a soft desert dust tone, finished with the ETTORE logo on the left chest.",
+      "description": "A quarter-zip in brushed organic cotton with a neat mock-neck collar. In desert dust, an easy neutral over a tee or a shirt.",
+      "summary": "A quarter-zip in brushed organic cotton with a neat mock-neck collar. In desert dust, an easy neutral over a tee or a shirt.",
       "images": [
         "assets/products/studio/como-quarter-zip-desert-dust-front.jpg?v=s10",
         "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg?v=s10",
@@ -720,10 +732,10 @@
         "XL"
       ],
       "details": [
-        "85% organic cotton, 15% recycled polyester, brushed, 280 g/m²",
-        "Mock-neck collar with a quarter zip",
+        "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m²",
+        "Medium fit, with a mock-neck collar and a quarter zip",
         "Ribbed cuffs and hem",
-        "ETTORE logo on the left chest"
+        "The ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/fZu14p3tJ1tVdebaNH8Zq09",
       "chart": "sweat280",
@@ -739,7 +751,8 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -784,8 +797,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE crewneck in natural raw, with a small gold ETTORE logo on the left chest.",
+      "description": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In natural raw, with a relaxed, easy fall that wears well alone or over a shirt.",
+      "summary": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In natural raw, with a relaxed, easy fall that wears well alone or over a shirt.",
       "images": [
         "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg?v=s9",
         "assets/products/studio/amalfi-crewneck-natural-raw-flat-lay.jpg?v=s9",
@@ -806,9 +819,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small gold ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/14A5kF1lBegHa1Z5tn8Zq0b",
       "chart": "sweat350",
@@ -828,7 +842,8 @@
         "ai-product-only",
         "julia",
         "julia"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "amalfi-crewneck-latte",
@@ -840,8 +855,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
+      "description": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In latte, with a relaxed, easy fall that wears well alone or over a shirt.",
+      "summary": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In latte, with a relaxed, easy fall that wears well alone or over a shirt.",
       "images": [
         "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=dk1",
         "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=dk1",
@@ -860,9 +875,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small dark brown ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/bJe6oJ4xNfkL3DB5tn8Zq0c",
       "chart": "sweat350",
@@ -878,7 +894,8 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "amalfi-crewneck-desert-dust",
@@ -890,8 +907,8 @@
       "supplier_product_id": "6b15e5151dc2407ff9079967",
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Printed dark brown ETTORE logo, left chest",
-      "description": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
-      "summary": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
+      "description": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In desert dust, with a relaxed, easy fall that wears well alone or over a shirt.",
+      "summary": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In desert dust, with a relaxed, easy fall that wears well alone or over a shirt.",
       "images": [
         "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=al1",
         "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=al1",
@@ -909,13 +926,14 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Ribbed neckline, cuffs and hem",
-        "Dark brown ETTORE logo on the left chest"
+        "80% organic cotton, 20% recycled polyester, brushed inside, 350 g/m²",
+        "Relaxed fit with set-in sleeves",
+        "1×1 rib at the collar, cuffs and hem, with a soft tape inside the back neck",
+        "A small dark brown ETTORE logo, printed at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFabJ3aWb8Wndebg818Zq0d",
       "chart": "sasu004",
-      "fit": "Relaxed medium fit.",
+      "fit": "Relaxed fit.",
       "old_name": "Crewneck",
       "image_alts": [
         "Amalfi Crewneck in Desert Dust, front view on white",
@@ -931,7 +949,8 @@
       "sold_out_sizes": [
         "M",
         "XL"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
       "slug": "amalfi-crewneck-heritage-brown",
@@ -943,8 +962,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella crewneck sweatshirt",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE crewneck in heritage brown, with a small gold ETTORE logo on the left chest.",
+      "description": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In heritage brown, with a relaxed, easy fall that wears well alone or over a shirt.",
+      "summary": "A crewneck in heavy, brushed organic cotton: soft against the skin, substantial at 350 g/m². In heritage brown, with a relaxed, easy fall that wears well alone or over a shirt.",
       "images": [
         "assets/products/studio/amalfi-crewneck-heritage-brown-front.jpg?v=s9",
         "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay.jpg?v=s9",
@@ -963,9 +982,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit",
         "Ribbed neckline, cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small gold ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFa28td4j4G7gqndZT8Zq0e",
       "chart": "sweat350",
@@ -981,7 +1001,8 @@
         "ai-product-only",
         "ai-product-only"
       ],
-      "thumb2": "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay-sm.jpg?v=s9"
+      "thumb2": "assets/products/studio/amalfi-crewneck-heritage-brown-flat-lay-sm.jpg?v=s9",
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "milano-hoodie-natural-raw",
@@ -993,8 +1014,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE hoodie in natural raw, with a small gold ETTORE logo on the left chest.",
+      "description": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In natural raw, relaxed through the body and made for long, unhurried days.",
+      "summary": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In natural raw, relaxed through the body and made for long, unhurried days.",
       "images": [
         "assets/products/studio/milano-hoodie-natural-raw-front.jpg?v=s9",
         "assets/products/studio/milano-hoodie-natural-raw-flat-lay.jpg?v=s9",
@@ -1013,10 +1034,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Double-layered hood with drawcord",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit, with a double-layered hood and drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small gold ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/00wcN77JZ0pR5LJ8Fz8Zq0f",
       "chart": "sweat350",
@@ -1032,7 +1053,8 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "milano-hoodie-latte",
@@ -1044,8 +1066,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
+      "description": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In latte, relaxed through the body and made for long, unhurried days.",
+      "summary": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In latte, relaxed through the body and made for long, unhurried days.",
       "images": [
         "assets/products/studio/milano-hoodie-latte-front.jpg?v=dk1",
         "assets/products/studio/milano-hoodie-latte-flat-lay.jpg?v=dk1",
@@ -1064,10 +1086,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Double-layered hood with drawcord",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit, with a double-layered hood and drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small dark brown ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/dRm3cx7JZ2xZ7TR8Fz8Zq0g",
       "chart": "sweat350",
@@ -1083,7 +1105,8 @@
         "ai-product-only",
         "ai-product-only"
       ],
-      "thumb2": "assets/products/studio/milano-hoodie-latte-flat-lay-sm.jpg?v=dk1"
+      "thumb2": "assets/products/studio/milano-hoodie-latte-flat-lay-sm.jpg?v=dk1",
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "milano-hoodie-desert-dust",
@@ -1095,8 +1118,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE hoodie in desert dust, with a small gold ETTORE logo on the left chest.",
+      "description": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In desert dust, relaxed through the body and made for long, unhurried days.",
+      "summary": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In desert dust, relaxed through the body and made for long, unhurried days.",
       "images": [
         "assets/products/studio/milano-hoodie-desert-dust-front.jpg?v=s9",
         "assets/products/studio/milano-hoodie-desert-dust-flat-lay.jpg?v=s9",
@@ -1117,10 +1140,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Double-layered hood with drawcord",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit, with a double-layered hood and drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small gold ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/eVq3cxe8n2xZca7f3X8Zq0h",
       "chart": "sweat350",
@@ -1140,7 +1163,8 @@
         "julia",
         "julia"
       ],
-      "thumb2": "assets/products/studio/milano-hoodie-desert-dust-flat-lay-sm.jpg?v=s9"
+      "thumb2": "assets/products/studio/milano-hoodie-desert-dust-flat-lay-sm.jpg?v=s9",
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "milano-hoodie-heritage-brown",
@@ -1152,8 +1176,8 @@
       "supplier_product_id": null,
       "base_garment": "Stanley/Stella hoodie",
       "decoration": "Gold ETTORE logo, left chest",
-      "description": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
-      "summary": "The ETTORE hoodie in heritage brown, with a small gold ETTORE logo on the left chest.",
+      "description": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In heritage brown, relaxed through the body and made for long, unhurried days.",
+      "summary": "A hoodie in heavy, brushed organic cotton, with a double-layered hood that keeps its shape. In heritage brown, relaxed through the body and made for long, unhurried days.",
       "images": [
         "assets/products/studio/milano-hoodie-heritage-brown-front.jpg?v=s9",
         "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg?v=s9",
@@ -1172,10 +1196,10 @@
         "XL"
       ],
       "details": [
-        "100% organic cotton, brushed, 350 g/m²",
-        "Double-layered hood with drawcord",
+        "100% organic cotton, brushed inside, 350 g/m²",
+        "Relaxed medium fit, with a double-layered hood and drawcord",
         "Kangaroo pocket, ribbed cuffs and hem",
-        "Gold ETTORE logo on the left chest"
+        "A small gold ETTORE logo at the left chest"
       ],
       "stripe_link": "https://buy.stripe.com/aFacN7ggvgoPgqncVP8Zq0i",
       "chart": "sweat350",
@@ -1191,7 +1215,8 @@
         "ai-product-only",
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
       "slug": "lucca-cap-ivory",
@@ -1229,8 +1254,8 @@
       "supplier_product_id": "6b1a8800a7eec772fe008b64",
       "base_garment": "Printify tote bag",
       "decoration": "ETTORE logo and wordmark",
-      "description": "A natural canvas tote carrying the ETTORE logo and wordmark.",
-      "summary": "A natural canvas tote carrying the ETTORE logo and wordmark.",
+      "description": "A sturdy tote in natural organic cotton canvas, with long web handles that sit easily on the shoulder. Roomy enough for the day, and soft enough to fold away.",
+      "summary": "A sturdy tote in natural organic cotton canvas, with long web handles that sit easily on the shoulder. Roomy enough for the day, and soft enough to fold away.",
       "images": [
         "assets/products/studio/firenze-tote-natural-front.jpg?v=s7",
         "assets/products/studio/firenze-tote-natural-flat-lay.jpg?v=s7"
@@ -1244,9 +1269,10 @@
         "One size"
       ],
       "details": [
-        "100% certified organic cotton canvas, 305 g/m², natural",
-        "ETTORE logo and wordmark",
-        "One size"
+        "100% certified organic cotton canvas, 305 g/m²",
+        "Open main compartment with organic cotton web handles",
+        "About 32 × 37 × 18 cm, handles about 62 cm",
+        "The ETTORE logo and wordmark, printed on the front, with a small logo on the back"
       ],
       "stripe_link": "https://buy.stripe.com/fZu7sN0hxb4v5LJ8Fz8Zq0k",
       "old_name": "Signature Tote",
@@ -1258,7 +1284,9 @@
       "image_sources": [
         "ai-product-only",
         "ai-product-only"
-      ]
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "chart": "tote8040"
     }
   ],
   "size_charts": {
@@ -1497,6 +1525,73 @@
           72.0,
           83.5,
           54.0
+        ]
+      }
+    },
+    "ss4600qz": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve from centre back"
+      ],
+      "rows": {
+        "S": [
+          50.8,
+          71.1,
+          88.9
+        ],
+        "M": [
+          55.9,
+          73.7,
+          91.4
+        ],
+        "L": [
+          59.7,
+          76.2,
+          94.0
+        ],
+        "XL": [
+          64.8,
+          78.7,
+          96.5
+        ]
+      }
+    },
+    "beanie1107": {
+      "columns": [
+        "Circumference",
+        "Height, uncuffed"
+      ],
+      "rows": {
+        "One size": [
+          43,
+          29
+        ]
+      }
+    },
+    "capba703": {
+      "columns": [
+        "Head circumference"
+      ],
+      "rows": {
+        "One size": [
+          "51–56"
+        ]
+      }
+    },
+    "tote8040": {
+      "columns": [
+        "Width",
+        "Height",
+        "Depth",
+        "Handle length"
+      ],
+      "rows": {
+        "One size": [
+          31.8,
+          36.8,
+          17.8,
+          61.6
         ]
       }
     }
