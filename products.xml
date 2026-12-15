@@ -760,6 +760,55 @@
       <g:product_type>Apparel &gt; Accessories &gt; Rib-Knit Beanie</g:product_type>
     </item>
     <item>
+      <g:id>bormio-cap-dark-brown</g:id>
+      <g:item_group_id>bormio-cap-dark-brown</g:item_group_id>
+      <title>Bormio Corduroy Cap, Dark Brown</title>
+      <description>A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.</description>
+      <link>https://ettorehouse.com/product/bormio-cap-dark-brown/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-side.jpg?v=np1</g:additional_image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-back.jpg?v=np1</g:additional_image_link>
+      <g:price>890.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Dark Brown</g:color>
+      <g:size>One Size</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>173</g:google_product_category>
+      <g:product_type>Apparel &gt; Accessories</g:product_type>
+    </item>
+    <item>
       <g:id>wordmark-tee-latte-xs</g:id>
       <g:item_group_id>wordmark-tee-latte</g:item_group_id>
       <title>Positano Tee, Latte, XS</title>
@@ -1268,6 +1317,726 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-desert-dust-s</g:id>
+      <g:item_group_id>sorrento-tee-desert-dust</g:item_group_id>
+      <title>Sorrento Tee, Desert Dust, S</title>
+      <description>A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-desert-dust/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Desert Dust</g:color>
+      <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-desert-dust-m</g:id>
+      <g:item_group_id>sorrento-tee-desert-dust</g:item_group_id>
+      <title>Sorrento Tee, Desert Dust, M</title>
+      <description>A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-desert-dust/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Desert Dust</g:color>
+      <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-desert-dust-l</g:id>
+      <g:item_group_id>sorrento-tee-desert-dust</g:item_group_id>
+      <title>Sorrento Tee, Desert Dust, L</title>
+      <description>A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-desert-dust/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Desert Dust</g:color>
+      <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-desert-dust-xl</g:id>
+      <g:item_group_id>sorrento-tee-desert-dust</g:item_group_id>
+      <title>Sorrento Tee, Desert Dust, XL</title>
+      <description>A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-desert-dust/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Desert Dust</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-desert-dust-2xl</g:id>
+      <g:item_group_id>sorrento-tee-desert-dust</g:item_group_id>
+      <title>Sorrento Tee, Desert Dust, 2XL</title>
+      <description>A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-desert-dust/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Desert Dust</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-natural-raw-s</g:id>
+      <g:item_group_id>sorrento-tee-natural-raw</g:item_group_id>
+      <title>Sorrento Tee, Natural Raw, S</title>
+      <description>A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-natural-raw/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Natural Raw</g:color>
+      <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-natural-raw-m</g:id>
+      <g:item_group_id>sorrento-tee-natural-raw</g:item_group_id>
+      <title>Sorrento Tee, Natural Raw, M</title>
+      <description>A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-natural-raw/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Natural Raw</g:color>
+      <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-natural-raw-l</g:id>
+      <g:item_group_id>sorrento-tee-natural-raw</g:item_group_id>
+      <title>Sorrento Tee, Natural Raw, L</title>
+      <description>A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-natural-raw/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Natural Raw</g:color>
+      <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-natural-raw-xl</g:id>
+      <g:item_group_id>sorrento-tee-natural-raw</g:item_group_id>
+      <title>Sorrento Tee, Natural Raw, XL</title>
+      <description>A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-natural-raw/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Natural Raw</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-natural-raw-2xl</g:id>
+      <g:item_group_id>sorrento-tee-natural-raw</g:item_group_id>
+      <title>Sorrento Tee, Natural Raw, 2XL</title>
+      <description>A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-natural-raw/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Natural Raw</g:color>
+      <g:size>2XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-black-s</g:id>
+      <g:item_group_id>sorrento-tee-black</g:item_group_id>
+      <title>Sorrento Tee, Black, S</title>
+      <description>A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-black/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Black</g:color>
+      <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-black-m</g:id>
+      <g:item_group_id>sorrento-tee-black</g:item_group_id>
+      <title>Sorrento Tee, Black, M</title>
+      <description>A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-black/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Black</g:color>
+      <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-black-l</g:id>
+      <g:item_group_id>sorrento-tee-black</g:item_group_id>
+      <title>Sorrento Tee, Black, L</title>
+      <description>A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-black/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Black</g:color>
+      <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-black-xl</g:id>
+      <g:item_group_id>sorrento-tee-black</g:item_group_id>
+      <title>Sorrento Tee, Black, XL</title>
+      <description>A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-black/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Black</g:color>
+      <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
+      <g:gender>unisex</g:gender>
+      <g:age_group>adult</g:age_group>
+      <g:google_product_category>212</g:google_product_category>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
+    </item>
+    <item>
+      <g:id>sorrento-tee-black-2xl</g:id>
+      <g:item_group_id>sorrento-tee-black</g:item_group_id>
+      <title>Sorrento Tee, Black, 2XL</title>
+      <description>A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.</description>
+      <link>https://ettorehouse.com/product/sorrento-tee-black/</link>
+      <g:image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front.jpg?v=np1</g:image_link>
+      <g:additional_image_link>https://ettorehouse.com/assets/products/studio/sorrento-tee-black-back.jpg?v=np1</g:additional_image_link>
+      <g:price>1390.00 SEK</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:brand>ETTORE</g:brand>
+      <g:condition>new</g:condition>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping><g:country>AT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>BG</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CY</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>CZ</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>EE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>FR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>DE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>GR</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>HU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>IT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LV</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>LU</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>MT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>NL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PL</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>PT</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>RO</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SK</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SI</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
+      <g:color>Black</g:color>
+      <g:size>2XL</g:size>
       <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>

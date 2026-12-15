@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "audiences": [
     {
       "id": "all",
@@ -248,6 +248,52 @@
       ]
     },
     {
+      "slug": "bormio-cap-dark-brown",
+      "name": "Bormio Corduroy Cap",
+      "colour": "Dark Brown",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bd01272e20025100de94",
+      "base_garment": "Big Accessories corduroy cap (BA703)",
+      "decoration": "Embroidered ETTORE logo in old-gold thread, centre front",
+      "description": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
+      "summary": "A low-profile corduroy cap in dark brown, with the ETTORE logo embroidered in old-gold thread.",
+      "images": [
+        "assets/products/studio/bormio-cap-dark-brown-front.jpg?v=np1",
+        "assets/products/studio/bormio-cap-dark-brown-side.jpg?v=np1",
+        "assets/products/studio/bormio-cap-dark-brown-back.jpg?v=np1"
+      ],
+      "thumb": "assets/products/studio/bormio-cap-dark-brown-front-sm.jpg?v=np1",
+      "thumb2": "assets/products/studio/bormio-cap-dark-brown-side-sm.jpg?v=np1",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton corduroy",
+        "Unstructured six-panel cap with a low-profile crown",
+        "ETTORE logo embroidered at the front in old-gold thread",
+        "Adjustable strap with a gold-tone buckle",
+        "One size, head circumference about 51–56 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU4gB3tJ6Ofgqn3lf8Zq0o",
+      "image_alts": [
+        "Bormio Corduroy Cap in Dark Brown, front view on white",
+        "Bormio Corduroy Cap in Dark Brown, side view on white",
+        "Bormio Corduroy Cap in Dark Brown, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": []
+    },
+    {
       "slug": "wordmark-tee-latte",
       "name": "Positano Tee",
       "colour": "Latte",
@@ -365,6 +411,154 @@
         "julia",
         "julia"
       ]
+    },
+    {
+      "slug": "sorrento-tee-desert-dust",
+      "name": "Sorrento Tee",
+      "colour": "Desert Dust",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
+      "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
+      "decoration": "Printed dark brown ETTORE logo, left chest",
+      "description": "A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.",
+      "summary": "A heavyweight tee in organic cotton, desert dust, with the ETTORE logo printed small on the left chest.",
+      "images": [
+        "assets/products/studio/sorrento-tee-desert-dust-front.jpg?v=np1",
+        "assets/products/studio/sorrento-tee-desert-dust-back.jpg?v=np1"
+      ],
+      "thumb": "assets/products/studio/sorrento-tee-desert-dust-front-sm.jpg?v=np1",
+      "thumb2": "assets/products/studio/sorrento-tee-desert-dust-back-sm.jpg?v=np1",
+      "price": 1390,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton, 240 g/m²",
+        "Relaxed fit with set-in sleeves",
+        "1×1 rib collar, self-fabric back neck tape",
+        "Dark brown ETTORE logo printed on the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x25kF7JZgoP7TR2hb8Zq0l",
+      "chart": "sxu018",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sorrento Tee in Desert Dust, front view on white",
+        "Sorrento Tee in Desert Dust, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": []
+    },
+    {
+      "slug": "sorrento-tee-natural-raw",
+      "name": "Sorrento Tee",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
+      "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
+      "decoration": "Printed dark brown ETTORE logo, left chest",
+      "description": "A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.",
+      "summary": "A heavyweight tee in organic cotton, natural raw, with the ETTORE logo printed small on the left chest.",
+      "images": [
+        "assets/products/studio/sorrento-tee-natural-raw-front.jpg?v=np1",
+        "assets/products/studio/sorrento-tee-natural-raw-back.jpg?v=np1"
+      ],
+      "thumb": "assets/products/studio/sorrento-tee-natural-raw-front-sm.jpg?v=np1",
+      "thumb2": "assets/products/studio/sorrento-tee-natural-raw-back-sm.jpg?v=np1",
+      "price": 1390,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton, 240 g/m²",
+        "Minimally processed carded fibres, so a slightly textured surface is part of the fabric",
+        "Relaxed fit with set-in sleeves",
+        "1×1 rib collar, self-fabric back neck tape",
+        "Dark brown ETTORE logo printed on the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oUeVf1lB8Wn6PN7Bv8Zq0m",
+      "chart": "sxu018",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sorrento Tee in Natural Raw, front view on white",
+        "Sorrento Tee in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": []
+    },
+    {
+      "slug": "sorrento-tee-black",
+      "name": "Sorrento Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcd1f78814ddfa0d61d2",
+      "base_garment": "Stanley/Stella Freestyler heavyweight tee (SXU018)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.",
+      "summary": "A heavyweight tee in organic cotton, black, with the ETTORE logo printed small on the left chest.",
+      "images": [
+        "assets/products/studio/sorrento-tee-black-front.jpg?v=np1",
+        "assets/products/studio/sorrento-tee-black-back.jpg?v=np1"
+      ],
+      "thumb": "assets/products/studio/sorrento-tee-black-front-sm.jpg?v=np1",
+      "thumb2": "assets/products/studio/sorrento-tee-black-back-sm.jpg?v=np1",
+      "price": 1390,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton, 240 g/m²",
+        "Relaxed fit with set-in sleeves",
+        "1×1 rib collar, self-fabric back neck tape",
+        "Cream ETTORE logo printed on the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B6eVf9S7a0r1vt4pj8Zq0n",
+      "chart": "sxu018",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sorrento Tee in Black, front view on white",
+        "Sorrento Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": []
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -1269,6 +1463,40 @@
           73.0,
           80.6,
           67.9
+        ]
+      }
+    },
+    "sxu018": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve from centre back"
+      ],
+      "rows": {
+        "S": [
+          54.0,
+          74.0,
+          47.5
+        ],
+        "M": [
+          58.0,
+          76.2,
+          49.0
+        ],
+        "L": [
+          62.0,
+          78.0,
+          50.5
+        ],
+        "XL": [
+          67.0,
+          81.0,
+          52.2
+        ],
+        "2XL": [
+          72.0,
+          83.5,
+          54.0
         ]
       }
     }

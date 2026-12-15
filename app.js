@@ -177,7 +177,7 @@
   const SWATCH = {
     Brown: "#4A3226", Cocoa: "#4A3226", "Desert Dust": "#CABEAE",
     "Natural Raw": "#EFE8D8", Latte: "#D7A97C", "Heritage Brown": "#9A5440", Espresso: "#5A4C49",
-    Coffee: "#5B4636", Ivory: "#F3EBD6", Natural: "#EDE4D0",
+    Coffee: "#5B4636", Black: "#1E1B19", "Dark Brown": "#5A3A2C", Ivory: "#F3EBD6", Natural: "#EDE4D0",
   };
   let DATA = null;
 

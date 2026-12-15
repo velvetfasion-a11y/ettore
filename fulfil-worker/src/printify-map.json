@@ -205,6 +205,158 @@
           "cost_cents": 2544
         }
       }
+    },
+    "sorrento-tee-desert-dust": {
+      "supplier": "printify",
+      "product_id": "6b20bcd1f78814ddfa0d61d2",
+      "printify_title": "ETTORE Sorrento Tee",
+      "blueprint_id": 3168,
+      "print_provider_id": 217,
+      "note": "Sorrento Tee Desert Dust = Printify ETTORE Sorrento Tee (Fulfill Engine, US), left-chest DTG",
+      "sizes": {
+        "S": {
+          "variant_id": 181572,
+          "variant_title": "S / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "M": {
+          "variant_id": 181620,
+          "variant_title": "M / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "L": {
+          "variant_id": 181644,
+          "variant_title": "L / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "XL": {
+          "variant_id": 181695,
+          "variant_title": "XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "2XL": {
+          "variant_id": 181715,
+          "variant_title": "2XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3232
+        }
+      }
+    },
+    "sorrento-tee-natural-raw": {
+      "supplier": "printify",
+      "product_id": "6b20bcd1f78814ddfa0d61d2",
+      "printify_title": "ETTORE Sorrento Tee",
+      "blueprint_id": 3168,
+      "print_provider_id": 217,
+      "note": "Sorrento Tee Natural Raw = Printify ETTORE Sorrento Tee (Fulfill Engine, US), left-chest DTG",
+      "sizes": {
+        "S": {
+          "variant_id": 181586,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "M": {
+          "variant_id": 181608,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "L": {
+          "variant_id": 181666,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "XL": {
+          "variant_id": 181679,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "2XL": {
+          "variant_id": 181724,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3232
+        }
+      }
+    },
+    "sorrento-tee-black": {
+      "supplier": "printify",
+      "product_id": "6b20bcd1f78814ddfa0d61d2",
+      "printify_title": "ETTORE Sorrento Tee",
+      "blueprint_id": 3168,
+      "print_provider_id": 217,
+      "note": "Sorrento Tee Black = Printify ETTORE Sorrento Tee (Fulfill Engine, US), left-chest DTG",
+      "sizes": {
+        "S": {
+          "variant_id": 181567,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "M": {
+          "variant_id": 181632,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "L": {
+          "variant_id": 181639,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "XL": {
+          "variant_id": 181703,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2845
+        },
+        "2XL": {
+          "variant_id": 181709,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3232
+        }
+      }
+    },
+    "bormio-cap-dark-brown": {
+      "supplier": "printify",
+      "product_id": "6b20bd01272e20025100de94",
+      "printify_title": "ETTORE Bormio Corduroy Cap",
+      "blueprint_id": 1742,
+      "print_provider_id": 410,
+      "note": "Bormio Corduroy Cap = Printify ETTORE Bormio Corduroy Cap (Printful), embroidered",
+      "sizes": {
+        "One size": {
+          "variant_id": 118697,
+          "variant_title": "One size / Dark Brown",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1857
+        }
+      }
     }
   }
 }

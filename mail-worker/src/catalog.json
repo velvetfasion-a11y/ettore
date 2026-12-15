@@ -31,6 +31,14 @@
   "url": "https://ettorehouse.com/product/cortina-beanie/",
   "fabric": "100% acrylic, mid-weight rib knit"
  },
+ "bormio-cap-dark-brown": {
+  "name": "Bormio Corduroy Cap",
+  "colour": "Dark Brown",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/bormio-cap-dark-brown/",
+  "fabric": "100% cotton corduroy"
+ },
  "wordmark-tee-latte": {
   "name": "Positano Tee",
   "colour": "Latte",
@@ -46,6 +54,30 @@
   "image": "https://ettorehouse.com/assets/products/studio/positano-tee-natural-raw-front-sm.jpg",
   "url": "https://ettorehouse.com/product/wordmark-tee-natural-raw/",
   "fabric": "100% organic cotton, loose-knit single jersey, 215 g/m²"
+ },
+ "sorrento-tee-desert-dust": {
+  "name": "Sorrento Tee",
+  "colour": "Desert Dust",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-desert-dust/",
+  "fabric": "100% organic cotton, 240 g/m²"
+ },
+ "sorrento-tee-natural-raw": {
+  "name": "Sorrento Tee",
+  "colour": "Natural Raw",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-natural-raw/",
+  "fabric": "100% organic cotton, 240 g/m²"
+ },
+ "sorrento-tee-black": {
+  "name": "Sorrento Tee",
+  "colour": "Black",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-black/",
+  "fabric": "100% organic cotton, 240 g/m²"
  },
  "wordmark-cap-espresso": {
   "name": "Siena Cap",

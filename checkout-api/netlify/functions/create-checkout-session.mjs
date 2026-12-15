@@ -32,6 +32,10 @@ const CATALOG = {
   "milano-hoodie-desert-dust": { price: "price_1UkNUGPc80AOEZ952PoSYagB", sizes: APPAREL },
   "milano-hoodie-heritage-brown": { price: "price_1UkNUJPc80AOEZ95pTta0iRf", sizes: APPAREL },
   "signature-tote-natural": { price: "price_1UlAnaPc80AOEZ95PoIOJiRS", sizes: null },
+  "sorrento-tee-desert-dust": { price: "price_1UmnG1Pc80AOEZ95lr0zVuNT", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sorrento Tee 1390 kr, no XS on Printify
+  "sorrento-tee-natural-raw": { price: "price_1UmnG7Pc80AOEZ95k7PzzWqo", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sorrento Tee 1390 kr, no XS on Printify
+  "sorrento-tee-black": { price: "price_1UmnGBPc80AOEZ955WErOxWG", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sorrento Tee 1390 kr, no XS on Printify
+  "bormio-cap-dark-brown": { price: "price_1UmnGFPc80AOEZ95u6TecLFU", sizes: null }, // Bormio Corduroy Cap 890 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.
