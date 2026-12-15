@@ -330,14 +330,14 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/positano-tee-latte-front.jpg?v=s4",
+        "assets/products/studio/positano-tee-latte-front.jpg?v=w6",
         "assets/products/studio/positano-tee-latte-flat-lay.jpg?v=s10",
         "assets/products/studio/positano-tee-latte-ghost.jpg?v=s10",
-        "assets/products/gallery/positano-tee-latte-front.jpg?v=s5",
-        "assets/products/gallery/positano-tee-latte-folded.jpg?v=s4",
+        "assets/products/gallery/positano-tee-latte-front.jpg?v=w6",
+        "assets/products/gallery/positano-tee-latte-folded.jpg?v=w6",
         "assets/products/gallery/positano-tee-latte-detail.jpg?v=s4"
       ],
-      "thumb": "assets/products/studio/positano-tee-latte-front-sm.jpg?v=s4",
+      "thumb": "assets/products/studio/positano-tee-latte-front-sm.jpg?v=w6",
       "description": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In latte, with a fine brown ETTORE wordmark across the chest.",
       "stripe_link": "https://buy.stripe.com/fZu7sNggv0pR7TRbRL8Zq02",
       "chart": "tee",
@@ -395,8 +395,8 @@
         "assets/products/studio/positano-tee-natural-raw-front.jpg?v=s10",
         "assets/products/studio/positano-tee-natural-raw-flat-lay.jpg?v=s10",
         "assets/products/studio/positano-tee-natural-raw-ghost.jpg?v=s10",
-        "assets/products/gallery/positano-tee-natural-front.jpg?v=s4",
-        "assets/products/gallery/positano-tee-natural-flat.jpg?v=s4"
+        "assets/products/gallery/positano-tee-natural-front.jpg?v=w6",
+        "assets/products/gallery/positano-tee-natural-flat.jpg?v=w6"
       ],
       "thumb": "assets/products/studio/positano-tee-natural-raw-front-sm.jpg?v=s10",
       "description": "A relaxed tee in organic cotton jersey, washed for a soft, lived-in hand. In natural raw, with a fine brown ETTORE wordmark across the chest.",
@@ -670,9 +670,9 @@
       "description": "A structured zip-through in brushed organic cotton, in desert dust, with a clean stand collar. Light enough to layer, sharp enough to wear on its own.",
       "summary": "A structured zip-through in brushed organic cotton, in desert dust, with a clean stand collar. Light enough to layer, sharp enough to wear on its own.",
       "images": [
-        "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg?v=s8"
+        "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg?v=w6"
       ],
-      "thumb": "assets/products/gallery/verona-zip-jacket-desert-dust-original-sm.jpg?v=s8",
+      "thumb": "assets/products/gallery/verona-zip-jacket-desert-dust-original-sm.jpg?v=w6",
       "price": 2490,
       "currency": "SEK",
       "status": "available",
