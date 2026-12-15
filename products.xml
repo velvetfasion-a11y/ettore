@@ -47,10 +47,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Polo</g:product_type>
     </item>
     <item>
       <g:id>sculpt-shoulder-s</g:id>
@@ -95,10 +96,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Polo</g:product_type>
     </item>
     <item>
       <g:id>sculpt-shoulder-m</g:id>
@@ -143,10 +145,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Polo</g:product_type>
     </item>
     <item>
       <g:id>sculpt-shoulder-l</g:id>
@@ -191,10 +194,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Polo</g:product_type>
     </item>
     <item>
       <g:id>sculpt-shoulder-xl</g:id>
@@ -239,10 +243,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Polo</g:product_type>
     </item>
     <item>
       <g:id>curve-quarter-zip-s</g:id>
@@ -288,10 +293,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Cocoa</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>curve-quarter-zip-m</g:id>
@@ -337,10 +343,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Cocoa</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>curve-quarter-zip-l</g:id>
@@ -386,10 +393,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Cocoa</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>curve-quarter-zip-xl</g:id>
@@ -435,10 +443,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Cocoa</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>pleat-trouser-xs</g:id>
@@ -486,10 +495,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>pleat-trouser-s</g:id>
@@ -537,10 +547,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>pleat-trouser-m</g:id>
@@ -588,10 +599,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>pleat-trouser-l</g:id>
@@ -639,10 +651,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>pleat-trouser-xl</g:id>
@@ -690,10 +703,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>female</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>cortina-beanie</g:id>
@@ -738,10 +752,12 @@
       <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Ivory</g:color>
+      <g:size>One Size</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>173</g:google_product_category>
-      <g:product_type>Apparel &gt; Accessories</g:product_type>
+      <g:product_type>Apparel &gt; Accessories &gt; Rib-Knit Beanie</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-latte-xs</g:id>
@@ -789,10 +805,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-latte-s</g:id>
@@ -840,10 +857,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-latte-m</g:id>
@@ -891,10 +909,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-latte-l</g:id>
@@ -942,10 +961,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-latte-xl</g:id>
@@ -993,10 +1013,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-natural-raw-xs</g:id>
@@ -1043,10 +1064,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-natural-raw-s</g:id>
@@ -1093,10 +1115,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-natural-raw-m</g:id>
@@ -1143,10 +1166,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-natural-raw-l</g:id>
@@ -1193,10 +1217,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>wordmark-tee-natural-raw-xl</g:id>
@@ -1243,10 +1268,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton T-Shirt</g:product_type>
     </item>
     <item>
       <g:id>signature-sweatpants-latte-xs</g:id>
@@ -1291,10 +1317,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>signature-sweatpants-latte-s</g:id>
@@ -1339,10 +1366,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>signature-sweatpants-latte-m</g:id>
@@ -1387,10 +1415,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>signature-sweatpants-latte-l</g:id>
@@ -1435,10 +1464,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>signature-sweatpants-latte-xl</g:id>
@@ -1483,10 +1513,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>204</g:google_product_category>
-      <g:product_type>Apparel &gt; Trousers</g:product_type>
+      <g:product_type>Apparel &gt; Trousers &gt; Organic Cotton Sweatpants</g:product_type>
     </item>
     <item>
       <g:id>verona-zip-jacket-desert-dust-xs</g:id>
@@ -1529,10 +1560,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>5598</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Zip Jacket</g:product_type>
     </item>
     <item>
       <g:id>verona-zip-jacket-desert-dust-s</g:id>
@@ -1575,10 +1607,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>5598</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Zip Jacket</g:product_type>
     </item>
     <item>
       <g:id>verona-zip-jacket-desert-dust-m</g:id>
@@ -1621,10 +1654,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>5598</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Zip Jacket</g:product_type>
     </item>
     <item>
       <g:id>verona-zip-jacket-desert-dust-l</g:id>
@@ -1667,10 +1701,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>5598</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Zip Jacket</g:product_type>
     </item>
     <item>
       <g:id>verona-zip-jacket-desert-dust-xl</g:id>
@@ -1713,10 +1748,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>5598</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Zip Jacket</g:product_type>
     </item>
     <item>
       <g:id>como-quarter-zip-desert-dust-xs</g:id>
@@ -1761,10 +1797,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>como-quarter-zip-desert-dust-s</g:id>
@@ -1809,10 +1846,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>como-quarter-zip-desert-dust-m</g:id>
@@ -1857,10 +1895,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>como-quarter-zip-desert-dust-l</g:id>
@@ -1905,10 +1944,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>como-quarter-zip-desert-dust-xl</g:id>
@@ -1953,10 +1993,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Quarter-Zip Pullover</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-natural-raw-xs</g:id>
@@ -2003,10 +2044,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-natural-raw-s</g:id>
@@ -2053,10 +2095,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-natural-raw-m</g:id>
@@ -2103,10 +2146,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-natural-raw-l</g:id>
@@ -2153,10 +2197,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-natural-raw-xl</g:id>
@@ -2203,10 +2248,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-latte-xs</g:id>
@@ -2251,10 +2297,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-latte-s</g:id>
@@ -2299,10 +2346,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-latte-m</g:id>
@@ -2347,10 +2395,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-latte-l</g:id>
@@ -2395,10 +2444,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-latte-xl</g:id>
@@ -2443,10 +2493,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-desert-dust-s</g:id>
@@ -2491,10 +2542,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-desert-dust-m</g:id>
@@ -2539,10 +2591,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-desert-dust-l</g:id>
@@ -2587,10 +2640,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-desert-dust-xl</g:id>
@@ -2635,10 +2689,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-heritage-brown-xs</g:id>
@@ -2683,10 +2738,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-heritage-brown-s</g:id>
@@ -2731,10 +2787,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-heritage-brown-m</g:id>
@@ -2779,10 +2836,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-heritage-brown-l</g:id>
@@ -2827,10 +2885,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>amalfi-crewneck-heritage-brown-xl</g:id>
@@ -2875,10 +2934,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Crewneck Sweatshirt</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-natural-raw-xs</g:id>
@@ -2923,10 +2983,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-natural-raw-s</g:id>
@@ -2971,10 +3032,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-natural-raw-m</g:id>
@@ -3019,10 +3081,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-natural-raw-l</g:id>
@@ -3067,10 +3130,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-natural-raw-xl</g:id>
@@ -3115,10 +3179,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural Raw</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-latte-xs</g:id>
@@ -3163,10 +3228,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-latte-s</g:id>
@@ -3211,10 +3277,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-latte-m</g:id>
@@ -3259,10 +3326,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-latte-l</g:id>
@@ -3307,10 +3375,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-latte-xl</g:id>
@@ -3355,10 +3424,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Latte</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-desert-dust-xs</g:id>
@@ -3405,10 +3475,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-desert-dust-s</g:id>
@@ -3455,10 +3526,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-desert-dust-m</g:id>
@@ -3505,10 +3577,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-desert-dust-l</g:id>
@@ -3555,10 +3628,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-desert-dust-xl</g:id>
@@ -3605,10 +3679,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Desert Dust</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-heritage-brown-xs</g:id>
@@ -3653,10 +3728,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>XS</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-heritage-brown-s</g:id>
@@ -3701,10 +3777,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>S</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-heritage-brown-m</g:id>
@@ -3749,10 +3826,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>M</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-heritage-brown-l</g:id>
@@ -3797,10 +3875,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>L</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>milano-hoodie-heritage-brown-xl</g:id>
@@ -3845,10 +3924,11 @@
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Heritage Brown</g:color>
       <g:size>XL</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
       <g:google_product_category>212</g:google_product_category>
-      <g:product_type>Apparel &gt; Tops</g:product_type>
+      <g:product_type>Apparel &gt; Tops &gt; Organic Cotton Hoodie</g:product_type>
     </item>
     <item>
       <g:id>signature-tote-natural</g:id>
@@ -3891,10 +3971,12 @@
       <g:shipping><g:country>ES</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:shipping><g:country>SE</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>
       <g:color>Natural</g:color>
+      <g:size>One Size</g:size>
+      <g:size_system>EU</g:size_system>
       <g:gender>unisex</g:gender>
       <g:age_group>adult</g:age_group>
-      <g:google_product_category>6551</g:google_product_category>
-      <g:product_type>Apparel &gt; Accessories</g:product_type>
+      <g:google_product_category>3032</g:google_product_category>
+      <g:product_type>Apparel &gt; Accessories &gt; Organic Cotton Tote Bag</g:product_type>
     </item>
   </channel>
 </rss>

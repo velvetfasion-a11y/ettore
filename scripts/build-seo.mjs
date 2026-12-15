@@ -297,7 +297,9 @@ fs.writeFileSync(path.join(DIR, "robots.txt"), "User-agent: *\nAllow: /\n\nSitem
 // ---------- Google Merchant Center feed (products.xml) ----------
 // One item per size (item_group_id = the piece), same prices, images and links as the site. Shipping and tax are set in Merchant Center.
 const GPC = { tops: "212", bottoms: "204", accessories: "173" };
-const gpcFor = (p) => /tote/.test(p.slug) ? "6551" : /jacket/.test(p.slug) ? "5598" : GPC[p.category] || "1604";
+// Google product taxonomy ids: 212 Clothing > Shirts & Tops (tees, polos, sweatshirts, hoodies, quarter-zips), 204 Clothing > Pants (sweatpants),
+// 5598 Outerwear > Coats & Jackets, 173 Clothing Accessories > Hats (beanies), 3032 Handbags, Wallets & Cases > Handbags (tote bags)
+const gpcFor = (p) => /tote/i.test(p.slug + " " + p.name) ? "3032" : /jacket/i.test(p.slug) ? "5598" : /beanie|cap/i.test(p.slug) ? "173" : GPC[p.category] || "1604";
 const GENDER = { women: "female", men: "male", all: "unisex" };
 const items = [];
 for (const p of products.filter((x) => x.price)) {
@@ -324,11 +326,12 @@ for (const p of products.filter((x) => x.price)) {
       t("identifier_exists", "no"),
       ...EU.map((c) => "      <g:shipping><g:country>" + c + "</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>"),
       t("color", p.colour),
-      one ? "" : t("size", size),
+      t("size", one ? "One Size" : size),
+      t("size_system", "EU"),
       t("gender", GENDER[p.audience] || "unisex"),
       t("age_group", "adult"),
       t("google_product_category", gpcFor(p)),
-      t("product_type", "Apparel > " + catLabel(p.category)),
+      t("product_type", "Apparel > " + catLabel(p.category) + (typeFor(p) ? " > " + typeFor(p) : "")),
       "    </item>",
     ].filter(Boolean).join("\n"));
   }
