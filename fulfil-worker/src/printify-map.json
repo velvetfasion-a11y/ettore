@@ -36,14 +36,14 @@
           "variant_id": 396877,
           "variant_title": "Brown / XL",
           "enabled": true,
-          "available": false,
+          "available": true,
           "cost_cents": 2860
         },
         "2XL": {
           "variant_id": 396878,
           "variant_title": "Brown / 2XL",
           "enabled": true,
-          "available": false,
+          "available": true,
           "cost_cents": 3083
         }
       }
@@ -98,7 +98,7 @@
           "variant_id": 148014,
           "variant_title": "XL / Desert Dust",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 4033
         },
         "2XL": {
@@ -789,7 +789,7 @@
           "variant_id": 118983,
           "variant_title": "XL / Black",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2586
         }
       }
