@@ -1262,3 +1262,6 @@ p.wl-consent a{white-space:nowrap}
   .g2-track>.g2-s:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:8/5;background:#fff}
   .g2-track>.g2-s:last-child:nth-child(odd) img{object-fit:contain}
 }
+
+/* one-size label stays on one line (beanie, cap) */
+.pdp-sizes button{white-space:nowrap}

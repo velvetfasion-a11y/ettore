@@ -51,7 +51,7 @@ add({
 });
 
 const collDesc = (label, n) => fit(label + " from ETTORE: " + n + " considered " + (n === 1 ? "piece" : "pieces") + " in quiet colours, finished to order, with free shipping within the EU.", label + " from ETTORE: " + n + " pieces in quiet colours. Free shipping within the EU.");
-const COLL_TITLES = { "": "Shop the collection: quiet luxury essentials", men: "Men’s quiet luxury essentials", women: "Women’s quiet luxury essentials", tops: "Hoodies, crewnecks, tees and polos", bottoms: "Sweatpants and trousers", accessories: "Accessories: beanie and tote bag" };
+const COLL_TITLES = { "": "Shop the collection: quiet luxury essentials", men: "Men’s quiet luxury essentials", women: "Women’s quiet luxury essentials", tops: "Hoodies, crewnecks, tees and polos", bottoms: "Sweatpants and trousers", accessories: "Accessories: beanie, cap and tote bag" };
 const collLd = (title, p, list) => [
   crumbLd([["ETTORE", SITE], [title, abs(p)]]),
   { "@context": "https://schema.org", "@type": "CollectionPage", name: title + " · ETTORE", url: abs(p), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
