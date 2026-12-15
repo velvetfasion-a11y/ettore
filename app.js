@@ -565,11 +565,12 @@
     const summary = p.summary || p.description || "";
     const chart = p.chart && DATA.size_charts && DATA.size_charts[p.chart];
     const sizeTable = chart ? `
+                <div class="pdp-guide-head"><span>Size guide</span><span class="pdp-units" role="group" aria-label="Units"><button type="button" data-unit="cm" aria-pressed="true">cm</button><button type="button" data-unit="in" aria-pressed="false">in</button></span></div>
                 <table class="pdp-table" data-size-table>
                   <thead><tr><th>Size</th>${chart.columns.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
-                  <tbody>${sizes.filter((s) => chart.rows[s]).map((s) => `<tr data-size-row="${esc(s)}"><th>${esc(s)}</th>${chart.rows[s].map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody>
+                  <tbody>${sizes.filter((s) => chart.rows[s]).map((s) => `<tr data-size-row="${esc(s)}"><th>${esc(s)}</th>${chart.rows[s].map((v) => `<td data-cm="${esc(v)}">${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody>
                 </table>
-                <p class="pdp-fine">Measurements are in cm, taken flat on the finished garment, and are approximate.</p>` : "";
+                <p class="pdp-fine">${/Chest/.test(chart.columns.join(" ")) ? "Measured flat on the finished garment: chest from armpit to armpit, body length from the highest point of the shoulder to the hem. Allow about 1–2 cm." : oneSize ? "Measurements of the finished piece. Allow about 1–2 cm." : "Measured flat on the finished garment. Allow about 1–2 cm."}</p>` : "";
     const sizeBlock = (p.fit || chart || oneSize) ? `
             <div class="pdp-acc-item" data-acc="size">
               <button type="button" class="acc" aria-expanded="false">Size &amp; fit ${plusSvg()}</button>
@@ -628,6 +629,7 @@
           </div>
           <div class="pdp-size open" id="size-row">
             <p class="pdp-size-label"><span data-size-label>${oneSize ? `Size: ${esc(sizes[0])}` : "Size"}</span><span class="pdp-size-hint" data-size-hint role="status" aria-live="polite" hidden>Please select a size</span></p>
+            ${chart ? `<button type="button" class="pdp-guide-link" data-open-guide>Size guide</button>` : ""}
             <div class="pdp-sizes" role="group" aria-label="Size">
               ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
             </div>
@@ -1012,6 +1014,20 @@
         }
       });
     });
+
+    page.querySelectorAll("[data-open-guide]").forEach((b) => b.addEventListener("click", () => {
+      const item = page.querySelector('[data-acc="size"]');
+      if (!item) return;
+      if (!item.classList.contains("open")) item.querySelector(".acc").click();
+      item.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    page.querySelectorAll("[data-unit]").forEach((b) => b.addEventListener("click", () => {
+      const u = b.dataset.unit;
+      page.querySelectorAll("[data-unit]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.unit === u)));
+      page.querySelectorAll("td[data-cm]").forEach((td) => {
+        td.textContent = u === "cm" ? td.dataset.cm : td.dataset.cm.replace(/\d+(?:\.\d+)?/g, (n) => String(Math.round((parseFloat(n) / 2.54) * 10) / 10));
+      });
+    }));
 
     function bindHearts() {
       page.querySelectorAll("[data-save]").forEach((btn) => {
