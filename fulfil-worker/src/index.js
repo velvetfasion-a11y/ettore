@@ -8,12 +8,24 @@ import MAP from "./printify-map.json";
 import { sendAlert } from "../../mail-worker/src/alerts.js";
 
 const CANON_SLUGS = Object.keys(MAP.products); // before the retired aliases below are added
-// Retired slugs (orders placed before the rename) resolve to the current entry.
-for (const [oldSlug, newSlug] of [
+// Retired slugs (orders placed before the rename) resolve to the current slug. Same list as app.js.
+const RETIRED_SLUGS = Object.fromEntries([
   ["mono" + "gram" + "-cap", "cortina-beanie"],
+  ["mono" + "gram" + "-zip-jacket-desert-dust", "verona-zip-jacket-desert-dust"],
+  ["mono" + "gram" + "-quarter-zip-desert-dust", "como-quarter-zip-desert-dust"],
+  ["mono" + "gram" + "-crewneck-natural-raw", "amalfi-crewneck-natural-raw"],
+  ["mono" + "gram" + "-hoodie-natural-raw", "milano-hoodie-natural-raw"],
+  ["mono" + "gram" + "-crewneck-latte", "amalfi-crewneck-latte"],
+  ["mono" + "gram" + "-hoodie-latte", "milano-hoodie-latte"],
   ["mono" + "gram" + "-crewneck-desert-dust", "amalfi-crewneck-desert-dust"],
+  ["mono" + "gram" + "-hoodie-desert-dust", "milano-hoodie-desert-dust"],
+  ["mono" + "gram" + "-crewneck-heritage-brown", "amalfi-crewneck-heritage-brown"],
+  ["mono" + "gram" + "-hoodie-heritage-brown", "milano-hoodie-heritage-brown"],
   ["mono" + "gram" + "-cap-ivory", "lucca-cap-ivory"],
-]) if (MAP.products[newSlug] && !MAP.products[oldSlug]) MAP.products[oldSlug] = MAP.products[newSlug];
+]);
+const canonicalSlug = (s) => RETIRED_SLUGS[s] || s;
+// Printify pieces: the retired slug also finds the current entry in the map.
+for (const [oldSlug, newSlug] of Object.entries(RETIRED_SLUGS)) if (MAP.products[newSlug] && !MAP.products[oldSlug]) MAP.products[oldSlug] = MAP.products[newSlug];
 
 const PRINTIFY = "https://api.printify.com/v1";
 const SIZES = ["XS", "S", "M", "L", "XL", "2XL", "3XL", "One size"];
@@ -49,23 +61,35 @@ const normSize = (s) => {
   const u = x.toUpperCase().replace(/^XXL$/, "2XL").replace(/^XXXL$/, "3XL");
   return SIZES.includes(u) ? u : x;
 };
+const refParts = (s) => {
+  const m = String(s.client_reference_id || "").match(/^(.+)_([A-Za-z0-9]+)$/);
+  return m ? { slug: m[1], size: m[2] === "one" || m[2] === "Onesize" ? "One size" : m[2] } : null;
+};
+const customFieldSize = (s) => {
+  const custom = (s.custom_fields || []).find((f) => /size/i.test(f.key || "") || /size/i.test(f.label?.custom || ""));
+  return custom?.dropdown?.value || custom?.text?.value || "";
+};
 export function itemsFromSession(s) {
   const md = s.metadata || {};
+  const canon = (items) => items.map((it) => ({ ...it, slug: canonicalSlug(it.slug) }));
   // 1) future multi-item bag: metadata.items = JSON [{slug,size,qty}]
   if (md.items) {
     try {
       const arr = JSON.parse(md.items);
-      if (Array.isArray(arr) && arr.length) return arr.map((x) => ({ slug: String(x.slug), size: normSize(x.size), quantity: Math.max(1, Number(x.qty || x.quantity || 1)) }));
+      if (Array.isArray(arr) && arr.length) return canon(arr.map((x) => ({ slug: String(x.slug), size: normSize(x.size), quantity: Math.max(1, Number(x.qty || x.quantity || 1)) })));
     } catch { /* fall through */ }
   }
-  // 2) current embedded checkout: metadata.slug + metadata.size
-  if (md.slug) return [{ slug: md.slug, size: normSize(md.size), quantity: 1 }];
-  // 3) payment-link fallback: client_reference_id = "<slug>_<size>", size may also be a custom field
-  const ref = s.client_reference_id || "";
-  const m = ref.match(/^(.+)_([A-Za-z0-9]+)$/);
-  const custom = (s.custom_fields || []).find((f) => /size/i.test(f.key || "") || /size/i.test(f.label?.custom || ""));
-  const customSize = custom?.dropdown?.value || custom?.text?.value || "";
-  if (m) return [{ slug: m[1], size: normSize(customSize || (m[2] === "one" || m[2] === "Onesize" ? "One size" : m[2])), quantity: 1 }];
+  // 2) single piece: metadata.slug (+ metadata.size). Payment links copy their own metadata (slug, no size)
+  //    onto the session, so when metadata.size is missing the size comes from client_reference_id
+  //    ("<slug>_<size>", written by the site) or from the "Size" custom field; only then "One size".
+  if (md.slug) {
+    const ref = refParts(s);
+    const size = md.size || (ref && ref.size) || customFieldSize(s) || "";
+    return canon([{ slug: md.slug, size: normSize(size), quantity: 1 }]);
+  }
+  // 3) payment-link fallback without metadata: client_reference_id = "<slug>_<size>", size may also be a custom field
+  const ref = refParts(s);
+  if (ref) return canon([{ slug: ref.slug, size: normSize(customFieldSize(s) || ref.size), quantity: 1 }]);
   return [];
 }
 export function addressFromSession(s) {
@@ -272,6 +296,8 @@ export default {
       const allowProduction = productionAllowed(env, event);
       const out = await fulfil(env, session, { dryRun: env.DRY_RUN === "true", allowProduction });
       if (out.unmapped.length) await alert(env, `paid order needs manual ordering (not on Printify) ${session.id}`, out.unmapped);
+      // A paid session whose piece could not be read at all must never pass unnoticed: it needs ordering by hand.
+      if (!out.items.length) await alert(env, `paid order has no readable item, order it by hand ${session.id}`, { payment_link: session.payment_link || null, client_reference_id: session.client_reference_id || null, metadata: session.metadata || {} });
       const stock = await liveStock(env, { fresh: true }).catch(() => null);
       const unavailable = stock
         ? out.items.filter((it) => (stock.products[MAP.products[it.slug] ? CANON_SLUGS.find((s) => MAP.products[s] === MAP.products[it.slug]) : it.slug] || []).includes(it.size))
