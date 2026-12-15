@@ -36,6 +36,22 @@ const CATALOG = {
   "sorrento-tee-natural-raw": { price: "price_1UmnG7Pc80AOEZ95k7PzzWqo", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sorrento Tee 1390 kr, no XS on Printify
   "sorrento-tee-black": { price: "price_1UmnGBPc80AOEZ955WErOxWG", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sorrento Tee 1390 kr, no XS on Printify
   "bormio-cap-dark-brown": { price: "price_1UmnGFPc80AOEZ95u6TecLFU", sizes: null }, // Bormio Corduroy Cap 890 kr
+  "taormina-boxy-tee-sand": { price: "price_1UmzYhPc80AOEZ953Qwq6m5M", sizes: ["S", "M", "L", "XL", "2XL"] }, // Taormina Boxy Tee 1290 kr
+  "taormina-boxy-tee-black": { price: "price_1UmzYlPc80AOEZ952If5szVk", sizes: ["S", "M", "L", "XL", "2XL"] }, // Taormina Boxy Tee 1290 kr
+  "varenna-long-sleeve-natural-raw": { price: "price_1UmzYpPc80AOEZ95fLTd6HUR", sizes: ["S", "M", "L", "XL", "2XL"] }, // Varenna Long Sleeve Tee 1590 kr
+  "varenna-long-sleeve-navy": { price: "price_1UmzYvPc80AOEZ95KHHvgivP", sizes: ["S", "M", "L", "XL", "2XL"] }, // Varenna Long Sleeve Tee 1590 kr
+  "varenna-long-sleeve-black": { price: "price_1UmzZ0Pc80AOEZ95aQsYGxK0", sizes: ["S", "M", "L", "XL", "2XL"] }, // Varenna Long Sleeve Tee 1590 kr
+  "cervinia-hoodie-washed-black": { price: "price_1UmzZ4Pc80AOEZ95ll16XQTj", sizes: ["S", "M", "L", "XL", "2XL"] }, // Cervinia Hoodie 2290 kr
+  "sestriere-sweatpant-black": { price: "price_1UmzZ8Pc80AOEZ95NyPpCuQc", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sestriere Sweatpant 1690 kr
+  "sestriere-sweatpant-grey-melange": { price: "price_1UmzZEPc80AOEZ95WT5jTJiJ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sestriere Sweatpant 1690 kr
+  "sestriere-sweatpant-navy": { price: "price_1UmzZKPc80AOEZ95RDt1cNJn", sizes: ["S", "M", "L", "XL", "2XL"] }, // Sestriere Sweatpant 1690 kr
+  "asolo-quarter-zip-black": { price: "price_1UmzZPPc80AOEZ9525Ufbhye", sizes: ["M", "L", "XL"] }, // Asolo Quarter-Zip 1590 kr
+  "asolo-quarter-zip-grey-melange": { price: "price_1UmzZVPc80AOEZ95EVrR5Vq7", sizes: ["S", "M", "L", "XL", "2XL"] }, // Asolo Quarter-Zip 1590 kr
+  "stresa-cap-oyster": { price: "price_1UmzZaPc80AOEZ95pye9X8wO", sizes: null }, // Stresa Cap 790 kr
+  "stresa-cap-black": { price: "price_1UmzZhPc80AOEZ95T664aReF", sizes: null }, // Stresa Cap 790 kr
+  "ischia-bucket-hat-bone": { price: "price_1UmzZlPc80AOEZ95IqWvnSip", sizes: null }, // Ischia Bucket Hat 890 kr
+  "ischia-bucket-hat-black": { price: "price_1UmzZtPc80AOEZ95G85Hrd0w", sizes: null }, // Ischia Bucket Hat 890 kr
+  "ischia-bucket-hat-walnut": { price: "price_1UmzZyPc80AOEZ953ZORlHKk", sizes: null }, // Ischia Bucket Hat 890 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

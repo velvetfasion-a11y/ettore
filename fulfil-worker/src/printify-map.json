@@ -357,6 +357,572 @@
           "cost_cents": 1857
         }
       }
+    },
+    "taormina-boxy-tee-sand": {
+      "supplier": "printify",
+      "product_id": "6b20bcf0a3ae7a858f00754c",
+      "printify_title": "ETTORE Taormina Boxy Tee",
+      "blueprint_id": 1612,
+      "print_provider_id": 26,
+      "note": "Taormina Boxy Tee Sand = Printify ETTORE Taormina Boxy Tee (Sand)",
+      "sizes": {
+        "S": {
+          "variant_id": 112446,
+          "variant_title": "Sand / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "M": {
+          "variant_id": 112451,
+          "variant_title": "Sand / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "L": {
+          "variant_id": 112456,
+          "variant_title": "Sand / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "XL": {
+          "variant_id": 112461,
+          "variant_title": "Sand / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "2XL": {
+          "variant_id": 112466,
+          "variant_title": "Sand / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        }
+      }
+    },
+    "taormina-boxy-tee-black": {
+      "supplier": "printify",
+      "product_id": "6b20bcf0a3ae7a858f00754c",
+      "printify_title": "ETTORE Taormina Boxy Tee",
+      "blueprint_id": 1612,
+      "print_provider_id": 26,
+      "note": "Taormina Boxy Tee Black = Printify ETTORE Taormina Boxy Tee (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 112444,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "M": {
+          "variant_id": 112449,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "L": {
+          "variant_id": 112454,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "XL": {
+          "variant_id": 112459,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        },
+        "2XL": {
+          "variant_id": 112464,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2466
+        }
+      }
+    },
+    "varenna-long-sleeve-natural-raw": {
+      "supplier": "printify",
+      "product_id": "6b21749be59646895d0c46af",
+      "printify_title": "ETTORE Varenna Long Sleeve Tee",
+      "blueprint_id": 3170,
+      "print_provider_id": 217,
+      "note": "Varenna Long Sleeve Tee Natural Raw = Printify ETTORE Varenna Long Sleeve Tee (Natural Raw)",
+      "sizes": {
+        "S": {
+          "variant_id": 181887,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "M": {
+          "variant_id": 181928,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "L": {
+          "variant_id": 182031,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "XL": {
+          "variant_id": 182081,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "2XL": {
+          "variant_id": 182167,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3717
+        }
+      }
+    },
+    "varenna-long-sleeve-navy": {
+      "supplier": "printify",
+      "product_id": "6b21749be59646895d0c46af",
+      "printify_title": "ETTORE Varenna Long Sleeve Tee",
+      "blueprint_id": 3170,
+      "print_provider_id": 217,
+      "note": "Varenna Long Sleeve Tee Navy = Printify ETTORE Varenna Long Sleeve Tee (French Navy)",
+      "sizes": {
+        "S": {
+          "variant_id": 181878,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "M": {
+          "variant_id": 181935,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "L": {
+          "variant_id": 182013,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "XL": {
+          "variant_id": 182098,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "2XL": {
+          "variant_id": 182136,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3717
+        }
+      }
+    },
+    "varenna-long-sleeve-black": {
+      "supplier": "printify",
+      "product_id": "6b21749be59646895d0c46af",
+      "printify_title": "ETTORE Varenna Long Sleeve Tee",
+      "blueprint_id": 3170,
+      "print_provider_id": 217,
+      "note": "Varenna Long Sleeve Tee Black = Printify ETTORE Varenna Long Sleeve Tee (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 181873,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "M": {
+          "variant_id": 181941,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "L": {
+          "variant_id": 182006,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "XL": {
+          "variant_id": 182103,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3331
+        },
+        "2XL": {
+          "variant_id": 182145,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3717
+        }
+      }
+    },
+    "cervinia-hoodie-washed-black": {
+      "supplier": "printify",
+      "product_id": "6b2174a8e59646895d0c46c7",
+      "printify_title": "ETTORE Cervinia Pigment-Dyed Hoodie",
+      "blueprint_id": 1908,
+      "print_provider_id": 410,
+      "note": "Cervinia Hoodie Washed Black = Printify ETTORE Cervinia Pigment-Dyed Hoodie (Pigment Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 119265,
+          "variant_title": "Pigment Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4906
+        },
+        "M": {
+          "variant_id": 119271,
+          "variant_title": "Pigment Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4906
+        },
+        "L": {
+          "variant_id": 119277,
+          "variant_title": "Pigment Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4906
+        },
+        "XL": {
+          "variant_id": 119283,
+          "variant_title": "Pigment Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4906
+        },
+        "2XL": {
+          "variant_id": 119289,
+          "variant_title": "Pigment Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5092
+        }
+      }
+    },
+    "sestriere-sweatpant-black": {
+      "supplier": "printify",
+      "product_id": "6b2174acf45ab3f8cd07b526",
+      "printify_title": "ETTORE Sestriere Sweatpant",
+      "blueprint_id": 1731,
+      "print_provider_id": 410,
+      "note": "Sestriere Sweatpant Black = Printify ETTORE Sestriere Sweatpant (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 118384,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "M": {
+          "variant_id": 118394,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "L": {
+          "variant_id": 118404,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "XL": {
+          "variant_id": 118414,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "2XL": {
+          "variant_id": 118424,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3411
+        }
+      }
+    },
+    "sestriere-sweatpant-grey-melange": {
+      "supplier": "printify",
+      "product_id": "6b2174acf45ab3f8cd07b526",
+      "printify_title": "ETTORE Sestriere Sweatpant",
+      "blueprint_id": 1731,
+      "print_provider_id": 410,
+      "note": "Sestriere Sweatpant Grey Melange = Printify ETTORE Sestriere Sweatpant (Carbon Grey)",
+      "sizes": {
+        "S": {
+          "variant_id": 118385,
+          "variant_title": "Carbon Grey / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "M": {
+          "variant_id": 118395,
+          "variant_title": "Carbon Grey / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "L": {
+          "variant_id": 118405,
+          "variant_title": "Carbon Grey / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "XL": {
+          "variant_id": 118415,
+          "variant_title": "Carbon Grey / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "2XL": {
+          "variant_id": 118425,
+          "variant_title": "Carbon Grey / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3411
+        }
+      }
+    },
+    "sestriere-sweatpant-navy": {
+      "supplier": "printify",
+      "product_id": "6b2174acf45ab3f8cd07b526",
+      "printify_title": "ETTORE Sestriere Sweatpant",
+      "blueprint_id": 1731,
+      "print_provider_id": 410,
+      "note": "Sestriere Sweatpant Navy = Printify ETTORE Sestriere Sweatpant (Navy Blazer)",
+      "sizes": {
+        "S": {
+          "variant_id": 118391,
+          "variant_title": "Navy Blazer / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "M": {
+          "variant_id": 118401,
+          "variant_title": "Navy Blazer / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "L": {
+          "variant_id": 118411,
+          "variant_title": "Navy Blazer / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "XL": {
+          "variant_id": 118421,
+          "variant_title": "Navy Blazer / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3228
+        },
+        "2XL": {
+          "variant_id": 118431,
+          "variant_title": "Navy Blazer / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3411
+        }
+      }
+    },
+    "asolo-quarter-zip-black": {
+      "supplier": "printify",
+      "product_id": "6b2174b10ca1f5e386091779",
+      "printify_title": "ETTORE Asolo Fleece Quarter-Zip",
+      "blueprint_id": 1754,
+      "print_provider_id": 410,
+      "note": "Asolo Quarter-Zip Black = Printify ETTORE Asolo Fleece Quarter-Zip (Black)",
+      "sizes": {
+        "M": {
+          "variant_id": 118979,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "L": {
+          "variant_id": 118977,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "XL": {
+          "variant_id": 118983,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        }
+      }
+    },
+    "asolo-quarter-zip-grey-melange": {
+      "supplier": "printify",
+      "product_id": "6b2174b10ca1f5e386091779",
+      "printify_title": "ETTORE Asolo Fleece Quarter-Zip",
+      "blueprint_id": 1754,
+      "print_provider_id": 410,
+      "note": "Asolo Quarter-Zip Grey Melange = Printify ETTORE Asolo Fleece Quarter-Zip (Carbon Grey)",
+      "sizes": {
+        "S": {
+          "variant_id": 118982,
+          "variant_title": "S / Carbon Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "M": {
+          "variant_id": 118980,
+          "variant_title": "M / Carbon Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "L": {
+          "variant_id": 118978,
+          "variant_title": "L / Carbon Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "XL": {
+          "variant_id": 118984,
+          "variant_title": "XL / Carbon Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2586
+        },
+        "2XL": {
+          "variant_id": 118974,
+          "variant_title": "2XL / Carbon Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2771
+        }
+      }
+    },
+    "stresa-cap-oyster": {
+      "supplier": "printify",
+      "product_id": "6b20bcf8f78814ddfa0d6257",
+      "printify_title": "ETTORE Stresa Cap",
+      "blueprint_id": 1741,
+      "print_provider_id": 410,
+      "note": "Stresa Cap Oyster = Printify ETTORE Stresa Cap (Oyster)",
+      "sizes": {
+        "One size": {
+          "variant_id": 118694,
+          "variant_title": "Oyster / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1914
+        }
+      }
+    },
+    "stresa-cap-black": {
+      "supplier": "printify",
+      "product_id": "6b20bcf8f78814ddfa0d6257",
+      "printify_title": "ETTORE Stresa Cap",
+      "blueprint_id": 1741,
+      "print_provider_id": 410,
+      "note": "Stresa Cap Black = Printify ETTORE Stresa Cap (Black)",
+      "sizes": {
+        "One size": {
+          "variant_id": 118690,
+          "variant_title": "Black / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1914
+        }
+      }
+    },
+    "ischia-bucket-hat-bone": {
+      "supplier": "printify",
+      "product_id": "6b2174afdb36b107b607ae75",
+      "printify_title": "ETTORE Ischia Bucket Hat",
+      "blueprint_id": 1698,
+      "print_provider_id": 217,
+      "note": "Ischia Bucket Hat Bone = Printify ETTORE Ischia Bucket Hat (Bone)",
+      "sizes": {
+        "One size": {
+          "variant_id": 116655,
+          "variant_title": "One size / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2108
+        }
+      }
+    },
+    "ischia-bucket-hat-black": {
+      "supplier": "printify",
+      "product_id": "6b2174afdb36b107b607ae75",
+      "printify_title": "ETTORE Ischia Bucket Hat",
+      "blueprint_id": 1698,
+      "print_provider_id": 217,
+      "note": "Ischia Bucket Hat Black = Printify ETTORE Ischia Bucket Hat (Black)",
+      "sizes": {
+        "One size": {
+          "variant_id": 116654,
+          "variant_title": "One size / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2108
+        }
+      }
+    },
+    "ischia-bucket-hat-walnut": {
+      "supplier": "printify",
+      "product_id": "6b2174afdb36b107b607ae75",
+      "printify_title": "ETTORE Ischia Bucket Hat",
+      "blueprint_id": 1698,
+      "print_provider_id": 217,
+      "note": "Ischia Bucket Hat Walnut = Printify ETTORE Ischia Bucket Hat (Walnut)",
+      "sizes": {
+        "One size": {
+          "variant_id": 116663,
+          "variant_title": "One size / Walnut",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2108
+        }
+      }
     }
   }
 }

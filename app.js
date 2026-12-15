@@ -178,6 +178,7 @@
     Brown: "#4A3226", Cocoa: "#4A3226", "Desert Dust": "#CABEAE",
     "Natural Raw": "#EFE8D8", Latte: "#D7A97C", "Heritage Brown": "#9A5440", Espresso: "#5A4C49",
     Coffee: "#5B4636", Black: "#1E1B19", "Dark Brown": "#5A3A2C", Ivory: "#F3EBD6", Natural: "#EDE4D0",
+    Sand: "#E6DCC0", Oyster: "#CFC3AA", Navy: "#243246", "Grey Melange": "#B4B2B0", Walnut: "#5E4A38", Bone: "#DDD4C6", "Washed Black": "#4A4743",
   };
   let DATA = null;
 

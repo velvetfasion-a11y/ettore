@@ -33,7 +33,7 @@ const matches = (p, a) => a === "all" || p.audience === a || p.audience === "all
 const OG_DEFAULT = { url: abs("assets/brand/og.jpg"), w: 1200, h: 630, alt: "ETTORE: quiet luxury essentials" };
 // first candidate that fits a snippet-friendly length (no mid-sentence ellipsis)
 const fit = (...c) => { const t = c.map((x) => x.replace(/\s+/g, " ").trim()); return t.find((x) => x.length <= 158) || clip(t[t.length - 1]); };
-const TYPES = [[/polo/i, "Organic Cotton Polo"], [/quarter-zip/i, "Quarter-Zip Pullover"], [/sweatpant/i, "Organic Cotton Sweatpants"], [/beanie/i, "Rib-Knit Beanie"], [/tee/i, "Organic Cotton T-Shirt"], [/zip jacket/i, "Zip Jacket"], [/crewneck/i, "Crewneck Sweatshirt"], [/hoodie/i, "Organic Cotton Hoodie"], [/tote/i, "Organic Cotton Tote Bag"]];
+const TYPES = [[/sestriere/i, "Fleece Sweatpants"], [/taormina/i, "Heavyweight Cotton T-Shirt"], [/varenna/i, "Organic Cotton Long Sleeve T-Shirt"], [/cervinia/i, "Pigment-Dyed Hoodie"], [/ischia/i, "Cotton Bucket Hat"], [/stresa/i, "Organic Cotton Cap"], [/polo/i, "Organic Cotton Polo"], [/quarter-zip/i, "Quarter-Zip Pullover"], [/sweatpant/i, "Organic Cotton Sweatpants"], [/beanie/i, "Rib-Knit Beanie"], [/tee/i, "Organic Cotton T-Shirt"], [/zip jacket/i, "Zip Jacket"], [/crewneck/i, "Crewneck Sweatshirt"], [/hoodie/i, "Organic Cotton Hoodie"], [/tote/i, "Organic Cotton Tote Bag"]];
 const typeFor = (p) => (TYPES.find(([re]) => re.test(p.name)) || [, ""])[1];
 const EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"];
 const crumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
@@ -327,8 +327,8 @@ const feedTitle = (p, one, size) => {
   else if (/Tote$/.test(n)) n += " Bag";
   return "ETTORE " + n + ", " + p.colour + (one ? "" : ", " + size);
 };
-const feedKind = (p) => /hoodie/i.test(p.name) ? "hoodie" : /crewneck/i.test(p.name) ? "crewneck" : /tee/i.test(p.name) ? "tee" : /polo/i.test(p.name) ? "polo" : /quarter-zip/i.test(p.name) ? "quarter-zip" : /zip jacket/i.test(p.name) ? "zip-jacket" : /sweatpant/i.test(p.name) ? "sweatpants" : /beanie/i.test(p.name) ? "beanie" : /cap/i.test(p.name) ? "cap" : /tote/i.test(p.name) ? "tote" : "other";
-const feedMaterial = (p) => { const d = (p.details || []).join(" "); return /organic cotton/i.test(d) ? "Organic cotton" : /corduroy/i.test(d) ? "Cotton corduroy" : /acrylic/i.test(d) ? "Acrylic" : /fleece/i.test(d) ? "Cotton fleece" : ""; };
+const feedKind = (p) => /hoodie/i.test(p.name) ? "hoodie" : /crewneck/i.test(p.name) ? "crewneck" : /tee/i.test(p.name) ? "tee" : /polo/i.test(p.name) ? "polo" : /quarter-zip/i.test(p.name) ? "quarter-zip" : /zip jacket/i.test(p.name) ? "zip-jacket" : /sweatpant/i.test(p.name) ? "sweatpants" : /beanie/i.test(p.name) ? "beanie" : /bucket hat/i.test(p.name) ? "bucket-hat" : /cap/i.test(p.name) ? "cap" : /tote/i.test(p.name) ? "tote" : "other";
+const feedMaterial = (p) => { const d = (p.details || []).join(" "); return /organic cotton/i.test(d) ? "Organic cotton" : /corduroy/i.test(d) ? "Cotton corduroy" : /acrylic/i.test(d) ? "Acrylic" : /fleece/i.test(d) ? "Cotton fleece" : /cotton/i.test(d) ? "Cotton" : ""; };
 const band = (n) => n < 1000 ? "under-1000" : n < 2000 ? "1000-1999" : "2000-plus";
 // Feed-only white-background versions of supplied photos whose own background is cream (the site keeps the original).
 const FEED_IMAGE = { "verona-zip-jacket-desert-dust": "assets/products/feed/verona-zip-jacket-desert-dust-white.jpg" };

@@ -301,6 +301,231 @@
       "chart": "capba703"
     },
     {
+      "slug": "stresa-cap-oyster",
+      "name": "Stresa Cap",
+      "colour": "Oyster",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcf8f78814ddfa0d6257",
+      "base_garment": "Econscious organic baseball cap (EC7000)",
+      "decoration": "Embroidered ETTORE logo, centre front",
+      "description": "A soft, unstructured six-panel cap in heavy organic cotton twill, low in profile and easy to wear in. In oyster.",
+      "summary": "A soft, unstructured six-panel cap in heavy organic cotton twill, low in profile and easy to wear in. In oyster.",
+      "images": [
+        "assets/products/studio/stresa-cap-oyster-front.jpg?v=rg1",
+        "assets/products/studio/stresa-cap-oyster-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/stresa-cap-oyster-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/stresa-cap-oyster-back-sm.jpg?v=rg1",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% organic cotton twill, 271 g/m²",
+        "Unstructured six-panel crown with a low profile",
+        "Self-fabric strap with a brass-coloured slider",
+        "The ETTORE logo, embroidered at the front",
+        "One size, for a head circumference of about 52–60 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E00l7JZ3C3eif1d78Zq0A",
+      "chart": "capec7000",
+      "image_alts": [
+        "Stresa Cap in Oyster, front view on white",
+        "Stresa Cap in Oyster, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+    },
+    {
+      "slug": "stresa-cap-black",
+      "name": "Stresa Cap",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcf8f78814ddfa0d6257",
+      "base_garment": "Econscious organic baseball cap (EC7000)",
+      "decoration": "Embroidered ETTORE logo, centre front",
+      "description": "A soft, unstructured six-panel cap in heavy organic cotton twill, low in profile and easy to wear in. In black.",
+      "summary": "A soft, unstructured six-panel cap in heavy organic cotton twill, low in profile and easy to wear in. In black.",
+      "images": [
+        "assets/products/studio/stresa-cap-black-front.jpg?v=rg1",
+        "assets/products/studio/stresa-cap-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/stresa-cap-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/stresa-cap-black-back-sm.jpg?v=rg1",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% organic cotton twill, 271 g/m²",
+        "Unstructured six-panel crown with a low profile",
+        "Self-fabric strap with a brass-coloured slider",
+        "The ETTORE logo, embroidered at the front",
+        "One size, for a head circumference of about 52–60 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRmdRb6FV1tVb634pj8Zq0B",
+      "chart": "capec7000",
+      "image_alts": [
+        "Stresa Cap in Black, front view on white",
+        "Stresa Cap in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+    },
+    {
+      "slug": "ischia-bucket-hat-bone",
+      "name": "Ischia Bucket Hat",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174afdb36b107b607ae75",
+      "base_garment": "AS Colour bucket hat (AS1117)",
+      "decoration": "Printed brown ETTORE logo, centre front",
+      "description": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In bone.",
+      "summary": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In bone.",
+      "images": [
+        "assets/products/studio/ischia-bucket-hat-bone-front.jpg?v=rg1",
+        "assets/products/studio/ischia-bucket-hat-bone-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/ischia-bucket-hat-bone-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/ischia-bucket-hat-bone-back-sm.jpg?v=rg1",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton, light-to-mid weight",
+        "Reinforced brim with stitching, about 5 cm",
+        "Side eyelets for airflow",
+        "A small brown ETTORE logo, printed at the front",
+        "One size, circumference about 61 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gM5kF1lB2xZ2zx0938Zq0C",
+      "chart": "bucket1117",
+      "image_alts": [
+        "Ischia Bucket Hat in Bone, front view on white",
+        "Ischia Bucket Hat in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+    },
+    {
+      "slug": "ischia-bucket-hat-black",
+      "name": "Ischia Bucket Hat",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174afdb36b107b607ae75",
+      "base_garment": "AS Colour bucket hat (AS1117)",
+      "decoration": "Printed cream ETTORE logo, centre front",
+      "description": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In black.",
+      "summary": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In black.",
+      "images": [
+        "assets/products/studio/ischia-bucket-hat-black-front.jpg?v=rg1",
+        "assets/products/studio/ischia-bucket-hat-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/ischia-bucket-hat-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/ischia-bucket-hat-black-back-sm.jpg?v=rg1",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton, light-to-mid weight",
+        "Reinforced brim with stitching, about 5 cm",
+        "Side eyelets for airflow",
+        "A small cream ETTORE logo, printed at the front",
+        "One size, circumference about 61 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gM8wR8O31tV4HFdZT8Zq0D",
+      "chart": "bucket1117",
+      "image_alts": [
+        "Ischia Bucket Hat in Black, front view on white",
+        "Ischia Bucket Hat in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+    },
+    {
+      "slug": "ischia-bucket-hat-walnut",
+      "name": "Ischia Bucket Hat",
+      "colour": "Walnut",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174afdb36b107b607ae75",
+      "base_garment": "AS Colour bucket hat (AS1117)",
+      "decoration": "Printed cream ETTORE logo, centre front",
+      "description": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In walnut brown.",
+      "summary": "A soft bucket hat in light-to-mid weight cotton, with a rounded crown and a reinforced, stitched brim. In walnut brown.",
+      "images": [
+        "assets/products/studio/ischia-bucket-hat-walnut-front.jpg?v=rg1",
+        "assets/products/studio/ischia-bucket-hat-walnut-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/ischia-bucket-hat-walnut-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/ischia-bucket-hat-walnut-back-sm.jpg?v=rg1",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton, light-to-mid weight",
+        "Reinforced brim with stitching, about 5 cm",
+        "Side eyelets for airflow",
+        "A small cream ETTORE logo, printed at the front",
+        "One size, circumference about 61 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFa00lc0fegHa1Z2hb8Zq0E",
+      "chart": "bucket1117",
+      "image_alts": [
+        "Ischia Bucket Hat in Walnut, front view on white",
+        "Ischia Bucket Hat in Walnut, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+    },
+    {
       "slug": "wordmark-tee-latte",
       "name": "Positano Tee",
       "colour": "Latte",
@@ -573,6 +798,257 @@
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
     },
     {
+      "slug": "taormina-boxy-tee-sand",
+      "name": "Taormina Boxy Tee",
+      "colour": "Sand",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcf0a3ae7a858f00754c",
+      "base_garment": "Build Your Brand Ultra Heavy Cotton Box Tee (BY163)",
+      "decoration": "Printed brown ETTORE logo, left chest",
+      "description": "A boxy tee in dense, heavyweight cotton jersey, with dropped shoulders and a short, square cut that holds its shape. In sand, and clean on the back.",
+      "summary": "A boxy tee in dense, heavyweight cotton jersey, with dropped shoulders and a short, square cut that holds its shape. In sand, and clean on the back.",
+      "images": [
+        "assets/products/studio/taormina-boxy-tee-sand-front.jpg?v=rg1",
+        "assets/products/studio/taormina-boxy-tee-sand-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/taormina-boxy-tee-sand-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/taormina-boxy-tee-sand-back-sm.jpg?v=rg1",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton jersey, 300 g/m²",
+        "Boxy, oversized fit with dropped shoulders",
+        "Classic ribbed crew neck",
+        "A small brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cIbJ31lB7Sjfmj3lf8Zq0p",
+      "chart": "by163",
+      "fit": "Boxy, oversized fit.",
+      "image_alts": [
+        "Taormina Boxy Tee in Sand, front view on white",
+        "Taormina Boxy Tee in Sand, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "taormina-boxy-tee-black",
+      "name": "Taormina Boxy Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b20bcf0a3ae7a858f00754c",
+      "base_garment": "Build Your Brand Ultra Heavy Cotton Box Tee (BY163)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A boxy tee in dense, heavyweight cotton jersey, with dropped shoulders and a short, square cut that holds its shape. In black, and clean on the back.",
+      "summary": "A boxy tee in dense, heavyweight cotton jersey, with dropped shoulders and a short, square cut that holds its shape. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/taormina-boxy-tee-black-front.jpg?v=rg1",
+        "assets/products/studio/taormina-boxy-tee-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/taormina-boxy-tee-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/taormina-boxy-tee-black-back-sm.jpg?v=rg1",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton jersey, 300 g/m²",
+        "Boxy, oversized fit with dropped shoulders",
+        "Classic ribbed crew neck",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x2dRb2pF0pRa1ZcVP8Zq0q",
+      "chart": "by163",
+      "fit": "Boxy, oversized fit.",
+      "image_alts": [
+        "Taormina Boxy Tee in Black, front view on white",
+        "Taormina Boxy Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "varenna-long-sleeve-natural-raw",
+      "name": "Varenna Long Sleeve Tee",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b21749be59646895d0c46af",
+      "base_garment": "Stanley/Stella Freestyler heavyweight long sleeve tee (SXU023)",
+      "decoration": "Printed brown ETTORE logo, left chest",
+      "description": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In natural raw, and clean on the back.",
+      "summary": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In natural raw, and clean on the back.",
+      "images": [
+        "assets/products/studio/varenna-long-sleeve-natural-raw-front.jpg?v=rg1",
+        "assets/products/studio/varenna-long-sleeve-natural-raw-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/varenna-long-sleeve-natural-raw-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/varenna-long-sleeve-natural-raw-back-sm.jpg?v=rg1",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton heavyweight jersey, 240 g/m²",
+        "Minimally processed carded fibres, so a slightly textured surface is part of the fabric",
+        "Relaxed fit with 1×1 rib cuffs",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU7sNe8ndcD7TR9JD8Zq0r",
+      "chart": "sxu023",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Varenna Long Sleeve Tee in Natural Raw, front view on white",
+        "Varenna Long Sleeve Tee in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "varenna-long-sleeve-navy",
+      "name": "Varenna Long Sleeve Tee",
+      "colour": "Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b21749be59646895d0c46af",
+      "base_garment": "Stanley/Stella Freestyler heavyweight long sleeve tee (SXU023)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In navy, and clean on the back.",
+      "summary": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In navy, and clean on the back.",
+      "images": [
+        "assets/products/studio/varenna-long-sleeve-navy-front.jpg?v=rg1",
+        "assets/products/studio/varenna-long-sleeve-navy-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/varenna-long-sleeve-navy-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/varenna-long-sleeve-navy-back-sm.jpg?v=rg1",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton heavyweight jersey, 240 g/m²",
+        "Relaxed fit with 1×1 rib cuffs",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFacN7c0f0pRdebcVP8Zq0s",
+      "chart": "sxu023",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Varenna Long Sleeve Tee in Navy, front view on white",
+        "Varenna Long Sleeve Tee in Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
+      "slug": "varenna-long-sleeve-black",
+      "name": "Varenna Long Sleeve Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b21749be59646895d0c46af",
+      "base_garment": "Stanley/Stella Freestyler heavyweight long sleeve tee (SXU023)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In black, and clean on the back.",
+      "summary": "A heavyweight long sleeve in organic cotton jersey, with a dry, substantial hand and a relaxed, easy fall. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/varenna-long-sleeve-black-front.jpg?v=rg1",
+        "assets/products/studio/varenna-long-sleeve-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/varenna-long-sleeve-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/varenna-long-sleeve-black-back-sm.jpg?v=rg1",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic cotton heavyweight jersey, 240 g/m²",
+        "Relaxed fit with 1×1 rib cuffs",
+        "1×1 rib collar and self-fabric back neck tape",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/5kQcN7fcrfkLa1Z7Bv8Zq0t",
+      "chart": "sxu023",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Varenna Long Sleeve Tee in Black, front view on white",
+        "Varenna Long Sleeve Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+    },
+    {
       "slug": "wordmark-cap-espresso",
       "name": "Siena Cap",
       "colour": "Espresso",
@@ -656,6 +1132,156 @@
         "ai-product-only"
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
+    },
+    {
+      "slug": "sestriere-sweatpant-black",
+      "name": "Sestriere Sweatpant",
+      "colour": "Black",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174acf45ab3f8cd07b526",
+      "base_garment": "Cotton Heritage fleece sweatpants (M7580)",
+      "decoration": "Embroidered cream ETTORE logo, high on the left leg",
+      "description": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In black.",
+      "summary": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In black.",
+      "images": [
+        "assets/products/studio/sestriere-sweatpant-black-front.jpg?v=rg1",
+        "assets/products/studio/sestriere-sweatpant-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/sestriere-sweatpant-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/sestriere-sweatpant-black-back-sm.jpg?v=rg1",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²",
+        "Tightly knit 3-end fleece",
+        "Ribbed waistband with flat drawstrings, cuffed legs",
+        "Two front pockets and a patch pocket at the back",
+        "A small cream ETTORE logo, embroidered high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRmdRb7JZ8Wn5LJ3lf8Zq0v",
+      "chart": "m7580",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sestriere Sweatpant in Black, front view on white",
+        "Sestriere Sweatpant in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+    },
+    {
+      "slug": "sestriere-sweatpant-grey-melange",
+      "name": "Sestriere Sweatpant",
+      "colour": "Grey Melange",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174acf45ab3f8cd07b526",
+      "base_garment": "Cotton Heritage fleece sweatpants (M7580)",
+      "decoration": "Embroidered brown ETTORE logo, high on the left leg",
+      "description": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In grey melange.",
+      "summary": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In grey melange.",
+      "images": [
+        "assets/products/studio/sestriere-sweatpant-grey-melange-front.jpg?v=rg1",
+        "assets/products/studio/sestriere-sweatpant-grey-melange-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/sestriere-sweatpant-grey-melange-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/sestriere-sweatpant-grey-melange-back-sm.jpg?v=rg1",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²",
+        "Tightly knit 3-end fleece",
+        "Ribbed waistband with flat drawstrings, cuffed legs",
+        "Two front pockets and a patch pocket at the back",
+        "A small brown ETTORE logo, embroidered high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU9AVaWbdcD7TR6xr8Zq0w",
+      "chart": "m7580",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sestriere Sweatpant in Grey Melange, front view on white",
+        "Sestriere Sweatpant in Grey Melange, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+    },
+    {
+      "slug": "sestriere-sweatpant-navy",
+      "name": "Sestriere Sweatpant",
+      "colour": "Navy",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174acf45ab3f8cd07b526",
+      "base_garment": "Cotton Heritage fleece sweatpants (M7580)",
+      "decoration": "Embroidered cream ETTORE logo, high on the left leg",
+      "description": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In navy.",
+      "summary": "A heavyweight fleece sweatpant with a dense cotton face and a soft, brushed inside, cut with cuffed legs. In navy.",
+      "images": [
+        "assets/products/studio/sestriere-sweatpant-navy-front.jpg?v=rg1",
+        "assets/products/studio/sestriere-sweatpant-navy-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/sestriere-sweatpant-navy-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/sestriere-sweatpant-navy-back-sm.jpg?v=rg1",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²",
+        "Tightly knit 3-end fleece",
+        "Ribbed waistband with flat drawstrings, cuffed legs",
+        "Two front pockets and a patch pocket at the back",
+        "A small cream ETTORE logo, embroidered high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w6oJ4xN1tV2zx2hb8Zq0x",
+      "chart": "m7580",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Sestriere Sweatpant in Navy, front view on white",
+        "Sestriere Sweatpant in Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
     },
     {
       "slug": "verona-zip-jacket-desert-dust",
@@ -753,6 +1379,106 @@
         "ai-product-only"
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
+    },
+    {
+      "slug": "asolo-quarter-zip-black",
+      "name": "Asolo Quarter-Zip",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174b10ca1f5e386091779",
+      "base_garment": "Cotton Heritage fleece quarter-zip (M2475)",
+      "decoration": "Embroidered cream ETTORE logo, left chest",
+      "description": "A soft fleece quarter-zip with a stand collar, a short matching-colour zip and a relaxed fall. In black, and clean on the back.",
+      "summary": "A soft fleece quarter-zip with a stand collar, a short matching-colour zip and a relaxed fall. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/asolo-quarter-zip-black-front.jpg?v=rg1",
+        "assets/products/studio/asolo-quarter-zip-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/asolo-quarter-zip-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/asolo-quarter-zip-black-back-sm.jpg?v=rg1",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "Cotton-faced fleece, 65% cotton, 35% polyester, 237 g/m²",
+        "Relaxed fit, side-seamed",
+        "Stand collar with a matching-colour quarter zip",
+        "Ribbed cuffs and waistband",
+        "A small cream ETTORE logo, embroidered at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gM5kF9S76Of2zx5tn8Zq0F",
+      "chart": "m2475",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Asolo Quarter-Zip in Black, front view on white",
+        "Asolo Quarter-Zip in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+    },
+    {
+      "slug": "asolo-quarter-zip-grey-melange",
+      "name": "Asolo Quarter-Zip",
+      "colour": "Grey Melange",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174b10ca1f5e386091779",
+      "base_garment": "Cotton Heritage fleece quarter-zip (M2475)",
+      "decoration": "Embroidered brown ETTORE logo, left chest",
+      "description": "A soft fleece quarter-zip with a stand collar, a short matching-colour zip and a relaxed fall. In grey melange, and clean on the back.",
+      "summary": "A soft fleece quarter-zip with a stand collar, a short matching-colour zip and a relaxed fall. In grey melange, and clean on the back.",
+      "images": [
+        "assets/products/studio/asolo-quarter-zip-grey-melange-front.jpg?v=rg1",
+        "assets/products/studio/asolo-quarter-zip-grey-melange-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/asolo-quarter-zip-grey-melange-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/asolo-quarter-zip-grey-melange-back-sm.jpg?v=rg1",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Cotton-faced fleece, 55% cotton, 45% polyester, 237 g/m²",
+        "Relaxed fit, side-seamed",
+        "Stand collar with a matching-colour quarter zip",
+        "Ribbed cuffs and waistband",
+        "A small brown ETTORE logo, embroidered at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gM00l8O33C30rp5tn8Zq0z",
+      "chart": "m2475",
+      "fit": "Relaxed fit.",
+      "image_alts": [
+        "Asolo Quarter-Zip in Grey Melange, front view on white",
+        "Asolo Quarter-Zip in Grey Melange, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -1219,6 +1945,57 @@
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo."
     },
     {
+      "slug": "cervinia-hoodie-washed-black",
+      "name": "Cervinia Hoodie",
+      "colour": "Washed Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2174a8e59646895d0c46c7",
+      "base_garment": "Independent Trading Co. pigment-dyed hooded sweatshirt (PRM4500)",
+      "decoration": "Embroidered cream ETTORE logo, left chest",
+      "description": "A heavyweight hoodie in pigment-dyed cotton fleece, washed to a soft, faded black, with a jersey-lined hood and a pouch pocket. Clean on the back.",
+      "summary": "A heavyweight hoodie in pigment-dyed cotton fleece, washed to a soft, faded black, with a jersey-lined hood and a pouch pocket. Clean on the back.",
+      "images": [
+        "assets/products/studio/cervinia-hoodie-washed-black-front.jpg?v=rg1",
+        "assets/products/studio/cervinia-hoodie-washed-black-back.jpg?v=rg1"
+      ],
+      "thumb": "assets/products/studio/cervinia-hoodie-washed-black-front-sm.jpg?v=rg1",
+      "thumb2": "assets/products/studio/cervinia-hoodie-washed-black-back-sm.jpg?v=rg1",
+      "price": 2290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% cotton, 20% polyester, with a 100% cotton face, 305 g/m²",
+        "Garment pigment-dyed, for a soft, washed colour",
+        "Jersey-lined hood with sewn eyelets and a dyed-to-match drawcord",
+        "Pouch pocket, 1×1 ribbed cuffs and hem",
+        "A small cream ETTORE logo, embroidered at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi7sN1lB2xZgqn3lf8Zq0u",
+      "chart": "prm4500",
+      "fit": "Classic fit.",
+      "image_alts": [
+        "Cervinia Hoodie in Washed Black, front view on white",
+        "Cervinia Hoodie in Washed Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "sold_out_sizes": [],
+      "care": "Wash at 30 °C, inside out, with similar colours. The pigment dye softens a little with every wash. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+    },
+    {
       "slug": "lucca-cap-ivory",
       "name": "Lucca Cap",
       "colour": "Ivory",
@@ -1592,6 +2369,186 @@
           36.8,
           17.8,
           61.6
+        ]
+      }
+    },
+    "by163": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          64,
+          73.5,
+          21
+        ],
+        "M": [
+          67,
+          75.5,
+          21.4
+        ],
+        "L": [
+          70,
+          77.5,
+          21.8
+        ],
+        "XL": [
+          73,
+          79.5,
+          22.2
+        ],
+        "2XL": [
+          76,
+          81.5,
+          22.6
+        ]
+      }
+    },
+    "sxu023": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve from centre back"
+      ],
+      "rows": {
+        "S": [
+          54.0,
+          74.0,
+          85.5
+        ],
+        "M": [
+          58.0,
+          76.2,
+          88.5
+        ],
+        "L": [
+          62.0,
+          78.0,
+          91.4
+        ],
+        "XL": [
+          67.0,
+          81.0,
+          93.2
+        ],
+        "2XL": [
+          72.0,
+          83.5,
+          95.0
+        ]
+      }
+    },
+    "prm4500": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve from centre back"
+      ],
+      "rows": {
+        "S": [
+          50.8,
+          71.1,
+          87.6
+        ],
+        "M": [
+          55.9,
+          73.7,
+          90.2
+        ],
+        "L": [
+          61.0,
+          76.2,
+          92.7
+        ],
+        "XL": [
+          66.0,
+          78.7,
+          95.2
+        ],
+        "2XL": [
+          68.6,
+          81.3,
+          97.8
+        ]
+      }
+    },
+    "m2475": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          50.8,
+          68.6
+        ],
+        "M": [
+          55.9,
+          71.1
+        ],
+        "L": [
+          61.0,
+          73.7
+        ],
+        "XL": [
+          66.0,
+          76.2
+        ],
+        "2XL": [
+          71.1,
+          78.7
+        ]
+      }
+    },
+    "m7580": {
+      "columns": [
+        "Waist",
+        "Inseam"
+      ],
+      "rows": {
+        "S": [
+          76.2,
+          73.7
+        ],
+        "M": [
+          81.3,
+          76.2
+        ],
+        "L": [
+          86.4,
+          78.7
+        ],
+        "XL": [
+          91.4,
+          81.3
+        ],
+        "2XL": [
+          96.5,
+          83.8
+        ]
+      }
+    },
+    "capec7000": {
+      "columns": [
+        "Head circumference"
+      ],
+      "rows": {
+        "One size": [
+          "52–60"
+        ]
+      }
+    },
+    "bucket1117": {
+      "columns": [
+        "Circumference",
+        "Height"
+      ],
+      "rows": {
+        "One size": [
+          61,
+          9
         ]
       }
     }
