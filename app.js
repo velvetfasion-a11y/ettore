@@ -1434,7 +1434,7 @@
         <div class="bag-bar" role="progressbar" aria-label="Progress to free shipping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
         ${FREE_SHIP_SEK ? `<div class="bag-bar-ends"><span>0</span><span>${esc(kr(FREE_SHIP_SEK))}</span></div>` : ""}
       </section>` : ""}
-      <p class="bag-reserve">${svgInfo}<span>Your items aren't reserved, checkout quickly to make sure you don't miss out.</span></p>
+      <p class="bag-reserve">${svgInfo}<span>Each piece is finished to order for you. Returns within 14 days.</span></p>
       <ul class="bag-lines">${lines.map((l, i) => lineHtml(l, i, saved)).join("")}</ul>
       ${extras.length ? `<section class="bag-extra"><h3>Add a little extra</h3><p class="bag-sub">Add one or more of these items to your order</p><div class="bag-xrow">${extras.map(extraHtml).join("")}</div></section>` : ""}
       ${bagCaps.promo ? `
