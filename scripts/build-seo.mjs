@@ -233,12 +233,12 @@ const MAIN_RE = /<main id="main" tabindex="-1">[\s\S]*?<\/main>/;
 const BASE_RE = /<base href="[^"]*">/;
 for (const re of [SEO_RE, TAIL_RE, MAIN_RE, BASE_RE]) if (!re.test(tpl)) throw new Error("index.html is missing a template marker: " + re);
 
-const ORG = { "@context": "https://schema.org", "@type": "Organization", "@id": SITE + "#organization", name: "ETTORE", legalName: LEGAL.SELLER.name, url: SITE,
+const ORG = { "@context": "https://schema.org", "@type": "Organization", "@id": SITE + "#organization", name: "ETTORE", alternateName: ["ETTORE House", "ettorehouse.com"], legalName: LEGAL.SELLER.name, url: SITE,
   logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png"), width: 256, height: 256 }, image: abs("assets/brand/og.jpg"),
   description: "ETTORE is a small Swedish label of quiet luxury essentials in organic cotton, finished to order.", email: LEGAL.SELLER.email,
   address: { "@type": "PostalAddress", addressLocality: LEGAL.SELLER.city, addressCountry: "SE" },
   contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: LEGAL.SELLER.email, availableLanguage: ["English", "Swedish"], areaServed: EU }, hasMerchantReturnPolicy: RETURN_POLICY };
-const WEBSITE = { "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "#website", name: "ETTORE", url: SITE, inLanguage: "en", publisher: { "@id": SITE + "#organization" } };
+const WEBSITE = { "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "#website", name: "ETTORE", alternateName: ["ETTORE House", "ettorehouse.com"], url: SITE, inLanguage: "en", publisher: { "@id": SITE + "#organization" } };
 const meta = (k, v, attr = "name") => "<meta " + attr + "=\"" + k + "\" content=\"" + esc(v) + "\">";
 
 function render(r, { base, canonical = true, robots, mainHtml = true } = {}) {
