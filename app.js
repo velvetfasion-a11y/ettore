@@ -309,7 +309,7 @@
       <div class="hero-grid">
         <div class="hero-copy fade">
           <img class="hero-mono" src="assets/brand/ettore-ee-mark-gold.png" alt="" width="400" height="273">
-          <div class="eyebrow">${esc(DROP.collection)}</div>
+          <div class="eyebrow">Men &amp; Women · Finished to order</div>
           <h1>The Signature<br><em>Collection</em></h1>
           <div class="rule"></div>
           <p>Quiet essentials in cream, ivory, latte and cocoa. Each piece carries the small ETTORE logo, and nothing more.</p>
