@@ -1241,3 +1241,9 @@ p.wl-consent a{white-space:nowrap}
 /* Size row: no outline on the size buttons */
 .pdp-sizes button,.pdp-sizes .size,.size{border-color:transparent!important;box-shadow:none!important}
 .pdp-sizes button[aria-pressed=true],.size[aria-pressed=true]{border-color:transparent!important;text-decoration:underline;text-underline-offset:4px}
+
+/* Error popup: the one "Something went wrong" message, above every other layer. */
+.pop.pop-err{z-index:200}
+.pop-err .pop-body{padding:48px 28px 28px}
+.pop-err .pop-body>p{margin:12px auto 24px;color:#555}
+.pop-err .pop-body h2{color:#000}

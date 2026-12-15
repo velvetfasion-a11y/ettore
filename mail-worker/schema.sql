@@ -31,3 +31,13 @@ CREATE TABLE IF NOT EXISTS withdrawals (
   created_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS withdrawals_email ON withdrawals(email, created_at);
+
+-- Site error reports and server alerts: only for rate limiting (hashed IP and message, no personal data). Rows older than a day are deleted by the cron.
+CREATE TABLE IF NOT EXISTS error_reports (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  kind TEXT,
+  ip_hash TEXT,
+  msg_hash TEXT,
+  created_at TEXT
+);
+CREATE INDEX IF NOT EXISTS error_reports_time ON error_reports(created_at);

@@ -97,7 +97,8 @@
         top();
       } catch (e) {
         b.disabled = false; b.textContent = "Confirm withdrawal";
-        showError("We could not send your withdrawal just now. Please try again, or write to hello@ettorehouse.com.");
+        if (window.ettoreError) window.ettoreError("Withdrawal form could not be sent", e);
+        else showError("We could not send your withdrawal just now. Please try again, or write to hello@ettorehouse.com.");
       }
     });
   }

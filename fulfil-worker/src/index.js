@@ -2,9 +2,10 @@
 // Stripe webhook (checkout.session.completed / async_payment_succeeded) -> idempotency in D1
 // -> map slug + size to Printify product/variant -> create a Printify order (a draft: it is NOT sent
 // to production unless SEND_TO_PRODUCTION === "true").
-// Secrets (wrangler secret put): STRIPE_WEBHOOK_SECRET, PRINTIFY_API_TOKEN, ADMIN_TOKEN, optional ALERT_WEBHOOK_URL.
+// Secrets (wrangler secret put): STRIPE_WEBHOOK_SECRET, PRINTIFY_API_TOKEN, ADMIN_TOKEN, RESEND_API_KEY (alert emails), optional ALERT_WEBHOOK_URL.
 // Vars: PRINTIFY_SHOP_ID, SEND_TO_PRODUCTION ("false"), DRY_RUN ("false").
 import MAP from "./printify-map.json";
+import { sendAlert } from "../../mail-worker/src/alerts.js";
 
 // Retired slugs (orders placed before the rename) resolve to the current entry.
 for (const [oldSlug, newSlug] of [
@@ -121,8 +122,9 @@ async function printify(env, method, path, body) {
 }
 
 // ---------- alerts ----------
+// Every order problem emails the owner ("ETTORE ORDER FAILURE: ...") so it can be fixed the same day.
 async function alert(env, subject, detail) {
-  console.error(`[ALERT] ${subject}`, JSON.stringify(detail));
+  await sendAlert(env, "ETTORE ORDER FAILURE: " + subject, { Detail: detail, "Customer and address": "In the Stripe dashboard (search the session id).", "Received (UTC)": new Date().toISOString() });
   if (!env.ALERT_WEBHOOK_URL) return;
   try {
     await fetch(env.ALERT_WEBHOOK_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: `ETTORE fulfilment: ${subject}`, detail }) });
@@ -153,6 +155,7 @@ export function productionAllowed(env, event) {
   if (event.data?.object?.livemode === false) return false;
   return true;
 }
+const lineItemsOf = (out) => mapItems(out.items).printify;
 export async function fulfil(env, session, { dryRun = false, allowProduction = false } = {}) {
   const items = itemsFromSession(session);
   const { printify: lineItems, unmapped } = mapItems(items);
@@ -208,12 +211,15 @@ export default {
     try {
       const allowProduction = productionAllowed(env, event);
       const out = await fulfil(env, session, { dryRun: env.DRY_RUN === "true", allowProduction });
-      if (out.unmapped.length) await alert(env, `items need manual ordering (not on Printify) for ${session.id}`, out.unmapped);
+      if (out.unmapped.length) await alert(env, `paid order needs manual ordering (not on Printify) ${session.id}`, out.unmapped);
+      const unavailable = lineItemsOf(out).filter((li) => li._available === false);
+      if (unavailable.length) await alert(env, `Printify variant out of stock in paid order ${session.id}`, unavailable);
       if (out.printify && out.printify.error) {
         await record(env, session.id, { status: "failed", items: out.items, unmapped: out.unmapped, error: JSON.stringify(out.printify.error).slice(0, 2000) });
         await alert(env, `Printify order failed for ${session.id}`, out.printify);
         return json(500, { error: "printify_failed" }); // Stripe retries; the row is reopened on retry
       }
+      if (out.printify && out.production_allowed && !out.sent_to_production) await alert(env, `Printify order ${out.printify.id} created but NOT sent to production for ${session.id}`, { printify_order_id: out.printify.id, note: "Open Printify and send it to production by hand." });
       const status = out.printify ? (out.sent_to_production ? "sent_to_production" : "printify_draft") : (env.DRY_RUN === "true" && out.order ? "dry_run" : "manual_only");
       await record(env, session.id, { status, printify_order_id: out.printify?.id, items: out.items, unmapped: out.unmapped });
       return json(200, { ok: true, status, printify_order_id: out.printify?.id || null, unmapped: out.unmapped.length });

@@ -13,7 +13,7 @@ const MAX_QTY = 5;
 // Whitelist: slug -> Stripe price (or SEK amount + name) + allowed sizes (null = one size)
 const CATALOG = {
   "sculpt-shoulder":         { price: "price_1Uk9xLPc80AOEZ95qTd1iFDe", sizes: APPAREL },
-  "curve-quarter-zip":       { price: "price_1Uk9xKPc80AOEZ95kPCCLuW4", sizes: APPAREL },
+  "curve-quarter-zip":       { price: "price_1Uk9xKPc80AOEZ95kPCCLuW4", sizes: ["S", "M", "L", "XL"] }, // no XS on Printify
   "pleat-trouser":           { price: "price_1Uk9xKPc80AOEZ95F39u3jKX", sizes: APPAREL },
   "cortina-beanie":            { price: "price_1Uk9xKPc80AOEZ95jHGTb2Xo", sizes: null },
   "wordmark-tee-latte":      { price: "price_1Uk9xLPc80AOEZ95UOgVulvU", sizes: APPAREL },
@@ -25,7 +25,7 @@ const CATALOG = {
   "cropped-zip-hoodie-coffee": { price: "price_1UkNTsPc80AOEZ95cxqRR7wO", sizes: APPAREL },
   "amalfi-crewneck-natural-raw": { price: "price_1UkNTvPc80AOEZ95YaMUdGOo", sizes: APPAREL },
   "amalfi-crewneck-latte": { price: "price_1UkNTzPc80AOEZ95v0E9SXBs", sizes: APPAREL },
-  "amalfi-crewneck-desert-dust": { price: "price_1UkNU2Pc80AOEZ95B3Y0J87o", sizes: APPAREL },
+  "amalfi-crewneck-desert-dust": { price: "price_1UkNU2Pc80AOEZ95B3Y0J87o", sizes: ["S", "M", "L", "XL"] }, // no XS on Printify
   "amalfi-crewneck-heritage-brown": { price: "price_1UkNU6Pc80AOEZ953uEOTFLo", sizes: APPAREL },
   "milano-hoodie-natural-raw": { price: "price_1UkNU9Pc80AOEZ95RGb2BQzD", sizes: APPAREL },
   "milano-hoodie-latte": { price: "price_1UkNUCPc80AOEZ95MhIeSHpD", sizes: APPAREL },
@@ -73,6 +73,18 @@ function form(obj, prefix = "", out = new URLSearchParams()) {
 }
 
 const env = () => (globalThis.process && process.env) || {};
+// Server failures email the owner through ettore-mail ("ETTORE ORDER FAILURE: ..."). ALERT_TOKEN is a Netlify env secret.
+const ALERT_API = "https://ettore-mail.velvetfasion.workers.dev/api/alert";
+async function alertOwner(subject, fields) {
+  console.error("[ALERT] " + subject, JSON.stringify(fields));
+  const tok = env().ALERT_TOKEN;
+  if (!tok) return;
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), 4000);
+  try {
+    await fetch(ALERT_API, { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify({ subject, order: true, fields }), signal: ctl.signal });
+  } catch (e) { console.error("alert failed", e.message); } finally { clearTimeout(t); }
+}
 async function stripe(method, path, params) {
   const key = env().STRIPE_SECRET_KEY_ETTORE_LIVE;
   if (!key) throw Object.assign(new Error("not_configured"), { status: 503 });
@@ -157,6 +169,7 @@ export default async (req) => {
 
 async function handle(req) {
   const origin = req.headers.get("origin");
+  let bagForAlert = null;
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: corsFor(origin) });
   if (origin && !ORIGINS.includes(origin)) return json(403, { error: "origin_not_allowed" });
   try {
@@ -187,6 +200,7 @@ async function handle(req) {
     const raw = Array.isArray(body.items) ? body.items : [{ slug: body.slug, size: body.size, qty: 1 }];
     const bag = cleanItems(raw);
     if (bag.error) return json(400, { error: bag.error });
+    bagForAlert = bag.meta;
     const items = bag.items;
     const single = items.length === 1 && items[0].qty === 1;
     const meta = single ? { slug: items[0].slug, size: items[0].size, items: bag.meta } : { items: bag.meta };
@@ -234,7 +248,13 @@ async function handle(req) {
     }
     return json(200, { clientSecret: session.client_secret });
   } catch (e) {
-    return json(e.status || 500, { error: e.message === "not_configured" ? "not_configured" : "checkout_unavailable" });
+    const status = e.status || 500;
+    if (status >= 500) {
+      await alertOwner("checkout function failed: " + String(e.message || e).slice(0, 80), {
+        Request: req.method + " " + new URL(req.url).search.replace(/session_id=[^&]+/, "session_id=…"), Origin: origin || "", Error: String(e.message || e), Bag: bagForAlert || "", Stack: String(e.stack || "").slice(0, 1500),
+      });
+    }
+    return json(status, { error: e.message === "not_configured" ? "not_configured" : "checkout_unavailable" });
   }
 };
 

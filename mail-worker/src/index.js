@@ -4,10 +4,13 @@
 //   POST /printify/webhook Printify-signed (X-Pfy-Signature): order:sent-to-production, order:shipment:created, order:shipment:delivered
 //   cron (every 10 min)    retries unsent mail; sends care guide (+5d), review request (+10d), win-back (+150d) after delivery
 //   POST /admin/simulate   (Bearer ADMIN_TOKEN) sends any email type with sample data to an @ettorehouse.com address
+//   POST /api/report       error report from the site (CORS, rate-limited per IP and per message) -> "ETTORE site error: ..." email
+//   POST /api/alert        (Bearer ALERT_TOKEN) server-side failure from the checkout function -> alert email
 // This worker never creates or changes a Printify order. Nothing is sent without RESEND_API_KEY: rows wait as "pending".
 import * as T from "./templates.js";
 import { orderFromSession, shipmentInfo } from "./order.js";
 import { sampleSession } from "./fixture.js";
+import { sendAlert, shortLine } from "./alerts.js";
 
 const json = (status, body) => new Response(JSON.stringify(body, null, 2), { status, headers: { "content-type": "application/json" } });
 const MARKETING = new Set(["abandoned", "review", "winback", "backinstock"]); // need a consenting, not-unsubscribed List signup
@@ -92,6 +95,9 @@ export async function attempt(env, key) {
     return "sent";
   } catch (e) {
     await setStatus(env, key, "failed", { error: String(e.message || e).slice(0, 300) });
+    if (row.attempts + 1 >= 5 && !MARKETING.has(ctx.kind) && !ctx.sim) {
+      await sendAlert(env, "ETTORE ORDER FAILURE: " + ctx.kind + " email could not be sent after 5 tries", { "Mail key": key, Error: String(e.message || e).slice(0, 500), "Order": ctx.order?.sessionId || "" });
+    }
     return "failed";
   }
 }
@@ -247,6 +253,50 @@ async function withdrawRoute(request, env, ctx_) {
   return reply(200, { ok: true, id, submitted: T.stockholmTime(w.submittedAt), acknowledgement: ack });
 }
 
+// ---------- error reports and alerts ----------
+async function sha256Hex(text) {
+  return [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)))].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+// At most 5 a minute per IP and per message, and 60 an hour in total, so a broken page can never flood the inbox.
+async function underLimit(env, kind, ipHash, msgHash) {
+  const c = await env.DB.prepare("SELECT COALESCE(SUM(CASE WHEN ip_hash=?1 AND created_at > ?3 THEN 1 ELSE 0 END),0) AS ip, COALESCE(SUM(CASE WHEN msg_hash=?2 AND created_at > ?3 THEN 1 ELSE 0 END),0) AS msg, COUNT(*) AS hour FROM error_reports WHERE kind=?5 AND created_at > ?4")
+    .bind(ipHash, msgHash, nowSql(-60000), nowSql(-3600000), kind).first();
+  if (c.ip >= 5 || c.msg >= 5 || c.hour >= 60) return false;
+  await env.DB.prepare("INSERT INTO error_reports (kind, ip_hash, msg_hash, created_at) VALUES (?1,?2,?3,?4)").bind(kind, ipHash, msgHash, nowSql()).run();
+  return true;
+}
+const cleanBag = (bag) => (Array.isArray(bag) ? bag.slice(0, 8) : []).map((l) => String(l?.qty ?? 1).replace(/[^0-9]/g, "").slice(0, 2) + " x " + String(l?.slug || "").replace(/[^a-z0-9-]/gi, "").slice(0, 60) + " / " + String(l?.size || "").replace(/[^a-z0-9 ]/gi, "").slice(0, 12)).join("\n") || "(empty)";
+async function reportRoute(request, env) {
+  const cors = wdCors(request);
+  const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", "cache-control": "no-store", ...cors } });
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if (request.method !== "POST") return reply(405, { error: "method_not_allowed" });
+  if (!WD_ORIGINS.has(request.headers.get("origin"))) return reply(403, { error: "origin_not_allowed" });
+  let b; try { b = JSON.parse((await request.text()).slice(0, 20000)); } catch { return reply(400, { error: "bad_json" }); }
+  const message = shortLine(b.message || "unknown error", 300);
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  if (!(await underLimit(env, "site", await sha256Hex("ip|" + ip), await sha256Hex("msg|" + message)))) return reply(429, { error: "rate_limited" });
+  let page = String(b.url || "").slice(0, 300);
+  try { const u = new URL(page); page = u.origin + u.pathname; } catch { page = shortLine(page, 200); }
+  const sent = await sendAlert(env, "ETTORE site error: " + shortLine(message, 80), {
+    Page: page, Error: message, Detail: shortLine(b.extra || "", 500), Stack: String(b.stack || "").slice(0, 3000),
+    Bag: cleanBag(b.bag), Browser: shortLine(b.ua || request.headers.get("user-agent") || "", 300),
+    "Time (browser)": shortLine(b.time || "", 40), "Received (UTC)": new Date().toISOString(), Country: request.cf?.country || "",
+  });
+  return reply(200, { ok: true, sent: sent.ok });
+}
+// Server-side failures (the Netlify checkout function). Not public: needs Bearer ALERT_TOKEN.
+async function alertRoute(request, env) {
+  if (request.method !== "POST") return json(405, { error: "method_not_allowed" });
+  if (!env.ALERT_TOKEN || request.headers.get("authorization") !== "Bearer " + env.ALERT_TOKEN) return json(401, { error: "unauthorized" });
+  const b = await request.json().catch(() => ({}));
+  const subject = shortLine(b.subject || "server failure", 120);
+  if (!(await underLimit(env, "alert", "server", await sha256Hex("msg|" + subject)))) return json(429, { error: "rate_limited" });
+  const fields = b.fields && typeof b.fields === "object" ? b.fields : {};
+  const sent = await sendAlert(env, (b.order ? "ETTORE ORDER FAILURE: " : "ETTORE site error: ") + subject, { ...fields, "Received (UTC)": new Date().toISOString() });
+  return json(200, { ok: true, sent: sent.ok });
+}
+
 export default {
   async fetch(request, env, ctx_) {
     const url = new URL(request.url);
@@ -275,6 +325,8 @@ export default {
       return json(200, { key, result: await attempt(env, key) });
     }
     if (url.pathname === "/api/withdraw") return withdrawRoute(request, env, ctx_);
+    if (url.pathname === "/api/report") return reportRoute(request, env);
+    if (url.pathname === "/api/alert") return alertRoute(request, env);
     if (request.method !== "POST" || !["/stripe/webhook", "/printify/webhook"].includes(url.pathname)) return json(404, { error: "not_found" });
     const raw = await request.text();
     let event; 
@@ -283,7 +335,14 @@ export default {
     } else if (!(await verifyPrintify(raw, request.headers.get("x-pfy-signature"), env.PRINTIFY_WEBHOOK_SECRET))) return json(400, { error: "bad_signature" });
     try { event = JSON.parse(raw); } catch { return json(400, { error: "bad_json" }); }
     try { return json(200, url.pathname === "/stripe/webhook" ? await handleStripe(env, ctx_, event) : await handlePrintify(env, ctx_, event)); }
-    catch (e) { console.error("webhook", url.pathname, e.message); return json(500, { error: "internal" }); } // Stripe/Printify retry
+    catch (e) {
+      console.error("webhook", url.pathname, e.message);
+      ctx_.waitUntil(sendAlert(env, "ETTORE ORDER FAILURE: ettore-mail " + url.pathname + " failed (" + shortLine(e.message, 60) + ")", { Event: (event && event.type) || "", "Event id": (event && event.id) || "", Error: String(e.message || e), Stack: String(e.stack || "").slice(0, 2000), Note: "Stripe/Printify will retry this webhook." }));
+      return json(500, { error: "internal" });
+    } // Stripe/Printify retry
   },
-  async scheduled(event, env, ctx_) { await sweep(env); await lifecycle(env); },
+  async scheduled(event, env, ctx_) {
+    await env.DB.prepare("DELETE FROM error_reports WHERE created_at < ?1").bind(nowSql(-DAY)).run().catch(() => {});
+    await sweep(env); await lifecycle(env);
+  },
 };

@@ -84,7 +84,7 @@
           "variant_id": 148012,
           "variant_title": "M / Desert Dust",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 4033
         },
         "L": {

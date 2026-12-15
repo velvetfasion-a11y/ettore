@@ -17,6 +17,81 @@
     endpoint: "https://list.ettorehouse.com/api/list",
     consentText: "list-v2: By signing up you agree to receive emails from ETTORE about new pieces and offers. Unsubscribe anytime.",
   };
+  // ---- Errors: one quiet popup for the customer, and a short report to ETTORE so it can be fixed straight away. ----
+  // The report carries the page, the error, the browser and the bag (slugs, sizes, quantities): never a name, email or address.
+  const REPORT_API = "https://ettore-mail.velvetfasion.workers.dev/api/report";
+  const reportedAt = new Map();
+  let reportCount = 0;
+  function reportError(message, stack, extra) {
+    try {
+      const msg = String(message || "error").slice(0, 300);
+      const now = Date.now();
+      if (reportCount >= 10 || now - (reportedAt.get(msg) || 0) < 60000) return;
+      reportedAt.set(msg, now);
+      reportCount += 1;
+      let bag = [];
+      try { bag = readBag().map(({ slug, size, qty }) => ({ slug, size, qty })); } catch (e) { /* storage unavailable */ }
+      fetch(REPORT_API, {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ url: location.origin + location.pathname, message: msg, stack: String(stack || "").slice(0, 3000), extra: extra ? String(extra).slice(0, 500) : "", ua: navigator.userAgent, time: new Date().toISOString(), bag }),
+      }).catch(() => {});
+    } catch (e) { /* reporting must never break the page */ }
+  }
+  const ERR_CLOSE_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  function openErrorPopup() {
+    if (document.getElementById("err-pop")) return;
+    const list = document.getElementById("list-pop");
+    if (list) list.remove(); // only one popup at a time
+    const prevFocus = document.activeElement;
+    const root = document.createElement("div");
+    root.id = "err-pop";
+    root.className = "pop pop-err";
+    root.innerHTML = '<div class="pop-dim" data-err-close></div>'
+      + '<div class="pop-card" role="alertdialog" aria-modal="true" aria-labelledby="err-title" aria-describedby="err-text">'
+      + '<button type="button" class="pop-x" data-err-close aria-label="Close">' + ERR_CLOSE_SVG + '</button>'
+      + '<div class="pop-body"><h2 id="err-title">Something went wrong</h2>'
+      + '<p id="err-text">We\u2019ve been notified and are looking into it. Please try again in a moment.</p>'
+      + '<button type="button" class="btn btn-dark" data-err-close>Close</button></div></div>';
+    document.body.appendChild(root);
+    const close = () => {
+      root.classList.remove("in");
+      document.removeEventListener("keydown", onKey);
+      setTimeout(() => root.remove(), 400);
+      if (prevFocus && prevFocus.focus && document.contains(prevFocus)) prevFocus.focus({ preventScroll: true });
+    };
+    const onKey = (e) => {
+      if (e.key === "Escape") return close();
+      if (e.key !== "Tab") return;
+      const f = [...root.querySelectorAll("button")];
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    };
+    root.addEventListener("click", (e) => { if (e.target.closest("[data-err-close]")) close(); });
+    document.addEventListener("keydown", onKey);
+    requestAnimationFrame(() => { root.classList.add("in"); root.querySelector(".btn").focus({ preventScroll: true }); });
+  }
+  // A real failure the customer meets: report it, then show the popup.
+  function showError(where, err, extra) {
+    const m = err ? (err.message || String(err)) : "";
+    reportError(where + (m ? ": " + m : ""), err && err.stack, extra);
+    openErrorPopup();
+  }
+  window.ettoreError = showError; // used by withdraw.js
+  const isNoise = (err) => !err || err.name === "AbortError" || /^(Script error\.?|ResizeObserver loop)/.test(String(err.message || err));
+  window.addEventListener("error", (e) => {
+    // Only script errors from this site's own files. Third-party scripts (Stripe, extensions) and failed image loads are ignored.
+    if (!(e instanceof ErrorEvent) || !e.error || isNoise(e.error) || isNoise(e.message)) return;
+    if (!String(e.filename || "").startsWith(location.origin)) return;
+    showError("Uncaught error", e.error, (e.filename || "").replace(location.origin, "") + ":" + e.lineno + ":" + e.colno);
+  });
+  window.addEventListener("unhandledrejection", (e) => {
+    const r = e.reason;
+    if (isNoise(r) || !String((r && r.stack) || "").includes(location.origin)) return;
+    showError("Unhandled promise rejection", r);
+  });
   // ================= DROP CONFIG: change the drop here, in one place =================
   const DROP = {
     collection: "The Signature Collection",
@@ -290,10 +365,11 @@
             if (out.ref) { try { localStorage.setItem("ettore_lref", String(out.ref)); } catch (e) { /* ignore */ } }
             return done("You are on the list. We will write when the next drop opens.");
           }
+          if (res.status === 400) { btn.disabled = false; msg.textContent = "Please enter a valid email address."; return; }
           throw new Error("http_" + res.status);
         } catch (e) {
           btn.disabled = false;
-          msg.innerHTML = `Sorry, that did not work. Please try again, or write to <a href="mailto:${esc(LEGAL.SELLER.email)}">${esc(LEGAL.SELLER.email)}</a>.`;
+          showError("List signup failed", e);
         }
       });
     });
@@ -826,8 +902,9 @@
           if (hint) hint.hidden = false;
           return;
         }
-        addToBag(btn.dataset.add, btn.dataset.needSize === "true" ? selectedSize() : ONE);
-        openBag();
+        try {
+          if (addToBag(btn.dataset.add, btn.dataset.needSize === "true" ? selectedSize() : ONE)) openBag();
+        } catch (e) { showError("Add to bag failed", e, btn.dataset.add); }
       });
     });
 
@@ -884,7 +961,7 @@
     if (capsCache) return capsCache;
     if (!CHECKOUT_API) return Promise.resolve({ ready: false, multi: false, promo: false });
     const ctl = new AbortController();
-    const t = setTimeout(() => ctl.abort(), 3000);
+    const t = setTimeout(() => ctl.abort(), 8000);
     capsCache = fetch(CHECKOUT_API + "?health=1", { signal: ctl.signal })
       .then((r) => r.json())
       .then((d) => ({ ready: Boolean(d.ready), multi: Boolean(d.ready && d.multi), promo: Boolean(d.ready && d.promo) }))
@@ -903,10 +980,12 @@
     const fallback = box.dataset.coFallback;
     const slug = box.dataset.coSlug;
     const size = box.dataset.coSize === "one" ? "" : box.dataset.coSize;
-    const showFallback = () => {
+    const showFallback = (err) => {
       const target = document.getElementById("checkout");
-      if (slug === "bag" && target) {
-        target.innerHTML = '<p class="co-loading">Secure checkout could not load just now.</p><p><button type="button" class="btn btn-dark" data-open-bag>Return to your bag</button></p>';
+      if (!target) return;
+      showError("Checkout could not load (" + (slug === "bag" ? "bag" : slug + " " + (size || "one size")) + ")", err);
+      if (slug === "bag") {
+        target.innerHTML = '<p><button type="button" class="btn btn-dark" data-open-bag>Return to your bag</button></p>';
         return;
       }
       if (!fallback || !target) return;
@@ -926,7 +1005,7 @@
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");
           return data.clientSecret;
-        } catch (err) { showFallback(); throw err; }
+        } catch (err) { showFallback(err); throw err; }
       };
       const instance = await stripe.createEmbeddedCheckoutPage({ fetchClientSecret });
       if (!document.getElementById("checkout")) { instance.destroy(); return; }
@@ -935,7 +1014,7 @@
       instance.mount("#checkout");
     } catch (e) {
       // Embedded checkout unavailable: fall back to the Stripe-hosted payment link.
-      showFallback();
+      showFallback(e);
     }
   }
   async function showOrderStatus() {
@@ -955,7 +1034,7 @@
       } else if (data.status === "open") {
         msg.textContent = "Your payment did not go through. Please return to the piece and try again.";
       }
-    } catch (e) {}
+    } catch (e) { reportError("Order status check failed on the thanks page: " + (e.message || e), e.stack); }
   }
 
   // Product JSON-LD for the page being shown (removed again on other pages).
@@ -1036,7 +1115,7 @@
   const popupBlocked = () => /^(checkout|legal|thanks)(\/|$)/.test(routeKey()) || document.body.classList.contains("bag-open");
   let popupShown = false;
   function openListPopup() {
-    if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop")) return;
+    if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop") || document.getElementById("err-pop")) return;
     popupShown = true;
     markListSeen();
     const prevFocus = document.activeElement;
@@ -1130,17 +1209,18 @@
     return readBag().map((l) => ({ slug: l.slug, size: l.size || ONE, qty: Math.min(BAG_MAX_QTY, Math.max(1, Math.round(l.qty))), p: bySlug(l.slug) })).filter((l) => buyable(l.p));
   }
   function writeBag(lines) {
-    try { localStorage.setItem(BAG_KEY, JSON.stringify(lines.map(({ slug, size, qty }) => ({ slug, size, qty })))); } catch (e) { /* storage unavailable */ }
+    let ok = true;
+    try { localStorage.setItem(BAG_KEY, JSON.stringify(lines.map(({ slug, size, qty }) => ({ slug, size, qty })))); } catch (e) { ok = false; showError("Bag could not be saved", e); }
     updateBagCount();
+    return ok;
   }
   function addToBag(slug, size, qty = 1) {
     const lines = readBag();
     const l = lines.find((x) => x.slug === slug && x.size === size);
     if (l) l.qty = Math.min(BAG_MAX_QTY, l.qty + qty);
-    else if (lines.length >= BAG_MAX_LINES) return false;
+    else if (lines.length >= BAG_MAX_LINES) { showError("Add to bag failed: the bag already holds " + BAG_MAX_LINES + " pieces", null, slug + " " + size); return false; }
     else lines.push({ slug, size, qty });
-    writeBag(lines);
-    return true;
+    return writeBag(lines);
   }
   function updateBagCount() {
     const n = bagLines().reduce((a, l) => a + l.qty, 0);
@@ -1376,6 +1456,7 @@
     msg.textContent = "";
     const p = await checkPromo(code);
     btn.disabled = false;
+    if (p === false) { showError("Discount code check failed", null, code); return; }
     if (!p) { msg.textContent = "This code is not valid."; return; }
     bagPromo = p;
     bagCopied = p.first_order ? await copyCode(p.code) : false;
@@ -1385,9 +1466,10 @@
   async function checkPromo(code) {
     try {
       const r = await fetch(`${CHECKOUT_API}?promo=${encodeURIComponent(code)}`);
+      if (!r.ok) return false;
       const d = await r.json();
       return d && d.valid ? d : null;
-    } catch (e) { return null; }
+    } catch (e) { return false; } // false = could not check (network), null = not a valid code
   }
   async function restorePromo() {
     let code = "";
@@ -1396,6 +1478,7 @@
     const c = await checkoutCaps();
     if (!c.promo) return;
     bagPromo = await checkPromo(code);
+    if (bagPromo === false) { bagPromo = null; return; } // keep the saved code; it is checked again on the next visit
     if (!bagPromo) { try { localStorage.removeItem(CODE_KEY); } catch (e) { /* ignore */ } }
     renderBag();
   }
@@ -1438,6 +1521,7 @@
       go(`checkout/${first.slug}/${encodeURIComponent(sizeSeg(first.size))}/`);
       return;
     }
+    if (lines.length > 1 || first.qty > 1) { showError("Bag checkout unavailable (checkout backend not ready)", null, lines.length + " lines"); return; }
     window.location.assign(payLink(first.p.stripe_link, first.slug, /^one size$/i.test(first.size) ? "" : first.size));
   }
   const bagCheckoutView = () => {
@@ -1622,5 +1706,5 @@
   });
   document.getElementById("yr").textContent = new Date().getFullYear();
   fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); })
-    .catch(() => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; });
+    .catch((e) => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; showError("Catalogue (products.json) failed to load", e); });
 })();
