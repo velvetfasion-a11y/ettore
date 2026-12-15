@@ -206,10 +206,10 @@
     ["mono" + "gram" + "-hoodie-heritage-brown", "milano-hoodie-heritage-brown"],
     ["mono" + "gram" + "-cap-ivory", "lucca-cap-ivory"],
   ]);
-  const CURRENT_TO_RETIRED = Object.fromEntries(Object.entries(RETIRED_TO_CURRENT).map(([o, n]) => [n, o]));
   const currentSlug = (slug) => RETIRED_TO_CURRENT[slug] || slug;
-  // The live checkout backend still knows the retired slugs; send those until it is redeployed with the new ones (it accepts both).
-  const checkoutSlug = (slug) => CURRENT_TO_RETIRED[slug] || slug;
+  // Checkout and the fallback payment link get the current slug. Older bags may still hold a retired slug, so it is mapped to the current one first
+  // (the checkout backends and the fulfil and mail workers still accept retired slugs from older sessions).
+  const checkoutSlug = (slug) => currentSlug(slug);
   const bySlug = (slug) => DATA.products.find((p) => p.slug === currentSlug(slug));
 
   // One card per piece: colourways of the same piece are grouped under the first colour.
