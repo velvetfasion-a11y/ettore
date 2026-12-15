@@ -1,0 +1,12 @@
+name = "ettore-checkout"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Secrets (never commit): STRIPE_SECRET_KEY_ETTORE_LIVE, ALERT_TOKEN
+services = [
+  { binding = "FULFIL", service = "ettore-fulfil" },
+  { binding = "MAIL", service = "ettore-mail" },
+]
+
+[observability]
+enabled = true

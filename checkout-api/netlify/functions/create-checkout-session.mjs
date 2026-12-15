@@ -72,7 +72,12 @@ function form(obj, prefix = "", out = new URLSearchParams()) {
   return out;
 }
 
-const env = () => (globalThis.process && process.env) || {};
+// Runs on Cloudflare Workers (checkout-worker/, env set per request by setEnv) and, as the fallback, on Netlify (process.env).
+let WORKER_ENV = null;
+export const setEnv = (e) => { WORKER_ENV = e; };
+const env = () => WORKER_ENV || (globalThis.process && process.env) || {};
+// On Workers, sibling workers are reached through service bindings (FULFIL, MAIL): a workers.dev fetch between them is not allowed.
+const viaService = (binding, url, init) => { const b = env()[binding]; return b && typeof b.fetch === "function" ? b.fetch(url, init) : fetch(url, init); };
 // Sold-out sizes come live from ettore-fulfil (Printify variant availability). If it cannot be reached, the last known list is used.
 const STOCK_API = "https://ettore-fulfil.velvetfasion.workers.dev/availability";
 const SOLD_OUT_FALLBACK = { "amalfi-crewneck-desert-dust": ["M"] };
@@ -80,7 +85,7 @@ async function soldOutNow() {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), 2500);
   try {
-    const r = await fetch(STOCK_API, { signal: ctl.signal });
+    const r = await viaService("FULFIL", STOCK_API, { signal: ctl.signal });
     if (r.ok) { const d = await r.json(); if (d && d.products) return d.products; }
   } catch { /* fall back */ } finally { clearTimeout(t); }
   return SOLD_OUT_FALLBACK;
@@ -94,7 +99,7 @@ async function alertOwner(subject, fields) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), 4000);
   try {
-    await fetch(ALERT_API, { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify({ subject, order: true, fields }), signal: ctl.signal });
+    await viaService("MAIL", ALERT_API, { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify({ subject, order: true, fields }), signal: ctl.signal });
   } catch (e) { console.error("alert failed", e.message); } finally { clearTimeout(t); }
 }
 async function stripe(method, path, params) {

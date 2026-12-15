@@ -10,7 +10,25 @@
   const routeKey = () => routeParts().join("/");
   const go = (route) => { history.pushState(null, "", ROOT + route); render(); };
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
-  const CHECKOUT_API = "https://ettore-checkout.netlify.app/api/checkout";
+  // The checkout API runs on Cloudflare Workers (ettore-checkout); the old Netlify function is only a fallback if the worker fails.
+  const CHECKOUT_APIS = ["https://ettore-checkout.velvetfasion.workers.dev/api/checkout", "https://ettore-checkout.netlify.app/api/checkout"];
+  const CHECKOUT_API = CHECKOUT_APIS[0];
+  // fetch against the checkout API: a network error or a 5xx from the worker is retried once on the fallback. 4xx answers are final.
+  async function coFetch(suffix, init) {
+    let last = null;
+    for (const base of CHECKOUT_APIS) {
+      try {
+        const r = await fetch(base + suffix, init);
+        if (r.status < 500) return r;
+        last = r;
+      } catch (e) {
+        if (e && e.name === "AbortError") throw e;
+        last = e;
+      }
+    }
+    if (last instanceof Response) return last;
+    throw last || new Error("checkout_unreachable");
+  }
   const STRIPE_PK = "pk_live_51Uk6l3Pc80AOEZ95TF3oyxjBfJ9vXEjbuxInvTXNwzYV53eH7SyqmhD8sdC22Z1yhpjVfTFQY9qdzEDD5f418FKi00lpf8gCYl";
   // The List storage: Cloudflare Worker "ettore-list" (D1). It saves the address with the consent wording and sends the welcome email.
   const WAITLIST = {
@@ -993,7 +1011,7 @@
     if (!CHECKOUT_API) return Promise.resolve({ ready: false, multi: false, promo: false });
     const ctl = new AbortController();
     const t = setTimeout(() => ctl.abort(), 8000);
-    capsCache = fetch(CHECKOUT_API + "?health=1", { signal: ctl.signal })
+    capsCache = coFetch("?health=1", { signal: ctl.signal })
       .then((r) => r.json())
       .then((d) => ({ ready: Boolean(d.ready), multi: Boolean(d.ready && d.multi), promo: Boolean(d.ready && d.promo) }))
       .catch(() => ({ ready: false, multi: false, promo: false }))
@@ -1028,7 +1046,7 @@
       const stripe = window.Stripe(STRIPE_PK);
       const fetchClientSecret = async () => {
         try {
-          const res = await fetch(CHECKOUT_API, {
+          const res = await coFetch("", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {})),
@@ -1053,7 +1071,7 @@
     if (!id || !CHECKOUT_API) return;
     history.replaceState(null, "", location.pathname);
     try {
-      const res = await fetch(`${CHECKOUT_API}?session_id=${encodeURIComponent(id)}`);
+      const res = await coFetch(`?session_id=${encodeURIComponent(id)}`);
       const data = await res.json();
       if (data.status === "complete") settlePending();
       const msg = document.querySelector("[data-thanks-msg]");
@@ -1496,7 +1514,7 @@
   }
   async function checkPromo(code) {
     try {
-      const r = await fetch(`${CHECKOUT_API}?promo=${encodeURIComponent(code)}`);
+      const r = await coFetch(`?promo=${encodeURIComponent(code)}`);
       if (!r.ok) return false;
       const d = await r.json();
       return d && d.valid ? d : null;
