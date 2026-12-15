@@ -166,14 +166,14 @@
         "XL"
       ],
       "images": [
-        "assets/products/studio/capri-sweatpant-ivory-front.jpg?v=s10",
-        "assets/products/studio/capri-sweatpant-ivory-flat-lay.jpg?v=s10",
-        "assets/products/studio/capri-sweatpant-ivory-ghost.jpg?v=s10",
-        "assets/products/gallery/capri-sweatpant-ivory-front.jpg?v=s4",
-        "assets/products/gallery/capri-sweatpant-ivory-folded.jpg?v=s4",
-        "assets/products/gallery/capri-sweatpant-ivory-detail.jpg?v=s4"
+        "assets/products/studio/capri-sweatpant-ivory-front.jpg?v=dk1",
+        "assets/products/studio/capri-sweatpant-ivory-flat-lay.jpg?v=dk1",
+        "assets/products/studio/capri-sweatpant-ivory-ghost.jpg?v=dk1",
+        "assets/products/gallery/capri-sweatpant-ivory-front.jpg?v=dk1",
+        "assets/products/gallery/capri-sweatpant-ivory-folded.jpg?v=dk1",
+        "assets/products/gallery/capri-sweatpant-ivory-detail.jpg?v=dk1"
       ],
-      "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=s10",
+      "thumb": "assets/products/studio/capri-sweatpant-ivory-front-sm.jpg?v=dk1",
       "description": "Soft ivory sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "stripe_link": "https://buy.stripe.com/3cIbJ3aWb5Kb0rp0938Zq04",
       "chart": "jogger",
@@ -187,7 +187,7 @@
         "Capri Sweatpant in Ivory, folded",
         "Capri Sweatpant in Ivory, close-up"
       ],
-      "thumb2": "assets/products/studio/capri-sweatpant-ivory-flat-lay-sm.jpg?v=s10",
+      "thumb2": "assets/products/studio/capri-sweatpant-ivory-flat-lay-sm.jpg?v=dk1",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -606,11 +606,11 @@
       "description": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "summary": "Soft latte sweatpants with the wide-spaced ETTORE wordmark high on the left leg.",
       "images": [
-        "assets/products/studio/capri-sweatpant-latte-front.jpg?v=s10",
-        "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=s10",
-        "assets/products/studio/capri-sweatpant-latte-ghost.jpg?v=s10"
+        "assets/products/studio/capri-sweatpant-latte-front.jpg?v=dk1",
+        "assets/products/studio/capri-sweatpant-latte-flat-lay.jpg?v=dk1",
+        "assets/products/studio/capri-sweatpant-latte-ghost.jpg?v=dk1"
       ],
-      "thumb": "assets/products/studio/capri-sweatpant-latte-front-sm.jpg?v=s10",
+      "thumb": "assets/products/studio/capri-sweatpant-latte-front-sm.jpg?v=dk1",
       "price": 1790,
       "currency": "SEK",
       "status": "available",
@@ -638,7 +638,7 @@
         "Capri Sweatpant in Latte, flat lay on white",
         "Capri Sweatpant in Latte, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/capri-sweatpant-latte-flat-lay-sm.jpg?v=s10",
+      "thumb2": "assets/products/studio/capri-sweatpant-latte-flat-lay-sm.jpg?v=dk1",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -843,11 +843,11 @@
       "description": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=s9",
-        "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=s9",
-        "assets/products/studio/amalfi-crewneck-latte-ghost.jpg?v=s9"
+        "assets/products/studio/amalfi-crewneck-latte-front.jpg?v=dk1",
+        "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg?v=dk1",
+        "assets/products/studio/amalfi-crewneck-latte-ghost.jpg?v=dk1"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-latte-front-sm.jpg?v=s9",
+      "thumb": "assets/products/studio/amalfi-crewneck-latte-front-sm.jpg?v=dk1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -873,7 +873,7 @@
         "Amalfi Crewneck in Latte, flat lay on white",
         "Amalfi Crewneck in Latte, ghost-style front view on white"
       ],
-      "thumb2": "assets/products/studio/amalfi-crewneck-latte-flat-lay-sm.jpg?v=s9",
+      "thumb2": "assets/products/studio/amalfi-crewneck-latte-flat-lay-sm.jpg?v=dk1",
       "image_sources": [
         "ai-product-only",
         "ai-product-only",
@@ -1047,11 +1047,11 @@
       "description": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "summary": "The ETTORE hoodie in latte, with a small gold ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/milano-hoodie-latte-front.jpg?v=s9",
-        "assets/products/studio/milano-hoodie-latte-flat-lay.jpg?v=s9",
-        "assets/products/studio/milano-hoodie-latte-ghost.jpg?v=s9"
+        "assets/products/studio/milano-hoodie-latte-front.jpg?v=dk1",
+        "assets/products/studio/milano-hoodie-latte-flat-lay.jpg?v=dk1",
+        "assets/products/studio/milano-hoodie-latte-ghost.jpg?v=dk1"
       ],
-      "thumb": "assets/products/studio/milano-hoodie-latte-front-sm.jpg?v=s9",
+      "thumb": "assets/products/studio/milano-hoodie-latte-front-sm.jpg?v=dk1",
       "price": 1990,
       "currency": "SEK",
       "status": "available",
@@ -1083,7 +1083,7 @@
         "ai-product-only",
         "ai-product-only"
       ],
-      "thumb2": "assets/products/studio/milano-hoodie-latte-flat-lay-sm.jpg?v=s9"
+      "thumb2": "assets/products/studio/milano-hoodie-latte-flat-lay-sm.jpg?v=dk1"
     },
     {
       "slug": "milano-hoodie-desert-dust",
