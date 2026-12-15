@@ -893,11 +893,11 @@
       "description": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
       "summary": "The ETTORE crewneck in desert dust, with a dark brown ETTORE logo on the left chest.",
       "images": [
-        "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=s7",
-        "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=s7",
-        "assets/products/studio/amalfi-crewneck-desert-dust-ghost.jpg?v=s7"
+        "assets/products/studio/amalfi-crewneck-desert-dust-front.jpg?v=al1",
+        "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=al1",
+        "assets/products/studio/amalfi-crewneck-desert-dust-ghost.jpg?v=al1"
       ],
-      "thumb": "assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg?v=s7",
+      "thumb": "assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg?v=al1",
       "price": 1690,
       "currency": "SEK",
       "status": "available",
@@ -927,7 +927,7 @@
         "ai-product-only",
         "ai-product-only"
       ],
-      "thumb2": "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay-sm.jpg?v=s7",
+      "thumb2": "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay-sm.jpg?v=al1",
       "sold_out_sizes": [
         "M",
         "XL"
