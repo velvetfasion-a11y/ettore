@@ -121,17 +121,40 @@
     if (!stockReq) stockReq = fetch(STOCK_API).then((r) => (r.ok ? r.json() : null)).then((d) => { if (d && d.products) liveStock = d.products; return liveStock; }).catch(() => null);
     return stockReq;
   }
-  // Greys out sold-out size buttons (not selectable). Returns true if a selected size had to be cleared.
+  const sizesOf = (p) => (p.sizes && p.sizes.length ? p.sizes : ["One size"]);
+  const fullySold = (p) => { const so = soldOut(p); return sizesOf(p).every((s) => so.has(s)); };
+  const soldList = (p) => { const so = soldOut(p); return sizesOf(p).filter((s) => so.has(s)); };
+  const soldTag = (ps) => `<span class="sold-tag" data-sold-slugs="${esc(ps.map((x) => x.slug).join(","))}"${ps.every(fullySold) ? "" : " hidden"}>Sold out</span>`;
+  // Cards and tags rendered before the live stock arrived are brought up to date.
+  function refreshSoldTags() {
+    if (!DATA) return;
+    document.querySelectorAll("[data-sold-slugs]").forEach((el) => {
+      const ps = el.dataset.soldSlugs.split(",").map(bySlug).filter(Boolean);
+      el.hidden = !(ps.length && ps.every(fullySold));
+    });
+  }
+  // Sold-out sizes: greyed, not selectable, with a small "Sold out" under the size; a quiet line lists them;
+  // when every size is gone the buttons read "Sold out". Returns true if a selected size had to be cleared.
   function markSoldOut(root, p) {
     const so = soldOut(p);
     let cleared = false;
     root.querySelectorAll(".pdp-sizes .size").forEach((b) => {
-      const s = b.textContent.trim(), off = so.has(s);
+      if (!b.dataset.size) b.dataset.size = b.textContent.trim();
+      const s = b.dataset.size, off = so.has(s);
       b.disabled = off;
       b.classList.toggle("soldout", off);
-      if (off) { b.title = "Sold out"; b.setAttribute("aria-label", s + ", sold out"); if (b.getAttribute("aria-pressed") === "true") { b.setAttribute("aria-pressed", "false"); cleared = true; } }
-      else { b.removeAttribute("title"); b.removeAttribute("aria-label"); }
+      b.innerHTML = off ? '<span class="sz">' + esc(s) + '</span><span class="sz-sold">Sold out</span>' : esc(s);
+      if (off) { b.setAttribute("aria-label", s + ", sold out"); if (b.getAttribute("aria-pressed") === "true") { b.setAttribute("aria-pressed", "false"); cleared = true; } }
+      else b.removeAttribute("aria-label");
     });
+    const all = fullySold(p), list = soldList(p);
+    root.dataset.allSold = all ? "1" : "";
+    const line = root.querySelector("[data-soldout-line]");
+    if (line) {
+      const many = sizesOf(p).length > 1;
+      line.textContent = all ? (many ? "Sold out in every size" : "Sold out") : list.length ? list.join(", ") + " sold out" : "";
+      line.hidden = !line.textContent;
+    }
     return cleared;
   }
   // ================= DROP CONFIG: change the drop here, in one place =================
@@ -209,6 +232,7 @@
     return `
     <a class="card rv" href="product/${esc(p.slug)}/">
       <div class="ph">
+        ${soldTag(g.all)}
         <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:900px) 25vw, 50vw"
              alt="${esc(altFor(p))}" width="600" height="750" ${eager ? "" : 'loading="lazy"'} decoding="async">
         ${alt}
@@ -508,6 +532,7 @@
     return `
       <article class="also-card">
         <div class="ph">
+          ${soldTag([p])}
           <a href="product/${esc(p.slug)}/">
             <img src="${esc(p.thumb)}" srcset="${esc(p.thumb)} 600w, ${esc(p.images[0])} 1200w" sizes="(min-width:768px) 30vw, 50vw" alt="${esc(altFor(p))}" class="${cover.trim()}" width="600" height="800">
           </a>
@@ -606,6 +631,7 @@
             <div class="pdp-sizes" role="group" aria-label="Size">
               ${sizes.map((sz) => `<button type="button" class="size" aria-pressed="${oneSize && sz === sizes[0] ? "true" : "false"}">${esc(sz)}</button>`).join("")}
             </div>
+            <p class="pdp-soldout-line" data-soldout-line role="status" aria-live="polite" hidden></p>
           </div>
           ${checkoutUrl
             ? `<button type="button" class="pdp-cta" data-add="${esc(p.slug)}" data-need-size="${oneSize ? "false" : "true"}" data-cta-label>${oneSize ? "Add to bag" : "Choose size"}</button>`
@@ -906,6 +932,18 @@
       });
     });
 
+    // Desktop gallery: an odd last image spans the row; fill its sides with the photo's own backdrop colour.
+    page.querySelectorAll(".g2-track > .g2-s:last-child:nth-child(odd) img").forEach((img) => {
+      const fill = () => {
+        try {
+          const c = document.createElement("canvas"); c.width = c.height = 1;
+          const x = c.getContext("2d"); x.drawImage(img, 0, 0, 6, 6, 0, 0, 1, 1);
+          const d = x.getImageData(0, 0, 1, 1).data;
+          img.closest(".g2-s").style.background = "rgb(" + d[0] + "," + d[1] + "," + d[2] + ")";
+        } catch (e) { /* cross-origin image: keep white */ }
+      };
+      if (img.complete && img.naturalWidth) fill(); else img.addEventListener("load", fill, { once: true });
+    });
     const stockProduct = bySlug(page.querySelector("[data-add]")?.dataset.add || "");
     if (stockProduct) {
       const refresh = () => { if (markSoldOut(page, stockProduct) && sizeLabel) sizeLabel.textContent = "Size"; updateCtaLabels(); };
@@ -915,9 +953,12 @@
 
     function updateCtaLabels() {
       const chosen = Boolean(selectedSize());
+      const gone = page.dataset.allSold === "1";
       page.querySelectorAll("[data-cta-label]").forEach((b) => {
-        b.textContent = b.dataset.needSize === "true" && !chosen ? "Choose size" : (b.dataset.add ? "Add to bag" : "Buy now");
+        b.disabled = gone;
+        b.textContent = gone ? "Sold out" : b.dataset.needSize === "true" && !chosen ? "Choose size" : (b.dataset.add ? "Add to bag" : "Buy now");
       });
+      page.querySelectorAll(".pdp-apple[data-checkout]").forEach((b) => { b.disabled = gone; });
     }
 
     function selectedSize() {
@@ -1343,11 +1384,11 @@
         <span class="bag-tag">New</span>
         <p class="bag-xname">${esc(bagName(p))}</p>
         <p class="bag-xprice">${esc(kr(p.price))}</p>
-        ${isOne(p) ? "" : `<div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}"${soldOut(p).has(s) ? ' disabled title="Sold out"' : ""}>${esc(s)}</button>`).join("")}</div>`}
+        ${isOne(p) ? "" : `<div class="bag-xsizes" hidden role="group" aria-label="Size">${p.sizes.map((s) => `<button type="button" data-bag-add="${esc(p.slug)}" data-size="${esc(s)}"${soldOut(p).has(s) ? ` disabled aria-label="${esc(s)}, sold out"` : ""}>${esc(s)}</button>`).join("")}${soldList(p).length && !fullySold(p) ? `<p class="bag-xsold">${esc(soldList(p).join(", "))} sold out</p>` : ""}</div>`}
       </div>
       ${isOne(p)
-        ? `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}" aria-label="Add ${esc(bagName(p))}">+ Add</button>`
-        : `<button type="button" class="bag-xadd" data-bag-pick aria-label="Add ${esc(bagName(p))}, choose a size">+ Add</button>`}
+        ? (fullySold(p) ? `<button type="button" class="bag-xadd" disabled>Sold out</button>` : `<button type="button" class="bag-xadd" data-bag-add="${esc(p.slug)}" data-size="${ONE}" aria-label="Add ${esc(bagName(p))}">+ Add</button>`)
+        : (fullySold(p) ? `<button type="button" class="bag-xadd" disabled>Sold out</button>` : `<button type="button" class="bag-xadd" data-bag-pick aria-label="Add ${esc(bagName(p))}, choose a size">+ Add</button>`)}
     </div>`;
   let bagCaps = { ready: false, multi: false, promo: false };
   function renderBag() {
@@ -1754,6 +1795,6 @@
     render();
   });
   document.getElementById("yr").textContent = new Date().getFullYear();
-  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); })
+  fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); loadStock().then(refreshSoldTags); })
     .catch((e) => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; showError("Catalogue (products.json) failed to load", e); });
 })();
