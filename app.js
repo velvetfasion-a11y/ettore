@@ -1135,7 +1135,7 @@
     try {
       const res = await coFetch(`?session_id=${encodeURIComponent(id)}`);
       const data = await res.json();
-      if (data.status === "complete") settlePending();
+      if (data.status === "complete") { queuePurchase(purchaseOf(id, data)); settlePending(); }
       const msg = document.querySelector("[data-thanks-msg]");
       if (!msg) return;
       if (data.status === "complete") {
@@ -1215,6 +1215,103 @@
 
 
   // ---- The List: one quiet invitation per visitor (after 20 s or 40% scroll, once per 30 days) ----
+  // ---- Cookie consent and measurement tags. Nothing below loads before the visitor presses Accept in the cookie bar. ----
+  // To switch a tag on, fill in its ID. An empty ID means that tag never loads, even after consent.
+  const TAGS = {
+    GA_ID: "", // Google tag: GA4 ("G-…") or Google Ads ("AW-…"), run with Consent Mode v2
+    PINTEREST_TAG_ID: "", // Pinterest tag ID (digits)
+    CF_BEACON_TOKEN: "58231101e31447a6b39f035e22a56629", // Cloudflare Web Analytics for ettorehouse.com (cookieless visit counts)
+  };
+  const CONSENT_KEY = "ettore_consent";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
+  // Consent Mode v2 defaults: everything denied until Accept. This only fills the in-page dataLayer; no Google script loads here.
+  window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", functionality_storage: "denied", personalization_storage: "denied", security_storage: "granted" });
+  function readConsent() { try { const c = JSON.parse(localStorage.getItem(CONSENT_KEY) || "null"); return c && c.v === 1 ? c : null; } catch (e) { return null; } }
+  let consent = readConsent();
+  const consented = () => !!(consent && consent.ok);
+  function addScript(src, attrs) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = src;
+    Object.keys(attrs || {}).forEach((k) => s.setAttribute(k, attrs[k]));
+    document.head.appendChild(s);
+  }
+  let tagsOn = false;
+  function loadTags() {
+    if (tagsOn || !consented()) return;
+    tagsOn = true;
+    window.gtag("consent", "update", { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" });
+    if (TAGS.GA_ID) {
+      addScript("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(TAGS.GA_ID));
+      window.gtag("js", new Date());
+      window.gtag("config", TAGS.GA_ID);
+    }
+    if (TAGS.PINTEREST_TAG_ID) {
+      if (!window.pintrk) {
+        window.pintrk = function () { window.pintrk.queue.push(Array.prototype.slice.call(arguments)); };
+        window.pintrk.queue = [];
+        window.pintrk.version = "3.0";
+        addScript("https://s.pinimg.com/ct/core.js");
+      }
+      window.pintrk("load", TAGS.PINTEREST_TAG_ID);
+      window.pintrk("page");
+    }
+    if (TAGS.CF_BEACON_TOKEN) addScript("https://static.cloudflareinsights.com/beacon.min.js", { "data-cf-beacon": JSON.stringify({ token: TAGS.CF_BEACON_TOKEN, spa: true }) });
+    flushPurchase();
+  }
+  // A page change inside the storefront (GA4 and the Cloudflare beacon follow history changes themselves).
+  function tagPage() { if (tagsOn && TAGS.PINTEREST_TAG_ID && window.pintrk) window.pintrk("page"); }
+  // The purchase event, sent once per paid session from the thanks page, and only with consent (held until Accept if the bar is still open).
+  let pendingPurchase = null;
+  function queuePurchase(p) { pendingPurchase = p; flushPurchase(); }
+  function flushPurchase() {
+    const p = pendingPurchase;
+    if (!p || !consented()) return;
+    pendingPurchase = null;
+    let sent = [];
+    try { sent = JSON.parse(localStorage.getItem("ettore_tx") || "[]"); } catch (e) { sent = []; }
+    if (sent.indexOf(p.id) >= 0) return;
+    try { localStorage.setItem("ettore_tx", JSON.stringify(sent.concat(p.id).slice(-20))); } catch (e) { /* ignore */ }
+    if (TAGS.GA_ID) window.gtag("event", "purchase", { transaction_id: p.id, value: p.value, currency: p.currency, items: p.items.map((i) => ({ item_id: i.slug, item_name: i.name, item_variant: i.size, price: i.price, quantity: i.qty })) });
+    if (TAGS.PINTEREST_TAG_ID && window.pintrk) window.pintrk("track", "checkout", { event_id: p.id, value: p.value, currency: p.currency, order_quantity: p.items.reduce((n, i) => n + i.qty, 0), line_items: p.items.map((i) => ({ product_id: i.slug, product_name: i.name, product_variant: i.size, product_price: i.price, product_quantity: i.qty })) });
+  }
+  // The cookie bar: one slim line at the foot of the screen (not a popup), until the visitor chooses. "Cookie settings" in the footer opens it again.
+  function cookieBar(force) {
+    if (document.getElementById("cc-bar") || (consent && !force)) return;
+    const bar = document.createElement("div");
+    bar.id = "cc-bar";
+    bar.className = "cc-bar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Cookie choice");
+    bar.innerHTML = '<p>We use cookies to measure the site and our marketing, only if you accept.&nbsp;<a href="legal/privacy/">Privacy</a></p>' +
+      '<div class="cc-btns"><button type="button" data-cc="0">Decline</button><button type="button" class="cc-ok" data-cc="1">Accept</button></div>';
+    document.body.appendChild(bar);
+    document.body.classList.add("cc-open");
+    document.documentElement.style.setProperty("--cc-h", bar.offsetHeight + "px");
+    requestAnimationFrame(() => requestAnimationFrame(() => bar.classList.add("in")));
+    bar.addEventListener("click", (e) => { const b = e.target.closest("[data-cc]"); if (b) setConsent(b.dataset.cc === "1"); });
+  }
+  function setConsent(ok) {
+    const was = consented();
+    consent = { v: 1, ok: !!ok, at: new Date().toISOString() };
+    try { localStorage.setItem(CONSENT_KEY, JSON.stringify(consent)); } catch (e) { /* ignore */ }
+    const bar = document.getElementById("cc-bar");
+    if (bar) { bar.classList.remove("in"); setTimeout(() => bar.remove(), 400); }
+    document.body.classList.remove("cc-open");
+    if (ok) loadTags();
+    else if (was) {
+      // Consent withdrawn: clear the tags' cookies and reload so no tag keeps running.
+      document.cookie.split(";").map((c) => c.split("=")[0].trim()).filter((n) => /^(_ga|_gid|_gcl|_pin|_epik|_derived_epik)/.test(n))
+        .forEach((n) => { document.cookie = n + "=; Max-Age=0; path=/"; document.cookie = n + "=; Max-Age=0; path=/; domain=." + location.hostname.replace(/^www\./, ""); });
+      location.reload();
+      return;
+    }
+    if (popupWaiting) { popupWaiting = false; setTimeout(openListPopup, 2500); }
+  }
+  let popupWaiting = false; // the List invitation waits while the cookie bar is open, so the two never show together
+  document.addEventListener("click", (e) => { const b = e.target.closest("[data-cc-open]"); if (b) { e.preventDefault(); cookieBar(true); } });
+
   const POP_KEY = "ettore_list_popup";
   const POP_DAYS = 30;
   // Opaque reference of this browser's List signup, sent with checkout so an abandoned bag can get one reminder (consenting signups only).
@@ -1223,7 +1320,7 @@
   function listPopupDue() {
     try { const t = Number(localStorage.getItem(POP_KEY) || 0); return !t || Date.now() - t > POP_DAYS * 864e5; } catch (e) { return false; }
   }
-  const popupBlocked = () => /^(checkout|legal|thanks)(\/|$)/.test(routeKey()) || document.body.classList.contains("bag-open");
+  const popupBlocked = () => /^(checkout|legal|thanks)(\/|$)/.test(routeKey()) || document.body.classList.contains("bag-open") || !!document.getElementById("cc-bar");
   let popupShown = false;
   function openListPopup() {
     if (popupShown || popupBlocked() || !listPopupDue() || !DATA || document.getElementById("list-pop") || document.getElementById("err-pop")) return;
@@ -1281,7 +1378,7 @@
     function maybeOpen() {
       window.removeEventListener("scroll", onScroll);
       clearTimeout(timer);
-      if (popupBlocked()) { return; }
+      if (popupBlocked()) { if (document.getElementById("cc-bar")) popupWaiting = true; return; }
       openListPopup();
     }
     function onScroll() {
@@ -1669,6 +1766,16 @@
     renderBag();
   }
   function setPending(v) { try { sessionStorage.setItem(PENDING_KEY, JSON.stringify(v)); } catch (e) { /* ignore */ } }
+  // What was paid for, from the pending checkout (read before settlePending clears it), for the purchase event.
+  function purchaseOf(id, data) {
+    let v = null;
+    try { v = JSON.parse(sessionStorage.getItem(PENDING_KEY) || "null"); } catch (e) { /* ignore */ }
+    const all = bagLines();
+    const lines = v === "bag" ? all : Array.isArray(v) ? v.map((x) => { const l = all.find((y) => y.slug === x.slug && y.size === x.size); return l ? Object.assign({}, l, { qty: 1 }) : null; }).filter(Boolean) : [];
+    const items = lines.map((l) => ({ slug: l.slug, name: l.p.name, size: l.size, price: l.p.price, qty: l.qty }));
+    const value = typeof data.amount === "number" ? data.amount / 100 : items.reduce((n, i) => n + i.price * i.qty, 0);
+    return { id, value, currency: String(data.currency || "sek").toUpperCase(), items };
+  }
   // After a paid checkout, take what was paid for out of the bag.
   function settlePending() {
     let v = null;
@@ -1869,7 +1976,7 @@
   window.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !drawerRoot.hidden) closeDrawer();
   });
-  window.addEventListener("popstate", render);
+  window.addEventListener("popstate", () => { render(); tagPage(); });
   // Internal links are real URLs; clicks are handled in-page so the shell, bag and loader stay put.
   document.addEventListener("click", (e) => {
     if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -1890,9 +1997,14 @@
     if (u.pathname === location.pathname && u.search === location.search) { window.scrollTo(0, 0); return; }
     history.pushState(null, "", u.pathname + u.search);
     render();
+    tagPage();
   });
   document.getElementById("yr").textContent = new Date().getFullYear();
   decorateFooter();
+  // "Cookie settings" in the footer, next to Privacy: opens the cookie bar again.
+  document.querySelectorAll('.site-footer a[href="legal/privacy/"]').forEach((a) => { if (!a.parentNode.querySelector("[data-cc-open]")) a.insertAdjacentHTML("afterend", ' &nbsp;·&nbsp; <button type="button" class="linkish cc-link" data-cc-open>Cookie settings</button>'); });
+  cookieBar();
+  loadTags();
   fetch("products.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => { DATA = d; DATA.products = d.products.filter((p) => !p.hidden); render(); updateBagCount(); restorePromo(); loadStock().then(refreshSoldTags); })
     .catch((e) => { main.innerHTML = `<section class="about"><h1>ETTORE</h1><p>The collection is loading. Please refresh.</p></section>`; showError("Catalogue (products.json) failed to load", e); });
 })();

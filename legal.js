@@ -30,7 +30,7 @@
     if (SELLER.vatNo) l.push(`VAT number: ${SELLER.vatNo}`);
     return l;
   };
-  const UPDATED = "Last updated 10 December 2026";
+  const UPDATED = "Last updated 15 December 2026";
 
   const pages = {
     terms: {
@@ -108,6 +108,8 @@
           "Order details you give at checkout: name, email, phone number, delivery and billing address, the piece, colour and size you ordered.",
           "Payment details. These are entered on Stripe’s checkout. We never see or store your card number.",
           "Your email address, if you join The List, together with a record of the consent wording you agreed to.",
+          "Your email address, if you choose to type it in your bag. It is passed to Stripe so it is already filled in at checkout, and it joins The List only if you tick the box for that.",
+          "Measurement data, only if you accept cookies: which pages are visited and, for orders, what was bought and for how much. See Cookies below.",
           "Messages you send us, and our replies.",
           "Technical data (such as IP address) that our hosting and checkout services process when you use the site.",
           "Pieces you save with the heart icon, which are kept only in your own browser (local storage) and are not sent to us.",
@@ -119,7 +121,7 @@
           "To send you emails from ETTORE about new pieces and offers, including a welcome email, if you join The List. This is based on your consent, which you can withdraw at any time by unsubscribing or by writing to {email}. Withdrawing does not affect anything done before.",
           "To prevent fraud and keep the site and checkout secure. This is our legitimate interest.",
         ]],
-        ["p", "We do not sell your data, and we do not use it for advertising or profiling."],
+        ["p", "We do not sell your data. We use it to measure our advertising only if you accept cookies, and never for profiling beyond that."],
         ["h", "Who receives it"],
         ["ul", [
           "Stripe, which processes payments and helps prevent fraud.",
@@ -127,6 +129,8 @@
           "Our production and fulfilment partners, who finish your piece and ship it. They receive your name, delivery address, and contact details where the carrier needs them, plus the order details.",
           "Delivery carriers, who deliver the parcel.",
           "GitHub, which hosts this website (GitHub Pages) and processes technical data such as your IP address.",
+          "Cloudflare, which runs our checkout, email and List services, and, if you accept cookies, counts visits with Cloudflare Web Analytics (no cookies, no personal profile).",
+          "Google (Google Analytics and Google Ads) and Pinterest, only if you accept cookies and only once we switch these tags on: they measure visits and the results of our ads.",
           "Google (Firebase Firestore), which stores waitlist sign-ups in a database located in the EU (eur3). Only we can read them.",
           "Google, because the fonts on this site are loaded from Google Fonts, which means your IP address is sent to Google when a page loads.",
         ]],
@@ -136,8 +140,9 @@
         ["h", "Your rights"],
         ["p", "You can ask to see the data we hold about you, to have it corrected or erased, to restrict or object to how we use it, and to receive it in a portable format. You can withdraw your consent to emails from The List at any time. Write to {email}. You can also complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY), www.imy.se."],
         ["h", "Cookies and forms"],
-        ["p", "This site does not set cookies of its own and uses no analytics or advertising trackers. Stripe’s checkout may use cookies or similar technology that are strictly necessary for payment and fraud prevention."],
-        ["p", "Your browser keeps a few small settings on your own device (local storage): what is in your bag, pieces you save, a discount code you entered, and whether you have closed the announcement bar or the invitation to The List. They stay on your device and are only used to make the site work as you asked. Our fonts are served from this site, so browsing ETTORE sends no requests to Google."],
+        ["p", "When you first visit, a slim bar at the foot of the page asks whether you accept cookies. Until you press Accept, no analytics or advertising tags load. If you accept, we load Cloudflare Web Analytics (cookieless visit counts) and, once switched on, Google Analytics, Google Ads and the Pinterest tag, which set cookies to measure visits, purchases and our advertising. This is based on your consent. You can change your choice at any time with “Cookie settings” at the foot of every page; declining removes those cookies."],
+        ["p", "Stripe’s checkout may use cookies or similar technology that are strictly necessary for payment and fraud prevention. These do not need consent."],
+        ["p", "Your browser keeps a few small settings on your own device (local storage): what is in your bag, pieces you save, a discount code you entered, and whether you have closed the announcement bar or the invitation to The List, and your cookie choice. They stay on your device and are only used to make the site work as you asked. Our fonts are served from this site, so browsing ETTORE sends no requests to Google."],
         ["p", "The contact form on the Client care page opens your own email app with your message ready to send. Nothing reaches us until you press send in your email app. The List form saves your email address, with a record of your consent, to our database when you press “Join the list”. We use it only to send you emails from ETTORE about new pieces and offers."],
       ],
     },
