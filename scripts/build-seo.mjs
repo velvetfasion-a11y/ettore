@@ -38,25 +38,40 @@ const typeFor = (p) => (TYPES.find(([re]) => re.test(p.name)) || [, ""])[1];
 const EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"];
 const crumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
 const SHIP = "Finished to order, free shipping within the EU.";
+// Return policy exactly as the Returns page states it: 14 days, by mail, the customer pays the return shipping (so no fee amount is needed).
+const RETURN_POLICY = { "@type": "MerchantReturnPolicy", applicableCountry: EU, returnPolicyCountry: "SE", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 14,
+  returnMethod: "https://schema.org/ReturnByMail", returnFees: "https://schema.org/ReturnFeesCustomerResponsibility", refundType: "https://schema.org/FullRefund", merchantReturnLink: abs("legal/returns/") };
 
 // ---------- routes ----------
 const routes = [];
 const add = (r) => routes.push({ index: true, type: "website", image: OG_DEFAULT, ld: [], ...r });
 
 add({
-  path: "", title: "ETTORE · Quiet luxury essentials for men and women",
-  desc: "ETTORE makes quiet luxury essentials in latte, ivory and desert dust: organic cotton hoodies, crewnecks, polos and sweatpants. Free shipping within the EU.",
+  path: "", title: "ETTORE · Quiet luxury kläder i ekologisk bomull",
+  desc: "Quiet luxury kläder för dam och herr i ekologisk bomull: hoodies, sweatshirts, polotröjor och mjukisbyxor. Quiet luxury essentials. Fri frakt inom EU.",
   main: () => mainList("ETTORE", "Quiet, considered essentials, finished to order.", products, [["collection/men/", "Men"], ["collection/women/", "Women"], ["collection/", "The collection"], ["lookbook/", "Lookbook"], ["house/", "The house"], ["journal/", "Journal"]]),
   preload: products[0] && products[0].images[0] ? products[0].images[0] : null,
 });
 
 const collDesc = (label, n) => fit(label + " from ETTORE: " + n + " considered " + (n === 1 ? "piece" : "pieces") + " in quiet colours, finished to order, with free shipping within the EU.", label + " from ETTORE: " + n + " pieces in quiet colours. Free shipping within the EU.");
-const COLL_TITLES = { "": "Shop the collection: quiet luxury essentials", men: "Men’s quiet luxury essentials", women: "Women’s quiet luxury essentials", tops: "Hoodies, crewnecks, tees and polos", bottoms: "Sweatpants and trousers", accessories: "Accessories: beanie, cap and tote bag" };
-const collLd = (title, p, list) => [
-  crumbLd([["ETTORE", SITE], [title, abs(p)]]),
-  { "@context": "https://schema.org", "@type": "CollectionPage", name: title + " · ETTORE", url: abs(p), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
-    mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: abs("product/" + x.slug + "/") })) } },
-];
+const COLL_TITLES = { "": "Quiet luxury kläder · Hoodies, sweatpants, tees", men: "Quiet luxury kläder för herr · Men’s essentials", women: "Quiet luxury kläder för dam · Women’s essentials", tops: "Hoodies, sweatshirts, tees · Tröjor i ekologisk bomull", bottoms: "Mjukisbyxor i ekologisk bomull · Sweatpants", accessories: "Mössa, keps, tygkasse · Beanie, cap, tote" };
+const COLL_DESCS = {
+  "": "Quiet luxury kläder för dam och herr i ekologisk bomull: hoodies, sweatshirts, tees och mjukisbyxor. Fri frakt inom EU, tillverkade på beställning.",
+  men: "Quiet luxury kläder för herr: hoodies, sweatshirts, tees, quarter-zip och mjukisbyxor i ekologisk bomull. Lugn palett, fri frakt inom EU.",
+  women: "Quiet luxury kläder för dam: polotröja, quarter-zip, mjukisbyxor och hoodies i mjuk bomull. Ivory, cocoa och latte. Fri frakt inom EU.",
+  tops: "Hoodies, sweatshirts, tees, polotröjor och quarter-zip i ekologisk bomull, i latte, desert dust och natural raw. Fri frakt inom EU.",
+  bottoms: "Mjukisbyxor i borstad ekologisk bomull, 350 g/m², i ivory och latte. Quiet luxury sweatpants för dam och herr. Fri frakt inom EU.",
+  accessories: "Mössa, keps och tygkasse: Cortina Beanie, Bormio Corduroy Cap och Firenze Tote. Quiet luxury accessoarer, fri frakt inom EU.",
+};
+const collLd = (title, p, list) => {
+  const prices = list.map((x) => x.price).filter(Boolean);
+  return [
+    crumbLd([["ETTORE", SITE], [title, abs(p)]]),
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: title + " · ETTORE", url: abs(p), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
+      ...(prices.length ? { offers: { "@type": "AggregateOffer", priceCurrency: "SEK", lowPrice: String(Math.min(...prices)), highPrice: String(Math.max(...prices)), offerCount: String(prices.length) } } : {}),
+      mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: abs("product/" + x.slug + "/"), name: x.name + ", " + x.colour, ...(x.images && x.images[0] ? { image: abs(x.images[0]) } : {}) })) } },
+  ];
+};
 function addCollection(p, audience, cat, indexable) {
   const list = products.filter((x) => matches(x, audience) && (!cat || x.category === cat));
   if (!list.length) return;
@@ -65,7 +80,7 @@ function addCollection(p, audience, cat, indexable) {
   add({
     path: p, index: indexable,
     title: COLL_TITLES[cat || (audience !== "all" ? audience : "")] + " · ETTORE",
-    desc: collDesc(cat && audience !== "all" ? audLabel(audience) + " " + catLabel(cat).toLowerCase() : label, list.length),
+    desc: (COLL_DESCS[cat || (audience !== "all" ? audience : "")] && !(cat && audience !== "all")) ? COLL_DESCS[cat || (audience !== "all" ? audience : "")] : collDesc(cat && audience !== "all" ? audLabel(audience) + " " + catLabel(cat).toLowerCase() : label, list.length),
     ld: collLd(h1, p, list),
     image: list[0].images[0] ? { url: abs(list[0].images[0]), w: 1200, h: 1500, alt: "ETTORE " + list[0].name + " in " + list[0].colour } : OG_DEFAULT,
     main: () => mainList(h1, "Considered essentials, finished to order.", list, [["collection/", "The collection"], ["collection/men/", "Men"], ["collection/women/", "Women"]]),
@@ -133,12 +148,7 @@ for (const p of products) {
           handlingTime: { "@type": "QuantitativeValue", minValue: 2, maxValue: 7, unitCode: "DAY" },
           transitTime: { "@type": "QuantitativeValue", minValue: 2, maxValue: 7, unitCode: "DAY" } },
       },
-      hasMerchantReturnPolicy: {
-        "@type": "MerchantReturnPolicy", applicableCountry: EU,
-        returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 14,
-        returnMethod: "https://schema.org/ReturnByMail", returnFees: "https://schema.org/ReturnShippingFees",
-        merchantReturnLink: abs("legal/returns/"),
-      },
+      hasMerchantReturnPolicy: RETURN_POLICY,
     } } : {}),
   }, crumbLd([["ETTORE", SITE], crumbFirst.length ? [crumbFirst[0], abs(crumbFirst[1])] : null, [p.name + ", " + p.colour, url]].filter(Boolean))];
   add({
@@ -168,30 +178,33 @@ for (const a of ARTICLES) {
   a.text = [a.lede, ...a.sections.flatMap((s) => [s.h, ...(s.p || []), ...(s.list || [])])].map(plain).join(" ");
   a.minutes = Math.max(2, Math.round(a.text.split(/\s+/).length / 210));
   for (const m of JSON.stringify(a).matchAll(TOKEN)) if (m[1] === "c" && !routes.some((r) => r.path === m[2]) && !/^journal\//.test(m[2])) throw new Error("journal: unknown path " + m[2]);
-  if (/embroider|chapter|coming soon/i.test(a.text + a.title + a.desc)) throw new Error("journal: banned wording in " + a.slug);
+  if (new RegExp("embroider|chapter|coming soon|" + "mono" + "gram", "i").test(a.text + a.title + a.desc)) throw new Error("journal: banned wording in " + a.slug);
 }
-const longDate = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const pubOf = (a) => a.published || PUBLISHED;
+const LABELS = { en: { journal: "Journal", read: "min read", by: "By ETTORE", pieces: "The pieces in this article", more: "Keep reading", all: "All journal articles", locale: "en-GB" }, sv: { journal: "Journal", read: "min läsning", by: "Av ETTORE", pieces: "Plaggen i artikeln", more: "Läs vidare", all: "Alla artiklar i journalen", locale: "sv-SE" } };
+const labelsOf = (a) => LABELS[a.lang || "en"];
+const longDate = (d, loc = "en-GB") => new Date(d + "T12:00:00Z").toLocaleDateString(loc, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const productCard = (p) => "<li><a href=\"product/" + esc(p.slug) + "/\"><img src=\"" + esc(p.thumb || p.images[0]) + "\" alt=\"" + esc("ETTORE " + p.name + " in " + p.colour) + "\" width=\"300\" height=\"375\" loading=\"lazy\" decoding=\"async\"><span class=\"jr-card-name\">" + esc(p.name) + "</span><span class=\"jr-card-meta\">" + esc(p.colour + (p.price ? " · " + kr(p.price) : "")) + "</span></a></li>";
 const crumbs = (items) => "<nav class=\"jr-crumbs\" aria-label=\"Breadcrumb\">" + items.map(([h, t]) => h ? "<a href=\"" + h + "\">" + esc(t) + "</a>" : "<span aria-current=\"page\">" + esc(t) + "</span>").join("<i aria-hidden=\"true\">/</i>") + "</nav>";
-const articleHtml = (a) => "<div class=\"jr\" data-journal=\"article\"><article class=\"jr-article\">" +
-  crumbs([["./", "ETTORE"], ["journal/", "Journal"], [null, a.title]]) +
-  "<header class=\"jr-head\"><p class=\"eyebrow\">Journal</p><h1>" + esc(a.title) + "</h1><p class=\"jr-lede\">" + esc(a.lede) + "</p>" +
-  "<p class=\"jr-meta\"><time datetime=\"" + PUBLISHED + "\">" + longDate(PUBLISHED) + "</time> · " + a.minutes + " min read · By ETTORE</p></header>" +
+const articleHtml = (a, L = labelsOf(a)) => "<div class=\"jr\" data-journal=\"article\"><article class=\"jr-article\">" +
+  crumbs([["./", "ETTORE"], ["journal/", L.journal], [null, a.title]]) +
+  "<header class=\"jr-head\"><p class=\"eyebrow\">" + L.journal + "</p><h1>" + esc(a.title) + "</h1><p class=\"jr-lede\">" + esc(a.lede) + "</p>" +
+  "<p class=\"jr-meta\"><time datetime=\"" + pubOf(a) + "\">" + longDate(pubOf(a), L.locale) + "</time> · " + a.minutes + " " + L.read + " · " + L.by + "</p></header>" +
   "<figure class=\"jr-hero\"><img src=\"" + esc(a.hero.src) + "\" alt=\"" + esc(a.hero.alt) + "\" width=\"" + a.hero.w + "\" height=\"" + a.hero.h + "\" fetchpriority=\"high\" decoding=\"async\"></figure>" +
   "<div class=\"jr-body\">" + a.sections.map((s) => "<section><h2>" + esc(s.h) + "</h2>" + (s.fig ? "<figure class=\"jr-fig\"><img src=\"" + esc(s.fig.src) + "\" alt=\"" + esc(s.fig.alt) + "\" width=\"" + s.fig.w + "\" height=\"" + s.fig.h + "\" loading=\"lazy\" decoding=\"async\"></figure>" : "") + (s.p || []).map((t) => "<p>" + inline(t) + "</p>").join("") + (s.list ? "<ul>" + s.list.map((t) => "<li>" + inline(t) + "</li>").join("") + "</ul>" : "") + "</section>").join("") + "</div>" +
-  "<aside class=\"jr-shop\" aria-labelledby=\"jr-shop-h\"><h2 id=\"jr-shop-h\">The pieces in this article</h2><ul class=\"jr-cards\">" + a.products.map((s) => productCard(byProduct[s])).join("") + "</ul></aside>" +
-  "<nav class=\"jr-more\" aria-label=\"More from the journal\"><h2>Keep reading</h2><ul>" + a.related.map((s) => "<li><a href=\"journal/" + s + "/\">" + esc(artBySlug[s].title) + "</a></li>").join("") + "<li><a href=\"journal/\">All journal articles</a></li></ul></nav>" +
+  "<aside class=\"jr-shop\" aria-labelledby=\"jr-shop-h\"><h2 id=\"jr-shop-h\">" + L.pieces + "</h2><ul class=\"jr-cards\">" + a.products.map((s) => productCard(byProduct[s])).join("") + "</ul></aside>" +
+  "<nav class=\"jr-more\" aria-label=\"More from the journal\"><h2>" + L.more + "</h2><ul>" + a.related.map((s) => "<li><a href=\"journal/" + s + "/\">" + esc(artBySlug[s].title) + "</a></li>").join("") + "<li><a href=\"journal/\">" + L.all + "</a></li></ul></nav>" +
   "</article></div>";
 const indexHtml = () => "<div class=\"jr\" data-journal=\"index\"><section class=\"jr-index\">" +
   crumbs([["./", "ETTORE"], [null, "Journal"]]) +
   "<header class=\"jr-head\"><p class=\"eyebrow\">ETTORE</p><h1>The Journal</h1><p class=\"jr-lede\">Guides on how to wear, build and look after a quiet wardrobe.</p></header>" +
-  "<ul class=\"jr-list\">" + ARTICLES.map((a) => "<li><a href=\"journal/" + a.slug + "/\"><span class=\"jr-thumb\"><img src=\"" + esc(a.hero.src) + "\" alt=\"" + esc(a.hero.alt) + "\" width=\"" + a.hero.w + "\" height=\"" + a.hero.h + "\" loading=\"lazy\" decoding=\"async\"></span><span class=\"jr-item-title\">" + esc(a.title) + "</span><span class=\"jr-item-desc\">" + esc(a.desc) + "</span><span class=\"jr-item-meta\">" + a.minutes + " min read</span></a></li>").join("") + "</ul>" +
+  "<ul class=\"jr-list\">" + ARTICLES.map((a) => "<li><a href=\"journal/" + a.slug + "/\"><span class=\"jr-thumb\"><img src=\"" + esc(a.hero.src) + "\" alt=\"" + esc(a.hero.alt) + "\" width=\"" + a.hero.w + "\" height=\"" + a.hero.h + "\" loading=\"lazy\" decoding=\"async\"></span><span class=\"jr-item-title\">" + esc(a.title) + "</span><span class=\"jr-item-desc\">" + esc(a.desc) + "</span><span class=\"jr-item-meta\">" + a.minutes + " " + labelsOf(a).read + "</span></a></li>").join("") + "</ul>" +
   "<p class=\"jr-shoplink\"><a href=\"collection/\">Shop the collection</a></p></section></div>";
 const orgRef = { "@type": "Organization", name: "ETTORE", url: SITE, logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png") } };
 add({
   path: "journal/", title: "The Journal · Style and care guides · ETTORE", type: "website",
-  desc: "The ETTORE Journal: guides on styling ETTORE, old money outfits, quarter-zips and sweatpants, neutral colours, a winter weekend in Cortina and caring for knitwear.",
-  image: { url: abs(ARTICLES[0].hero.src), w: ARTICLES[0].hero.w, h: ARTICLES[0].hero.h, alt: ARTICLES[0].hero.alt }, lastmod: PUBLISHED,
+  desc: "The ETTORE Journal: guides to quiet luxury clothing, old money kläder, heavyweight hoodies, styling ETTORE, neutral colours and caring for knitwear.",
+  image: { url: abs(ARTICLES[0].hero.src), w: ARTICLES[0].hero.w, h: ARTICLES[0].hero.h, alt: ARTICLES[0].hero.alt }, lastmod: ARTICLES.map(pubOf).sort().pop(),
   ld: [crumbLd([["ETTORE", SITE], ["Journal", abs("journal/")]]),
     { "@context": "https://schema.org", "@type": "CollectionPage", name: "The Journal · ETTORE", url: abs("journal/"), isPartOf: { "@type": "WebSite", name: "ETTORE", url: SITE },
       mainEntity: { "@type": "ItemList", numberOfItems: ARTICLES.length, itemListElement: ARTICLES.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: abs("journal/" + a.slug + "/"), name: a.title })) } }],
@@ -200,11 +213,11 @@ add({
 for (const a of ARTICLES) {
   const url = abs("journal/" + a.slug + "/");
   add({
-    path: "journal/" + a.slug + "/", title: (a.seoTitle || a.title) + " · ETTORE", type: "article", desc: a.desc, published: PUBLISHED, lastmod: PUBLISHED,
+    path: "journal/" + a.slug + "/", title: (a.seoTitle || a.title) + " · ETTORE", type: "article", desc: a.desc, published: pubOf(a), lastmod: pubOf(a), lang: a.lang || "en",
     image: { url: abs(a.hero.src), w: a.hero.w, h: a.hero.h, alt: a.hero.alt }, images: [a.hero, ...a.sections.map((s) => s.fig).filter(Boolean)].map((im) => im.src),
     ld: [crumbLd([["ETTORE", SITE], ["Journal", abs("journal/")], [a.title, url]]),
       { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.desc, url, mainEntityOfPage: url, image: [a.hero, ...a.sections.map((s) => s.fig).filter(Boolean)].map((im) => abs(im.src)),
-        datePublished: PUBLISHED, dateModified: PUBLISHED, inLanguage: "en", author: orgRef, publisher: orgRef, wordCount: a.text.split(/\s+/).length,
+        datePublished: pubOf(a), dateModified: pubOf(a), inLanguage: a.lang || "en", author: orgRef, publisher: orgRef, wordCount: a.text.split(/\s+/).length,
         about: a.products.map((s) => ({ "@type": "Product", name: byProduct[s].name + ", " + byProduct[s].colour, url: abs("product/" + s + "/") })) }],
     main: () => articleHtml(a),
   });
@@ -224,7 +237,7 @@ const ORG = { "@context": "https://schema.org", "@type": "Organization", "@id": 
   logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png"), width: 256, height: 256 }, image: abs("assets/brand/og.jpg"),
   description: "ETTORE is a small Swedish label of quiet luxury essentials in organic cotton, finished to order.", email: LEGAL.SELLER.email,
   address: { "@type": "PostalAddress", addressLocality: LEGAL.SELLER.city, addressCountry: "SE" },
-  contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: LEGAL.SELLER.email, availableLanguage: ["English", "Swedish"], areaServed: EU } };
+  contactPoint: { "@type": "ContactPoint", contactType: "customer service", email: LEGAL.SELLER.email, availableLanguage: ["English", "Swedish"], areaServed: EU }, hasMerchantReturnPolicy: RETURN_POLICY };
 const WEBSITE = { "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "#website", name: "ETTORE", url: SITE, inLanguage: "en", publisher: { "@id": SITE + "#organization" } };
 const meta = (k, v, attr = "name") => "<meta " + attr + "=\"" + k + "\" content=\"" + esc(v) + "\">";
 
@@ -243,7 +256,7 @@ function render(r, { base, canonical = true, robots, mainHtml = true } = {}) {
     meta("og:description", r.desc, "property"),
     meta("og:type", r.type === "product" ? "product" : r.type === "article" ? "article" : "website", "property"),
     meta("og:site_name", "ETTORE", "property"),
-    meta("og:locale", "en_GB", "property"),
+    meta("og:locale", r.lang === "sv" ? "sv_SE" : "en_GB", "property"),
     meta("og:url", url, "property"),
     meta("og:image", img.url, "property"),
     img.w ? meta("og:image:width", String(img.w), "property") + meta("og:image:height", String(img.h), "property") : "",
@@ -266,6 +279,7 @@ function render(r, { base, canonical = true, robots, mainHtml = true } = {}) {
     "<!--seo-tail:end-->",
   ].filter(Boolean).join("\n");
   return tpl
+    .replace(/<html lang="[^"]*">/, () => "<html lang=\"" + (r.lang || "en") + "\">")
     .replace(BASE_RE, () => "<base href=\"" + base + "\">")
     .replace(SEO_RE, () => seo)
     .replace(TAIL_RE, () => tail)
@@ -295,43 +309,67 @@ sm.push("</urlset>", "");
 fs.writeFileSync(path.join(DIR, "sitemap.xml"), sm.join("\n"));
 fs.writeFileSync(path.join(DIR, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");
 // ---------- Google Merchant Center feed (products.xml) ----------
-// One item per size (item_group_id = the piece), same prices, images and links as the site. Shipping and tax are set in Merchant Center.
+// One item per size (item_group_id = the piece), same prices, images and links as the site. Shipping is also set in Merchant Center; the feed repeats it with handling and transit times.
+// Gender: female for the Portofino Polo, Bellagio Quarter-Zip and Capri Sweatpant in Ivory; unisex for every other piece.
 const GPC = { tops: "212", bottoms: "204", accessories: "173" };
 // Google product taxonomy ids: 212 Clothing > Shirts & Tops (tees, polos, sweatshirts, hoodies, quarter-zips), 204 Clothing > Pants (sweatpants),
-// 5598 Outerwear > Coats & Jackets, 173 Clothing Accessories > Hats (beanies), 3032 Handbags, Wallets & Cases > Handbags (tote bags)
+// 5598 Outerwear > Coats & Jackets, 173 Clothing Accessories > Hats (beanies, caps), 3032 Handbags, Wallets & Cases > Handbags (tote bags)
 const gpcFor = (p) => /tote/i.test(p.slug + " " + p.name) ? "3032" : /jacket/i.test(p.slug) ? "5598" : /beanie|cap/i.test(p.slug) ? "173" : GPC[p.category] || "1604";
-const GENDER = { women: "female", men: "male", all: "unisex" };
+const FEMALE_SLUGS = new Set(["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser"]);
+const feedGender = (p) => FEMALE_SLUGS.has(p.slug) ? "female" : "unisex";
+const feedTitle = (p, one, size) => {
+  let n = p.name;
+  if (/ Tee$/.test(n)) n = n.replace(/ Tee$/, " T-Shirt");
+  else if (/Crewneck$/.test(n)) n += " Sweatshirt";
+  else if (/Quarter-Zip$/.test(n)) n += " Pullover";
+  else if (/Polo$/.test(n)) n += " Shirt";
+  else if (/Sweatpant$/.test(n)) n += "s";
+  else if (/Tote$/.test(n)) n += " Bag";
+  return "ETTORE " + n + ", " + p.colour + (one ? "" : ", " + size);
+};
+const feedKind = (p) => /hoodie/i.test(p.name) ? "hoodie" : /crewneck/i.test(p.name) ? "crewneck" : /tee/i.test(p.name) ? "tee" : /polo/i.test(p.name) ? "polo" : /quarter-zip/i.test(p.name) ? "quarter-zip" : /zip jacket/i.test(p.name) ? "zip-jacket" : /sweatpant/i.test(p.name) ? "sweatpants" : /beanie/i.test(p.name) ? "beanie" : /cap/i.test(p.name) ? "cap" : /tote/i.test(p.name) ? "tote" : "other";
+const feedMaterial = (p) => { const d = (p.details || []).join(" "); return /organic cotton/i.test(d) ? "Organic cotton" : /corduroy/i.test(d) ? "Cotton corduroy" : /acrylic/i.test(d) ? "Acrylic" : /fleece/i.test(d) ? "Cotton fleece" : ""; };
+const band = (n) => n < 1000 ? "under-1000" : n < 2000 ? "1000-1999" : "2000-plus";
+// Feed-only white-background versions of supplied photos whose own background is cream (the site keeps the original).
+const FEED_IMAGE = { "verona-zip-jacket-desert-dust": "assets/products/feed/verona-zip-jacket-desert-dust-white.jpg" };
 const items = [];
 for (const p of products.filter((x) => x.price)) {
-  const images = (p.images && p.images.length ? p.images : [p.thumb]).filter(Boolean);
+  const images = [...(FEED_IMAGE[p.slug] ? [FEED_IMAGE[p.slug]] : []), ...(p.images && p.images.length ? p.images : [p.thumb]).filter(Boolean)];
   const buyable = p.status !== "coming-soon";
-  const desc = (p.summary || p.description || p.name).replace(/\s+/g, " ").trim();
-  const apparel = p.category !== "accessories";
+  const lead = (p.summary || p.description || p.name).replace(/\s+/g, " ").trim();
+  const desc = [lead, ...(p.details || [])].map((x) => x.replace(/\s+/g, " ").trim().replace(/[.\s]+$/, "")).filter(Boolean).join(". ") + ". Finished to order, free shipping within the EU.";
   for (const size of (p.sizes && p.sizes.length ? p.sizes : [null])) {
     const one = !size || /one size/i.test(size);
     const t = (k, v) => v ? "      <g:" + k + ">" + esc(v) + "</g:" + k + ">" : "";
+    const id = p.slug + (one ? "" : "-" + size.toLowerCase());
     items.push([
       "    <item>",
-      t("id", p.slug + (one ? "" : "-" + size.toLowerCase())),
+      t("id", id),
       t("item_group_id", p.slug),
-      "      <title>" + esc(p.name + ", " + p.colour + (one ? "" : ", " + size)) + "</title>",
-      "      <description>" + esc(desc) + "</description>",
+      "      <title>" + esc(feedTitle(p, one, size)) + "</title>",
+      "      <description>" + esc(desc.slice(0, 4900)) + "</description>",
       "      <link>" + esc(abs("product/" + p.slug + "/")) + "</link>",
       t("image_link", abs(images[0])),
       ...images.slice(1, 10).map((i) => t("additional_image_link", abs(i))),
       t("price", p.price + ".00 " + (p.currency || "SEK")),
       t("availability", !buyable ? "preorder" : (p.sold_out_sizes || []).includes(size || "One size") ? "out_of_stock" : "in_stock"),
       t("brand", "ETTORE"),
+      t("mpn", id),
       t("condition", "new"),
       t("identifier_exists", "no"),
-      ...EU.map((c) => "      <g:shipping><g:country>" + c + "</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price></g:shipping>"),
+      ...EU.map((c) => "      <g:shipping><g:country>" + c + "</g:country><g:service>Standard</g:service><g:price>0.00 SEK</g:price><g:min_handling_time>2</g:min_handling_time><g:max_handling_time>7</g:max_handling_time><g:min_transit_time>2</g:min_transit_time><g:max_transit_time>7</g:max_transit_time></g:shipping>"),
       t("color", p.colour),
       t("size", one ? "One Size" : size),
       t("size_system", "EU"),
-      t("gender", GENDER[p.audience] || "unisex"),
+      t("size_type", "regular"),
+      t("gender", feedGender(p)),
       t("age_group", "adult"),
+      t("material", feedMaterial(p)),
+      ...(p.details || []).slice(0, 6).map((d) => t("product_highlight", d.replace(/\s+/g, " ").trim())),
       t("google_product_category", gpcFor(p)),
       t("product_type", "Apparel > " + catLabel(p.category) + (typeFor(p) ? " > " + typeFor(p) : "")),
+      t("custom_label_0", feedKind(p)),
+      t("custom_label_1", band(p.price)),
       "    </item>",
     ].filter(Boolean).join("\n"));
   }

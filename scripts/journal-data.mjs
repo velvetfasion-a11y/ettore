@@ -12,7 +12,7 @@ export const ARTICLES = [
     lede: "A sweatshirt with one small ETTORE logo on the chest is the easiest piece to wear well, and the easiest to wear badly. These are the rules we use, and five outfits that follow them.",
     hero: { src: "assets/editorial/worn-women-amalfi-crewneck.jpg", w: 1049, h: 1312, alt: "Woman wearing the ETTORE Amalfi Crewneck with a black hat and leather jacket" },
     products: ["amalfi-crewneck-latte", "amalfi-crewneck-natural-raw", "milano-hoodie-latte", "milano-hoodie-desert-dust", "signature-sweatpants-latte", "verona-zip-jacket-desert-dust"],
-    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "how-to-style-ettore-sweatpants"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "how-to-style-ettore-sweatpants", "lyxig-hoodie-dam-och-herr"],
     sections: [
       { h: "Start with the fabric and the fit", p: [
         "A sweatshirt looks expensive when it holds its shape. The {{p:amalfi-crewneck-latte|Amalfi Crewneck}} and the {{p:milano-hoodie-latte|Milano Hoodie}} are cut from brushed organic cotton at 350 g/m², a weight that drapes instead of clinging, with ribbed cuffs and hem that keep the line clean at the wrist and waist. Both have a relaxed medium fit: roomy through the body, never shapeless.",
@@ -44,7 +44,7 @@ export const ARTICLES = [
     lede: "Quiet luxury is not a label on the outside. It is fabric, cut and colour, chosen so carefully that nobody needs to be told. Here is a capsule of six pieces that work together.",
     hero: { src: "assets/looks/look03-desert-dust.jpg", w: 1122, h: 1402, alt: "A man wearing the ETTORE Verona Zip Jacket in desert dust over the Positano Tee in natural raw, with the Capri Sweatpant in ivory" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-heritage-brown", "cortina-beanie"],
-    related: ["how-to-wear-neutral-colours", "how-to-style-ettore", "old-money-outfits-for-men", "how-to-style-ettore-quarter-zip"],
+    related: ["how-to-wear-neutral-colours", "how-to-style-ettore", "old-money-outfits-for-men", "how-to-style-ettore-quarter-zip", "what-is-quiet-luxury-clothing"],
     sections: [
       { h: "What quiet luxury actually means", p: [
         "Quiet luxury is dressing in a way that rewards a second look. The signs are consistent: a restrained palette, natural fibres, clean construction, and branding so small it is easy to miss. If you can read the logo from across the street, it is not quiet.",
@@ -80,7 +80,7 @@ export const ARTICLES = [
     lede: "A capsule wardrobe in soft ivory and deep cocoa: the pieces to buy once, wear often, and combine without thinking.",
     hero: { src: "assets/products/studio/portofino-polo-ivory-front.jpg", w: 1200, h: 1600, alt: "ETTORE Portofino Polo in ivory, front view" },
     products: ["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "cortina-beanie", "amalfi-crewneck-natural-raw", "signature-tote-natural"],
-    related: ["how-to-wear-neutral-colours", "an-amalfi-and-portofino-summer-wardrobe", "how-to-style-ettore-sweatpants"],
+    related: ["how-to-wear-neutral-colours", "an-amalfi-and-portofino-summer-wardrobe", "how-to-style-ettore-sweatpants", "what-is-quiet-luxury-clothing"],
     sections: [
       { h: "Less, in better fabric", p: [
         "The women who dress best in quiet luxury own fewer things and wear each one more. The rule is simple: fabric first, cut second, colour third, branding last. Ivory and cocoa are the two tones that make the rest easy, one soft and light, the other deep and grounded."
@@ -109,7 +109,7 @@ export const ARTICLES = [
     lede: "Good fabric lasts for years if it is washed gently and stored properly. This guide covers brushed cotton sweatshirts and hoodies, and rib-knit beanies.",
     hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-ghost.jpg", w: 1200, h: 1600, alt: "The ETTORE Amalfi Crewneck in natural raw, ghost-style front view on white" },
     products: ["amalfi-crewneck-natural-raw", "milano-hoodie-natural-raw", "cortina-beanie", "milano-hoodie-latte"],
-    related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women"],
+    related: ["how-to-style-ettore", "quiet-luxury-essentials-for-women", "how-to-choose-a-heavyweight-hoodie"],
     sections: [
       { h: "Always start with the label", p: [
         "Every ETTORE piece has a care label inside the garment. It is the final word for that fabric, so follow it first. What follows is the general good practice that keeps cotton fleece and knitwear looking new."
@@ -179,7 +179,7 @@ export const ARTICLES = [
     lede: "Neutrals are not boring. They are the quickest way to look put together. Here are five rules for wearing them, using the four tones in our collection.",
     hero: { src: "assets/products/studio/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1600, alt: "ETTORE Milano Hoodie in desert dust, front view" },
     products: ["milano-hoodie-desert-dust", "amalfi-crewneck-heritage-brown", "amalfi-crewneck-latte", "pleat-trouser", "signature-sweatpants-latte", "cortina-beanie"],
-    related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore", "old-money-outfits-for-men"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore", "old-money-outfits-for-men", "what-is-quiet-luxury-clothing"],
     sections: [
       { h: "The four tones", list: [
         "Ivory: a soft, warm white. The lightest tone, and the easiest to wear near the face.",
@@ -215,7 +215,7 @@ export const ARTICLES = [
     lede: "Old money is less a costume than a habit: clothes in soft colours and good cotton, worn until they look like they belong to you. Here are the rules, and six outfits that follow them.",
     hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "amalfi-crewneck-heritage-brown", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-latte"],
-    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours"],
+    related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "old-money-klader-dam-och-herr"],
     sections: [
       { h: "What “old money” really looks like", p: [
         "Search for old money outfits and you will find the same few ideas repeated: muted colours, natural fabrics, clothes that fit properly, and nothing that announces a price. It is the same instinct behind quiet luxury, and it is easier to follow than it sounds. You are not copying a uniform. You are removing everything that shouts.",
@@ -411,5 +411,169 @@ export const ARTICLES = [
         "Everything above sits in one warm family, so you can pack five pieces and make nine outfits. If you want to see how the tones work together, read {{c:journal/how-to-wear-neutral-colours/|how to wear neutral colours}}. For a warmer climate, our {{c:journal/an-amalfi-and-portofino-summer-wardrobe/|Amalfi and Portofino summer capsule}} uses the same palette."
       ] }
     ]
-  }
+  },
+
+  {
+    slug: "old-money-klader-dam-och-herr",
+    lang: "sv", published: "2026-12-15",
+    seoTitle: "Old money kläder: så bygger du garderoben",
+    title: "Old money kläder för dam och herr: så bygger du garderoben",
+    desc: "Old money kläder för dam och herr: palett, material och sju plagg för en lugn, tidlös look utan stora logotyper. Exempel i ekologisk bomull.",
+    lede: "Old money handlar inte om märken. Det handlar om tyger, snitt och en palett som håller i tio år. Här är grunderna, och en garderob på sju plagg som fungerar för både dam och herr.",
+    hero: { src: "assets/products/studio/amalfi-crewneck-natural-raw-front.jpg", w: 1200, h: 1600, alt: "Amalfi Crewneck i natural raw på vit bakgrund" },
+    products: ["amalfi-crewneck-natural-raw", "milano-hoodie-latte", "sculpt-shoulder", "como-quarter-zip-desert-dust", "wordmark-tee-natural-raw", "signature-sweatpants-latte"],
+    related: ["old-money-outfits-for-men", "quiet-luxury-essentials-for-women", "how-to-wear-neutral-colours", "lyxig-hoodie-dam-och-herr"],
+    sections: [
+      { h: "Vad old money-stil faktiskt är", p: [
+        "Old money är en stil, inte ett märke. Den bygger på att kläderna ska se omsorgsfullt valda ut och hålla i många år, inte på att de ska synas på håll. Det betyder lugna färger, naturmaterial, ett rent snitt och ingen stor logotyp.",
+        "Därför fungerar stilen lika bra på dam som på herr. Samma regler gäller: välj färre plagg, välj dem bättre och låt dem passa ihop."
+      ] },
+      { h: "Paletten: fyra toner räcker långt", fig: { src: "assets/products/studio/amalfi-crewneck-latte-flat-lay.jpg", w: 1200, h: 1600, alt: "Amalfi Crewneck i latte, flat lay på vit bakgrund" }, p: [
+        "Håll dig till färger som ligger nära varandra: natural raw, latte, desert dust och heritage brown, med ivory som det ljusa i mitten. Då går allt att kombinera, och outfiten ser genomtänkt ut utan att du behöver tänka på det.",
+        "Vill du gå djupare in i färgerna finns vår guide {{c:journal/how-to-wear-neutral-colours/|how to wear neutral colours}} (på engelska)."
+      ] },
+      { h: "Material före märke", p: [
+        "Känn på tyget innan du läser lappen. En tung, borstad bomull faller fint och tål många tvättar. {{p:milano-hoodie-latte|Milano Hoodie}} och {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck}} är gjorda av 100 % ekologisk bomull på 350 g/m², borstad, med ribbade muddar och nederkant. {{p:sculpt-shoulder|Portofino Polo}} är en piké i ekologisk bomull på 240 g/m².",
+        "Tyngden spelar roll. Ett plagg som håller formen ser fortfarande välsittande ut efter många tvättar."
+      ] },
+      { h: "Sju plagg att bygga garderoben på", list: [
+        "En sweatshirt: {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck i natural raw}} är grunden. Den fungerar under en jacka, över en skjorta eller helt själv.",
+        "En hoodie: {{p:milano-hoodie-latte|Milano Hoodie i latte}} för resor och helger, med dubbel huva, dragsko och kängurulomma.",
+        "En polotröja: {{p:sculpt-shoulder|Portofino Polo i ivory}} med ribbad krage och tvåknappslist, i en mjuk piké.",
+        "En quarter-zip: {{p:como-quarter-zip-desert-dust|Como Quarter-Zip i desert dust}} med mock-neck och kvartsdragkedja, i borstad ekologisk bomull och återvunnen polyester.",
+        "En t-shirt: {{p:wordmark-tee-natural-raw|Positano Tee i natural raw}} i 215 g/m², löst skuren.",
+        "Byxor: {{p:signature-sweatpants-latte|Capri Sweatpant i latte}} i borstad ekologisk bomull, med dragsko och ribbade benslut.",
+        "En avslutning: {{p:cortina-beanie|Cortina Beanie}} i ribbstickat för kalla dagar, eller {{p:signature-tote-natural|Firenze Tote}} i ekologiskt bomullscanvas."
+      ] },
+      { h: "Så bär du det: dam", p: [
+        "Håll det tonalt. Polon i ivory tillsammans med {{p:pleat-trouser|Capri Sweatpant i ivory}} ger en mjuk, ljus look. Lägg quarter-zippen över axlarna eller bär den under en lång kappa. Skor och väska får gärna vara i läder, i samma varma toner."
+      ] },
+      { h: "Så bär du det: herr", p: [
+        "För herr börjar det med en välsittande sweatshirt eller quarter-zip i desert dust eller natural raw, mörka raka byxor och rena skor. Hoodien fungerar under en lång ullkappa om du håller huvan platt och färgerna nära varandra. Fler idéer finns i {{c:journal/old-money-outfits-for-men/|old money outfits for men}} (på engelska)."
+      ] },
+      { h: "Logotyper: små eller inga", p: [
+        "Old money visar inte vem som har gjort plagget. ETTORE-loggan är liten och sitter på vänstra bröstet, på byxorna som ett diskret ordmärke högt på benet. Den är en signatur, inte en skylt."
+      ] },
+      { h: "Så tar du hand om plaggen", p: [
+        "Följ alltid tvättråden i plagget och tvätta på låg temperatur. Torka plant så behåller tyget formen. Fler tips finns i {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|how to care for knitwear and sweatshirts}} (på engelska)."
+      ] },
+      { h: "Köp färre, bättre plagg", p: [
+        "Alla plagg från ETTORE färdigställs på beställning och skickas fritt inom EU. Du har 14 dagars ångerrätt från att du fått ordern. Börja med ett plagg i en färg du redan bär och bygg ut därifrån. Se hela urvalet i {{c:collection/|kollektionen}}."
+      ] }
+    ]
+  },
+  {
+    slug: "lyxig-hoodie-dam-och-herr",
+    lang: "sv", published: "2026-12-15",
+    seoTitle: "Lyxig hoodie: 6 saker att kolla innan du köper",
+    title: "Lyxig hoodie för dam och herr: 6 saker att kolla innan du köper",
+    desc: "Så hittar du en lyxig hoodie som håller: vikt, material, huva, muddar, passform och färg. Beige hoodie i ekologisk bomull för dam och herr.",
+    lede: "En bra hoodie är plagget du bär oftast. Därför lönar det sig att veta vad som skiljer en lyxig hoodie från en vanlig. Här är sex saker att kolla, med Milano Hoodie som exempel.",
+    hero: { src: "assets/products/studio/milano-hoodie-latte-front.jpg", w: 1200, h: 1600, alt: "Milano Hoodie i latte på vit bakgrund" },
+    products: ["milano-hoodie-latte", "milano-hoodie-natural-raw", "milano-hoodie-desert-dust", "milano-hoodie-heritage-brown"],
+    related: ["how-to-choose-a-heavyweight-hoodie", "old-money-klader-dam-och-herr", "how-to-style-ettore", "how-to-care-for-knitwear-and-sweatshirts"],
+    sections: [
+      { h: "1. Vikten: gram per kvadratmeter", p: [
+        "Tygets tyngd anges i g/m². Som tumregel är en hoodie under 250 g/m² ofta tunn, medan en som ligger kring 350 g/m² är riktigt tung. {{p:milano-hoodie-latte|Milano Hoodie}} väger 350 g/m². Det ger ett tyg som faller mjukt, håller formen och värmer utan att kännas stelt."
+      ] },
+      { h: "2. Materialet", p: [
+        "Välj bomull som är borstad och mjuk mot kroppen. Milano Hoodie är gjord av 100 % ekologisk bomull, borstad. Den är inte blandad med syntet, så den andas och känns naturlig."
+      ] },
+      { h: "3. Huvan", fig: { src: "assets/products/studio/milano-hoodie-natural-raw-flat-lay.jpg", w: 1200, h: 1600, alt: "Milano Hoodie i natural raw, flat lay på vit bakgrund" }, p: [
+        "Huvan avslöjar kvaliteten. Den ska ligga mjukt runt halsen och inte hänga slapp. Milano har dubbel huva med dragsko, så den behåller formen både uppe och nere."
+      ] },
+      { h: "4. Muddar och nederkant", p: [
+        "Ribbade muddar och en ribbad nederkant gör att hoodien sitter rent vid handled och midja. Milano har det, och en stor kängurulomma där händerna får plats."
+      ] },
+      { h: "5. Passform", p: [
+        "Mät en hoodie du redan gillar när den ligger platt och jämför med måtten under Storlek och passform på produktsidan. Är du mellan två storlekar: välj den där axelsömmen hamnar vid kanten av axeln."
+      ] },
+      { h: "6. Färg och logotyp", p: [
+        "Letar du efter en beige hoodie? {{p:milano-hoodie-latte|Latte}} och {{p:milano-hoodie-natural-raw|natural raw}} är våra ljusa, beiga toner. {{p:milano-hoodie-desert-dust|Desert dust}} är en kallare sandton och {{p:milano-hoodie-heritage-brown|heritage brown}} är den mörkaste.",
+        "ETTORE-loggan är liten och sitter på vänstra bröstet, i guld. En lyxig hoodie ska inte skylta, och det är just det som gör den enkel att bära både till jeans och till en lång kappa."
+      ] },
+      { h: "Så bär du den", p: [
+        "Håll färgerna nära varandra. Latte-hoodien tillsammans med {{p:signature-sweatpants-latte|Capri Sweatpant i latte}} ger en komplett, ton i ton-look som fungerar på resan, hemma och en vanlig fredag. Fler idéer finns i vår engelska guide {{c:journal/how-to-style-ettore/|how to style the ETTORE sweatshirt}}.",
+        "Hela urvalet hittar du under {{c:collection/tops/|hoodies, sweatshirts och tees}}. Alla plagg färdigställs på beställning, skickas fritt inom EU och har 14 dagars ångerrätt."
+      ] }
+    ]
+  },
+  {
+    slug: "how-to-choose-a-heavyweight-hoodie",
+    published: "2026-12-15",
+    seoTitle: "How to Choose a Heavyweight Hoodie: GSM, Fabric and Fit",
+    title: "How to choose a heavyweight hoodie: GSM, fabric and fit",
+    desc: "What GSM means, how heavy a heavyweight hoodie should be, and what to check in fabric, hood, ribbing and fit. With 350 g/m² organic cotton examples.",
+    lede: "Weight is the first thing to check on a hoodie and the last thing most shops explain. This guide covers what g/m² means, what counts as heavyweight, and the details that separate a hoodie you keep from one you replace.",
+    hero: { src: "assets/products/studio/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in desert dust on a white background" },
+    products: ["milano-hoodie-desert-dust", "milano-hoodie-natural-raw", "amalfi-crewneck-latte", "signature-sweatpants-latte"],
+    related: ["lyxig-hoodie-dam-och-herr", "how-to-care-for-knitwear-and-sweatshirts", "how-to-style-ettore", "what-is-quiet-luxury-clothing"],
+    sections: [
+      { h: "What GSM means", p: [
+        "GSM, or g/m², is the weight of one square metre of fabric. It is the simplest way to compare two hoodies that look the same in a photo. A higher number means more fabric in the same area: more warmth, more drape and usually more structure."
+      ] },
+      { h: "How heavy is heavyweight?", p: [
+        "As a rule of thumb, fleece under about 250 g/m² is light, 250 to 300 g/m² is midweight, and around 350 g/m² or more is heavyweight. Weight is not the whole story, because the yarn and the finish matter too, but a heavyweight hoodie holds its line at the shoulder and hem instead of clinging.",
+        "The {{p:milano-hoodie-desert-dust|Milano Hoodie}} is 350 g/m², made of 100% organic cotton and brushed for softness. The {{p:amalfi-crewneck-latte|Amalfi Crewneck}} and the {{p:signature-sweatpants-latte|Capri Sweatpant}} use the same 350 g/m² brushed organic cotton, so a hoodie and sweatpants in one colour match in weight as well as in tone."
+      ] },
+      { h: "Fabric: brushed organic cotton", fig: { src: "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in heritage brown, flat lay on a white background" }, p: [
+        "Brushing raises the surface of the fabric on the inside, which makes a heavy cotton soft instead of stiff. Pure cotton also breathes well, which matters indoors. Organic cotton is grown without synthetic pesticides."
+      ] },
+      { h: "Five details to check", list: [
+        "The hood: it should be double-layered, with a drawcord, so it keeps its shape when it is down. The Milano Hoodie has both.",
+        "The rib: cuffs and hem should be ribbed and snug, so the hoodie sits cleanly at the wrist and waist.",
+        "The pocket: a kangaroo pocket should be flat and roomy. A bulky one spoils the line.",
+        "The logo: on a good hoodie it is small. The ETTORE logo sits on the left chest and nowhere else.",
+        "The fit: measure one you already like, lay it flat and compare it with the size chart under Size & fit on the product page."
+      ] },
+      { h: "Weights across the ETTORE range", p: [
+        "For comparison: the {{p:wordmark-tee-latte|Positano Tee}} is 215 g/m², the {{p:sorrento-tee-black|Sorrento Tee}} and the {{p:sculpt-shoulder|Portofino Polo}} are 240 g/m², the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip}} and the {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket}} are 280 g/m², the {{p:curve-quarter-zip|Bellagio Quarter-Zip}} is about 290 g/m², and the {{p:signature-tote-natural|Firenze Tote}} canvas is 305 g/m². Hoodies, crewnecks and sweatpants are the heaviest at 350 g/m²."
+      ] },
+      { h: "Choosing a colour", p: [
+        "Light colours such as latte and natural raw show the fabric and the brushed texture best. Desert dust and heritage brown are easier to wear every day. Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} shows how they combine."
+      ] },
+      { h: "Look after it", p: [
+        "A heavyweight hoodie lasts when you wash it gently and dry it flat. Our guide to {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|caring for knitwear and sweatshirts}} explains how. You can see every hoodie in {{c:collection/tops/|the tops collection}}; each is finished to order, ships free within the EU and can be returned within 14 days."
+      ] }
+    ]
+  },
+  {
+    slug: "what-is-quiet-luxury-clothing",
+    published: "2026-12-15",
+    seoTitle: "What Is Quiet Luxury Clothing? A Guide for Women and Men",
+    title: "What is quiet luxury clothing? A guide for women and men",
+    desc: "Quiet luxury clothing explained: the palette, fabrics, fit and logo rules, plus a starter wardrobe for women and men in organic cotton.",
+    lede: "Quiet luxury is clothing that is expensive to make and cheap to explain: good fabric, a clean cut, a calm colour, and no loud logo. This guide sets out the rules, and a starter wardrobe for women and men.",
+    hero: { src: "assets/products/studio/portofino-polo-ivory-front.jpg", w: 1200, h: 1600, alt: "Portofino Polo in ivory on a white background" },
+    products: ["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "como-quarter-zip-desert-dust", "amalfi-crewneck-natural-raw", "signature-sweatpants-latte"],
+    related: ["quiet-luxury-essentials-for-women", "quiet-luxury-essentials-for-men", "old-money-klader-dam-och-herr", "how-to-wear-neutral-colours"],
+    sections: [
+      { h: "What does quiet luxury mean in clothing?", p: [
+        "Quiet luxury is a way of dressing where quality does the talking. The clothes are made from good natural fabric, cut cleanly and kept in a narrow palette, so they look right for years rather than for one season. Branding is small or absent.",
+        "It overlaps with old money style, but it is easier to start: you do not need a heritage wardrobe, only fewer and better pieces."
+      ] },
+      { h: "Five rules", list: [
+        "Fabric first. Choose natural fibres with some weight: organic cotton at 240 to 350 g/m², piqué, brushed fleece.",
+        "A narrow palette. Ivory, natural raw, latte, desert dust and heritage brown all sit next to each other, so every piece works with every other.",
+        "A clean cut. Plain collars, ribbed cuffs, no extra pockets or trims.",
+        "A small logo. If you can read it from across the street, it is not quiet. The ETTORE logo is small and sits on the left chest.",
+        "Fewer pieces. Buy the one you will wear weekly, not three you will wear once."
+      ] },
+      { h: "A starter wardrobe for women", p: [
+        "Start with the {{p:sculpt-shoulder|Portofino Polo in ivory}}, a soft piqué with a ribbed collar. Add the {{p:curve-quarter-zip|Bellagio Quarter-Zip in cocoa}}, with its gold-tone zip, and the {{p:pleat-trouser|Capri Sweatpant in ivory}}. Three pieces, one palette, and they dress up or down with the same shoes and bag. The {{c:journal/quiet-luxury-essentials-for-women/|quiet luxury essentials for women}} guide builds this into a full capsule."
+      ] },
+      { h: "A starter wardrobe for men", p: [
+        "Start with the {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck in natural raw}}, then add the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip in desert dust}} and the {{p:signature-sweatpants-latte|Capri Sweatpant in latte}}. Our {{c:journal/quiet-luxury-essentials-for-men/|quiet luxury essentials for men}} capsule adds a jacket, a tee and a beanie."
+      ] },
+      { h: "Is quiet luxury the same as old money?", p: [
+        "Not exactly. Old money is a look rooted in inherited, classic dress. Quiet luxury is the principle behind it, and it can be built today with new clothes. If you want the classic version, read {{c:journal/old-money-outfits-for-men/|old money outfits for men}}; in Swedish, {{c:journal/old-money-klader-dam-och-herr/|old money kläder för dam och herr}}."
+      ] },
+      { h: "Does quiet luxury have to be expensive?", p: [
+        "It does not have to be extravagant, but it is not the cheapest end either. You are paying for fabric weight, finish and a cut that does not date. A useful test is cost per wear: a 350 g/m² hoodie worn every week for years costs less per wear than a thin one replaced each season."
+      ] },
+      { h: "Where to start", p: [
+        "Pick one piece in a colour you already wear and build from there. Everything from ETTORE is finished to order, ships free within the EU and can be returned within 14 days. Browse the full {{c:collection/|collection}}."
+      ] }
+    ]
+  },
 ];
