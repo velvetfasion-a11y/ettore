@@ -213,7 +213,7 @@ export const ARTICLES = [
     title: "Old money outfits for men: six quiet looks that never date",
     desc: "Old money outfits for men, made simple: the rules behind the look and six quiet outfits built from a zip jacket, quarter-zip, crewneck, tee and sweatpants.",
     lede: "Old money is less a costume than a habit: clothes in soft colours and good cotton, worn until they look like they belong to you. Here are the rules, and six outfits that follow them.",
-    hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg?v=w6", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
+    hero: { src: "assets/products/gallery/verona-zip-jacket-desert-dust-original.jpg", w: 1200, h: 1600, alt: "The ETTORE Verona Zip Jacket in desert dust, front view" },
     products: ["verona-zip-jacket-desert-dust", "como-quarter-zip-desert-dust", "amalfi-crewneck-heritage-brown", "wordmark-tee-natural-raw", "signature-sweatpants-latte", "milano-hoodie-latte"],
     related: ["quiet-luxury-essentials-for-men", "how-to-wear-neutral-colours", "old-money-klader-dam-och-herr"],
     sections: [
