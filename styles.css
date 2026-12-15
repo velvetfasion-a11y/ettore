@@ -1307,3 +1307,7 @@ p.wl-consent a{white-space:nowrap}
 @media(max-width:700px){.foot-service .trust-list{grid-template-columns:1fr;gap:22px}.foot-trust{margin-bottom:40px;padding-bottom:36px}}
 /* Sign-up form stays a calm, centred width on wide screens. */
 .waitlist .wl-form{max-width:32rem!important;margin-left:auto;margin-right:auto}
+
+/* Round 2, 15 Dec 2026: made-to-order note, size guide, lookbook grid */
+.pdp-made{margin-top:14px;font-size:13px;line-height:1.6;color:#6f6257}
+.pdp-made strong{font-weight:400;color:var(--espresso)}

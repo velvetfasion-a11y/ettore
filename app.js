@@ -648,12 +648,13 @@
               <div class="pdp-acc-body">
                 ${summary ? `<p>${esc(summary)}</p>` : ""}
                 <ul>${details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+                <p class="pdp-made"><strong>Made to order.</strong> Each piece is finished for you after you order it, so nothing is made in excess. It reaches you in 1–3 weeks.</p>
                 <p class="pdp-fine">Product images are studio renders or product photographs. Decoration placement and tone may vary slightly.</p>
               </div>
             </div>${sizeBlock}
             <div class="pdp-acc-item" data-acc="care">
               <button type="button" class="acc" aria-expanded="false">Care ${plusSvg()}</button>
-              <div class="pdp-acc-body"><p>${esc(DATA.care || LEGAL.COPY.care)}</p></div>
+              <div class="pdp-acc-body"><p>${esc(p.care || DATA.care || LEGAL.COPY.care)}</p>${p.care ? `<p class="pdp-fine">Always follow the care label inside the piece.</p>` : ""}</div>
             </div>
             <div class="pdp-acc-item" data-acc="shipping">
               <button type="button" class="acc" aria-expanded="false">Delivery &amp; returns ${plusSvg()}</button>
