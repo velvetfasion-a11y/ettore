@@ -1094,7 +1094,13 @@
     const showFallback = (err) => {
       const target = document.getElementById("checkout");
       if (!target) return;
-      showError("Checkout could not load (" + (slug === "bag" ? "bag" : slug + " " + (size || "one size")) + ")", err);
+      // The failure is always reported. The "Something went wrong" popup is shown only when no way to pay remains:
+      // a single piece with a Stripe payment link still offers "Continue to secure payment" below.
+      const where = "Checkout could not load (" + (slug === "bag" ? "bag" : slug + " " + (size || "one size")) + ")";
+      if (slug !== "bag" && fallback) {
+        const m = err ? (err.message || String(err)) : "";
+        reportError(where + (m ? ": " + m : ""), err && err.stack, "fallback payment link shown");
+      } else showError(where, err);
       if (slug === "bag") {
         target.innerHTML = '<p><button type="button" class="btn btn-dark" data-open-bag>Return to your bag</button></p>';
         return;
