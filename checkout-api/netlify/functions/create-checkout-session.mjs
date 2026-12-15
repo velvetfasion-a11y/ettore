@@ -225,13 +225,13 @@ async function handle(req) {
         const { id, ...pub } = p;
         return json(200, { valid: true, ...pub });
       }
-      // Session status for the thanks page: returns only status + email.
+      // Session status for the thanks page: status, email, and the amount and currency (for the purchase event).
       const id = q.get("session_id") || "";
       if (!/^cs_(live|test)_[A-Za-z0-9]+$/.test(id)) return json(400, { error: "bad_session" });
       let s;
       try { s = await stripe("GET", "/v1/checkout/sessions/" + id); }
       catch (e) { if (e.stripeStatus === 404) return json(404, { error: "unknown_session" }); throw e; } // a wrong or old id is not a server failure
-      return json(200, { status: s.status, payment_status: s.payment_status, email: s.customer_details?.email || null });
+      return json(200, { status: s.status, payment_status: s.payment_status, email: s.customer_details?.email || null, amount: Number.isFinite(s.amount_total) ? s.amount_total : null, currency: s.currency || null });
     }
     if (req.method !== "POST") return json(405, { error: "method_not_allowed" });
     if (!ORIGINS.includes(origin)) return json(403, { error: "origin_not_allowed" });
