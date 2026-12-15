@@ -138,7 +138,12 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
       "fit": "Standard fit.",
-      "chart": "ss4600qz"
+      "chart": "ss4600qz",
+      "supplier_title": "ETTORE Bellagio Quarter-Zip - Cocoa",
+      "supplier_visible": false,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b16d2359036a054c40c0339/396876/128191/ettore-bellagio-quarter-zip-cocoa.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "pleat-trouser",
@@ -248,8 +253,15 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Procida Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110520/ettore-procida-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110520/ettore-procida-crewneck.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "procida-crewneck-navy",
@@ -298,8 +310,15 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Procida Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110520/ettore-procida-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110520/ettore-procida-crewneck.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "procida-crewneck-black",
@@ -348,8 +367,15 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Procida Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120917/110520/ettore-procida-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110521/ettore-procida-crewneck.jpg?camera_label=back",
+        "https://images-api.printify.com/mockup/6b2186f63cf75e971b0b72c0/120922/110520/ettore-procida-crewneck.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "lerici-cropped-tee-bone",
@@ -400,8 +426,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Lerici Cropped Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b218587ad2d4b122c0407a0/119324/131065/ettore-lerici-cropped-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b218587ad2d4b122c0407a0/119323/131065/ettore-lerici-cropped-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "lerici-cropped-tee-washed-black",
@@ -451,8 +482,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Lerici Cropped Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b218587ad2d4b122c0407a0/119324/131065/ettore-lerici-cropped-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b218587ad2d4b122c0407a0/119323/131065/ettore-lerici-cropped-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "camogli-rib-baby-tee-black",
@@ -496,8 +532,12 @@
       "image_sources": [
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Camogli Rib Baby Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b218590b49127ffa209b7a6/108248/112480/ettore-camogli-rib-baby-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "cortina-beanie",
@@ -548,7 +588,12 @@
         "julia"
       ],
       "care": "Hand wash cold and dry flat. Do not tumble dry, and do not iron the embroidery.",
-      "chart": "beanie1107"
+      "chart": "beanie1107",
+      "supplier_title": "ETTORE Cortina Beanie - Ivory",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b1a87fcd547ab7e5e0a64a7/244966/123931/ettore-cortina-beanie-ivory.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "bormio-cap-dark-brown",
@@ -594,9 +639,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
       "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
-      "chart": "capba703"
+      "chart": "capba703",
+      "supplier_title": "ETTORE Bormio Corduroy Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bd01272e20025100de94/118697/109485/ettore-bormio-corduroy-cap.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "stresa-cap-oyster",
@@ -640,8 +689,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Stresa Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcf8f78814ddfa0d6257/118694/109469/ettore-stresa-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcf8f78814ddfa0d6257/118690/109469/ettore-stresa-cap.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "stresa-cap-black",
@@ -685,8 +739,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Stresa Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcf8f78814ddfa0d6257/118694/109469/ettore-stresa-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcf8f78814ddfa0d6257/118690/109469/ettore-stresa-cap.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "ischia-bucket-hat-bone",
@@ -730,8 +789,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Ischia Bucket Hat",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116654/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116655/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116663/112500/ettore-ischia-bucket-hat.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "ischia-bucket-hat-black",
@@ -775,8 +840,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Ischia Bucket Hat",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116654/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116655/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116663/112500/ettore-ischia-bucket-hat.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "ischia-bucket-hat-walnut",
@@ -820,8 +891,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry."
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Ischia Bucket Hat",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116654/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116655/112500/ettore-ischia-bucket-hat.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174afdb36b107b607ae75/116663/112500/ettore-ischia-bucket-hat.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "wordmark-tee-latte",
@@ -991,8 +1068,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Sorrento Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181639/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181666/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181644/178558/ettore-sorrento-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sorrento-tee-natural-raw",
@@ -1042,8 +1125,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Sorrento Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181639/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181666/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181644/178558/ettore-sorrento-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sorrento-tee-black",
@@ -1092,8 +1181,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Sorrento Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181639/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181666/178558/ettore-sorrento-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181644/178558/ettore-sorrento-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "taormina-boxy-tee-sand",
@@ -1142,8 +1237,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Taormina Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcf0a3ae7a858f00754c/112454/105676/ettore-taormina-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcf0a3ae7a858f00754c/112456/105676/ettore-taormina-boxy-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "taormina-boxy-tee-black",
@@ -1192,8 +1292,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Taormina Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b20bcf0a3ae7a858f00754c/112454/105676/ettore-taormina-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b20bcf0a3ae7a858f00754c/112456/105676/ettore-taormina-boxy-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "varenna-long-sleeve-natural-raw",
@@ -1243,8 +1348,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Varenna Long Sleeve Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182006/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182031/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182013/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "varenna-long-sleeve-navy",
@@ -1293,8 +1404,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Varenna Long Sleeve Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182006/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182031/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182013/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "varenna-long-sleeve-black",
@@ -1343,8 +1460,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Varenna Long Sleeve Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182006/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182031/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21749be59646895d0c46af/182013/172939/ettore-varenna-long-sleeve-tee.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "wordmark-cap-espresso",
@@ -1377,7 +1500,12 @@
       "description": "Washed pigment-dyed cotton dad cap in Espresso with a fine cream ETTORE wordmark centred on the front; adjustable strap; one size.",
       "stripe_link": "https://buy.stripe.com/bJe00l1lB6Of0rpcVP8Zq00",
       "hidden": true,
-      "old_name": "ETTORE Wordmark Cap"
+      "old_name": "ETTORE Wordmark Cap",
+      "supplier_title": "ETTORE Siena Cap - Espresso",
+      "supplier_visible": false,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b1716bd2bb5cb4aa4094d6a/326347/162445/ettore-siena-cap-espresso.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "signature-sweatpants-latte",
@@ -1478,8 +1606,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Sestriere Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118405/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118411/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118404/109523/ettore-sestriere-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sestriere-sweatpant-grey-melange",
@@ -1528,8 +1662,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Sestriere Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118405/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118411/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118404/109523/ettore-sestriere-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sestriere-sweatpant-navy",
@@ -1578,8 +1718,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Sestriere Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118405/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118411/109523/ettore-sestriere-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174acf45ab3f8cd07b526/118404/109523/ettore-sestriere-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "tropea-sweatpant-ivory",
@@ -1628,8 +1774,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Tropea Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111480/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111477/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/110785/110437/ettore-tropea-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "tropea-sweatpant-espresso",
@@ -1678,8 +1830,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Tropea Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111480/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111477/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/110785/110437/ettore-tropea-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "tropea-sweatpant-charcoal",
@@ -1728,8 +1886,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Tropea Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111480/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/111477/110437/ettore-tropea-sweatpant.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21858dc63a76b21b09a831/110785/110437/ettore-tropea-sweatpant.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "verona-zip-jacket-desert-dust",
@@ -1874,8 +2038,16 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "sold_out_sizes": [
+        "XL"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Asolo Fleece Quarter-Zip",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118978/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118977/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "asolo-quarter-zip-grey-melange",
@@ -1925,8 +2097,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Asolo Fleece Quarter-Zip",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118978/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118977/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "cropped-zip-hoodie-coffee",
@@ -1959,7 +2136,12 @@
       "stripe_link": "https://buy.stripe.com/4gM7sN0hx7Sja1Z1d78Zq0a",
       "hidden": true,
       "note": "Hidden: design render only, no real sample yet. Unhide once a real garment is photographed.",
-      "old_name": "Cropped Zip Hoodie"
+      "old_name": "Cropped Zip Hoodie",
+      "supplier_title": "ETTORE Ravello Cropped Zip - Coffee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b1a8804d547ab7e5e0a64c8/422315/153346/ettore-ravello-cropped-zip-coffee.jpg?camera_label=left-chest"
+      ]
     },
     {
       "slug": "amalfi-crewneck-natural-raw",
@@ -2124,7 +2306,12 @@
         "M",
         "XL"
       ],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Amalfi Crewneck - Desert Dust",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b15e5151dc2407ff9079967/148013/111851/ettore-amalfi-crewneck-desert-dust.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "amalfi-crewneck-heritage-brown",
@@ -2440,8 +2627,12 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. The pigment dye softens a little with every wash. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery."
+      "care": "Wash at 30 °C, inside out, with similar colours. The pigment dye softens a little with every wash. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
+      "supplier_title": "ETTORE Cervinia Pigment-Dyed Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2174a8e59646895d0c46c7/119277/110586/ettore-cervinia-pigment-dyed-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sirmione-zip-hoodie-washed-black",
@@ -2489,8 +2680,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Sirmione Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2186fbff83889b870e3de0/252305/135061/ettore-sirmione-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2186fbff83889b870e3de0/252299/135061/ettore-sirmione-zip-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "sirmione-zip-hoodie-washed-grey",
@@ -2540,8 +2736,13 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print."
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Sirmione Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2186fbff83889b870e3de0/252305/135061/ettore-sirmione-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2186fbff83889b870e3de0/252299/135061/ettore-sirmione-zip-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "lucca-cap-ivory",
@@ -2567,7 +2768,12 @@
       "details": [],
       "note": "Printify draft 'ETTORE Cap'; product id to be filled in by sync.",
       "hidden": true,
-      "old_name": "Cap"
+      "old_name": "Cap",
+      "supplier_title": "ETTORE Lucca Cap",
+      "supplier_visible": false,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b171bbc14e2ac1d7e09648d/326347/162445/ettore-lucca-cap.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "signature-tote-natural",
@@ -2611,7 +2817,14 @@
         "ai-product-only"
       ],
       "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
-      "chart": "tote8040"
+      "chart": "tote8040",
+      "supplier_title": "ETTORE Firenze Tote - Natural",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13780/ettore-firenze-tote-natural.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13787/ettore-firenze-tote-natural.jpg?camera_label=flatlay",
+        "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13789/ettore-firenze-tote-natural.jpg?camera_label=lifestyle"
+      ]
     },
     {
       "slug": "gaeta-tote-black",
@@ -2654,8 +2867,14 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [],
-      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print."
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Gaeta Tote - Black",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13779/ettore-gaeta-tote-black.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13786/ettore-gaeta-tote-black.jpg?camera_label=flatlay",
+        "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13790/ettore-gaeta-tote-black.jpg?camera_label=lifestyle"
+      ]
     }
   ],
   "size_charts": {
@@ -2842,8 +3061,8 @@
           64.8
         ],
         "M": [
-          59.0,
-          73.0,
+          59,
+          73,
           65.4
         ],
         "L": [
@@ -2857,7 +3076,7 @@
           67.3
         ],
         "2XL": [
-          73.0,
+          73,
           80.6,
           67.9
         ]
@@ -2871,29 +3090,29 @@
       ],
       "rows": {
         "S": [
-          54.0,
-          74.0,
+          54,
+          74,
           47.5
         ],
         "M": [
-          58.0,
+          58,
           76.2,
-          49.0
+          49
         ],
         "L": [
-          62.0,
-          78.0,
+          62,
+          78,
           50.5
         ],
         "XL": [
-          67.0,
-          81.0,
+          67,
+          81,
           52.2
         ],
         "2XL": [
-          72.0,
+          72,
           83.5,
-          54.0
+          54
         ]
       }
     },
@@ -2917,7 +3136,7 @@
         "L": [
           59.7,
           76.2,
-          94.0
+          94
         ],
         "XL": [
           64.8,
@@ -3006,29 +3225,29 @@
       ],
       "rows": {
         "S": [
-          54.0,
-          74.0,
+          54,
+          74,
           85.5
         ],
         "M": [
-          58.0,
+          58,
           76.2,
           88.5
         ],
         "L": [
-          62.0,
-          78.0,
+          62,
+          78,
           91.4
         ],
         "XL": [
-          67.0,
-          81.0,
+          67,
+          81,
           93.2
         ],
         "2XL": [
-          72.0,
+          72,
           83.5,
-          95.0
+          95
         ]
       }
     },
@@ -3050,12 +3269,12 @@
           90.2
         ],
         "L": [
-          61.0,
+          61,
           76.2,
           92.7
         ],
         "XL": [
-          66.0,
+          66,
           78.7,
           95.2
         ],
@@ -3081,11 +3300,11 @@
           71.1
         ],
         "L": [
-          61.0,
+          61,
           73.7
         ],
         "XL": [
-          66.0,
+          66,
           76.2
         ],
         "2XL": [
@@ -3282,7 +3501,7 @@
         ],
         "L": [
           43.2,
-          73.0
+          73
         ],
         "XL": [
           45.7,
