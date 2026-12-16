@@ -82,7 +82,7 @@ function addCollection(p, audience, cat, indexable) {
     title: COLL_TITLES[cat || (audience !== "all" ? audience : "")] + " · ETTORE",
     desc: (COLL_DESCS[cat || (audience !== "all" ? audience : "")] && !(cat && audience !== "all")) ? COLL_DESCS[cat || (audience !== "all" ? audience : "")] : collDesc(cat && audience !== "all" ? audLabel(audience) + " " + catLabel(cat).toLowerCase() : label, list.length),
     ld: collLd(h1, p, list),
-    image: list[0].images[0] ? { url: abs(list[0].images[0]), w: 1200, h: 1500, alt: "ETTORE " + list[0].name + " in " + list[0].colour } : OG_DEFAULT,
+    image: list[0].images[0] ? { url: abs(list[0].images[0]), w: 1200, h: 1600, alt: "ETTORE " + list[0].name + " in " + list[0].colour } : OG_DEFAULT,
     main: () => mainList(h1, "Considered essentials, finished to order.", list, [["collection/", "The collection"], ["collection/men/", "Men"], ["collection/women/", "Women"]]),
   });
 }
@@ -154,7 +154,7 @@ for (const p of products) {
   add({
     path: "product/" + p.slug + "/", title: p.name + ", " + p.colour + (typeFor(p) ? " · " + typeFor(p) : "") + " · ETTORE",
     desc: fit(summary + (p.price ? " " + kr(p.price) + ". " : " ") + SHIP, summary + (p.price ? " " + kr(p.price) + ". " : " ") + "Free shipping in the EU.", summary + (p.price ? " " + kr(p.price) + "." : "")),
-    type: "product", price: p.price, image: { url: abs(images[0]), w: 1200, h: 1500, alt: "ETTORE " + p.name + " in " + p.colour }, images, ld,
+    type: "product", price: p.price, image: { url: abs(images[0]), w: 1200, h: 1600, alt: "ETTORE " + p.name + " in " + p.colour }, images, ld,
     main: () => "<article><h1>" + esc(p.name + ", " + p.colour) + "</h1><img src=\"" + esc(images[0]) + "\" alt=\"" + esc("ETTORE " + p.name + " in " + p.colour) + "\" width=\"480\" height=\"600\">" +
       "<p>" + esc(summary) + "</p>" + (p.price ? "<p>" + esc(kr(p.price)) + " · free shipping within the EU</p>" : "") +
       ((p.details || []).length ? "<ul>" + p.details.map((d) => "<li>" + esc(d) + "</li>").join("") + "</ul>" : "") +
