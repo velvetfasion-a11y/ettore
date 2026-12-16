@@ -503,9 +503,11 @@
       "description": "A fitted baby tee in organic cotton rib, cut short and close to the body. In black, and clean on the back.",
       "summary": "A fitted baby tee in organic cotton rib, cut short and close to the body. In black, and clean on the back.",
       "images": [
-        "assets/products/studio/camogli-rib-baby-tee-black-front.jpg?v=r2a"
+        "assets/products/studio/camogli-rib-baby-tee-black-front.jpg?v=r2a",
+        "assets/products/studio/camogli-rib-baby-tee-black-back.jpg?v=r2a"
       ],
       "thumb": "assets/products/studio/camogli-rib-baby-tee-black-front-sm.jpg?v=r2a",
+      "thumb2": "assets/products/studio/camogli-rib-baby-tee-black-back-sm.jpg?v=r2a",
       "price": 1090,
       "currency": "SEK",
       "status": "available",
@@ -527,9 +529,11 @@
       "chart": "as4074",
       "fit": "Slim, cropped fit.",
       "image_alts": [
-        "Camogli Rib Baby Tee in Black, front view on white"
+        "Camogli Rib Baby Tee in Black, front view on white",
+        "Camogli Rib Baby Tee in Black, back view on white"
       ],
       "image_sources": [
+        "printify-mockup",
         "printify-mockup"
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",

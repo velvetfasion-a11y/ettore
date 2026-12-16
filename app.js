@@ -1394,7 +1394,7 @@
     window.addEventListener("scroll", onScroll, { passive: true });
   }
   window.__ettoreListPopup = openListPopup; // test hook, respects every rule above
-  armListPopup();
+  // The automatic "Private access" invitation no longer opens over the products; The List sign-up stays in the footer.
 
 
   // ---- The bag: a slide-out drawer, stored on this device. The checkout backend re-prices every line. ----
