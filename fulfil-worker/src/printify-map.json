@@ -734,7 +734,7 @@
           "variant_id": 118980,
           "variant_title": "M / Carbon Grey",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2586
         },
         "L": {
