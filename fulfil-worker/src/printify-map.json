@@ -1349,6 +1349,228 @@
           "cost_cents": 2813
         }
       }
+    },
+    "ostuni-tote-oyster": {
+      "product_id": "6b2a6c8d36d06b88800b6350",
+      "printify_title": "ETTORE Ostuni Tote",
+      "blueprint_id": 1930,
+      "print_provider_id": 410,
+      "note": "Ostuni Tote Oyster = Printify ETTORE Ostuni Tote (Oyster)",
+      "sizes": {
+        "One size": {
+          "variant_id": 119668,
+          "variant_title": "One size / Oyster",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2469
+        }
+      }
+    },
+    "ostuni-tote-black": {
+      "product_id": "6b2a6c8d36d06b88800b6350",
+      "printify_title": "ETTORE Ostuni Tote",
+      "blueprint_id": 1930,
+      "print_provider_id": 410,
+      "note": "Ostuni Tote Black = Printify ETTORE Ostuni Tote (Black)",
+      "sizes": {
+        "One size": {
+          "variant_id": 119667,
+          "variant_title": "One size / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2469
+        }
+      }
+    },
+    "alba-hoodie-black": {
+      "product_id": "6b2a6c8e9d122d069a0e2e28",
+      "printify_title": "ETTORE Alba Hoodie",
+      "blueprint_id": 2679,
+      "print_provider_id": 99,
+      "note": "Alba Hoodie Black = Printify ETTORE Alba Hoodie (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 147973,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "M": {
+          "variant_id": 147974,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "L": {
+          "variant_id": 147975,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "XL": {
+          "variant_id": 147976,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "2XL": {
+          "variant_id": 147977,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4617
+        }
+      }
+    },
+    "alba-hoodie-heather-grey": {
+      "product_id": "6b2a6c8e9d122d069a0e2e28",
+      "printify_title": "ETTORE Alba Hoodie",
+      "blueprint_id": 2679,
+      "print_provider_id": 99,
+      "note": "Alba Hoodie Cool Heather Grey = Printify ETTORE Alba Hoodie (Cool Heather Grey)",
+      "sizes": {
+        "S": {
+          "variant_id": 147983,
+          "variant_title": "S / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "M": {
+          "variant_id": 147984,
+          "variant_title": "M / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "L": {
+          "variant_id": 147985,
+          "variant_title": "L / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "XL": {
+          "variant_id": 147986,
+          "variant_title": "XL / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4388
+        },
+        "2XL": {
+          "variant_id": 147987,
+          "variant_title": "2XL / Cool Heather Grey",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4617
+        }
+      }
+    },
+    "matera-hoodie-black": {
+      "product_id": "6b2a6c929d122d069a0e2e29",
+      "printify_title": "ETTORE Matera Hoodie",
+      "blueprint_id": 1576,
+      "print_provider_id": 30,
+      "note": "Matera Hoodie Black = Printify ETTORE Matera Hoodie (Black)",
+      "sizes": {
+        "XS": {
+          "variant_id": 111233,
+          "variant_title": "XS / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        },
+        "S": {
+          "variant_id": 111238,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        },
+        "M": {
+          "variant_id": 111243,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        },
+        "L": {
+          "variant_id": 111248,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        },
+        "XL": {
+          "variant_id": 111253,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        },
+        "2XL": {
+          "variant_id": 111258,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4611
+        }
+      }
+    },
+    "matera-hoodie-off-white": {
+      "product_id": "6b2a6c929d122d069a0e2e29",
+      "printify_title": "ETTORE Matera Hoodie",
+      "blueprint_id": 1576,
+      "print_provider_id": 30,
+      "note": "Matera Hoodie Off White = Printify ETTORE Matera Hoodie (Off White)",
+      "sizes": {
+        "XS": {
+          "variant_id": 111969,
+          "variant_title": "XS / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        },
+        "S": {
+          "variant_id": 111979,
+          "variant_title": "S / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        },
+        "M": {
+          "variant_id": 111989,
+          "variant_title": "M / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        },
+        "L": {
+          "variant_id": 111999,
+          "variant_title": "L / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        },
+        "XL": {
+          "variant_id": 112009,
+          "variant_title": "XL / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        },
+        "2XL": {
+          "variant_id": 112019,
+          "variant_title": "2XL / Off White",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4704
+        }
+      }
     }
   }
 }

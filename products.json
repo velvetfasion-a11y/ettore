@@ -2881,6 +2881,302 @@
       "sold_out_sizes": [
         "One size"
       ]
+    },
+    {
+      "slug": "ostuni-tote-oyster",
+      "name": "Ostuni Tote",
+      "colour": "Oyster",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
+      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "summary": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "images": [
+        "assets/products/studio/ostuni-tote-oyster-front.jpg?v=1222a",
+        "assets/products/studio/ostuni-tote-oyster-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/ostuni-tote-oyster-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/ostuni-tote-oyster-back-sm.jpg?v=1222a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
+        "Open main compartment with a structured flat bottom",
+        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
+        "The ETTORE logo and wordmark, printed on the front in espresso brown, with a small logo on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cIaEZ6FV5Kb0rp4pj8Zq0S",
+      "image_alts": [
+        "Ostuni Tote in Oyster, front view on white",
+        "Ostuni Tote in Oyster, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Ostuni Tote",
+      "supplier_visible": true
+    },
+    {
+      "slug": "ostuni-tote-black",
+      "name": "Ostuni Tote",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
+      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "summary": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "images": [
+        "assets/products/studio/ostuni-tote-black-front.jpg?v=1222a",
+        "assets/products/studio/ostuni-tote-black-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/ostuni-tote-black-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/ostuni-tote-black-back-sm.jpg?v=1222a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
+        "Open main compartment with a structured flat bottom",
+        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
+        "The ETTORE logo and wordmark, printed on the front in warm cream, with a small logo on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY6oJ9S7egHdeb0938Zq0T",
+      "image_alts": [
+        "Ostuni Tote in Black, front view on white",
+        "Ostuni Tote in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Ostuni Tote",
+      "supplier_visible": true
+    },
+    {
+      "slug": "alba-hoodie-black",
+      "name": "Alba Hoodie",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8e9d122d069a0e2e28",
+      "base_garment": "Stanley/Stella Stella Nora organic hoodie",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A women's pullover hoodie in 300 g/m² brushed organic cotton fleece, cut to a refined mid-length silhouette with a double-layered hood and self-fabric drawcord. In black, and clean on the back.",
+      "summary": "A women's pullover hoodie in 300 g/m² brushed organic cotton fleece, cut to a refined mid-length silhouette with a double-layered hood and self-fabric drawcord. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/alba-hoodie-black-front.jpg?v=1222a",
+        "assets/products/studio/alba-hoodie-black-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/alba-hoodie-black-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/alba-hoodie-black-back-sm.jpg?v=1222a",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m²",
+        "Women's mid-length cut with dropped shoulders",
+        "Double-layered self-fabric hood with tonal drawcord and embroidered eyelets",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZu8wR5BR5Kb2zxaNH8Zq0U",
+      "chart": "stsw212",
+      "fit": "Women's mid-length relaxed fit.",
+      "image_alts": [
+        "Alba Hoodie in Black, front view on white",
+        "Alba Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Alba Hoodie",
+      "supplier_visible": true
+    },
+    {
+      "slug": "alba-hoodie-heather-grey",
+      "name": "Alba Hoodie",
+      "colour": "Cool Heather Grey",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8e9d122d069a0e2e28",
+      "base_garment": "Stanley/Stella Stella Nora organic hoodie",
+      "decoration": "Printed espresso ETTORE logo, left chest",
+      "description": "A women's pullover hoodie in 300 g/m² brushed organic cotton fleece, cut to a refined mid-length silhouette with a double-layered hood and self-fabric drawcord. In cool heather grey, and clean on the back.",
+      "summary": "A women's pullover hoodie in 300 g/m² brushed organic cotton fleece, cut to a refined mid-length silhouette with a double-layered hood and self-fabric drawcord. In cool heather grey, and clean on the back.",
+      "images": [
+        "assets/products/studio/alba-hoodie-heather-grey-front.jpg?v=1222a",
+        "assets/products/studio/alba-hoodie-heather-grey-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/alba-hoodie-heather-grey-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/alba-hoodie-heather-grey-back-sm.jpg?v=1222a",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m²",
+        "Women's mid-length cut with dropped shoulders",
+        "Double-layered self-fabric hood with tonal drawcord and embroidered eyelets",
+        "A small espresso ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi8wRe8n5Kb4HFdZT8Zq0V",
+      "chart": "stsw212",
+      "fit": "Women's mid-length relaxed fit.",
+      "image_alts": [
+        "Alba Hoodie in Cool Heather Grey, front view on white",
+        "Alba Hoodie in Cool Heather Grey, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Alba Hoodie",
+      "supplier_visible": true
+    },
+    {
+      "slug": "matera-hoodie-black",
+      "name": "Matera Hoodie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c929d122d069a0e2e29",
+      "base_garment": "Stanley/Stella Cruiser 2.0 organic heavyweight hoodie (350 g/m²)",
+      "decoration": "Printed cream ETTORE logo, left chest",
+      "description": "A heavyweight 350 g/m² pullover hoodie in brushed organic cotton, pre-washed for a dense, soft handfeel and finished with tonal drawcords, closed-end metal tips and a front kangaroo pocket. In black, and clean on the back.",
+      "summary": "A heavyweight 350 g/m² pullover hoodie in brushed organic cotton, pre-washed for a dense, soft handfeel and finished with tonal drawcords, closed-end metal tips and a front kangaroo pocket. In black, and clean on the back.",
+      "images": [
+        "assets/products/studio/matera-hoodie-black-front.jpg?v=1222a",
+        "assets/products/studio/matera-hoodie-black-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/matera-hoodie-black-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/matera-hoodie-black-back-sm.jpg?v=1222a",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m²",
+        "Regular fit, fabric-washed for softness",
+        "Tonal round drawcords with closed-end metal tips and metal eyelets",
+        "Self-fabric half-moon at inner back neck and front kangaroo pocket",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU9AVfcr8Wn0rp9JD8Zq0W",
+      "chart": "sweat350",
+      "fit": "Regular unisex fit.",
+      "image_alts": [
+        "Matera Hoodie in Black, front view on white",
+        "Matera Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Matera Hoodie",
+      "supplier_visible": true
+    },
+    {
+      "slug": "matera-hoodie-off-white",
+      "name": "Matera Hoodie",
+      "colour": "Off White",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c929d122d069a0e2e29",
+      "base_garment": "Stanley/Stella Cruiser 2.0 organic heavyweight hoodie (350 g/m²)",
+      "decoration": "Printed espresso ETTORE logo, left chest",
+      "description": "A heavyweight 350 g/m² pullover hoodie in brushed organic cotton, pre-washed for a dense, soft handfeel and finished with tonal drawcords, closed-end metal tips and a front kangaroo pocket. In off white, and clean on the back.",
+      "summary": "A heavyweight 350 g/m² pullover hoodie in brushed organic cotton, pre-washed for a dense, soft handfeel and finished with tonal drawcords, closed-end metal tips and a front kangaroo pocket. In off white, and clean on the back.",
+      "images": [
+        "assets/products/studio/matera-hoodie-off-white-front.jpg?v=1222a",
+        "assets/products/studio/matera-hoodie-off-white-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/matera-hoodie-off-white-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/matera-hoodie-off-white-back-sm.jpg?v=1222a",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m²",
+        "Regular fit, fabric-washed for softness",
+        "Tonal round drawcords with closed-end metal tips and metal eyelets",
+        "Self-fabric half-moon at inner back neck and front kangaroo pocket",
+        "A small espresso ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gM7sN5BR1tVgqn5tn8Zq0X",
+      "chart": "sweat350",
+      "fit": "Regular unisex fit.",
+      "image_alts": [
+        "Matera Hoodie in Off White, front view on white",
+        "Matera Hoodie in Off White, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Matera Hoodie",
+      "supplier_visible": true
     }
   ],
   "size_charts": {

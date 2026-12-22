@@ -62,6 +62,12 @@ const CATALOG = {
   "tropea-sweatpant-espresso": { price: "price_1Un0icPc80AOEZ95ezn6B9ag", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tropea Sweatpant 1590 kr
   "tropea-sweatpant-charcoal": { price: "price_1Un0iiPc80AOEZ958D1AwfAG", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tropea Sweatpant 1590 kr
   "gaeta-tote-black": { price: "price_1Un0ioPc80AOEZ95ewLyAq9T", sizes: null }, // Gaeta Tote 990 kr
+  "ostuni-tote-oyster": { price: "price_1UpSD8Pc80AOEZ95yEk6eE0c", sizes: null }, // Ostuni Tote 1090 kr
+  "ostuni-tote-black": { price: "price_1UpSDBPc80AOEZ95HKaeShn2", sizes: null }, // Ostuni Tote 1090 kr
+  "alba-hoodie-black": { price: "price_1UpSDEPc80AOEZ95ySymKqgr", sizes: ["S", "M", "L", "XL", "2XL"] }, // Alba Hoodie 1990 kr
+  "alba-hoodie-heather-grey": { price: "price_1UpSDIPc80AOEZ9516UC1S8m", sizes: ["S", "M", "L", "XL", "2XL"] }, // Alba Hoodie 1990 kr
+  "matera-hoodie-black": { price: "price_1UpSDOPc80AOEZ95pO5WZMRY", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Matera Hoodie 2190 kr
+  "matera-hoodie-off-white": { price: "price_1UpSDRPc80AOEZ9531bNb7qu", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Matera Hoodie 2190 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

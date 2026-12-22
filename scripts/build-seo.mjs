@@ -315,7 +315,7 @@ const GPC = { tops: "212", bottoms: "204", accessories: "173" };
 // Google product taxonomy ids: 212 Clothing > Shirts & Tops (tees, polos, sweatshirts, hoodies, quarter-zips), 204 Clothing > Pants (sweatpants),
 // 5598 Outerwear > Coats & Jackets, 173 Clothing Accessories > Hats (beanies, caps), 3032 Handbags, Wallets & Cases > Handbags (tote bags)
 const gpcFor = (p) => /tote/i.test(p.slug + " " + p.name) ? "3032" : /jacket/i.test(p.slug) ? "5598" : /beanie|cap/i.test(p.slug) ? "173" : GPC[p.category] || "1604";
-const FEMALE_SLUGS = new Set(["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "procida-crewneck-light-heather", "procida-crewneck-navy", "procida-crewneck-black", "lerici-cropped-tee-bone", "lerici-cropped-tee-washed-black", "camogli-rib-baby-tee-black"]);
+const FEMALE_SLUGS = new Set(["sculpt-shoulder", "curve-quarter-zip", "pleat-trouser", "procida-crewneck-light-heather", "procida-crewneck-navy", "procida-crewneck-black", "lerici-cropped-tee-bone", "lerici-cropped-tee-washed-black", "camogli-rib-baby-tee-black", "alba-hoodie-black", "alba-hoodie-heather-grey"]);
 const feedGender = (p) => FEMALE_SLUGS.has(p.slug) ? "female" : "unisex";
 const feedTitle = (p, one, size) => {
   let n = p.name;
