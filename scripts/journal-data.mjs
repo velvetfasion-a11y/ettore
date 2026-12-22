@@ -506,7 +506,7 @@ export const ARTICLES = [
     desc: "What GSM means, how heavy a heavyweight hoodie should be, and what to check in fabric, hood, ribbing and fit. With 350 g/m² organic cotton examples.",
     lede: "Weight is the first thing to check on a hoodie and the last thing most shops explain. This guide covers what g/m² means, what counts as heavyweight, and the details that separate a hoodie you keep from one you replace.",
     hero: { src: "assets/products/studio/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in desert dust on a white background" },
-    products: ["milano-hoodie-desert-dust", "milano-hoodie-natural-raw", "amalfi-crewneck-latte", "signature-sweatpants-latte"],
+    products: ["milano-hoodie-desert-dust", "matera-hoodie-black", "alba-hoodie-black", "orvieto-crewneck-navy", "amalfi-crewneck-latte", "signature-sweatpants-latte"],
     related: ["lyxig-hoodie-dam-och-herr", "how-to-care-for-knitwear-and-sweatshirts", "how-to-style-ettore", "what-is-quiet-luxury-clothing"],
     sections: [
       { h: "What GSM means", p: [
@@ -514,7 +514,7 @@ export const ARTICLES = [
       ] },
       { h: "How heavy is heavyweight?", p: [
         "As a rule of thumb, fleece under about 250 g/m² is light, 250 to 300 g/m² is midweight, and around 350 g/m² or more is heavyweight. Weight is not the whole story, because the yarn and the finish matter too, but a heavyweight hoodie holds its line at the shoulder and hem instead of clinging.",
-        "The {{p:milano-hoodie-desert-dust|Milano Hoodie}} is 350 g/m², made of 100% organic cotton and brushed for softness. The {{p:amalfi-crewneck-latte|Amalfi Crewneck}} and the {{p:signature-sweatpants-latte|Capri Sweatpant}} use the same 350 g/m² brushed organic cotton, so a hoodie and sweatpants in one colour match in weight as well as in tone."
+        "The {{p:milano-hoodie-desert-dust|Milano Hoodie}} and the {{p:matera-hoodie-black|Matera Hoodie}} (also in {{p:matera-hoodie-off-white|Off White}}) are 350 g/m² brushed organic cotton. For a slightly lighter 300 g/m² women’s silhouette, the {{p:alba-hoodie-black|Alba Hoodie in Black}} and {{p:alba-hoodie-heather-grey|Cool Heather Grey}} keep the same clean drape, while the {{p:orvieto-crewneck-black|Orvieto Crewneck}} and {{p:amalfi-crewneck-latte|Amalfi Crewneck}} bring 350 g/m² weight to a classic crew neckline alongside the {{p:signature-sweatpants-latte|Capri Sweatpant}}."
       ] },
       { h: "Fabric: brushed organic cotton", fig: { src: "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in heritage brown, flat lay on a white background" }, p: [
         "Brushing raises the surface of the fabric on the inside, which makes a heavy cotton soft instead of stiff. Pure cotton also breathes well, which matters indoors. Organic cotton is grown without synthetic pesticides."
@@ -602,7 +602,7 @@ export const ARTICLES = [
         "Keep the front restrained. Every ETTORE tee carries a small printed ETTORE logo at the left chest (or the subtle wordmark on the Positano Tee) and nothing on the back, so it sits cleanly under an open overshirt, zip jacket or wool coat."
       ] },
       { h: "Building a three-tee rotation", p: [
-        "Three weights cover the whole year: one pale natural raw or sand tee for warm weather and layering under dark coats, one desert dust or latte tee for tonal neutral outfits, and one black or washed black tee for evenings. See how the tones pair in our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}}."
+        "Three weights cover the whole year: one pale natural raw or sand tee for warm weather paired with the {{p:lecce-shorts-charcoal|Lecce Shorts in Charcoal}} or {{p:lecce-shorts-ivory|Ivory}}, one desert dust or latte tee for tonal neutral outfits layered under the {{p:alba-hoodie-black|Alba Hoodie}}, {{p:matera-hoodie-off-white|Matera Hoodie}} or {{p:orvieto-crewneck-navy|Orvieto Crewneck}}, and one black or washed black tee for evenings. Carry daily essentials in the {{p:ostuni-tote-oyster|Ostuni Tote in Oyster}}. See how the tones pair in our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}}."
       ] },
       { h: "Care that preserves the weight", p: [
         "Wash heavyweight cotton at 30 °C, inside out, with similar colours. Reshape while damp and dry flat rather than tumble drying; heat shrinks cotton jersey and weakens the collar rib. Every piece in {{c:collection/tops/|the tops collection}} is finished to order, ships free within the EU and can be returned within 14 days."
@@ -617,7 +617,7 @@ export const ARTICLES = [
     desc: "Understated accessories that finish an outfit without loud branding: corduroy and organic cotton caps, rib-knit beanies, bucket hats and 305 g/m² canvas totes.",
     lede: "Accessories are where quiet outfits usually break down. One oversized emblem or shiny synthetic fabric undoes the calm of good cotton. Here is how to choose caps, beanies, bucket hats and totes that belong in a restrained wardrobe.",
     hero: { src: "assets/products/studio/bormio-cap-dark-brown-front.jpg", w: 1200, h: 1600, alt: "ETTORE Bormio Corduroy Cap in dark brown on a white background" },
-    products: ["bormio-cap-dark-brown", "stresa-cap-oyster", "cortina-beanie", "ischia-bucket-hat-bone", "signature-tote-natural", "gaeta-tote-black"],
+    products: ["ostuni-tote-oyster", "ostuni-tote-black", "spoleto-beanie-black", "spoleto-beanie-navy", "bormio-cap-dark-brown", "stresa-cap-oyster"],
     related: ["what-is-quiet-luxury-clothing", "how-to-wear-neutral-colours", "what-to-wear-winter-weekend-cortina", "an-amalfi-and-portofino-summer-wardrobe"],
     sections: [
       { h: "The rule for understated accessories", p: [
@@ -628,12 +628,12 @@ export const ARTICLES = [
         "Clean everyday twill: the {{p:stresa-cap-oyster|Stresa Cap in Oyster}} and {{p:stresa-cap-black|Stresa Cap in Black}} are cut from 271 g/m² organic cotton twill with a low profile, a brass-coloured slider and the ETTORE logo stitched at the front. Oyster lifts dark outerwear; black stays effortless with grey and navy."
       ] },
       { h: "Beanies and bucket hats across seasons", list: [
-        "Cold weather: the {{p:cortina-beanie|Cortina Beanie in Ivory}} is knitted in a tight double-layer rib with a folded cuff and the ETTORE logo stitched on the cuff. Ivory brightens winter coats in black, charcoal and heritage brown.",
+        "Cold weather: the {{p:cortina-beanie|Cortina Beanie in Ivory}} brightens dark winter coats, while the {{p:spoleto-beanie-black|Spoleto Ribbed Beanie in Black}} and {{p:spoleto-beanie-navy|Navy}} pair a double-layer ribbed knit with a small cream ETTORE logo stitched on the cuff.",
         "Warm weather and travel: the {{p:ischia-bucket-hat-bone|Ischia Bucket Hat in Bone}}, {{p:ischia-bucket-hat-walnut|Walnut}} and {{p:ischia-bucket-hat-black|Black}} use light-to-mid weight 100% cotton with a stitched 5 cm brim, side eyelets and a small ETTORE logo printed at the front. Easy to pack flat for a weekend by the coast."
       ] },
       { h: "Canvas totes that hold their shape", p: [
-        "A thin promotional tote collapses the moment you put a book or laptop inside. Both the {{p:signature-tote-natural|Firenze Tote in Natural}} and the {{p:gaeta-tote-black|Gaeta Tote in Black}} are made from 305 g/m² certified organic cotton canvas with wide gussets (about 32 × 37 × 18 cm) and 62 cm web handles, finished with the ETTORE logo and wordmark printed on the front and a small logo on the back.",
-        "Choose Natural alongside ivory, sand and desert dust; choose Black when your wardrobe leans on charcoal, navy and washed black."
+        "A thin promotional tote collapses the moment you put a book or laptop inside. For an everyday carryall in stock now, the {{p:ostuni-tote-oyster|Ostuni Tote in Oyster}} and {{p:ostuni-tote-black|Ostuni Tote in Black}} use 272 g/m² certified organic cotton 3/1 twill with a 23-litre gusseted silhouette, finished with the ETTORE logo on the front and a small mark on the back. Our heavier 305 g/m² canvas {{p:signature-tote-natural|Firenze Tote in Natural}} and {{p:gaeta-tote-black|Gaeta Tote in Black}} follow the same restrained proportions.",
+        "Choose Oyster or Natural alongside ivory, sand and desert dust; choose Black when your wardrobe leans on charcoal, navy and washed black."
       ] },
       { h: "Pairing accessories with the rest of your wardrobe", p: [
         "Match one tone rather than every tone. An oyster cap with natural raw fleece, or a dark brown corduroy cap with a latte crewneck and ivory sweatpants, feels deliberate without looking uniform. Browse every piece in {{c:collection/accessories/|the accessories collection}}—all finished to order with free EU shipping and 14-day returns."

@@ -1,474 +1,522 @@
 {
-  "sculpt-shoulder": {
-    "name": "Portofino Polo",
-    "colour": "Ivory",
-    "price": 2290,
-    "image": "https://ettorehouse.com/assets/products/studio/portofino-polo-ivory-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sculpt-shoulder/",
-    "fabric": "100% organic cotton piqu\u00e9, 240 g/m\u00b2, panel-washed"
-  },
-  "curve-quarter-zip": {
-    "name": "Bellagio Quarter-Zip",
-    "colour": "Cocoa",
-    "price": 2490,
-    "image": "https://ettorehouse.com/assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/curve-quarter-zip/",
-    "fabric": "80% cotton, 20% polyester midweight fleece, 280 g/m\u00b2, with a 100% cotton face"
-  },
-  "pleat-trouser": {
-    "name": "Capri Sweatpant",
-    "colour": "Ivory",
-    "price": 1790,
-    "image": "https://ettorehouse.com/assets/products/studio/capri-sweatpant-ivory-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/pleat-trouser/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "procida-crewneck-light-heather": {
-    "name": "Procida Crewneck",
-    "colour": "Light Heather",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-light-heather-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/procida-crewneck-light-heather/",
-    "fabric": "Organic cotton, brushed inside, 300 g/m\u00b2"
-  },
-  "procida-crewneck-navy": {
-    "name": "Procida Crewneck",
-    "colour": "Navy",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-navy-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/procida-crewneck-navy/",
-    "fabric": "Organic cotton, brushed inside, 300 g/m\u00b2"
-  },
-  "procida-crewneck-black": {
-    "name": "Procida Crewneck",
-    "colour": "Black",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/procida-crewneck-black/",
-    "fabric": "Organic cotton, brushed inside, 300 g/m\u00b2"
-  },
-  "lerici-cropped-tee-bone": {
-    "name": "Lerici Cropped Tee",
-    "colour": "Bone",
-    "price": 1190,
-    "image": "https://ettorehouse.com/assets/products/studio/lerici-cropped-tee-bone-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/lerici-cropped-tee-bone/",
-    "fabric": "100% carded cotton, 240 g/m\u00b2"
-  },
-  "lerici-cropped-tee-washed-black": {
-    "name": "Lerici Cropped Tee",
-    "colour": "Washed Black",
-    "price": 1190,
-    "image": "https://ettorehouse.com/assets/products/studio/lerici-cropped-tee-washed-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/lerici-cropped-tee-washed-black/",
-    "fabric": "100% carded cotton, 240 g/m\u00b2"
-  },
-  "camogli-rib-baby-tee-black": {
-    "name": "Camogli Rib Baby Tee",
-    "colour": "Black",
-    "price": 1090,
-    "image": "https://ettorehouse.com/assets/products/studio/camogli-rib-baby-tee-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/camogli-rib-baby-tee-black/",
-    "fabric": "100% organic cotton rib, 200 g/m\u00b2"
-  },
-  "cortina-beanie": {
-    "name": "Cortina Beanie",
-    "colour": "Ivory",
-    "price": 790,
-    "image": "https://ettorehouse.com/assets/products/studio/cortina-beanie-ivory-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/cortina-beanie/",
-    "fabric": "100% acrylic, tight mid-weight rib knit"
-  },
-  "bormio-cap-dark-brown": {
-    "name": "Bormio Corduroy Cap",
-    "colour": "Dark Brown",
-    "price": 890,
-    "image": "https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/bormio-cap-dark-brown/",
-    "fabric": "100% cotton corduroy, with a cotton twill sweatband"
-  },
-  "stresa-cap-oyster": {
-    "name": "Stresa Cap",
-    "colour": "Oyster",
-    "price": 790,
-    "image": "https://ettorehouse.com/assets/products/studio/stresa-cap-oyster-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/stresa-cap-oyster/",
-    "fabric": "100% organic cotton twill, 271 g/m\u00b2"
-  },
-  "stresa-cap-black": {
-    "name": "Stresa Cap",
-    "colour": "Black",
-    "price": 790,
-    "image": "https://ettorehouse.com/assets/products/studio/stresa-cap-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/stresa-cap-black/",
-    "fabric": "100% organic cotton twill, 271 g/m\u00b2"
-  },
-  "ischia-bucket-hat-bone": {
-    "name": "Ischia Bucket Hat",
-    "colour": "Bone",
-    "price": 890,
-    "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-bone-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/ischia-bucket-hat-bone/",
-    "fabric": "100% cotton, light-to-mid weight"
-  },
-  "ischia-bucket-hat-black": {
-    "name": "Ischia Bucket Hat",
-    "colour": "Black",
-    "price": 890,
-    "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/ischia-bucket-hat-black/",
-    "fabric": "100% cotton, light-to-mid weight"
-  },
-  "ischia-bucket-hat-walnut": {
-    "name": "Ischia Bucket Hat",
-    "colour": "Walnut",
-    "price": 890,
-    "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-walnut-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/ischia-bucket-hat-walnut/",
-    "fabric": "100% cotton, light-to-mid weight"
-  },
-  "wordmark-tee-latte": {
-    "name": "Positano Tee",
-    "colour": "Latte",
-    "price": 990,
-    "image": "https://ettorehouse.com/assets/products/studio/positano-tee-latte-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/wordmark-tee-latte/",
-    "fabric": "100% organic cotton single jersey, 215 g/m\u00b2, panel-washed"
-  },
-  "wordmark-tee-natural-raw": {
-    "name": "Positano Tee",
-    "colour": "Natural Raw",
-    "price": 990,
-    "image": "https://ettorehouse.com/assets/products/studio/positano-tee-natural-raw-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/wordmark-tee-natural-raw/",
-    "fabric": "100% organic cotton single jersey, 215 g/m\u00b2, panel-washed"
-  },
-  "sorrento-tee-desert-dust": {
-    "name": "Sorrento Tee",
-    "colour": "Desert Dust",
-    "price": 1390,
-    "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sorrento-tee-desert-dust/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "sorrento-tee-natural-raw": {
-    "name": "Sorrento Tee",
-    "colour": "Natural Raw",
-    "price": 1390,
-    "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sorrento-tee-natural-raw/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "sorrento-tee-black": {
-    "name": "Sorrento Tee",
-    "colour": "Black",
-    "price": 1390,
-    "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sorrento-tee-black/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "taormina-boxy-tee-sand": {
-    "name": "Taormina Boxy Tee",
-    "colour": "Sand",
-    "price": 1290,
-    "image": "https://ettorehouse.com/assets/products/studio/taormina-boxy-tee-sand-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/taormina-boxy-tee-sand/",
-    "fabric": "100% cotton jersey, 300 g/m\u00b2"
-  },
-  "taormina-boxy-tee-black": {
-    "name": "Taormina Boxy Tee",
-    "colour": "Black",
-    "price": 1290,
-    "image": "https://ettorehouse.com/assets/products/studio/taormina-boxy-tee-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/taormina-boxy-tee-black/",
-    "fabric": "100% cotton jersey, 300 g/m\u00b2"
-  },
-  "varenna-long-sleeve-natural-raw": {
-    "name": "Varenna Long Sleeve Tee",
-    "colour": "Natural Raw",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-natural-raw-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/varenna-long-sleeve-natural-raw/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "varenna-long-sleeve-navy": {
-    "name": "Varenna Long Sleeve Tee",
-    "colour": "Navy",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-navy-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/varenna-long-sleeve-navy/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "varenna-long-sleeve-black": {
-    "name": "Varenna Long Sleeve Tee",
-    "colour": "Black",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/varenna-long-sleeve-black/",
-    "fabric": "100% organic cotton heavyweight jersey, 240 g/m\u00b2"
-  },
-  "wordmark-cap-espresso": {
-    "name": "Siena Cap",
-    "colour": "Espresso",
-    "price": 590,
-    "image": "https://ettorehouse.com/assets/products/wordmark-cap-espresso-sm.jpg",
-    "url": "https://ettorehouse.com/product/wordmark-cap-espresso/",
-    "fabric": "Washed pigment-dyed cotton"
-  },
-  "signature-sweatpants-latte": {
-    "name": "Capri Sweatpant",
-    "colour": "Latte",
-    "price": 1790,
-    "image": "https://ettorehouse.com/assets/products/studio/capri-sweatpant-latte-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/signature-sweatpants-latte/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "sestriere-sweatpant-black": {
-    "name": "Sestriere Sweatpant",
-    "colour": "Black",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sestriere-sweatpant-black/",
-    "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m\u00b2"
-  },
-  "sestriere-sweatpant-grey-melange": {
-    "name": "Sestriere Sweatpant",
-    "colour": "Grey Melange",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-grey-melange-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sestriere-sweatpant-grey-melange/",
-    "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m\u00b2"
-  },
-  "sestriere-sweatpant-navy": {
-    "name": "Sestriere Sweatpant",
-    "colour": "Navy",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-navy-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sestriere-sweatpant-navy/",
-    "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m\u00b2"
-  },
-  "tropea-sweatpant-ivory": {
-    "name": "Tropea Sweatpant",
-    "colour": "Ivory",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-ivory-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/tropea-sweatpant-ivory/",
-    "fabric": "100% ring-spun cotton, 220 g/m\u00b2"
-  },
-  "tropea-sweatpant-espresso": {
-    "name": "Tropea Sweatpant",
-    "colour": "Espresso",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-espresso-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/tropea-sweatpant-espresso/",
-    "fabric": "100% ring-spun cotton, 220 g/m\u00b2"
-  },
-  "tropea-sweatpant-charcoal": {
-    "name": "Tropea Sweatpant",
-    "colour": "Charcoal",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-charcoal-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/tropea-sweatpant-charcoal/",
-    "fabric": "100% ring-spun cotton, 220 g/m\u00b2"
-  },
-  "verona-zip-jacket-desert-dust": {
-    "name": "Verona Zip Jacket",
-    "colour": "Desert Dust",
-    "price": 2490,
-    "image": "https://ettorehouse.com/assets/products/gallery/verona-zip-jacket-desert-dust-original-sm.jpg",
-    "url": "https://ettorehouse.com/product/verona-zip-jacket-desert-dust/",
-    "fabric": "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m\u00b2"
-  },
-  "como-quarter-zip-desert-dust": {
-    "name": "Como Quarter-Zip",
-    "colour": "Desert Dust",
-    "price": 2290,
-    "image": "https://ettorehouse.com/assets/products/studio/como-quarter-zip-desert-dust-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/como-quarter-zip-desert-dust/",
-    "fabric": "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m\u00b2"
-  },
-  "asolo-quarter-zip-black": {
-    "name": "Asolo Quarter-Zip",
-    "colour": "Black",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/asolo-quarter-zip-black/",
-    "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 237 g/m\u00b2"
-  },
-  "asolo-quarter-zip-grey-melange": {
-    "name": "Asolo Quarter-Zip",
-    "colour": "Grey Melange",
-    "price": 1590,
-    "image": "https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-grey-melange-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/asolo-quarter-zip-grey-melange/",
-    "fabric": "Cotton-faced fleece, 55% cotton, 45% polyester, 237 g/m\u00b2"
-  },
-  "cropped-zip-hoodie-coffee": {
-    "name": "Ravello Cropped Zip",
-    "colour": "Coffee",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/cropped-zip-hoodie-coffee-sm.jpg",
-    "url": "https://ettorehouse.com/product/cropped-zip-hoodie-coffee/",
-    "fabric": ""
-  },
-  "amalfi-crewneck-natural-raw": {
-    "name": "Amalfi Crewneck",
-    "colour": "Natural Raw",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-natural-raw-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/amalfi-crewneck-natural-raw/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "amalfi-crewneck-latte": {
-    "name": "Amalfi Crewneck",
-    "colour": "Latte",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-latte-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/amalfi-crewneck-latte/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "amalfi-crewneck-desert-dust": {
-    "name": "Amalfi Crewneck",
-    "colour": "Desert Dust",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/amalfi-crewneck-desert-dust/",
-    "fabric": "80% organic cotton, 20% recycled polyester, brushed inside, 350 g/m\u00b2"
-  },
-  "amalfi-crewneck-heritage-brown": {
-    "name": "Amalfi Crewneck",
-    "colour": "Heritage Brown",
-    "price": 1690,
-    "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-heritage-brown-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/amalfi-crewneck-heritage-brown/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "milano-hoodie-natural-raw": {
-    "name": "Milano Hoodie",
-    "colour": "Natural Raw",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-natural-raw-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/milano-hoodie-natural-raw/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "milano-hoodie-latte": {
-    "name": "Milano Hoodie",
-    "colour": "Latte",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-latte-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/milano-hoodie-latte/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "milano-hoodie-desert-dust": {
-    "name": "Milano Hoodie",
-    "colour": "Desert Dust",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-desert-dust-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/milano-hoodie-desert-dust/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "milano-hoodie-heritage-brown": {
-    "name": "Milano Hoodie",
-    "colour": "Heritage Brown",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-heritage-brown-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/milano-hoodie-heritage-brown/",
-    "fabric": "100% organic cotton, brushed inside, 350 g/m\u00b2"
-  },
-  "cervinia-hoodie-washed-black": {
-    "name": "Cervinia Hoodie",
-    "colour": "Washed Black",
-    "price": 2290,
-    "image": "https://ettorehouse.com/assets/products/studio/cervinia-hoodie-washed-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/cervinia-hoodie-washed-black/",
-    "fabric": "80% cotton, 20% polyester, with a 100% cotton face, 305 g/m\u00b2"
-  },
-  "sirmione-zip-hoodie-washed-black": {
-    "name": "Sirmione Zip Hoodie",
-    "colour": "Washed Black",
-    "price": 2190,
-    "image": "https://ettorehouse.com/assets/products/studio/sirmione-zip-hoodie-washed-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sirmione-zip-hoodie-washed-black/",
-    "fabric": "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m\u00b2"
-  },
-  "sirmione-zip-hoodie-washed-grey": {
-    "name": "Sirmione Zip Hoodie",
-    "colour": "Washed Grey",
-    "price": 2190,
-    "image": "https://ettorehouse.com/assets/products/studio/sirmione-zip-hoodie-washed-grey-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/sirmione-zip-hoodie-washed-grey/",
-    "fabric": "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m\u00b2"
-  },
-  "lucca-cap-ivory": {
-    "name": "Lucca Cap",
-    "colour": "Ivory",
-    "price": null,
-    "image": "https://ettorehouse.com/assets/products/lucca-cap-ivory-sm.jpg",
-    "url": "https://ettorehouse.com/product/lucca-cap-ivory/",
-    "fabric": ""
-  },
-  "signature-tote-natural": {
-    "name": "Firenze Tote",
-    "colour": "Natural",
-    "price": 990,
-    "image": "https://ettorehouse.com/assets/products/studio/firenze-tote-natural-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/signature-tote-natural/",
-    "fabric": "100% certified organic cotton canvas, 305 g/m\u00b2"
-  },
-  "gaeta-tote-black": {
-    "name": "Gaeta Tote",
-    "colour": "Black",
-    "price": 990,
-    "image": "https://ettorehouse.com/assets/products/studio/gaeta-tote-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/gaeta-tote-black/",
-    "fabric": "100% certified organic cotton canvas, 305 g/m\u00b2"
-  },
-  "ostuni-tote-oyster": {
-    "name": "Ostuni Tote",
-    "colour": "Oyster",
-    "price": 1090,
-    "image": "https://ettorehouse.com/assets/products/studio/ostuni-tote-oyster-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/ostuni-tote-oyster/",
-    "fabric": "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m\u00b2"
-  },
-  "ostuni-tote-black": {
-    "name": "Ostuni Tote",
-    "colour": "Black",
-    "price": 1090,
-    "image": "https://ettorehouse.com/assets/products/studio/ostuni-tote-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/ostuni-tote-black/",
-    "fabric": "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m\u00b2"
-  },
-  "alba-hoodie-black": {
-    "name": "Alba Hoodie",
-    "colour": "Black",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/alba-hoodie-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/alba-hoodie-black/",
-    "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m\u00b2"
-  },
-  "alba-hoodie-heather-grey": {
-    "name": "Alba Hoodie",
-    "colour": "Cool Heather Grey",
-    "price": 1990,
-    "image": "https://ettorehouse.com/assets/products/studio/alba-hoodie-heather-grey-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/alba-hoodie-heather-grey/",
-    "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m\u00b2"
-  },
-  "matera-hoodie-black": {
-    "name": "Matera Hoodie",
-    "colour": "Black",
-    "price": 2190,
-    "image": "https://ettorehouse.com/assets/products/studio/matera-hoodie-black-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/matera-hoodie-black/",
-    "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m\u00b2"
-  },
-  "matera-hoodie-off-white": {
-    "name": "Matera Hoodie",
-    "colour": "Off White",
-    "price": 2190,
-    "image": "https://ettorehouse.com/assets/products/studio/matera-hoodie-off-white-front-sm.jpg",
-    "url": "https://ettorehouse.com/product/matera-hoodie-off-white/",
-    "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m\u00b2"
-  }
+ "sculpt-shoulder": {
+  "name": "Portofino Polo",
+  "colour": "Ivory",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/portofino-polo-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sculpt-shoulder/",
+  "fabric": "100% organic cotton piqué, 240 g/m², panel-washed"
+ },
+ "curve-quarter-zip": {
+  "name": "Bellagio Quarter-Zip",
+  "colour": "Cocoa",
+  "price": 2490,
+  "image": "https://ettorehouse.com/assets/products/studio/bellagio-quarter-zip-cocoa-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/curve-quarter-zip/",
+  "fabric": "80% cotton, 20% polyester midweight fleece, 280 g/m², with a 100% cotton face"
+ },
+ "pleat-trouser": {
+  "name": "Capri Sweatpant",
+  "colour": "Ivory",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/capri-sweatpant-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pleat-trouser/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "procida-crewneck-light-heather": {
+  "name": "Procida Crewneck",
+  "colour": "Light Heather",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-light-heather-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/procida-crewneck-light-heather/",
+  "fabric": "Organic cotton, brushed inside, 300 g/m²"
+ },
+ "procida-crewneck-navy": {
+  "name": "Procida Crewneck",
+  "colour": "Navy",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/procida-crewneck-navy/",
+  "fabric": "Organic cotton, brushed inside, 300 g/m²"
+ },
+ "procida-crewneck-black": {
+  "name": "Procida Crewneck",
+  "colour": "Black",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/procida-crewneck-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/procida-crewneck-black/",
+  "fabric": "Organic cotton, brushed inside, 300 g/m²"
+ },
+ "lerici-cropped-tee-bone": {
+  "name": "Lerici Cropped Tee",
+  "colour": "Bone",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/lerici-cropped-tee-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/lerici-cropped-tee-bone/",
+  "fabric": "100% carded cotton, 240 g/m²"
+ },
+ "lerici-cropped-tee-washed-black": {
+  "name": "Lerici Cropped Tee",
+  "colour": "Washed Black",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/lerici-cropped-tee-washed-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/lerici-cropped-tee-washed-black/",
+  "fabric": "100% carded cotton, 240 g/m²"
+ },
+ "camogli-rib-baby-tee-black": {
+  "name": "Camogli Rib Baby Tee",
+  "colour": "Black",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/camogli-rib-baby-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/camogli-rib-baby-tee-black/",
+  "fabric": "100% organic cotton rib, 200 g/m²"
+ },
+ "cortina-beanie": {
+  "name": "Cortina Beanie",
+  "colour": "Ivory",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/cortina-beanie-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cortina-beanie/",
+  "fabric": "100% acrylic, tight mid-weight rib knit"
+ },
+ "bormio-cap-dark-brown": {
+  "name": "Bormio Corduroy Cap",
+  "colour": "Dark Brown",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/bormio-cap-dark-brown-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/bormio-cap-dark-brown/",
+  "fabric": "100% cotton corduroy, with a cotton twill sweatband"
+ },
+ "stresa-cap-oyster": {
+  "name": "Stresa Cap",
+  "colour": "Oyster",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/stresa-cap-oyster-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/stresa-cap-oyster/",
+  "fabric": "100% organic cotton twill, 271 g/m²"
+ },
+ "stresa-cap-black": {
+  "name": "Stresa Cap",
+  "colour": "Black",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/stresa-cap-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/stresa-cap-black/",
+  "fabric": "100% organic cotton twill, 271 g/m²"
+ },
+ "ischia-bucket-hat-bone": {
+  "name": "Ischia Bucket Hat",
+  "colour": "Bone",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ischia-bucket-hat-bone/",
+  "fabric": "100% cotton, light-to-mid weight"
+ },
+ "ischia-bucket-hat-black": {
+  "name": "Ischia Bucket Hat",
+  "colour": "Black",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ischia-bucket-hat-black/",
+  "fabric": "100% cotton, light-to-mid weight"
+ },
+ "ischia-bucket-hat-walnut": {
+  "name": "Ischia Bucket Hat",
+  "colour": "Walnut",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/ischia-bucket-hat-walnut-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ischia-bucket-hat-walnut/",
+  "fabric": "100% cotton, light-to-mid weight"
+ },
+ "wordmark-tee-latte": {
+  "name": "Positano Tee",
+  "colour": "Latte",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/studio/positano-tee-latte-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-tee-latte/",
+  "fabric": "100% organic cotton single jersey, 215 g/m², panel-washed"
+ },
+ "wordmark-tee-natural-raw": {
+  "name": "Positano Tee",
+  "colour": "Natural Raw",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/studio/positano-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-tee-natural-raw/",
+  "fabric": "100% organic cotton single jersey, 215 g/m², panel-washed"
+ },
+ "sorrento-tee-desert-dust": {
+  "name": "Sorrento Tee",
+  "colour": "Desert Dust",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-desert-dust/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "sorrento-tee-natural-raw": {
+  "name": "Sorrento Tee",
+  "colour": "Natural Raw",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-natural-raw/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "sorrento-tee-black": {
+  "name": "Sorrento Tee",
+  "colour": "Black",
+  "price": 1390,
+  "image": "https://ettorehouse.com/assets/products/studio/sorrento-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sorrento-tee-black/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "taormina-boxy-tee-sand": {
+  "name": "Taormina Boxy Tee",
+  "colour": "Sand",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/taormina-boxy-tee-sand-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/taormina-boxy-tee-sand/",
+  "fabric": "100% cotton jersey, 300 g/m²"
+ },
+ "taormina-boxy-tee-black": {
+  "name": "Taormina Boxy Tee",
+  "colour": "Black",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/taormina-boxy-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/taormina-boxy-tee-black/",
+  "fabric": "100% cotton jersey, 300 g/m²"
+ },
+ "varenna-long-sleeve-natural-raw": {
+  "name": "Varenna Long Sleeve Tee",
+  "colour": "Natural Raw",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/varenna-long-sleeve-natural-raw/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "varenna-long-sleeve-navy": {
+  "name": "Varenna Long Sleeve Tee",
+  "colour": "Navy",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/varenna-long-sleeve-navy/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "varenna-long-sleeve-black": {
+  "name": "Varenna Long Sleeve Tee",
+  "colour": "Black",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/varenna-long-sleeve-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/varenna-long-sleeve-black/",
+  "fabric": "100% organic cotton heavyweight jersey, 240 g/m²"
+ },
+ "wordmark-cap-espresso": {
+  "name": "Siena Cap",
+  "colour": "Espresso",
+  "price": 590,
+  "image": "https://ettorehouse.com/assets/products/wordmark-cap-espresso-sm.jpg",
+  "url": "https://ettorehouse.com/product/wordmark-cap-espresso/",
+  "fabric": "Washed pigment-dyed cotton"
+ },
+ "signature-sweatpants-latte": {
+  "name": "Capri Sweatpant",
+  "colour": "Latte",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/capri-sweatpant-latte-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/signature-sweatpants-latte/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "sestriere-sweatpant-black": {
+  "name": "Sestriere Sweatpant",
+  "colour": "Black",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sestriere-sweatpant-black/",
+  "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²"
+ },
+ "sestriere-sweatpant-grey-melange": {
+  "name": "Sestriere Sweatpant",
+  "colour": "Grey Melange",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-grey-melange-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sestriere-sweatpant-grey-melange/",
+  "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²"
+ },
+ "sestriere-sweatpant-navy": {
+  "name": "Sestriere Sweatpant",
+  "colour": "Navy",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/sestriere-sweatpant-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sestriere-sweatpant-navy/",
+  "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 288 g/m²"
+ },
+ "tropea-sweatpant-ivory": {
+  "name": "Tropea Sweatpant",
+  "colour": "Ivory",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/tropea-sweatpant-ivory/",
+  "fabric": "100% ring-spun cotton, 220 g/m²"
+ },
+ "tropea-sweatpant-espresso": {
+  "name": "Tropea Sweatpant",
+  "colour": "Espresso",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-espresso-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/tropea-sweatpant-espresso/",
+  "fabric": "100% ring-spun cotton, 220 g/m²"
+ },
+ "tropea-sweatpant-charcoal": {
+  "name": "Tropea Sweatpant",
+  "colour": "Charcoal",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/tropea-sweatpant-charcoal-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/tropea-sweatpant-charcoal/",
+  "fabric": "100% ring-spun cotton, 220 g/m²"
+ },
+ "verona-zip-jacket-desert-dust": {
+  "name": "Verona Zip Jacket",
+  "colour": "Desert Dust",
+  "price": 2490,
+  "image": "https://ettorehouse.com/assets/products/gallery/verona-zip-jacket-desert-dust-original-sm.jpg",
+  "url": "https://ettorehouse.com/product/verona-zip-jacket-desert-dust/",
+  "fabric": "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m²"
+ },
+ "como-quarter-zip-desert-dust": {
+  "name": "Como Quarter-Zip",
+  "colour": "Desert Dust",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/como-quarter-zip-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/como-quarter-zip-desert-dust/",
+  "fabric": "85% organic cotton, 15% recycled polyester, brushed inside, 280 g/m²"
+ },
+ "asolo-quarter-zip-black": {
+  "name": "Asolo Quarter-Zip",
+  "colour": "Black",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/asolo-quarter-zip-black/",
+  "fabric": "Cotton-faced fleece, 65% cotton, 35% polyester, 237 g/m²"
+ },
+ "asolo-quarter-zip-grey-melange": {
+  "name": "Asolo Quarter-Zip",
+  "colour": "Grey Melange",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-grey-melange-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/asolo-quarter-zip-grey-melange/",
+  "fabric": "Cotton-faced fleece, 55% cotton, 45% polyester, 237 g/m²"
+ },
+ "cropped-zip-hoodie-coffee": {
+  "name": "Ravello Cropped Zip",
+  "colour": "Coffee",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/cropped-zip-hoodie-coffee-sm.jpg",
+  "url": "https://ettorehouse.com/product/cropped-zip-hoodie-coffee/",
+  "fabric": ""
+ },
+ "amalfi-crewneck-natural-raw": {
+  "name": "Amalfi Crewneck",
+  "colour": "Natural Raw",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/amalfi-crewneck-natural-raw/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "amalfi-crewneck-latte": {
+  "name": "Amalfi Crewneck",
+  "colour": "Latte",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-latte-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/amalfi-crewneck-latte/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "amalfi-crewneck-desert-dust": {
+  "name": "Amalfi Crewneck",
+  "colour": "Desert Dust",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/amalfi-crewneck-desert-dust/",
+  "fabric": "80% organic cotton, 20% recycled polyester, brushed inside, 350 g/m²"
+ },
+ "amalfi-crewneck-heritage-brown": {
+  "name": "Amalfi Crewneck",
+  "colour": "Heritage Brown",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/amalfi-crewneck-heritage-brown-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/amalfi-crewneck-heritage-brown/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "milano-hoodie-natural-raw": {
+  "name": "Milano Hoodie",
+  "colour": "Natural Raw",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/milano-hoodie-natural-raw/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "milano-hoodie-latte": {
+  "name": "Milano Hoodie",
+  "colour": "Latte",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-latte-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/milano-hoodie-latte/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "milano-hoodie-desert-dust": {
+  "name": "Milano Hoodie",
+  "colour": "Desert Dust",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/milano-hoodie-desert-dust/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "milano-hoodie-heritage-brown": {
+  "name": "Milano Hoodie",
+  "colour": "Heritage Brown",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/milano-hoodie-heritage-brown-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/milano-hoodie-heritage-brown/",
+  "fabric": "100% organic cotton, brushed inside, 350 g/m²"
+ },
+ "cervinia-hoodie-washed-black": {
+  "name": "Cervinia Hoodie",
+  "colour": "Washed Black",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/cervinia-hoodie-washed-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cervinia-hoodie-washed-black/",
+  "fabric": "80% cotton, 20% polyester, with a 100% cotton face, 305 g/m²"
+ },
+ "sirmione-zip-hoodie-washed-black": {
+  "name": "Sirmione Zip Hoodie",
+  "colour": "Washed Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/sirmione-zip-hoodie-washed-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sirmione-zip-hoodie-washed-black/",
+  "fabric": "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m²"
+ },
+ "sirmione-zip-hoodie-washed-grey": {
+  "name": "Sirmione Zip Hoodie",
+  "colour": "Washed Grey",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/sirmione-zip-hoodie-washed-grey-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sirmione-zip-hoodie-washed-grey/",
+  "fabric": "80% cotton, 20% recycled polyester, cotton-faced fleece, 320 g/m²"
+ },
+ "lucca-cap-ivory": {
+  "name": "Lucca Cap",
+  "colour": "Ivory",
+  "price": null,
+  "image": "https://ettorehouse.com/assets/products/lucca-cap-ivory-sm.jpg",
+  "url": "https://ettorehouse.com/product/lucca-cap-ivory/",
+  "fabric": ""
+ },
+ "signature-tote-natural": {
+  "name": "Firenze Tote",
+  "colour": "Natural",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/studio/firenze-tote-natural-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/signature-tote-natural/",
+  "fabric": "100% certified organic cotton canvas, 305 g/m²"
+ },
+ "gaeta-tote-black": {
+  "name": "Gaeta Tote",
+  "colour": "Black",
+  "price": 990,
+  "image": "https://ettorehouse.com/assets/products/studio/gaeta-tote-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/gaeta-tote-black/",
+  "fabric": "100% certified organic cotton canvas, 305 g/m²"
+ },
+ "ostuni-tote-oyster": {
+  "name": "Ostuni Tote",
+  "colour": "Oyster",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/ostuni-tote-oyster-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ostuni-tote-oyster/",
+  "fabric": "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²"
+ },
+ "ostuni-tote-black": {
+  "name": "Ostuni Tote",
+  "colour": "Black",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/ostuni-tote-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ostuni-tote-black/",
+  "fabric": "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²"
+ },
+ "alba-hoodie-black": {
+  "name": "Alba Hoodie",
+  "colour": "Black",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/alba-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/alba-hoodie-black/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m²"
+ },
+ "alba-hoodie-heather-grey": {
+  "name": "Alba Hoodie",
+  "colour": "Cool Heather Grey",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/alba-hoodie-heather-grey-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/alba-hoodie-heather-grey/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester fleece, 300 g/m²"
+ },
+ "matera-hoodie-black": {
+  "name": "Matera Hoodie",
+  "colour": "Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/matera-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/matera-hoodie-black/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m²"
+ },
+ "matera-hoodie-off-white": {
+  "name": "Matera Hoodie",
+  "colour": "Off White",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/matera-hoodie-off-white-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/matera-hoodie-off-white/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester, brushed inside, 350 g/m²"
+ },
+ "lecce-shorts-charcoal": {
+  "name": "Lecce Shorts",
+  "colour": "Charcoal",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/lecce-shorts-charcoal-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/lecce-shorts-charcoal/",
+  "fabric": "100% ring-spun cotton lightweight fleece, garment-dyed, 220 g/m²"
+ },
+ "lecce-shorts-ivory": {
+  "name": "Lecce Shorts",
+  "colour": "Ivory",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/lecce-shorts-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/lecce-shorts-ivory/",
+  "fabric": "100% ring-spun cotton lightweight fleece, garment-dyed, 220 g/m²"
+ },
+ "orvieto-crewneck-black": {
+  "name": "Orvieto Crewneck",
+  "colour": "Black",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/orvieto-crewneck-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/orvieto-crewneck-black/",
+  "fabric": "100% organic ring-spun combed cotton French terry, 350 g/m²"
+ },
+ "orvieto-crewneck-navy": {
+  "name": "Orvieto Crewneck",
+  "colour": "French Navy",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/orvieto-crewneck-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/orvieto-crewneck-navy/",
+  "fabric": "100% organic ring-spun combed cotton French terry, 350 g/m²"
+ },
+ "spoleto-beanie-black": {
+  "name": "Spoleto Ribbed Beanie",
+  "colour": "Black",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/spoleto-beanie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/spoleto-beanie-black/",
+  "fabric": "50% recycled polyester, 50% acrylic double-layer ribbed knit"
+ },
+ "spoleto-beanie-navy": {
+  "name": "Spoleto Ribbed Beanie",
+  "colour": "Navy",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/spoleto-beanie-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/spoleto-beanie-navy/",
+  "fabric": "50% recycled polyester, 50% acrylic double-layer ribbed knit"
+ }
 }

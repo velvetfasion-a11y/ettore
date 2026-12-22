@@ -68,6 +68,12 @@ const CATALOG = {
   "alba-hoodie-heather-grey": { price: "price_1UpSDIPc80AOEZ9516UC1S8m", sizes: ["S", "M", "L", "XL", "2XL"] }, // Alba Hoodie 1990 kr
   "matera-hoodie-black": { price: "price_1UpSDOPc80AOEZ95pO5WZMRY", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Matera Hoodie 2190 kr
   "matera-hoodie-off-white": { price: "price_1UpSDRPc80AOEZ9531bNb7qu", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Matera Hoodie 2190 kr
+  "lecce-shorts-charcoal": { price: "price_1UpVuzPc80AOEZ95aOc3MysR", sizes: ["S", "M", "L", "XL", "2XL"] }, // Lecce Shorts 1190 kr
+  "lecce-shorts-ivory": { price: "price_1UpVv2Pc80AOEZ95WijBn4fm", sizes: ["S", "M", "L", "XL", "2XL"] }, // Lecce Shorts 1190 kr
+  "orvieto-crewneck-black": { price: "price_1UpVv5Pc80AOEZ95QWQrFXTW", sizes: ["S", "M", "L", "XL", "2XL"] }, // Orvieto Crewneck 1890 kr
+  "orvieto-crewneck-navy": { price: "price_1UpVv8Pc80AOEZ95nkYUhyRY", sizes: ["S", "M", "L", "XL", "2XL"] }, // Orvieto Crewneck 1890 kr
+  "spoleto-beanie-black": { price: "price_1UpVvBPc80AOEZ95h9SulmQv", sizes: null }, // Spoleto Ribbed Beanie 790 kr
+  "spoleto-beanie-navy": { price: "price_1UpVvEPc80AOEZ95tfIAI3Mz", sizes: null }, // Spoleto Ribbed Beanie 790 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

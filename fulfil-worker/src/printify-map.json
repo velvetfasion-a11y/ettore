@@ -1571,6 +1571,214 @@
           "cost_cents": 4704
         }
       }
+    },
+    "lecce-shorts-charcoal": {
+      "product_id": "6b2aa49d2e018b76ac0f320f",
+      "printify_title": "ETTORE Lecce Shorts",
+      "blueprint_id": 1574,
+      "print_provider_id": 39,
+      "note": "Lecce Shorts Charcoal = Printify ETTORE Lecce Shorts (Pepper)",
+      "sizes": {
+        "S": {
+          "variant_id": 110285,
+          "variant_title": "S / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "M": {
+          "variant_id": 110290,
+          "variant_title": "M / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "L": {
+          "variant_id": 110295,
+          "variant_title": "L / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "XL": {
+          "variant_id": 110300,
+          "variant_title": "XL / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "2XL": {
+          "variant_id": 110305,
+          "variant_title": "2XL / Pepper",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3371
+        }
+      }
+    },
+    "lecce-shorts-ivory": {
+      "product_id": "6b2aa49d2e018b76ac0f320f",
+      "printify_title": "ETTORE Lecce Shorts",
+      "blueprint_id": 1574,
+      "print_provider_id": 39,
+      "note": "Lecce Shorts Ivory = Printify ETTORE Lecce Shorts (Ivory)",
+      "sizes": {
+        "S": {
+          "variant_id": 110282,
+          "variant_title": "S / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "M": {
+          "variant_id": 110287,
+          "variant_title": "M / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "L": {
+          "variant_id": 110292,
+          "variant_title": "L / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "XL": {
+          "variant_id": 110297,
+          "variant_title": "XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3074
+        },
+        "2XL": {
+          "variant_id": 110302,
+          "variant_title": "2XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3371
+        }
+      }
+    },
+    "orvieto-crewneck-black": {
+      "product_id": "6b2aa49f6b21e0dfee0dfd69",
+      "printify_title": "ETTORE Orvieto Crewneck",
+      "blueprint_id": 2689,
+      "print_provider_id": 99,
+      "note": "Orvieto Crewneck Black = Printify ETTORE Orvieto Crewneck (Black)",
+      "sizes": {
+        "S": {
+          "variant_id": 148095,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "M": {
+          "variant_id": 148096,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "L": {
+          "variant_id": 148097,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "XL": {
+          "variant_id": 148098,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "2XL": {
+          "variant_id": 148099,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4854
+        }
+      }
+    },
+    "orvieto-crewneck-navy": {
+      "product_id": "6b2aa49f6b21e0dfee0dfd69",
+      "printify_title": "ETTORE Orvieto Crewneck",
+      "blueprint_id": 2689,
+      "print_provider_id": 99,
+      "note": "Orvieto Crewneck French Navy = Printify ETTORE Orvieto Crewneck (French Navy)",
+      "sizes": {
+        "S": {
+          "variant_id": 148100,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "M": {
+          "variant_id": 148101,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "L": {
+          "variant_id": 148102,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "XL": {
+          "variant_id": 148103,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4625
+        },
+        "2XL": {
+          "variant_id": 148104,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4854
+        }
+      }
+    },
+    "spoleto-beanie-black": {
+      "product_id": "6b2aa3eb1902acb66406a6a3",
+      "printify_title": "ETTORE Spoleto Ribbed Beanie",
+      "blueprint_id": 1922,
+      "print_provider_id": 410,
+      "note": "Spoleto Ribbed Beanie Black = Printify ETTORE Spoleto Ribbed Beanie (Black)",
+      "sizes": {
+        "One size": {
+          "variant_id": 119474,
+          "variant_title": "Black / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        }
+      }
+    },
+    "spoleto-beanie-navy": {
+      "product_id": "6b2aa3eb1902acb66406a6a3",
+      "printify_title": "ETTORE Spoleto Ribbed Beanie",
+      "blueprint_id": 1922,
+      "print_provider_id": 410,
+      "note": "Spoleto Ribbed Beanie Navy = Printify ETTORE Spoleto Ribbed Beanie (Navy)",
+      "sizes": {
+        "One size": {
+          "variant_id": 119478,
+          "variant_title": "Navy / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        }
+      }
     }
   }
 }
