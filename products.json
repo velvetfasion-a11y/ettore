@@ -2776,6 +2776,186 @@
       ]
     },
     {
+      "slug": "ostuni-tote-oyster",
+      "name": "Ostuni Tote",
+      "colour": "Oyster",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
+      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "summary": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "images": [
+        "assets/products/studio/ostuni-tote-oyster-front.jpg?v=1222a",
+        "assets/products/studio/ostuni-tote-oyster-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/ostuni-tote-oyster-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/ostuni-tote-oyster-back-sm.jpg?v=1222a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
+        "Open main compartment with a structured flat bottom",
+        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
+        "The ETTORE logo and wordmark, printed on the front in espresso brown, with a small logo on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cIaEZ6FV5Kb0rp4pj8Zq0S",
+      "image_alts": [
+        "Ostuni Tote in Oyster, front view on white",
+        "Ostuni Tote in Oyster, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Ostuni Tote",
+      "supplier_visible": true
+    },
+    {
+      "slug": "ostuni-tote-black",
+      "name": "Ostuni Tote",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "printify",
+      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
+      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
+      "decoration": "ETTORE logo and wordmark",
+      "description": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "summary": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
+      "images": [
+        "assets/products/studio/ostuni-tote-black-front.jpg?v=1222a",
+        "assets/products/studio/ostuni-tote-black-back.jpg?v=1222a"
+      ],
+      "thumb": "assets/products/studio/ostuni-tote-black-front-sm.jpg?v=1222a",
+      "thumb2": "assets/products/studio/ostuni-tote-black-back-sm.jpg?v=1222a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
+        "Open main compartment with a structured flat bottom",
+        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
+        "The ETTORE logo and wordmark, printed on the front in warm cream, with a small logo on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY6oJ9S7egHdeb0938Zq0T",
+      "image_alts": [
+        "Ostuni Tote in Black, front view on white",
+        "Ostuni Tote in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Ostuni Tote",
+      "supplier_visible": true
+    },
+    {
+      "slug": "spoleto-beanie-black",
+      "name": "Spoleto Ribbed Beanie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2aa3eb1902acb66406a6a3",
+      "base_garment": "Atlantis Headwear double-layer ribbed knit beanie",
+      "decoration": "Embroidered cream ETTORE logo, front cuff",
+      "description": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In black, and clean at the back.",
+      "summary": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In black, and clean at the back.",
+      "images": [
+        "assets/products/studio/spoleto-beanie-black-front.jpg?v=1222e",
+        "assets/products/studio/spoleto-beanie-black-back.jpg?v=1222e"
+      ],
+      "thumb": "assets/products/studio/spoleto-beanie-black-front-sm.jpg?v=1222e",
+      "thumb2": "assets/products/studio/spoleto-beanie-black-back-sm.jpg?v=1222e",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "50% recycled polyester, 50% acrylic double-layer ribbed knit",
+        "Folded cuff with shaped crown for a snug, structured fit",
+        "A small cream ETTORE logo, embroidered at the centre of the cuff",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU14p6FV5Kbca7g818Zq12",
+      "chart": "beanie1107",
+      "fit": "One size fits most.",
+      "image_alts": [
+        "Spoleto Ribbed Beanie in Black, front view on white",
+        "Spoleto Ribbed Beanie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
+      "supplier_title": "ETTORE Spoleto Ribbed Beanie",
+      "supplier_visible": true
+    },
+    {
+      "slug": "spoleto-beanie-navy",
+      "name": "Spoleto Ribbed Beanie",
+      "colour": "Navy",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2aa3eb1902acb66406a6a3",
+      "base_garment": "Atlantis Headwear double-layer ribbed knit beanie",
+      "decoration": "Embroidered cream ETTORE logo, front cuff",
+      "description": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In deep navy, and clean at the back.",
+      "summary": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In deep navy, and clean at the back.",
+      "images": [
+        "assets/products/studio/spoleto-beanie-navy-front.jpg?v=1222e",
+        "assets/products/studio/spoleto-beanie-navy-back.jpg?v=1222e"
+      ],
+      "thumb": "assets/products/studio/spoleto-beanie-navy-front-sm.jpg?v=1222e",
+      "thumb2": "assets/products/studio/spoleto-beanie-navy-back-sm.jpg?v=1222e",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "50% recycled polyester, 50% acrylic double-layer ribbed knit",
+        "Folded cuff with shaped crown for a snug, structured fit",
+        "A small cream ETTORE logo, embroidered at the centre of the cuff",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe3cx8O3b4v4HF9JD8Zq13",
+      "chart": "beanie1107",
+      "fit": "One size fits most.",
+      "image_alts": [
+        "Spoleto Ribbed Beanie in Navy, front view on white",
+        "Spoleto Ribbed Beanie in Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
+      "supplier_title": "ETTORE Spoleto Ribbed Beanie",
+      "supplier_visible": true
+    },
+    {
       "slug": "signature-tote-natural",
       "name": "Firenze Tote",
       "colour": "Natural",
@@ -2881,94 +3061,6 @@
       "sold_out_sizes": [
         "One size"
       ]
-    },
-    {
-      "slug": "ostuni-tote-oyster",
-      "name": "Ostuni Tote",
-      "colour": "Oyster",
-      "audience": "all",
-      "category": "accessories",
-      "supplier": "printify",
-      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
-      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
-      "decoration": "ETTORE logo and wordmark",
-      "description": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
-      "summary": "A structured 23-litre carryall in oyster organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
-      "images": [
-        "assets/products/studio/ostuni-tote-oyster-front.jpg?v=1222a",
-        "assets/products/studio/ostuni-tote-oyster-back.jpg?v=1222a"
-      ],
-      "thumb": "assets/products/studio/ostuni-tote-oyster-front-sm.jpg?v=1222a",
-      "thumb2": "assets/products/studio/ostuni-tote-oyster-back-sm.jpg?v=1222a",
-      "price": 1090,
-      "currency": "SEK",
-      "status": "available",
-      "signature": false,
-      "sizes": [
-        "One size"
-      ],
-      "details": [
-        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
-        "Open main compartment with a structured flat bottom",
-        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
-        "The ETTORE logo and wordmark, printed on the front in espresso brown, with a small logo on the back"
-      ],
-      "stripe_link": "https://buy.stripe.com/3cIaEZ6FV5Kb0rp4pj8Zq0S",
-      "image_alts": [
-        "Ostuni Tote in Oyster, front view on white",
-        "Ostuni Tote in Oyster, back view on white"
-      ],
-      "image_sources": [
-        "printify-mockup",
-        "printify-mockup"
-      ],
-      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
-      "supplier_title": "ETTORE Ostuni Tote",
-      "supplier_visible": true
-    },
-    {
-      "slug": "ostuni-tote-black",
-      "name": "Ostuni Tote",
-      "colour": "Black",
-      "audience": "all",
-      "category": "accessories",
-      "supplier": "printify",
-      "supplier_product_id": "6b2a6c8d36d06b88800b6350",
-      "base_garment": "Econscious organic cotton 3/1 twill carryall tote (EC8010)",
-      "decoration": "ETTORE logo and wordmark",
-      "description": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
-      "summary": "A structured 23-litre carryall in black organic cotton twill, with a flat gusseted base and long self-fabric straps that sit comfortably on the shoulder.",
-      "images": [
-        "assets/products/studio/ostuni-tote-black-front.jpg?v=1222a",
-        "assets/products/studio/ostuni-tote-black-back.jpg?v=1222a"
-      ],
-      "thumb": "assets/products/studio/ostuni-tote-black-front-sm.jpg?v=1222a",
-      "thumb2": "assets/products/studio/ostuni-tote-black-back-sm.jpg?v=1222a",
-      "price": 1090,
-      "currency": "SEK",
-      "status": "available",
-      "signature": false,
-      "sizes": [
-        "One size"
-      ],
-      "details": [
-        "100% GOTS- and OCS-certified organic cotton 3/1 twill, 272 g/m²",
-        "Open main compartment with a structured flat bottom",
-        "About 51 × 36 × 13 cm (23 L), dual straps about 63 cm",
-        "The ETTORE logo and wordmark, printed on the front in warm cream, with a small logo on the back"
-      ],
-      "stripe_link": "https://buy.stripe.com/7sY6oJ9S7egHdeb0938Zq0T",
-      "image_alts": [
-        "Ostuni Tote in Black, front view on white",
-        "Ostuni Tote in Black, back view on white"
-      ],
-      "image_sources": [
-        "printify-mockup",
-        "printify-mockup"
-      ],
-      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
-      "supplier_title": "ETTORE Ostuni Tote",
-      "supplier_visible": true
     },
     {
       "slug": "alba-hoodie-black",
@@ -3380,98 +3472,6 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Orvieto Crewneck",
-      "supplier_visible": true
-    },
-    {
-      "slug": "spoleto-beanie-black",
-      "name": "Spoleto Ribbed Beanie",
-      "colour": "Black",
-      "audience": "all",
-      "category": "accessories",
-      "supplier": "Printify",
-      "supplier_product_id": "6b2aa3eb1902acb66406a6a3",
-      "base_garment": "Atlantis Headwear double-layer ribbed knit beanie",
-      "decoration": "Embroidered cream ETTORE logo, front cuff",
-      "description": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In black, and clean at the back.",
-      "summary": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In black, and clean at the back.",
-      "images": [
-        "assets/products/studio/spoleto-beanie-black-front.jpg?v=1222e",
-        "assets/products/studio/spoleto-beanie-black-back.jpg?v=1222e"
-      ],
-      "thumb": "assets/products/studio/spoleto-beanie-black-front-sm.jpg?v=1222e",
-      "thumb2": "assets/products/studio/spoleto-beanie-black-back-sm.jpg?v=1222e",
-      "price": 790,
-      "currency": "SEK",
-      "status": "available",
-      "signature": false,
-      "sizes": [
-        "One size"
-      ],
-      "details": [
-        "50% recycled polyester, 50% acrylic double-layer ribbed knit",
-        "Folded cuff with shaped crown for a snug, structured fit",
-        "A small cream ETTORE logo, embroidered at the centre of the cuff",
-        "Nothing on the back"
-      ],
-      "stripe_link": "https://buy.stripe.com/6oU14p6FV5Kbca7g818Zq12",
-      "chart": "beanie1107",
-      "fit": "One size fits most.",
-      "image_alts": [
-        "Spoleto Ribbed Beanie in Black, front view on white",
-        "Spoleto Ribbed Beanie in Black, back view on white"
-      ],
-      "image_sources": [
-        "printify-mockup",
-        "printify-mockup"
-      ],
-      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
-      "supplier_title": "ETTORE Spoleto Ribbed Beanie",
-      "supplier_visible": true
-    },
-    {
-      "slug": "spoleto-beanie-navy",
-      "name": "Spoleto Ribbed Beanie",
-      "colour": "Navy",
-      "audience": "all",
-      "category": "accessories",
-      "supplier": "Printify",
-      "supplier_product_id": "6b2aa3eb1902acb66406a6a3",
-      "base_garment": "Atlantis Headwear double-layer ribbed knit beanie",
-      "decoration": "Embroidered cream ETTORE logo, front cuff",
-      "description": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In deep navy, and clean at the back.",
-      "summary": "A double-layer ribbed knit cuffed beanie in soft recycled yarn, finished with a small cream ETTORE logo embroidered cleanly on the front cuff. In deep navy, and clean at the back.",
-      "images": [
-        "assets/products/studio/spoleto-beanie-navy-front.jpg?v=1222e",
-        "assets/products/studio/spoleto-beanie-navy-back.jpg?v=1222e"
-      ],
-      "thumb": "assets/products/studio/spoleto-beanie-navy-front-sm.jpg?v=1222e",
-      "thumb2": "assets/products/studio/spoleto-beanie-navy-back-sm.jpg?v=1222e",
-      "price": 790,
-      "currency": "SEK",
-      "status": "available",
-      "signature": false,
-      "sizes": [
-        "One size"
-      ],
-      "details": [
-        "50% recycled polyester, 50% acrylic double-layer ribbed knit",
-        "Folded cuff with shaped crown for a snug, structured fit",
-        "A small cream ETTORE logo, embroidered at the centre of the cuff",
-        "Nothing on the back"
-      ],
-      "stripe_link": "https://buy.stripe.com/bJe3cx8O3b4v4HF9JD8Zq13",
-      "chart": "beanie1107",
-      "fit": "One size fits most.",
-      "image_alts": [
-        "Spoleto Ribbed Beanie in Navy, front view on white",
-        "Spoleto Ribbed Beanie in Navy, back view on white"
-      ],
-      "image_sources": [
-        "printify-mockup",
-        "printify-mockup"
-      ],
-      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
-      "supplier_title": "ETTORE Spoleto Ribbed Beanie",
       "supplier_visible": true
     }
   ],

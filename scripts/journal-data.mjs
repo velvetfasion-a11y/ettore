@@ -640,4 +640,192 @@ export const ARTICLES = [
       ] }
     ]
   },
+  {
+    "slug": "tidlosa-basplagg-ekologisk-bomull",
+    "lang": "sv",
+    "published": "2026-12-22",
+    "seoTitle": "Tidlösa basplagg i tung ekologisk bomull: guide för dam och herr",
+    "title": "Tidlösa basplagg i tung ekologisk bomull: så bygger du en avskalad garderob",
+    "desc": "Så bygger du en avskalad garderob med tunga basplagg i ekologisk bomull för dam och herr: crewneck, hoodie, T-shirt och shorts som håller formen år efter år.",
+    "lede": "En avskalad garderob vilar inte på många plagg, utan på rätt tyngd, lugna färger och en passform som håller sig snygg även efter dussintals tvättar. Här är basplaggen i ekologisk bomull som bär hela veckan.",
+    "hero": {
+      "src": "assets/products/studio/orvieto-crewneck-navy-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "Orvieto Crewneck i French Navy på vit bakgrund"
+    },
+    "products": [
+      "orvieto-crewneck-navy",
+      "orvieto-crewneck-black",
+      "matera-hoodie-black",
+      "matera-hoodie-off-white",
+      "alba-hoodie-black",
+      "alba-hoodie-heather-grey",
+      "amalfi-crewneck-natural-raw",
+      "sorrento-tee-natural-raw",
+      "sorrento-tee-black",
+      "lecce-shorts-charcoal",
+      "lecce-shorts-ivory"
+    ],
+    "related": [
+      "lyxiga-accessoarer-keps-mossa-tygvaska",
+      "old-money-klader-dam-och-herr",
+      "lyxig-hoodie-dam-och-herr",
+      "how-to-choose-a-heavyweight-cotton-t-shirt"
+    ],
+    "sections": [
+      {
+        "h": "Varför tygets vikt avgör helhetsintrycket",
+        "p": [
+          "Skillnaden mellan ett vanligt basplagg och ett som ser skräddat ut syns redan på galgen: vikten i gram per kvadratmeter. Ett tunt tyg tappar snabbt formen runt krage och axlar, medan tung ekologisk bomull faller rakt och lugnt mot kroppen.",
+          "För en T-shirt märks det direkt runt 240 g/m². För sweatshirts och hoodies ligger den riktigt stadiga nivån kring 300 till 350 g/m². Du behöver färre lager, och varje plagg kan bäras ensamt utan att se slarvigt ut."
+        ]
+      },
+      {
+        "h": "Crewneck: grunden i en lugn vardagsgarderob",
+        "p": [
+          "En kraftig crewneck är ofta det mest användbara plagget i garderoben. {{p:orvieto-crewneck-navy|Orvieto Crewneck i French Navy}} och {{p:orvieto-crewneck-black|svart}} är sydd i 100 % kammad ekologisk bomull (French terry) på 350 g/m², med nedhasad axel, kraftig 1×1-ribb och ren halsringning utan nacketikett. En liten krämfärgad ETTORE-logotyp är tryckt på vänstra bröstet och ryggen hålls helt ren.",
+          "Föredrar du en borstad insida i ljusa toner finns {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck i natural raw}} i 350 g/m² ekologisk bomull. Bär den över en vit T-shirt med mörka ullbyxor eller raka jeans, så har du en klädsel som fungerar från morgonmöte till middag."
+        ]
+      },
+      {
+        "h": "Hoodien: struktur för dam och herr",
+        "fig": {
+          "src": "assets/products/studio/matera-hoodie-off-white-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "Matera Hoodie i off white på vit bakgrund"
+        },
+        "p": [
+          "När hoodien har rätt tyngd och rena detaljer slutar den kännas som träningsplagg. {{p:matera-hoodie-black|Matera Hoodie i svart}} och {{p:matera-hoodie-off-white|off white}} väger 350 g/m² i förtvättad ekologisk bomullsblandning med borstad insida, ton-i-ton-snören med metallavslut och en liten tryckt ETTORE-logotyp på vänstra bröstet.",
+          "För dam som vill ha en något nättare längd och mjukare fall är {{p:alba-hoodie-black|Alba Hoodie i svart}} och {{p:alba-hoodie-heather-grey|cool heather grey}} ett självklart val. Den är sydd i 300 g/m² borstad ekologisk bomullsfleece med dubbel huva och ren rygg, enkel att bära under en lång kappa eller till kostymbyxor."
+        ]
+      },
+      {
+        "h": "Den tunga T-shirten som tål att bäras ensam",
+        "p": [
+          "En bra T-shirt ska aldrig bli genomskinlig eller vrida sig i sidsömmen. {{p:sorrento-tee-natural-raw|Sorrento Tee i natural raw}} och {{p:sorrento-tee-black|svart}} är gjord i 100 % ekologisk bomull på 240 g/m² med avslappnad passform, stadig ribbkrage och en liten tryckt ETTORE-logotyp på vänstra bröstet.",
+          "Under vintern fungerar den som ett rent första lager under crewneck eller kavaj; under våren och sommaren bär den hela siluetten på egen hand."
+        ]
+      },
+      {
+        "h": "Mjuka shorts för varma dagar och resor",
+        "fig": {
+          "src": "assets/products/studio/alba-hoodie-heather-grey-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "Alba Hoodie i cool heather grey på vit bakgrund"
+        },
+        "p": [
+          "Även lediga dagar mår bra av samma lugna färgskala. {{p:lecce-shorts-charcoal|Lecce Shorts i charcoal}} och {{p:lecce-shorts-ivory|ivory}} är plagginfärgade bomullsshorts på 220 g/m² med mjuk fleeceinsida, fickor i jersey och en liten tryckt ETTORE-logotyp vid vänstra benslutet. Matcha ivory med natural raw eller svart, och charcoal med grått eller marinblått."
+        ]
+      },
+      {
+        "h": "Bygg en kapsel på fem plagg",
+        "list": [
+          "En mörk crewneck: Orvieto Crewneck i French Navy eller svart för dagar då du vill se klädd men avslappnad ut.",
+          "En ljus sweatshirt eller hoodie: Matera Hoodie i off white eller Amalfi Crewneck i natural raw som lättar upp mörka ytterplagg.",
+          "En vardagshoodie för lager-på-lager: Alba Hoodie i cool heather grey eller svart under ullkappa eller trenchcoat.",
+          "Två tunga T-shirts: Sorrento Tee i natural raw och svart som alltid passar under resten av garderoben.",
+          "Ett ledigt sommar- och reseplagg: Lecce Shorts i charcoal eller ivory för helger, flyg och varma dagar."
+        ]
+      },
+      {
+        "h": "Färre plagg, bättre skötsel",
+        "p": [
+          "Alla plagg från ETTORE färdigställs på beställning och skickas med fri frakt inom EU och 14 dagars ångerrätt. Tvätta svalt, undvik torktumlare och låt plaggen torka plant så håller både tyngd och form säsong efter säsong. Utforska hela urvalet i {{c:collection/|kollektionen}} eller läs vår guide om {{c:journal/lyxig-hoodie-dam-och-herr/|hur du väljer en lyxig hoodie}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lyxiga-accessoarer-keps-mossa-tygvaska",
+    "lang": "sv",
+    "published": "2026-12-22",
+    "seoTitle": "Lyxiga accessoarer: stilren keps, stickad mössa och kraftig tygväska",
+    "title": "Lyxiga accessoarer för en avskalad stil: keps, stickad mössa och tygväska",
+    "desc": "Guide till avskalade accessoarer för dam och herr: kraftig tygväska i ekologisk bomullstwill, stilren keps, stickad mössa och solhatt utan stora logotyper.",
+    "lede": "Accessoarerna är ofta det första ögat fäster vid — och det enklaste sättet att förstöra eller lyfta en avskalad klädsel. Här är hur du väljer tygväska, keps, mössa och bucket hat med lugn proportion och diskret signatur.",
+    "hero": {
+      "src": "assets/products/studio/ostuni-tote-oyster-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "Ostuni Tote i oyster på vit bakgrund"
+    },
+    "products": [
+      "ostuni-tote-oyster",
+      "ostuni-tote-black",
+      "spoleto-beanie-black",
+      "spoleto-beanie-navy",
+      "bormio-cap-dark-brown",
+      "stresa-cap-oyster",
+      "stresa-cap-black",
+      "cortina-beanie",
+      "ischia-bucket-hat-bone",
+      "ischia-bucket-hat-black",
+      "ischia-bucket-hat-walnut"
+    ],
+    "related": [
+      "tidlosa-basplagg-ekologisk-bomull",
+      "old-money-klader-dam-och-herr",
+      "quiet-luxury-accessories-caps-beanies-and-totes",
+      "what-to-wear-winter-weekend-cortina"
+    ],
+    "sections": [
+      {
+        "h": "Den kraftiga tygväskan som rymmer hela dagen",
+        "p": [
+          "En tunn reklamkasse tappar formen så fort du lägger i en dator. En riktig tygväska ska vara vävd i tät twill med plan botten så att den står stadigt och hänger rakt över axeln.",
+          "{{p:ostuni-tote-oyster|Ostuni Tote i oyster}} och {{p:ostuni-tote-black|svart}} är sydd i 100 % GOTS- och OCS-certifierad ekologisk bomullstwill (272 g/m²) med 23 liters volym, stabil botten och 63 cm långa axelband som sitter bekvämt även över en tjock kappa. Framsidan bär ETTORE-logotypen och ordmärket tryckt i espressobrunt eller varmt gräddvitt, med en liten tryckt logotyp på baksidan."
+        ]
+      },
+      {
+        "h": "Kepsen: låg profil och naturmaterial",
+        "fig": {
+          "src": "assets/products/studio/bormio-cap-dark-brown-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "Bormio Corduroy Cap i mörkbrun manchester på vit bakgrund"
+        },
+        "p": [
+          "Det som gör en keps tidlös är en ostrukturerad, låg kulle som formar sig naturligt efter huvudet — aldrig en hög, stel front. Materialet gör resten av jobbet.",
+          "För höst och vinter ger {{p:bormio-cap-dark-brown|Bormio Corduroy Cap i mörkbrun manchester}} (100 % bomull) en varm textur med guldfärgat metallspänne baktill och en liten broderad ETTORE-logotyp i antikguld. Föredrar du slät bomullstwill året runt är {{p:stresa-cap-oyster|Stresa Cap i oyster}} och {{p:stresa-cap-black|svart}} gjord i 100 % ekologisk bomullstwill på 271 g/m² med mässingsfärgat spänne och en diskret broderad ETTORE-logotyp fram."
+        ]
+      },
+      {
+        "h": "Stickad mössa med ren uppvikning",
+        "fig": {
+          "src": "assets/products/studio/spoleto-beanie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "Spoleto Ribbed Beanie i svart på vit bakgrund"
+        },
+        "p": [
+          "En bra vintermössa ska värma utan att bli bylsig och ha en ribbstickning som ligger tätt mot pannan. {{p:spoleto-beanie-black|Spoleto Ribbed Beanie i svart}} och {{p:spoleto-beanie-navy|marinblått}} är dubbelstickad i mjuk återvunnen garnblandning med formad kulle och en liten krämfärgad ETTORE-logotyp broderad mitt på uppviket.",
+          "Vill du istället ljusa upp en mörk vinterrock ger {{p:cortina-beanie|Cortina Beanie i ivory}} en ljus, skarp kontrast i tät dubbelstickad ribb med broderad logotyp på kanten."
+        ]
+      },
+      {
+        "h": "Bucket hat för sol och resor",
+        "p": [
+          "Till sommaren och resan är en ren bomullshatt ett lugnare alternativ till keps. {{p:ischia-bucket-hat-bone|Ischia Bucket Hat i bone}}, {{p:ischia-bucket-hat-black|svart}} och {{p:ischia-bucket-hat-walnut|walnut}} är sydd i 100 % bomull med förstärkt 5 cm brätte, diskreta lufthål i sidan och en liten tryckt ETTORE-logotyp fram. Den är enkel att vika ner i en {{p:ostuni-tote-oyster|Ostuni Tote}} utan att tappa formen."
+        ]
+      },
+      {
+        "h": "Så kombinerar du accessoarer utan att det blir för mycket",
+        "list": [
+          "Håll dig till en enda liten signatur per outfit: matchar du keps och väska, låt resten av kläderna vara enfärgade och lugna.",
+          "Upprepa en färg från skorna eller rocken: Bormio Corduroy Cap i mörkbrunt till bruna skinnskor, eller Spoleto Ribbed Beanie i marinblått till en mörk ullrock.",
+          "Ljus accessoar på mörk bas: Ostuni Tote i oyster eller Stresa Cap i oyster lyfter en helsvart eller marinblå siluett direkt.",
+          "Undvik blänkande detaljer och stora tryck — matta tyger i bomull, manchester och tät ribb åldras bäst."
+        ]
+      },
+      {
+        "h": "Se alla accessoarer i lager",
+        "p": [
+          "Samtliga accessoarer ovan finns i lager, färdigställs på beställning och skickas med fri frakt inom EU och 14 dagars ångerrätt. Utforska hela utbudet under {{c:collection/accessories/|accessoarer}} eller läs vår guide till {{c:journal/tidlosa-basplagg-ekologisk-bomull/|tidlösa basplagg i tung ekologisk bomull}}."
+        ]
+      }
+    ]
+  }
 ];

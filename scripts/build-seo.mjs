@@ -33,7 +33,7 @@ const matches = (p, a) => a === "all" || p.audience === a || p.audience === "all
 const OG_DEFAULT = { url: abs("assets/brand/og.jpg"), w: 1200, h: 630, alt: "ETTORE: quiet luxury essentials" };
 // first candidate that fits a snippet-friendly length (no mid-sentence ellipsis)
 const fit = (...c) => { const t = c.map((x) => x.replace(/\s+/g, " ").trim()); return t.find((x) => x.length <= 158) || clip(t[t.length - 1]); };
-const TYPES = [[/lerici/i, "Heavyweight Cotton Cropped T-Shirt"], [/camogli/i, "Organic Cotton Rib Baby T-Shirt"], [/procida/i, "Organic Cotton Crewneck Sweatshirt"], [/sirmione/i, "Garment-Dyed Zip Hoodie"], [/tropea/i, "Garment-Dyed Fleece Sweatpants"], [/sestriere/i, "Fleece Sweatpants"], [/taormina/i, "Heavyweight Cotton T-Shirt"], [/varenna/i, "Organic Cotton Long Sleeve T-Shirt"], [/cervinia/i, "Pigment-Dyed Hoodie"], [/ischia/i, "Cotton Bucket Hat"], [/stresa/i, "Organic Cotton Cap"], [/polo/i, "Organic Cotton Polo"], [/quarter-zip/i, "Quarter-Zip Pullover"], [/sweatpant/i, "Organic Cotton Sweatpants"], [/beanie/i, "Rib-Knit Beanie"], [/tee/i, "Organic Cotton T-Shirt"], [/zip jacket/i, "Zip Jacket"], [/crewneck/i, "Crewneck Sweatshirt"], [/hoodie/i, "Organic Cotton Hoodie"], [/tote/i, "Organic Cotton Tote Bag"]];
+const TYPES = [[/lerici/i, "Heavyweight Cotton Cropped T-Shirt"], [/camogli/i, "Organic Cotton Rib Baby T-Shirt"], [/procida/i, "Organic Cotton Crewneck Sweatshirt"], [/sirmione/i, "Garment-Dyed Zip Hoodie"], [/tropea/i, "Garment-Dyed Fleece Sweatpants"], [/sestriere/i, "Fleece Sweatpants"], [/taormina/i, "Heavyweight Cotton T-Shirt"], [/varenna/i, "Organic Cotton Long Sleeve T-Shirt"], [/cervinia/i, "Pigment-Dyed Hoodie"], [/ischia/i, "Cotton Bucket Hat"], [/stresa/i, "Organic Cotton Cap"], [/corduroy cap/i, "Cotton Corduroy Cap"], [/shorts/i, "Cotton Fleece Sweat Shorts"], [/polo/i, "Organic Cotton Polo"], [/quarter-zip/i, "Quarter-Zip Pullover"], [/sweatpant/i, "Organic Cotton Sweatpants"], [/beanie/i, "Rib-Knit Beanie"], [/tee/i, "Organic Cotton T-Shirt"], [/zip jacket/i, "Zip Jacket"], [/crewneck/i, "Crewneck Sweatshirt"], [/hoodie/i, "Organic Cotton Hoodie"], [/tote/i, "Organic Cotton Tote Bag"]];
 const typeFor = (p) => (TYPES.find(([re]) => re.test(p.name)) || [, ""])[1];
 const EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"];
 const crumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
@@ -130,6 +130,7 @@ for (const p of products) {
   const crumbFirst = p.audience === "men" ? ["Men", "collection/men/"] : p.audience === "women" ? ["Women", "collection/women/"] : ["Collection", "collection/"];
   const summary = p.summary || p.description || "";
   const buyable = Boolean(p.price) && p.status !== "coming-soon";
+  const allSoldOut = Array.isArray(p.sizes) && p.sizes.length > 0 && Array.isArray(p.sold_out_sizes) && p.sizes.every((s) => p.sold_out_sizes.includes(s));
   const ld = [{
     "@context": "https://schema.org", "@type": "Product",
     name: p.name + ", " + p.colour, sku: p.slug, mpn: p.slug, color: p.colour, category: "Apparel > " + catLabel(p.category), description: summary, url,
@@ -137,7 +138,7 @@ for (const p of products) {
     audience: { "@type": "PeopleAudience", suggestedGender: p.audience === "women" ? "female" : p.audience === "men" ? "male" : "unisex" },
     ...(p.price ? { offers: {
       "@type": "Offer", url, priceCurrency: p.currency || "SEK", price: String(p.price),
-      availability: buyable ? "https://schema.org/InStock" : "https://schema.org/PreOrder",
+      availability: !buyable ? "https://schema.org/PreOrder" : allSoldOut ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@type": "Organization", name: LEGAL.SELLER.name },
       shippingDetails: {
@@ -153,7 +154,11 @@ for (const p of products) {
   }, crumbLd([["ETTORE", SITE], crumbFirst.length ? [crumbFirst[0], abs(crumbFirst[1])] : null, [p.name + ", " + p.colour, url]].filter(Boolean))];
   add({
     path: "product/" + p.slug + "/", title: p.name + ", " + p.colour + (typeFor(p) ? " · " + typeFor(p) : "") + " · ETTORE",
-    desc: fit(summary + (p.price ? " " + kr(p.price) + ". " : " ") + SHIP, summary + (p.price ? " " + kr(p.price) + ". " : " ") + "Free shipping in the EU.", summary + (p.price ? " " + kr(p.price) + "." : "")),
+    desc: (() => {
+      const base = fit(summary + (p.price ? " " + kr(p.price) + ". " : " ") + SHIP, summary + (p.price ? " " + kr(p.price) + ". " : " ") + "Free shipping in the EU.", summary + (p.price ? " " + kr(p.price) + "." : ""), summary);
+      if (p.colour && !base.toLowerCase().includes(p.colour.toLowerCase())) return clip(p.name + " in " + p.colour + ". " + summary);
+      return base;
+    })(),
     type: "product", price: p.price, image: { url: abs(images[0]), w: 1200, h: 1600, alt: "ETTORE " + p.name + " in " + p.colour }, images, ld,
     main: () => "<article><h1>" + esc(p.name + ", " + p.colour) + "</h1><img src=\"" + esc(images[0]) + "\" alt=\"" + esc("ETTORE " + p.name + " in " + p.colour) + "\" width=\"480\" height=\"600\">" +
       "<p>" + esc(summary) + "</p>" + (p.price ? "<p>" + esc(kr(p.price)) + " · free shipping within the EU</p>" : "") +
