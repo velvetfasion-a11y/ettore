@@ -2824,6 +2824,9 @@
         "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13780/ettore-firenze-tote-natural.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13787/ettore-firenze-tote-natural.jpg?camera_label=flatlay",
         "https://images-api.printify.com/mockup/6b1a8800a7eec772fe008b64/71926/13789/ettore-firenze-tote-natural.jpg?camera_label=lifestyle"
+      ],
+      "sold_out_sizes": [
+        "One size"
       ]
     },
     {
@@ -2874,6 +2877,9 @@
         "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13779/ettore-gaeta-tote-black.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13786/ettore-gaeta-tote-black.jpg?camera_label=flatlay",
         "https://images-api.printify.com/mockup/6b21859485d1fdff2c0300ed/71925/13790/ettore-gaeta-tote-black.jpg?camera_label=lifestyle"
+      ],
+      "sold_out_sizes": [
+        "One size"
       ]
     }
   ],

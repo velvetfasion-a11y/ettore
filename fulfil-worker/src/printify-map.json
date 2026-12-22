@@ -122,7 +122,7 @@
           "variant_id": 71926,
           "variant_title": "One size / Natural",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2072
         }
       }
@@ -1345,7 +1345,7 @@
           "variant_id": 71925,
           "variant_title": "One size / Black",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2813
         }
       }
