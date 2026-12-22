@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "audiences": [
     {
       "id": "all",
@@ -143,6 +143,9 @@
       "supplier_visible": false,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b16d2359036a054c40c0339/396876/128191/ettore-bellagio-quarter-zip-cocoa.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "S"
       ]
     },
     {
@@ -2042,9 +2045,6 @@
         "printify-mockup",
         "printify-mockup"
       ],
-      "sold_out_sizes": [
-        "XL"
-      ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or tumble dry low. Iron on the reverse, never directly over the embroidery.",
       "supplier_title": "ETTORE Asolo Fleece Quarter-Zip",
       "supplier_visible": true,
@@ -2107,9 +2107,6 @@
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118978/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118977/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front"
-      ],
-      "sold_out_sizes": [
-        "M"
       ]
     },
     {
@@ -2309,10 +2306,6 @@
         "ai-product-only"
       ],
       "thumb2": "assets/products/studio/amalfi-crewneck-desert-dust-flat-lay-sm.jpg?v=al1",
-      "sold_out_sizes": [
-        "M",
-        "XL"
-      ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Amalfi Crewneck - Desert Dust",
       "supplier_visible": true,

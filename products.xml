@@ -305,7 +305,7 @@
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/bellagio-quarter-zip-cocoa-ghost.jpg?v=s7</g:additional_image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/bellagio-quarter-zip-cocoa-still.jpg?v=s7</g:additional_image_link>
       <g:price>2490.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>curve-quarter-zip-s</g:mpn>
       <g:condition>new</g:condition>
@@ -8724,7 +8724,7 @@
       <g:image_link>https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-black-front.jpg?v=rg1</g:image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-black-back.jpg?v=rg1</g:additional_image_link>
       <g:price>1590.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>asolo-quarter-zip-black-xl</g:mpn>
       <g:condition>new</g:condition>
@@ -8842,7 +8842,7 @@
       <g:image_link>https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-grey-melange-front.jpg?v=rg1</g:image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/asolo-quarter-zip-grey-melange-back.jpg?v=rg1</g:additional_image_link>
       <g:price>1590.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>asolo-quarter-zip-grey-melange-m</g:mpn>
       <g:condition>new</g:condition>
@@ -9727,7 +9727,7 @@
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=al1</g:additional_image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-ghost.jpg?v=al1</g:additional_image_link>
       <g:price>1690.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>amalfi-crewneck-desert-dust-m</g:mpn>
       <g:condition>new</g:condition>
@@ -9843,7 +9843,7 @@
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-flat-lay.jpg?v=al1</g:additional_image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/amalfi-crewneck-desert-dust-ghost.jpg?v=al1</g:additional_image_link>
       <g:price>1690.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>amalfi-crewneck-desert-dust-xl</g:mpn>
       <g:condition>new</g:condition>

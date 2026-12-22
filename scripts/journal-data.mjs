@@ -265,7 +265,7 @@ export const ARTICLES = [
     title: "How to Style ETTORE Quarter-Zips: five outfits that look polished, not sporty",
     desc: "How to style ETTORE quarter-zips: five outfits that look polished rather than sporty, with tailored trousers, tonal sweatpants, a jacket layer and a tee.",
     lede: "A quarter-zip sits between a sweatshirt and a knit. Worn well it looks sharp and relaxed in one go; worn badly it looks like sportswear. These five outfits keep it on the right side.",
-    hero: { src: "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg", w: 1200, h: 1500, alt: "The ETTORE Como Quarter-Zip in desert dust, laid flat on white" },
+    hero: { src: "assets/products/studio/como-quarter-zip-desert-dust-flat-lay.jpg", w: 1200, h: 1600, alt: "The ETTORE Como Quarter-Zip in desert dust, laid flat on white" },
     products: ["como-quarter-zip-desert-dust", "curve-quarter-zip", "signature-sweatpants-latte", "verona-zip-jacket-desert-dust", "wordmark-tee-natural-raw", "cortina-beanie"],
     related: ["quiet-luxury-essentials-for-men", "how-to-style-ettore"],
     sections: [
@@ -573,6 +573,70 @@ export const ARTICLES = [
       ] },
       { h: "Where to start", p: [
         "Pick one piece in a colour you already wear and build from there. Everything from ETTORE is finished to order, ships free within the EU and can be returned within 14 days. Browse the full {{c:collection/|collection}}."
+      ] }
+    ]
+  },
+  {
+    slug: "how-to-choose-a-heavyweight-cotton-t-shirt",
+    published: "2026-12-22",
+    seoTitle: "How to Choose a Heavyweight Cotton T-Shirt: GSM, Boxy vs Classic Fit",
+    title: "How to choose a heavyweight cotton T-shirt: GSM, boxy vs classic fit",
+    desc: "A guide to heavyweight cotton T-shirts from 200 to 300 g/m²: boxy fit, relaxed fit and cropped silhouettes, plus how to choose the right weight and colour.",
+    lede: "A good T-shirt should hold its line from morning to night without twisting, clinging or turning sheer. Weight in g/m², shoulder cut and collar rib decide whether a tee looks considered or disposable.",
+    hero: { src: "assets/products/studio/taormina-boxy-tee-sand-front.jpg", w: 1200, h: 1600, alt: "ETTORE Taormina Boxy Tee in sand on a white background" },
+    products: ["taormina-boxy-tee-sand", "sorrento-tee-desert-dust", "wordmark-tee-natural-raw", "varenna-long-sleeve-natural-raw", "lerici-cropped-tee-bone", "camogli-rib-baby-tee-black"],
+    related: ["how-to-choose-a-heavyweight-hoodie", "how-to-wear-neutral-colours", "quiet-luxury-essentials-for-men", "quiet-luxury-essentials-for-women"],
+    sections: [
+      { h: "Why fabric weight (g/m²) matters on a T-shirt", p: [
+        "Most high-street T-shirts are knitted at 150 to 170 g/m². They feel soft on the hanger and lose their shape after three washes. Stepping above 210 g/m² changes how the jersey hangs off the shoulder: it drapes cleanly, stays opaque in pale shades, and keeps a crisp neckline.",
+        "Across the ETTORE collection, each weight has a clear role: 200 g/m² organic cotton rib for a close fit, 215 g/m² panel-washed organic jersey for an easy everyday drape, 240 g/m² heavyweight jersey for structure without bulk, and 300 g/m² cotton jersey for a sculptural boxy silhouette."
+      ] },
+      { h: "Boxy fit vs relaxed classic fit", list: [
+        "Relaxed everyday drape (215 g/m²): the {{p:wordmark-tee-natural-raw|Positano Tee in Natural Raw}} and {{p:wordmark-tee-latte|Positano Tee in Latte}} use 100% organic cotton single jersey with a panel-washed finish and a brown ETTORE wordmark printed on the chest. Easy under jackets or worn alone.",
+        "Structured heavyweight classic (240 g/m²): the {{p:sorrento-tee-desert-dust|Sorrento Tee in Desert Dust}}, {{p:sorrento-tee-natural-raw|Natural Raw}} and {{p:sorrento-tee-black|Black}} pair set-in sleeves with a 1×1 rib collar and a small ETTORE logo printed at the left chest. For cooler days, the {{p:varenna-long-sleeve-natural-raw|Varenna Long Sleeve Tee}} brings the same 240 g/m² organic jersey with ribbed cuffs.",
+        "Heavyweight boxy fit (300 g/m²): the {{p:taormina-boxy-tee-sand|Taormina Boxy Tee in Sand}} and {{p:taormina-boxy-tee-black|Taormina Boxy Tee in Black}} have dropped shoulders and a wider body that stands slightly away from the torso. It wears almost like a light knit.",
+        "Cropped and fitted silhouettes for women: the {{p:lerici-cropped-tee-bone|Lerici Cropped Tee in Bone}} and {{p:lerici-cropped-tee-washed-black|Washed Black}} use 240 g/m² garment-dyed carded cotton with a wide twin-stitched neck, while the {{p:camogli-rib-baby-tee-black|Camogli Rib Baby Tee in Black}} offers a slim 200 g/m² organic cotton rib."
+      ] },
+      { h: "Collar, seams and quiet branding", p: [
+        "Check two details before buying any heavyweight tee: the collar rib and the back neck tape. A firm 1×1 or twin-stitched rib stops the neckline from waving after washing, and back neck tape keeps the shoulders from stretching on a hanger.",
+        "Keep the front restrained. Every ETTORE tee carries a small printed ETTORE logo at the left chest (or the subtle wordmark on the Positano Tee) and nothing on the back, so it sits cleanly under an open overshirt, zip jacket or wool coat."
+      ] },
+      { h: "Building a three-tee rotation", p: [
+        "Three weights cover the whole year: one pale natural raw or sand tee for warm weather and layering under dark coats, one desert dust or latte tee for tonal neutral outfits, and one black or washed black tee for evenings. See how the tones pair in our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}}."
+      ] },
+      { h: "Care that preserves the weight", p: [
+        "Wash heavyweight cotton at 30 °C, inside out, with similar colours. Reshape while damp and dry flat rather than tumble drying; heat shrinks cotton jersey and weakens the collar rib. Every piece in {{c:collection/tops/|the tops collection}} is finished to order, ships free within the EU and can be returned within 14 days."
+      ] }
+    ]
+  },
+  {
+    slug: "quiet-luxury-accessories-caps-beanies-and-totes",
+    published: "2026-12-22",
+    seoTitle: "Quiet Luxury Accessories: Caps, Beanies, Bucket Hats and Canvas Totes",
+    title: "Quiet luxury accessories: caps, beanies, bucket hats and canvas totes",
+    desc: "Understated accessories that finish an outfit without loud branding: corduroy and organic cotton caps, rib-knit beanies, bucket hats and 305 g/m² canvas totes.",
+    lede: "Accessories are where quiet outfits usually break down. One oversized emblem or shiny synthetic fabric undoes the calm of good cotton. Here is how to choose caps, beanies, bucket hats and totes that belong in a restrained wardrobe.",
+    hero: { src: "assets/products/studio/bormio-cap-dark-brown-front.jpg", w: 1200, h: 1600, alt: "ETTORE Bormio Corduroy Cap in dark brown on a white background" },
+    products: ["bormio-cap-dark-brown", "stresa-cap-oyster", "cortina-beanie", "ischia-bucket-hat-bone", "signature-tote-natural", "gaeta-tote-black"],
+    related: ["what-is-quiet-luxury-clothing", "how-to-wear-neutral-colours", "what-to-wear-winter-weekend-cortina", "an-amalfi-and-portofino-summer-wardrobe"],
+    sections: [
+      { h: "The rule for understated accessories", p: [
+        "Keep texture rich, hardware muted, and the logo small. Matte cotton twill, fine-wale corduroy, tight rib knit and heavy unbleached canvas age well and sit naturally beside brushed fleece and organic jersey. A low-profile crown and a discreet ETTORE logo at the front do more than any loud graphic."
+      ] },
+      { h: "Caps: corduroy and organic cotton twill", list: [
+        "Textured depth: the {{p:bormio-cap-dark-brown|Bormio Corduroy Cap in Dark Brown}} pairs 100% cotton corduroy with an unstructured six-panel crown, a gold-coloured buckle and the ETTORE logo stitched at the front in old-gold thread. It anchors ivory, latte and camel coats.",
+        "Clean everyday twill: the {{p:stresa-cap-oyster|Stresa Cap in Oyster}} and {{p:stresa-cap-black|Stresa Cap in Black}} are cut from 271 g/m² organic cotton twill with a low profile, a brass-coloured slider and the ETTORE logo stitched at the front. Oyster lifts dark outerwear; black stays effortless with grey and navy."
+      ] },
+      { h: "Beanies and bucket hats across seasons", list: [
+        "Cold weather: the {{p:cortina-beanie|Cortina Beanie in Ivory}} is knitted in a tight double-layer rib with a folded cuff and the ETTORE logo stitched on the cuff. Ivory brightens winter coats in black, charcoal and heritage brown.",
+        "Warm weather and travel: the {{p:ischia-bucket-hat-bone|Ischia Bucket Hat in Bone}}, {{p:ischia-bucket-hat-walnut|Walnut}} and {{p:ischia-bucket-hat-black|Black}} use light-to-mid weight 100% cotton with a stitched 5 cm brim, side eyelets and a small ETTORE logo printed at the front. Easy to pack flat for a weekend by the coast."
+      ] },
+      { h: "Canvas totes that hold their shape", p: [
+        "A thin promotional tote collapses the moment you put a book or laptop inside. Both the {{p:signature-tote-natural|Firenze Tote in Natural}} and the {{p:gaeta-tote-black|Gaeta Tote in Black}} are made from 305 g/m² certified organic cotton canvas with wide gussets (about 32 × 37 × 18 cm) and 62 cm web handles, finished with the ETTORE logo and wordmark printed on the front and a small logo on the back.",
+        "Choose Natural alongside ivory, sand and desert dust; choose Black when your wardrobe leans on charcoal, navy and washed black."
+      ] },
+      { h: "Pairing accessories with the rest of your wardrobe", p: [
+        "Match one tone rather than every tone. An oyster cap with natural raw fleece, or a dark brown corduroy cap with a latte crewneck and ivory sweatpants, feels deliberate without looking uniform. Browse every piece in {{c:collection/accessories/|the accessories collection}}—all finished to order with free EU shipping and 14-day returns."
       ] }
     ]
   },
