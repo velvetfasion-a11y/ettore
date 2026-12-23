@@ -145,7 +145,8 @@
         "https://images-api.printify.com/mockup/6b16d2359036a054c40c0339/396876/128191/ettore-bellagio-quarter-zip-cocoa.jpg?camera_label=front"
       ],
       "sold_out_sizes": [
-        "S"
+        "S",
+        "2XL"
       ]
     },
     {
@@ -3836,6 +3837,338 @@
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105554/ettore-rapallo-heavyweight-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "chiavari-tee-natural-raw",
+      "name": "Chiavari V-Neck Tee",
+      "colour": "Natural Raw",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbe1a4d3bdad45402be61",
+      "base_garment": "Stanley/Stella Stella Isla organic V-neck tee (SXW032)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "A women's V-neck T-shirt in 100% organic ring-spun combed cotton in natural raw, cut with a clean ribbed V-neckline, plain collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "100% organic ring-spun combed cotton women's V-neck tee in natural raw with a clean neckline and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/chiavari-tee-natural-raw-front.jpg?v=1223b",
+        "assets/products/studio/chiavari-tee-natural-raw-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/chiavari-tee-natural-raw-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/chiavari-tee-natural-raw-back-sm.jpg?v=1223b",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton single jersey, 155 g/m²",
+        "Clean set-in sleeves with a softly ribbed V-neckline and plain collar",
+        "Narrow twin-needle stitching at sleeve cuffs and bottom hem",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJeeVfd4jfkL2zx1d78Zq1a",
+      "chart": "tee",
+      "fit": "Women's tailored-relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Chiavari V-Neck Tee in Natural Raw, front view on white",
+        "Chiavari V-Neck Tee in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Chiavari V-Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182114/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182114/181242/ettore-chiavari-v-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "chiavari-tee-navy",
+      "name": "Chiavari V-Neck Tee",
+      "colour": "French Navy",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbe1a4d3bdad45402be61",
+      "base_garment": "Stanley/Stella Stella Isla organic V-neck tee (SXW032)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's V-neck T-shirt in 100% organic ring-spun combed cotton in French navy, cut with a clean ribbed V-neckline, plain collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "100% organic ring-spun combed cotton women's V-neck tee in French navy with a clean neckline and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/chiavari-tee-navy-front.jpg?v=1223b",
+        "assets/products/studio/chiavari-tee-navy-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/chiavari-tee-navy-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/chiavari-tee-navy-back-sm.jpg?v=1223b",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton single jersey, 155 g/m²",
+        "Clean set-in sleeves with a softly ribbed V-neckline and plain collar",
+        "Narrow twin-needle stitching at sleeve cuffs and bottom hem",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe14p3tJc8z8XV7Bv8Zq1b",
+      "chart": "tee",
+      "fit": "Women's tailored-relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Chiavari V-Neck Tee in French Navy, front view on white",
+        "Chiavari V-Neck Tee in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Chiavari V-Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181242/ettore-chiavari-v-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "cortona-hoodie-navy",
+      "name": "Cortona Relaxed Hoodie",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbebf93b1b4485f0b2bb0",
+      "base_garment": "Stanley/Stella Slammer organic relaxed-fit hoodie (SASU024)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A heavyweight 350 g/m² organic cotton relaxed-fit hoodie in French navy, cut with dropped shoulders, a double-layered self-fabric hood, tonal drawcords, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "350 g/m² heavyweight organic cotton relaxed hoodie in French navy with dropped shoulders and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/cortona-hoodie-navy-front.jpg?v=1223b",
+        "assets/products/studio/cortona-hoodie-navy-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/cortona-hoodie-navy-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/cortona-hoodie-navy-back-sm.jpg?v=1223b",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton brushed fleece, 350 g/m²",
+        "Relaxed silhouette with dropped shoulders and wide 1×1 ribbed cuffs and hem",
+        "Double-layered self-fabric hood with tonal drawcords and front kangaroo pocket",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x214p3tJgoP0rpcVP8Zq1c",
+      "chart": "sweat350",
+      "fit": "Unisex relaxed fit with dropped shoulders. Take your usual size for an easy drape.",
+      "image_alts": [
+        "Cortona Relaxed Hoodie in French Navy, front view on white",
+        "Cortona Relaxed Hoodie in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Cortona Relaxed Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111886/ettore-cortona-relaxed-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "cortona-hoodie-black",
+      "name": "Cortona Relaxed Hoodie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbebf93b1b4485f0b2bb0",
+      "base_garment": "Stanley/Stella Slammer organic relaxed-fit hoodie (SASU024)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A heavyweight 350 g/m² organic cotton relaxed-fit hoodie in black, cut with dropped shoulders, a double-layered self-fabric hood, tonal drawcords, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "350 g/m² heavyweight organic cotton relaxed hoodie in black with dropped shoulders and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/cortona-hoodie-black-front.jpg?v=1223b",
+        "assets/products/studio/cortona-hoodie-black-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/cortona-hoodie-black-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/cortona-hoodie-black-back-sm.jpg?v=1223b",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton brushed fleece, 350 g/m²",
+        "Relaxed silhouette with dropped shoulders and wide 1×1 ribbed cuffs and hem",
+        "Double-layered self-fabric hood with tonal drawcords and front kangaroo pocket",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRm8wR9S74G78XVcVP8Zq1d",
+      "chart": "sweat350",
+      "fit": "Unisex relaxed fit with dropped shoulders. Take your usual size for an easy drape.",
+      "image_alts": [
+        "Cortona Relaxed Hoodie in Black, front view on white",
+        "Cortona Relaxed Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Cortona Relaxed Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148037/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148037/111886/ettore-cortona-relaxed-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "gubbio-crewneck-desert-dust",
+      "name": "Gubbio Crewneck",
+      "colour": "Desert Dust",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbec21573a7cb930f89e3",
+      "base_garment": "Stanley/Stella Roller 2.0 organic mid-weight crewneck sweatshirt (SASU010)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "A 280 g/m² organic cotton mid-weight crewneck sweatshirt in desert dust, finished with a clean ribbed collar, set-in sleeves, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight crewneck sweatshirt in desert dust with a plain collar and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/gubbio-crewneck-desert-dust-front.jpg?v=1223b",
+        "assets/products/studio/gubbio-crewneck-desert-dust-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/gubbio-crewneck-desert-dust-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/gubbio-crewneck-desert-dust-back-sm.jpg?v=1223b",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 280 g/m²",
+        "Classic set-in sleeves with 1×1 ribbed collar, cuffs, and bottom hem",
+        "Clean plain collar with tonal herringbone neck tape inside",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe7sN4xN5Kb7TRcVP8Zq1e",
+      "chart": "sweat280",
+      "fit": "Unisex regular-relaxed fit. Take your usual size for a clean, easy silhouette.",
+      "image_alts": [
+        "Gubbio Crewneck in Desert Dust, front view on white",
+        "Gubbio Crewneck in Desert Dust, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Gubbio Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120887/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120887/110512/ettore-gubbio-crewneck.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "gubbio-crewneck-navy",
+      "name": "Gubbio Crewneck",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2bbec21573a7cb930f89e3",
+      "base_garment": "Stanley/Stella Roller 2.0 organic mid-weight crewneck sweatshirt (SASU010)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A 280 g/m² organic cotton mid-weight crewneck sweatshirt in French navy, finished with a clean ribbed collar, set-in sleeves, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight crewneck sweatshirt in French navy with a plain collar and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/gubbio-crewneck-navy-front.jpg?v=1223b",
+        "assets/products/studio/gubbio-crewneck-navy-back.jpg?v=1223b"
+      ],
+      "thumb": "assets/products/studio/gubbio-crewneck-navy-front-sm.jpg?v=1223b",
+      "thumb2": "assets/products/studio/gubbio-crewneck-navy-back-sm.jpg?v=1223b",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 280 g/m²",
+        "Classic set-in sleeves with 1×1 ribbed collar, cuffs, and bottom hem",
+        "Clean plain collar with tonal herringbone neck tape inside",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/5kQeVfd4jdcD5LJ7Bv8Zq1f",
+      "chart": "sweat280",
+      "fit": "Unisex regular-relaxed fit. Take your usual size for a clean, easy silhouette.",
+      "image_alts": [
+        "Gubbio Crewneck in French Navy, front view on white",
+        "Gubbio Crewneck in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Gubbio Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110512/ettore-gubbio-crewneck.jpg?camera_label=back"
       ]
     }
   ],

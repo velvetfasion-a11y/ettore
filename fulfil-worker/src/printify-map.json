@@ -2085,6 +2085,284 @@
           "cost_cents": 2491
         }
       }
+    },
+    "chiavari-tee-natural-raw": {
+      "name": "Chiavari V-Neck Tee",
+      "colour": "Natural Raw",
+      "blueprint_id": 3173,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 181993,
+          "variant_title": "XS / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "S": {
+          "variant_id": 182053,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "M": {
+          "variant_id": 182088,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "L": {
+          "variant_id": 182114,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "XL": {
+          "variant_id": 182160,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "2XL": {
+          "variant_id": 182190,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2599
+        }
+      },
+      "product_id": "6b2bbe1a4d3bdad45402be61"
+    },
+    "chiavari-tee-navy": {
+      "name": "Chiavari V-Neck Tee",
+      "colour": "French Navy",
+      "blueprint_id": 3173,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 181960,
+          "variant_title": "XS / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "S": {
+          "variant_id": 182054,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "M": {
+          "variant_id": 182083,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "L": {
+          "variant_id": 182121,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "XL": {
+          "variant_id": 182155,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2212
+        },
+        "2XL": {
+          "variant_id": 182195,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2599
+        }
+      },
+      "product_id": "6b2bbe1a4d3bdad45402be61"
+    },
+    "cortona-hoodie-navy": {
+      "name": "Cortona Relaxed Hoodie",
+      "colour": "French Navy",
+      "blueprint_id": 2683,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 148040,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "M": {
+          "variant_id": 148041,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "L": {
+          "variant_id": 148042,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "XL": {
+          "variant_id": 148043,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "2XL": {
+          "variant_id": 148044,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5564
+        }
+      },
+      "product_id": "6b2bbebf93b1b4485f0b2bb0"
+    },
+    "cortona-hoodie-black": {
+      "name": "Cortona Relaxed Hoodie",
+      "colour": "Black",
+      "blueprint_id": 2683,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 148035,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "M": {
+          "variant_id": 148036,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "L": {
+          "variant_id": 148037,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "XL": {
+          "variant_id": 148038,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5337
+        },
+        "2XL": {
+          "variant_id": 148039,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5564
+        }
+      },
+      "product_id": "6b2bbebf93b1b4485f0b2bb0"
+    },
+    "gubbio-crewneck-desert-dust": {
+      "name": "Gubbio Crewneck",
+      "colour": "Desert Dust",
+      "blueprint_id": 1952,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 120885,
+          "variant_title": "S / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "M": {
+          "variant_id": 120886,
+          "variant_title": "M / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "L": {
+          "variant_id": 120887,
+          "variant_title": "L / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "XL": {
+          "variant_id": 120888,
+          "variant_title": "XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "2XL": {
+          "variant_id": 120889,
+          "variant_title": "2XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3666
+        }
+      },
+      "product_id": "6b2bbec21573a7cb930f89e3"
+    },
+    "gubbio-crewneck-navy": {
+      "name": "Gubbio Crewneck",
+      "colour": "French Navy",
+      "blueprint_id": 1952,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 120890,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "M": {
+          "variant_id": 120891,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "L": {
+          "variant_id": 120892,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "XL": {
+          "variant_id": 120893,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3438
+        },
+        "2XL": {
+          "variant_id": 120894,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3666
+        }
+      },
+      "product_id": "6b2bbec21573a7cb930f89e3"
     }
   }
 }

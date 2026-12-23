@@ -470,7 +470,7 @@ export const ARTICLES = [
     desc: "Så hittar du en lyxig hoodie som håller: vikt, material, huva, muddar, passform och färg. Beige hoodie i ekologisk bomull för dam och herr.",
     lede: "En bra hoodie är plagget du bär oftast. Därför lönar det sig att veta vad som skiljer en lyxig hoodie från en vanlig. Här är sex saker att kolla, med Milano Hoodie som exempel.",
     hero: { src: "assets/products/studio/milano-hoodie-latte-front.jpg", w: 1200, h: 1600, alt: "Milano Hoodie i latte på vit bakgrund" },
-    products: ["milano-hoodie-latte", "milano-hoodie-natural-raw", "milano-hoodie-desert-dust", "milano-hoodie-heritage-brown"],
+    products: ["milano-hoodie-latte", "fiesole-zip-hoodie-taupe", "cortona-hoodie-navy", "milano-hoodie-natural-raw", "milano-hoodie-desert-dust", "milano-hoodie-heritage-brown"],
     related: ["how-to-choose-a-heavyweight-hoodie", "old-money-klader-dam-och-herr", "how-to-style-ettore", "how-to-care-for-knitwear-and-sweatshirts"],
     sections: [
       { h: "1. Vikten: gram per kvadratmeter", p: [
@@ -493,6 +493,7 @@ export const ARTICLES = [
         "ETTORE-loggan är liten och sitter på vänstra bröstet, i guld. En lyxig hoodie ska inte skylta, och det är just det som gör den enkel att bära både till jeans och till en lång kappa."
       ] },
       { h: "Så bär du den", p: [
+        "Föredrar du hellång dragkedja eller avslappnat axelfall finns även {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie i taupe}} (och {{p:fiesole-zip-hoodie-natural-raw|natural raw}}) samt {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie i French Navy}} och {{p:cortona-hoodie-black|svart}} i 350 g/m² borstad ekologisk bomull.",
         "Håll färgerna nära varandra. Latte-hoodien tillsammans med {{p:signature-sweatpants-latte|Capri Sweatpant i latte}} ger en komplett, ton i ton-look som fungerar på resan, hemma och en vanlig fredag. Fler idéer finns i vår engelska guide {{c:journal/how-to-style-ettore/|how to style the ETTORE sweatshirt}}.",
         "Hela urvalet hittar du under {{c:collection/tops/|hoodies, sweatshirts och tees}}. Alla plagg färdigställs på beställning, skickas fritt inom EU och har 14 dagars ångerrätt."
       ] }
@@ -506,7 +507,7 @@ export const ARTICLES = [
     desc: "What GSM means, how heavy a heavyweight hoodie should be, and what to check in fabric, hood, ribbing and fit. With 350 g/m² organic cotton examples.",
     lede: "Weight is the first thing to check on a hoodie and the last thing most shops explain. This guide covers what g/m² means, what counts as heavyweight, and the details that separate a hoodie you keep from one you replace.",
     hero: { src: "assets/products/studio/milano-hoodie-desert-dust-front.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in desert dust on a white background" },
-    products: ["milano-hoodie-desert-dust", "matera-hoodie-black", "alba-hoodie-black", "orvieto-crewneck-navy", "amalfi-crewneck-latte", "signature-sweatpants-latte"],
+    products: ["milano-hoodie-desert-dust", "cortona-hoodie-navy", "fiesole-zip-hoodie-taupe", "matera-hoodie-black", "alba-hoodie-black", "gubbio-crewneck-desert-dust"],
     related: ["lyxig-hoodie-dam-och-herr", "how-to-care-for-knitwear-and-sweatshirts", "how-to-style-ettore", "what-is-quiet-luxury-clothing"],
     sections: [
       { h: "What GSM means", p: [
@@ -514,7 +515,7 @@ export const ARTICLES = [
       ] },
       { h: "How heavy is heavyweight?", p: [
         "As a rule of thumb, fleece under about 250 g/m² is light, 250 to 300 g/m² is midweight, and around 350 g/m² or more is heavyweight. Weight is not the whole story, because the yarn and the finish matter too, but a heavyweight hoodie holds its line at the shoulder and hem instead of clinging.",
-        "The {{p:milano-hoodie-desert-dust|Milano Hoodie}} and the {{p:matera-hoodie-black|Matera Hoodie}} (also in {{p:matera-hoodie-off-white|Off White}}) are 350 g/m² brushed organic cotton. For a slightly lighter 300 g/m² women’s silhouette, the {{p:alba-hoodie-black|Alba Hoodie in Black}} and {{p:alba-hoodie-heather-grey|Cool Heather Grey}} keep the same clean drape, while the {{p:orvieto-crewneck-black|Orvieto Crewneck}} and {{p:amalfi-crewneck-latte|Amalfi Crewneck}} bring 350 g/m² weight to a classic crew neckline alongside the {{p:signature-sweatpants-latte|Capri Sweatpant}}."
+        "The {{p:milano-hoodie-desert-dust|Milano Hoodie}}, the dropped-shoulder {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie}} (in French Navy and {{p:cortona-hoodie-black|Black}}), the full-zip {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie}} (in Taupe and {{p:fiesole-zip-hoodie-natural-raw|Natural Raw}}), and the {{p:matera-hoodie-black|Matera Hoodie}} (also in {{p:matera-hoodie-off-white|Off White}}) are 350 g/m² brushed organic cotton. For a slightly lighter 300 g/m² women’s silhouette, the {{p:alba-hoodie-black|Alba Hoodie in Black}} and {{p:alba-hoodie-heather-grey|Cool Heather Grey}} keep the same clean drape, while the {{p:orvieto-crewneck-black|Orvieto Crewneck}} and {{p:amalfi-crewneck-latte|Amalfi Crewneck}} bring 350 g/m² weight to a classic crew neckline alongside the {{p:signature-sweatpants-latte|Capri Sweatpant}}."
       ] },
       { h: "Fabric: brushed organic cotton", fig: { src: "assets/products/studio/milano-hoodie-heritage-brown-flat-lay.jpg", w: 1200, h: 1600, alt: "Milano Hoodie in heritage brown, flat lay on a white background" }, p: [
         "Brushing raises the surface of the fabric on the inside, which makes a heavy cotton soft instead of stiff. Pure cotton also breathes well, which matters indoors. Organic cotton is grown without synthetic pesticides."
@@ -527,7 +528,7 @@ export const ARTICLES = [
         "The fit: measure one you already like, lay it flat and compare it with the size chart under Size & fit on the product page."
       ] },
       { h: "Weights across the ETTORE range", p: [
-        "For comparison: the {{p:wordmark-tee-latte|Positano Tee}} is 215 g/m², the {{p:sorrento-tee-black|Sorrento Tee}} and the {{p:sculpt-shoulder|Portofino Polo}} are 240 g/m², the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip}} and the {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket}} are 280 g/m², the {{p:curve-quarter-zip|Bellagio Quarter-Zip}} is about 290 g/m², and the {{p:signature-tote-natural|Firenze Tote}} canvas is 305 g/m². Hoodies, crewnecks and sweatpants are the heaviest at 350 g/m²."
+        "For comparison: the {{p:wordmark-tee-latte|Positano Tee}} is 215 g/m², the {{p:sorrento-tee-black|Sorrento Tee}}, the {{p:rapallo-tee-navy|Rapallo Heavyweight Tee}} and the {{p:sculpt-shoulder|Portofino Polo}} are 240 g/m², the {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck}} (in Desert Dust and {{p:gubbio-crewneck-navy|French Navy}}) is 280 g/m², the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip}} and the {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket}} are 280 g/m², the {{p:curve-quarter-zip|Bellagio Quarter-Zip}} is about 290 g/m², and the {{p:signature-tote-natural|Firenze Tote}} canvas is 305 g/m². Hoodies, crewnecks and sweatpants are the heaviest at 350 g/m²."
       ] },
       { h: "Choosing a colour", p: [
         "Light colours such as latte and natural raw show the fabric and the brushed texture best. Desert dust and heritage brown are easier to wear every day. Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} shows how they combine."
@@ -584,7 +585,7 @@ export const ARTICLES = [
     desc: "A guide to heavyweight cotton T-shirts from 200 to 300 g/m²: boxy fit, relaxed fit and cropped silhouettes, plus how to choose the right weight and colour.",
     lede: "A good T-shirt should hold its line from morning to night without twisting, clinging or turning sheer. Weight in g/m², shoulder cut and collar rib decide whether a tee looks considered or disposable.",
     hero: { src: "assets/products/studio/taormina-boxy-tee-sand-front.jpg", w: 1200, h: 1600, alt: "ETTORE Taormina Boxy Tee in sand on a white background" },
-    products: ["taormina-boxy-tee-sand", "sorrento-tee-desert-dust", "wordmark-tee-natural-raw", "varenna-long-sleeve-natural-raw", "lerici-cropped-tee-bone", "camogli-rib-baby-tee-black"],
+    products: ["rapallo-tee-navy", "taormina-boxy-tee-sand", "sorrento-tee-desert-dust", "chiavari-tee-natural-raw", "pienza-tee-natural-raw", "wordmark-tee-natural-raw"],
     related: ["how-to-choose-a-heavyweight-hoodie", "how-to-wear-neutral-colours", "quiet-luxury-essentials-for-men", "quiet-luxury-essentials-for-women"],
     sections: [
       { h: "Why fabric weight (g/m²) matters on a T-shirt", p: [
@@ -593,8 +594,10 @@ export const ARTICLES = [
       ] },
       { h: "Boxy fit vs relaxed classic fit", list: [
         "Relaxed everyday drape (215 g/m²): the {{p:wordmark-tee-natural-raw|Positano Tee in Natural Raw}} and {{p:wordmark-tee-latte|Positano Tee in Latte}} use 100% organic cotton single jersey with a panel-washed finish and a brown ETTORE wordmark printed on the chest. Easy under jackets or worn alone.",
+        "Dry-handfeel heavyweight organic cotton (240 g/m²): the {{p:rapallo-tee-navy|Rapallo Heavyweight Tee in French Navy}} and {{p:rapallo-tee-black|Black}} bring a crisp, structured drape that holds its shape through repeated wears.",
         "Structured heavyweight classic (240 g/m²): the {{p:sorrento-tee-desert-dust|Sorrento Tee in Desert Dust}}, {{p:sorrento-tee-natural-raw|Natural Raw}} and {{p:sorrento-tee-black|Black}} pair set-in sleeves with a 1×1 rib collar and a small ETTORE logo printed at the left chest. For cooler days, the {{p:varenna-long-sleeve-natural-raw|Varenna Long Sleeve Tee}} brings the same 240 g/m² organic jersey with ribbed cuffs.",
         "Heavyweight boxy fit (300 g/m²): the {{p:taormina-boxy-tee-sand|Taormina Boxy Tee in Sand}} and {{p:taormina-boxy-tee-black|Taormina Boxy Tee in Black}} have dropped shoulders and a wider body that stands slightly away from the torso. It wears almost like a light knit.",
+        "Refined organic necklines for women (155 g/m²): the {{p:chiavari-tee-natural-raw|Chiavari V-Neck Tee in Natural Raw}} and {{p:chiavari-tee-navy|French Navy}}, alongside the {{p:pienza-tee-natural-raw|Pienza Scoop Neck Tee in Natural Raw}} and {{p:pienza-tee-black|Black}}, pair ring-spun combed organic cotton with a plain collar and a discreet left-chest ETTORE logo.",
         "Cropped and fitted silhouettes for women: the {{p:lerici-cropped-tee-bone|Lerici Cropped Tee in Bone}} and {{p:lerici-cropped-tee-washed-black|Washed Black}} use 240 g/m² garment-dyed carded cotton with a wide twin-stitched neck, while the {{p:camogli-rib-baby-tee-black|Camogli Rib Baby Tee in Black}} offers a slim 200 g/m² organic cotton rib."
       ] },
       { h: "Collar, seams and quiet branding", p: [
@@ -685,7 +688,7 @@ export const ARTICLES = [
         "h": "Crewneck: grunden i en lugn vardagsgarderob",
         "p": [
           "En kraftig crewneck är ofta det mest användbara plagget i garderoben. {{p:orvieto-crewneck-navy|Orvieto Crewneck i French Navy}} och {{p:orvieto-crewneck-black|svart}} är sydd i 100 % kammad ekologisk bomull (French terry) på 350 g/m², med nedhasad axel, kraftig 1×1-ribb och ren halsringning utan nacketikett. En liten krämfärgad ETTORE-logotyp är tryckt på vänstra bröstet och ryggen hålls helt ren.",
-          "Föredrar du en borstad insida i ljusa toner finns {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck i natural raw}} i 350 g/m² ekologisk bomull. Bär den över en vit T-shirt med mörka ullbyxor eller raka jeans, så har du en klädsel som fungerar från morgonmöte till middag."
+          "För ett något lättare mellanlager året runt finns {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck i desert dust}} och {{p:gubbio-crewneck-navy|French Navy}} (280 g/m² ekologisk bomull). Föredrar du en tyngre borstad insida i ljusa toner finns {{p:amalfi-crewneck-natural-raw|Amalfi Crewneck i natural raw}} i 350 g/m² ekologisk bomull. Bär den över en vit T-shirt med mörka ullbyxor eller raka jeans, så har du en klädsel som fungerar från morgonmöte till middag."
         ]
       },
       {
@@ -698,13 +701,14 @@ export const ARTICLES = [
         },
         "p": [
           "När hoodien har rätt tyngd och rena detaljer slutar den kännas som träningsplagg. {{p:matera-hoodie-black|Matera Hoodie i svart}} och {{p:matera-hoodie-off-white|off white}} väger 350 g/m² i förtvättad ekologisk bomullsblandning med borstad insida, ton-i-ton-snören med metallavslut och en liten tryckt ETTORE-logotyp på vänstra bröstet.",
+          "Vill du ha ett mer avslappnat axelfall eller dragkedja finns även {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie i French Navy}} och {{p:cortona-hoodie-black|svart}} samt {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie i taupe}} och {{p:fiesole-zip-hoodie-natural-raw|natural raw}} i 350 g/m² borstad ekologisk bomull.",
           "För dam som vill ha en något nättare längd och mjukare fall är {{p:alba-hoodie-black|Alba Hoodie i svart}} och {{p:alba-hoodie-heather-grey|cool heather grey}} ett självklart val. Den är sydd i 300 g/m² borstad ekologisk bomullsfleece med dubbel huva och ren rygg, enkel att bära under en lång kappa eller till kostymbyxor."
         ]
       },
       {
         "h": "Den tunga T-shirten som tål att bäras ensam",
         "p": [
-          "En bra T-shirt ska aldrig bli genomskinlig eller vrida sig i sidsömmen. {{p:sorrento-tee-natural-raw|Sorrento Tee i natural raw}} och {{p:sorrento-tee-black|svart}} är gjord i 100 % ekologisk bomull på 240 g/m² med avslappnad passform, stadig ribbkrage och en liten tryckt ETTORE-logotyp på vänstra bröstet.",
+          "En bra T-shirt ska aldrig bli genomskinlig eller vrida sig i sidsömmen. {{p:rapallo-tee-navy|Rapallo Heavyweight Tee i French Navy}} och {{p:rapallo-tee-black|svart}} (240 g/m² ekologisk bomull) ger en torr, krispig struktur, medan {{p:chiavari-tee-natural-raw|Chiavari V-Neck Tee}} och {{p:pienza-tee-natural-raw|Pienza Scoop Neck Tee}} erbjuder rena dammodeller i 100 % ekologisk kammad bomull. Även {{p:sorrento-tee-natural-raw|Sorrento Tee i natural raw}} och {{p:sorrento-tee-black|svart}} är gjord i 100 % ekologisk bomull på 240 g/m² med avslappnad passform, stadig ribbkrage och en liten tryckt ETTORE-logotyp på vänstra bröstet.",
           "Under vintern fungerar den som ett rent första lager under crewneck eller kavaj; under våren och sommaren bär den hela siluetten på egen hand."
         ]
       },

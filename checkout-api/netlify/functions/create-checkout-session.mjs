@@ -80,6 +80,12 @@ const CATALOG = {
   "fiesole-zip-hoodie-taupe": { price: "price_1UpknnPc80AOEZ95uR1Q3P0c", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Fiesole Zip Hoodie 2290 kr
   "rapallo-tee-black": { price: "price_1UpknoPc80AOEZ95RgnlLxjx", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Rapallo Heavyweight Tee 1490 kr
   "rapallo-tee-navy": { price: "price_1UpknqPc80AOEZ95vAFduRik", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Rapallo Heavyweight Tee 1490 kr
+  "chiavari-tee-natural-raw": { price: "price_1UpojJPc80AOEZ951X06Z492", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Chiavari V-Neck Tee 1190 kr
+  "chiavari-tee-navy": { price: "price_1UpojMPc80AOEZ95dhWBPrcz", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Chiavari V-Neck Tee 1190 kr
+  "cortona-hoodie-navy": { price: "price_1UpojPPc80AOEZ95mm0yhCa3", sizes: ["S", "M", "L", "XL", "2XL"] }, // Cortona Relaxed Hoodie 2190 kr
+  "cortona-hoodie-black": { price: "price_1UpojRPc80AOEZ95lqUtnMlK", sizes: ["S", "M", "L", "XL", "2XL"] }, // Cortona Relaxed Hoodie 2190 kr
+  "gubbio-crewneck-desert-dust": { price: "price_1UpojWPc80AOEZ95n7LBh3Y5", sizes: ["S", "M", "L", "XL", "2XL"] }, // Gubbio Crewneck 1790 kr
+  "gubbio-crewneck-navy": { price: "price_1UpojYPc80AOEZ95Smyhn84M", sizes: ["S", "M", "L", "XL", "2XL"] }, // Gubbio Crewneck 1790 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

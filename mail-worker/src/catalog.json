@@ -566,5 +566,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/rapallo-tee-navy-front-sm.jpg",
   "url": "https://ettorehouse.com/product/rapallo-tee-navy/",
   "fabric": "100% organic open-end carded cotton, 240 g/m² dry-handfeel jersey"
+ },
+ "chiavari-tee-natural-raw": {
+  "name": "Chiavari V-Neck Tee",
+  "colour": "Natural Raw",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/chiavari-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/chiavari-tee-natural-raw/",
+  "fabric": "100% organic ring-spun combed cotton single jersey, 155 g/m²"
+ },
+ "chiavari-tee-navy": {
+  "name": "Chiavari V-Neck Tee",
+  "colour": "French Navy",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/chiavari-tee-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/chiavari-tee-navy/",
+  "fabric": "100% organic ring-spun combed cotton single jersey, 155 g/m²"
+ },
+ "cortona-hoodie-navy": {
+  "name": "Cortona Relaxed Hoodie",
+  "colour": "French Navy",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/cortona-hoodie-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cortona-hoodie-navy/",
+  "fabric": "100% organic ring-spun combed cotton brushed fleece, 350 g/m²"
+ },
+ "cortona-hoodie-black": {
+  "name": "Cortona Relaxed Hoodie",
+  "colour": "Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/cortona-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cortona-hoodie-black/",
+  "fabric": "100% organic ring-spun combed cotton brushed fleece, 350 g/m²"
+ },
+ "gubbio-crewneck-desert-dust": {
+  "name": "Gubbio Crewneck",
+  "colour": "Desert Dust",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/gubbio-crewneck-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/gubbio-crewneck-desert-dust/",
+  "fabric": "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "gubbio-crewneck-navy": {
+  "name": "Gubbio Crewneck",
+  "colour": "French Navy",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/gubbio-crewneck-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/gubbio-crewneck-navy/",
+  "fabric": "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 280 g/m²"
  }
 }
