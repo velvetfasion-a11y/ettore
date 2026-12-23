@@ -518,5 +518,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/spoleto-beanie-navy-front-sm.jpg",
   "url": "https://ettorehouse.com/product/spoleto-beanie-navy/",
   "fabric": "50% recycled polyester, 50% acrylic double-layer ribbed knit"
+ },
+ "pienza-tee-natural-raw": {
+  "name": "Pienza Scoop Neck Tee",
+  "colour": "Natural Raw",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/pienza-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pienza-tee-natural-raw/",
+  "fabric": "100% organic ring-spun combed cotton single jersey, 155 g/m²"
+ },
+ "pienza-tee-black": {
+  "name": "Pienza Scoop Neck Tee",
+  "colour": "Black",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/pienza-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pienza-tee-black/",
+  "fabric": "100% organic ring-spun combed cotton single jersey, 155 g/m²"
+ },
+ "fiesole-zip-hoodie-natural-raw": {
+  "name": "Fiesole Zip Hoodie",
+  "colour": "Natural Raw",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/fiesole-zip-hoodie-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/fiesole-zip-hoodie-natural-raw/",
+  "fabric": "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 350 g/m²"
+ },
+ "fiesole-zip-hoodie-taupe": {
+  "name": "Fiesole Zip Hoodie",
+  "colour": "Taupe",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/fiesole-zip-hoodie-taupe-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/fiesole-zip-hoodie-taupe/",
+  "fabric": "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 350 g/m²"
+ },
+ "rapallo-tee-black": {
+  "name": "Rapallo Heavyweight Tee",
+  "colour": "Black",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/rapallo-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/rapallo-tee-black/",
+  "fabric": "100% organic open-end carded cotton, 240 g/m² dry-handfeel jersey"
+ },
+ "rapallo-tee-navy": {
+  "name": "Rapallo Heavyweight Tee",
+  "colour": "French Navy",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/rapallo-tee-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/rapallo-tee-navy/",
+  "fabric": "100% organic open-end carded cotton, 240 g/m² dry-handfeel jersey"
  }
 }

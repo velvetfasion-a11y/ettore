@@ -1779,6 +1779,312 @@
           "cost_cents": 1813
         }
       }
+    },
+    "pienza-tee-natural-raw": {
+      "product_id": "6b2b83c9b88a6223900cad91",
+      "printify_title": "ETTORE Pienza Scoop Neck Tee",
+      "blueprint_id": 3172,
+      "print_provider_id": 217,
+      "note": "Pienza Scoop Neck Tee Natural Raw = Printify ETTORE Pienza Scoop Neck Tee (Natural Raw)",
+      "sizes": {
+        "XS": {
+          "variant_id": 181898,
+          "variant_title": "XS / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "S": {
+          "variant_id": 181936,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "M": {
+          "variant_id": 182016,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "L": {
+          "variant_id": 182046,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "XL": {
+          "variant_id": 182126,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "2XL": {
+          "variant_id": 182154,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2401
+        }
+      }
+    },
+    "pienza-tee-black": {
+      "product_id": "6b2b83c9b88a6223900cad91",
+      "printify_title": "ETTORE Pienza Scoop Neck Tee",
+      "blueprint_id": 3172,
+      "print_provider_id": 217,
+      "note": "Pienza Scoop Neck Tee Black = Printify ETTORE Pienza Scoop Neck Tee (Black)",
+      "sizes": {
+        "XS": {
+          "variant_id": 181822,
+          "variant_title": "XS / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "S": {
+          "variant_id": 181962,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "M": {
+          "variant_id": 181980,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "L": {
+          "variant_id": 182076,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "XL": {
+          "variant_id": 182093,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2015
+        },
+        "2XL": {
+          "variant_id": 182184,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2401
+        }
+      }
+    },
+    "fiesole-zip-hoodie-natural-raw": {
+      "product_id": "6b2b83cd11ffe60cd200b2b5",
+      "printify_title": "ETTORE Fiesole Zip Hoodie",
+      "blueprint_id": 3755,
+      "print_provider_id": 217,
+      "note": "Fiesole Zip Hoodie Natural Raw = Printify ETTORE Fiesole Zip Hoodie (Natural Raw)",
+      "sizes": {
+        "XS": {
+          "variant_id": 206701,
+          "variant_title": "XS / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "S": {
+          "variant_id": 206715,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "M": {
+          "variant_id": 206729,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "L": {
+          "variant_id": 206741,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "XL": {
+          "variant_id": 206752,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "2XL": {
+          "variant_id": 206766,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6944
+        }
+      }
+    },
+    "fiesole-zip-hoodie-taupe": {
+      "product_id": "6b2b83cd11ffe60cd200b2b5",
+      "printify_title": "ETTORE Fiesole Zip Hoodie",
+      "blueprint_id": 3755,
+      "print_provider_id": 217,
+      "note": "Fiesole Zip Hoodie Taupe = Printify ETTORE Fiesole Zip Hoodie (Latte)",
+      "sizes": {
+        "XS": {
+          "variant_id": 206866,
+          "variant_title": "XS / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "S": {
+          "variant_id": 206861,
+          "variant_title": "S / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "M": {
+          "variant_id": 206858,
+          "variant_title": "M / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "L": {
+          "variant_id": 206857,
+          "variant_title": "L / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "XL": {
+          "variant_id": 206864,
+          "variant_title": "XL / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6565
+        },
+        "2XL": {
+          "variant_id": 206853,
+          "variant_title": "2XL / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 6944
+        }
+      }
+    },
+    "rapallo-tee-black": {
+      "product_id": "6b2b84196fb31d9ca2062722",
+      "printify_title": "ETTORE Rapallo Heavyweight Tee",
+      "blueprint_id": 1603,
+      "print_provider_id": 26,
+      "note": "Rapallo Heavyweight Tee Black = Printify ETTORE Rapallo Heavyweight Tee (Black)",
+      "sizes": {
+        "XS": {
+          "variant_id": 112064,
+          "variant_title": "XS / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "S": {
+          "variant_id": 112069,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "M": {
+          "variant_id": 112074,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "L": {
+          "variant_id": 112079,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "XL": {
+          "variant_id": 112084,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "2XL": {
+          "variant_id": 112089,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        }
+      }
+    },
+    "rapallo-tee-navy": {
+      "product_id": "6b2b84196fb31d9ca2062722",
+      "printify_title": "ETTORE Rapallo Heavyweight Tee",
+      "blueprint_id": 1603,
+      "print_provider_id": 26,
+      "note": "Rapallo Heavyweight Tee French Navy = Printify ETTORE Rapallo Heavyweight Tee (French Navy)",
+      "sizes": {
+        "XS": {
+          "variant_id": 112065,
+          "variant_title": "XS / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "S": {
+          "variant_id": 112070,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "M": {
+          "variant_id": 112075,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "L": {
+          "variant_id": 112080,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "XL": {
+          "variant_id": 112085,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        },
+        "2XL": {
+          "variant_id": 112090,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2491
+        }
+      }
     }
   }
 }

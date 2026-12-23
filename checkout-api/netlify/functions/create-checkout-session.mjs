@@ -74,6 +74,12 @@ const CATALOG = {
   "orvieto-crewneck-navy": { price: "price_1UpVv8Pc80AOEZ95nkYUhyRY", sizes: ["S", "M", "L", "XL", "2XL"] }, // Orvieto Crewneck 1890 kr
   "spoleto-beanie-black": { price: "price_1UpVvBPc80AOEZ95h9SulmQv", sizes: null }, // Spoleto Ribbed Beanie 790 kr
   "spoleto-beanie-navy": { price: "price_1UpVvEPc80AOEZ95tfIAI3Mz", sizes: null }, // Spoleto Ribbed Beanie 790 kr
+  "pienza-tee-natural-raw": { price: "price_1UpkniPc80AOEZ9574EYj6px", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Pienza Scoop Neck Tee 1190 kr
+  "pienza-tee-black": { price: "price_1UpknjPc80AOEZ95oCAuPd9a", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Pienza Scoop Neck Tee 1190 kr
+  "fiesole-zip-hoodie-natural-raw": { price: "price_1UpknlPc80AOEZ95H63xHZ99", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Fiesole Zip Hoodie 2290 kr
+  "fiesole-zip-hoodie-taupe": { price: "price_1UpknnPc80AOEZ95uR1Q3P0c", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Fiesole Zip Hoodie 2290 kr
+  "rapallo-tee-black": { price: "price_1UpknoPc80AOEZ95RgnlLxjx", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Rapallo Heavyweight Tee 1490 kr
+  "rapallo-tee-navy": { price: "price_1UpknqPc80AOEZ95vAFduRik", sizes: ["XS", "S", "M", "L", "XL", "2XL"] }, // Rapallo Heavyweight Tee 1490 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

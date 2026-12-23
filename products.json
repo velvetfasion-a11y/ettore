@@ -3501,6 +3501,342 @@
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Orvieto Crewneck",
       "supplier_visible": true
+    },
+    {
+      "slug": "pienza-tee-natural-raw",
+      "name": "Pienza Scoop Neck Tee",
+      "colour": "Natural Raw",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b83c9b88a6223900cad91",
+      "base_garment": "Stanley/Stella Stella Serena organic scoop neck tee (SXW008)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "A women's organic cotton scoop-neck T-shirt in unbleached natural raw, cut with a clean open neckline and a discreet ETTORE logo printed at the left chest. Plain on the back.",
+      "summary": "Women’s 155 g/m² organic cotton scoop-neck tee in natural raw, with a discreet printed ETTORE logo at the left chest.",
+      "images": [
+        "assets/products/studio/pienza-tee-natural-raw-front.jpg?v=1223a",
+        "assets/products/studio/pienza-tee-natural-raw-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/pienza-tee-natural-raw-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/pienza-tee-natural-raw-back-sm.jpg?v=1223a",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton single jersey, 155 g/m²",
+        "Women's regular fit with an open scoop neckline and clean collar",
+        "Narrow double-needle topstitching at sleeves and hem",
+        "A small espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x2aEZ9S73C30rpg818Zq14",
+      "chart": "tee",
+      "fit": "Women's regular fit. Take your usual size.",
+      "image_alts": [
+        "Pienza Scoop Neck Tee in Natural Raw, front view on white",
+        "Pienza Scoop Neck Tee in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or on a hanger; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pienza Scoop Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181029/ettore-pienza-scoop-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pienza-tee-black",
+      "name": "Pienza Scoop Neck Tee",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b83c9b88a6223900cad91",
+      "base_garment": "Stanley/Stella Stella Serena organic scoop neck tee (SXW008)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's organic cotton scoop-neck T-shirt in deep black, cut with a clean open neckline and a discreet cream ETTORE logo printed at the left chest. Plain on the back.",
+      "summary": "Women’s 155 g/m² organic cotton scoop-neck tee in black, with a discreet cream printed ETTORE logo at the left chest.",
+      "images": [
+        "assets/products/studio/pienza-tee-black-front.jpg?v=1223a",
+        "assets/products/studio/pienza-tee-black-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/pienza-tee-black-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/pienza-tee-black-back-sm.jpg?v=1223a",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic ring-spun combed cotton single jersey, 155 g/m²",
+        "Women's regular fit with an open scoop neckline and clean collar",
+        "Narrow double-needle topstitching at sleeves and hem",
+        "A small cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/14A14pe8ngoPgqnaNH8Zq15",
+      "chart": "tee",
+      "fit": "Women's regular fit. Take your usual size.",
+      "image_alts": [
+        "Pienza Scoop Neck Tee in Black, front view on white",
+        "Pienza Scoop Neck Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or on a hanger; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pienza Scoop Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182076/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182076/181029/ettore-pienza-scoop-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "fiesole-zip-hoodie-natural-raw",
+      "name": "Fiesole Zip Hoodie",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b83cd11ffe60cd200b2b5",
+      "base_garment": "Stanley/Stella Cultivator 2.0 organic full-zip hoodie (SXU005)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "A heavyweight 350 g/m² organic cotton full-zip hoodie in natural raw, finished with a brushed metal zip, metal drawcord tips, and a discreet ETTORE logo printed at the left chest.",
+      "summary": "350 g/m² organic cotton full-zip hoodie in natural raw with brushed metal zip, metal drawcord tips, and left-chest logo.",
+      "images": [
+        "assets/products/studio/fiesole-zip-hoodie-natural-raw-front.jpg?v=1223a",
+        "assets/products/studio/fiesole-zip-hoodie-natural-raw-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/fiesole-zip-hoodie-natural-raw-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/fiesole-zip-hoodie-natural-raw-back-sm.jpg?v=1223a",
+      "price": 2290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 350 g/m²",
+        "Full-length brushed metal zip with tonal tape and split kangaroo pockets",
+        "Double-layered self-fabric hood with metal eyelets and metal-tipped drawcords",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZueVfd4jgoP0rp5tn8Zq16",
+      "chart": "sweat350",
+      "fit": "Unisex relaxed fit. Take your usual size for a clean drape.",
+      "image_alts": [
+        "Fiesole Zip Hoodie in Natural Raw, front view on white",
+        "Fiesole Zip Hoodie in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, zipped up and inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Fiesole Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206741/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206741/219571/ettore-fiesole-zip-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "fiesole-zip-hoodie-taupe",
+      "name": "Fiesole Zip Hoodie",
+      "colour": "Taupe",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b83cd11ffe60cd200b2b5",
+      "base_garment": "Stanley/Stella Cultivator 2.0 organic full-zip hoodie (SXU005)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "A heavyweight 350 g/m² organic cotton full-zip hoodie in muted taupe, finished with a brushed metal zip, metal drawcord tips, and a discreet ETTORE logo printed at the left chest.",
+      "summary": "350 g/m² organic cotton full-zip hoodie in taupe with brushed metal zip, metal drawcord tips, and left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/fiesole-zip-hoodie-taupe-front.jpg?v=1223a",
+        "assets/products/studio/fiesole-zip-hoodie-taupe-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/fiesole-zip-hoodie-taupe-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/fiesole-zip-hoodie-taupe-back-sm.jpg?v=1223a",
+      "price": 2290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 350 g/m²",
+        "Full-length brushed metal zip with tonal tape and split kangaroo pockets",
+        "Double-layered self-fabric hood with metal eyelets and metal-tipped drawcords",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B6dRb1lBgoPca75tn8Zq17",
+      "chart": "sweat350",
+      "fit": "Unisex relaxed fit. Take your usual size for a clean drape.",
+      "image_alts": [
+        "Fiesole Zip Hoodie in Taupe, front view on white",
+        "Fiesole Zip Hoodie in Taupe, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, zipped up and inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Fiesole Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219571/ettore-fiesole-zip-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "rapallo-tee-black",
+      "name": "Rapallo Heavyweight Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b84196fb31d9ca2062722",
+      "base_garment": "Stanley/Stella Freestyler dry-handfeel heavyweight organic tee (STTU788)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A 240 g/m² heavyweight dry-handfeel organic cotton T-shirt in black, cut with a structured ribbed collar, wide double-needle hems, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "240 g/m² dry-handfeel organic cotton tee in black, fulfilled in Germany, with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/rapallo-tee-black-front.jpg?v=1223a",
+        "assets/products/studio/rapallo-tee-black-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/rapallo-tee-black-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/rapallo-tee-black-back-sm.jpg?v=1223a",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic open-end carded cotton, 240 g/m² dry-handfeel jersey",
+        "Relaxed unisex silhouette with a substantial 1×1 ribbed collar",
+        "Wide double-needle topstitching at sleeve and bottom hems",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back; printed and shipped from Germany"
+      ],
+      "stripe_link": "https://buy.stripe.com/14A6oJ1lB7Sj0rp3lf8Zq18",
+      "chart": "sxu018",
+      "fit": "Relaxed heavyweight fit. Take your usual size.",
+      "image_alts": [
+        "Rapallo Heavyweight Tee in Black, front view on white",
+        "Rapallo Heavyweight Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or on a hanger; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Rapallo Heavyweight Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112079/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112079/105554/ettore-rapallo-heavyweight-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "rapallo-tee-navy",
+      "name": "Rapallo Heavyweight Tee",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2b84196fb31d9ca2062722",
+      "base_garment": "Stanley/Stella Freestyler dry-handfeel heavyweight organic tee (STTU788)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A 240 g/m² heavyweight dry-handfeel organic cotton T-shirt in French navy, cut with a structured ribbed collar, wide double-needle hems, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "240 g/m² dry-handfeel organic cotton tee in French navy, fulfilled in Germany, with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/rapallo-tee-navy-front.jpg?v=1223a",
+        "assets/products/studio/rapallo-tee-navy-back.jpg?v=1223a"
+      ],
+      "thumb": "assets/products/studio/rapallo-tee-navy-front-sm.jpg?v=1223a",
+      "thumb2": "assets/products/studio/rapallo-tee-navy-back-sm.jpg?v=1223a",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic open-end carded cotton, 240 g/m² dry-handfeel jersey",
+        "Relaxed unisex silhouette with a substantial 1×1 ribbed collar",
+        "Wide double-needle topstitching at sleeve and bottom hems",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back; printed and shipped from Germany"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFaaEZd4j0pR0rp9JD8Zq19",
+      "chart": "sxu018",
+      "fit": "Relaxed heavyweight fit. Take your usual size.",
+      "image_alts": [
+        "Rapallo Heavyweight Tee in French Navy, front view on white",
+        "Rapallo Heavyweight Tee in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat or on a hanger; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Rapallo Heavyweight Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105554/ettore-rapallo-heavyweight-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
