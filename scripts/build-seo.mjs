@@ -49,7 +49,7 @@ const add = (r) => routes.push({ index: true, type: "website", image: OG_DEFAULT
 add({
   path: "", title: "ETTORE · Quiet luxury kläder i ekologisk bomull",
   desc: "Quiet luxury kläder för dam och herr i ekologisk bomull: hoodies, sweatshirts, polotröjor och mjukisbyxor. Quiet luxury essentials. Fri frakt inom EU.",
-  main: () => mainList("ETTORE", "Quiet, considered essentials, finished to order.", products, [["collection/men/", "Men"], ["collection/women/", "Women"], ["collection/", "The collection"], ["lookbook/", "Lookbook"], ["house/", "The house"], ["journal/", "Journal"]]),
+  main: () => mainList("ETTORE", "Quiet, considered essentials, finished to order.", products, [["collection/men/", "Men"], ["collection/women/", "Women"], ["collection/", "The collection"], ["lookbook/", "Lookbook"], ["house/", "The house"], ["journal/", "Journal"]]) + "<section aria-label=\"ETTORE campaign\"><img src=\"assets/editorial/campaign-travertine.jpg\" alt=\"ETTORE campaign: a woman in an espresso quarter-zip and ivory sweatpants beside a man in an ivory polo and sand trousers, against a travertine wall\" width=\"1122\" height=\"1402\" loading=\"lazy\"><img src=\"assets/editorial/campaign-signature.jpg\" alt=\"ETTORE campaign, The Signature Collection: a woman in a natural raw crewneck seated beside a man in a desert dust tee\" width=\"1122\" height=\"1402\" loading=\"lazy\"></section>",
   preload: "assets/editorial/worn-men-positano-tee.jpg", // the Men photograph is the first image in the home screen (the hero has no product image)
 });
 
@@ -100,7 +100,7 @@ function mainList(h1, intro, list, links) {
 add({
   path: "lookbook/", title: "Lookbook · ETTORE",
   desc: "The ETTORE lookbook: five ways to wear the collection. Every piece shown is in the shop.", ld: [crumbLd([["ETTORE", SITE], ["Lookbook", abs("lookbook/")]])],
-  main: () => "<h1>Lookbook</h1><p>Five ways to wear the collection. Every piece shown is in the shop.</p><p><a href=\"collection/\">Shop the collection</a></p>",
+  main: () => "<h1>Lookbook</h1><p>Five ways to wear the collection. Every piece shown is in the shop.</p><p><a href=\"collection/\">Shop the collection</a></p>" + "<img src=\"assets/editorial/campaign-travertine.jpg\" alt=\"ETTORE campaign: a woman in an espresso quarter-zip and ivory sweatpants beside a man in an ivory polo and sand trousers, against a travertine wall\" width=\"1122\" height=\"1402\" loading=\"lazy\"><img src=\"assets/editorial/campaign-signature.jpg\" alt=\"ETTORE campaign, The Signature Collection: a woman in a natural raw crewneck seated beside a man in a desert dust tee\" width=\"1122\" height=\"1402\" loading=\"lazy\">",
 });
 add({
   path: "house/", title: "The house · ETTORE",

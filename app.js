@@ -331,6 +331,8 @@
       </a>
     </section>
 
+    <section class="campaign campaign-home" aria-label="ETTORE campaign"><div class="campaign-head rv"><p class="eyebrow">The campaign</p><h2>ETTORE, <em>worn quietly</em></h2></div><div class="campaign-grid"><figure class="campaign-item rv"><picture><source type="image/webp" srcset="assets/editorial/campaign-travertine.webp"><img src="assets/editorial/campaign-travertine.jpg" alt="ETTORE campaign: a woman in an espresso quarter-zip and ivory sweatpants beside a man in an ivory polo and sand trousers, against a travertine wall" width="1122" height="1402" loading="lazy" decoding="async"></picture><figcaption class="campaign-cap"><a href="collection/women/">Shop women</a><a href="collection/men/">Shop men</a></figcaption></figure><figure class="campaign-item rv"><picture><source type="image/webp" srcset="assets/editorial/campaign-signature.webp"><img src="assets/editorial/campaign-signature.jpg" alt="ETTORE campaign, The Signature Collection: a woman in a natural raw crewneck seated beside a man in a desert dust tee" width="1122" height="1402" loading="lazy" decoding="async"></picture><figcaption class="campaign-cap"><a href="collection/">Shop the collection</a><a href="lookbook/">View the lookbook</a></figcaption></figure></div></section>
+
     <section class="section pieces"><div class="wrap">
       <div class="section-head"><h2 class="rv">The pieces</h2><div class="rule rv"></div></div>
       <div class="grid">${groups.map((g, i) => card(g, i < 2)).join("")}</div>
@@ -364,6 +366,7 @@
       <h1 class="rv">Lookbook</h1>
       <p class="rv">Five ways to wear the collection. Every piece shown is in the shop.</p>
     </div></section>
+    <section class="campaign campaign-lb" aria-label="ETTORE campaign"><div class="campaign-grid"><figure class="campaign-item rv"><picture><source type="image/webp" srcset="assets/editorial/campaign-travertine.webp"><img src="assets/editorial/campaign-travertine.jpg" alt="ETTORE campaign: a woman in an espresso quarter-zip and ivory sweatpants beside a man in an ivory polo and sand trousers, against a travertine wall" width="1122" height="1402" loading="lazy" decoding="async"></picture><figcaption class="campaign-cap"><a href="collection/women/">Shop women</a><a href="collection/men/">Shop men</a></figcaption></figure><figure class="campaign-item rv"><picture><source type="image/webp" srcset="assets/editorial/campaign-signature.webp"><img src="assets/editorial/campaign-signature.jpg" alt="ETTORE campaign, The Signature Collection: a woman in a natural raw crewneck seated beside a man in a desert dust tee" width="1122" height="1402" loading="lazy" decoding="async"></picture><figcaption class="campaign-cap"><a href="collection/">Shop the collection</a></figcaption></figure></div></section>
     <section class="lb-page"><div class="wrap"><div class="lb-grid all">${LOOKS.map((l, i) => lookTile(l, i % 3 === 0)).join("")}</div></div></section>
     ${waitlistSection()}`;
   }
