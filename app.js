@@ -469,7 +469,7 @@
   const isFullySoldOut = (p) => {
     const sz = productSizes(p);
     const so = soldOut(p);
-    return sz.length > 0 && sz.every((s) => so.includes(s));
+    return sz.length > 0 && sz.every((s) => so.has(s));
   };
   const silhouetteOf = (p) => {
     if (p.category === "accessories") return "accessories";
