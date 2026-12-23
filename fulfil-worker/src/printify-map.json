@@ -2367,7 +2367,6 @@
     "mantova-tee-natural-raw": {
       "name": "Mantova Tee",
       "colour": "Natural Raw",
-      "printify_product_id": "6b2c34b030ad64d1cd002872",
       "blueprint_id": 1462,
       "print_provider_id": 30,
       "sizes": {
@@ -2406,12 +2405,12 @@
           "available": true,
           "cost_cents": 1667
         }
-      }
+      },
+      "product_id": "6b2c34b030ad64d1cd002872"
     },
     "mantova-tee-navy": {
       "name": "Mantova Tee",
       "colour": "French Navy",
-      "printify_product_id": "6b2c34b030ad64d1cd002872",
       "blueprint_id": 1462,
       "print_provider_id": 30,
       "sizes": {
@@ -2450,12 +2449,12 @@
           "available": true,
           "cost_cents": 1667
         }
-      }
+      },
+      "product_id": "6b2c34b030ad64d1cd002872"
     },
     "volterra-hoodie-desert-dust": {
       "name": "Volterra Hoodie",
       "colour": "Desert Dust",
-      "printify_product_id": "6b2c34c87c1460a2f2058fb2",
       "blueprint_id": 1949,
       "print_provider_id": 99,
       "sizes": {
@@ -2494,12 +2493,12 @@
           "available": true,
           "cost_cents": 4378
         }
-      }
+      },
+      "product_id": "6b2c34c87c1460a2f2058fb2"
     },
     "volterra-hoodie-navy": {
       "name": "Volterra Hoodie",
       "colour": "French Navy",
-      "printify_product_id": "6b2c34c87c1460a2f2058fb2",
       "blueprint_id": 1949,
       "print_provider_id": 99,
       "sizes": {
@@ -2538,12 +2537,12 @@
           "available": true,
           "cost_cents": 4378
         }
-      }
+      },
+      "product_id": "6b2c34c87c1460a2f2058fb2"
     },
     "salo-ribbed-tee-navy": {
       "name": "Salò Ribbed Tee",
       "colour": "French Navy",
-      "printify_product_id": "6b2c34e930ad64d1cd0028a5",
       "blueprint_id": 5356,
       "print_provider_id": 99,
       "sizes": {
@@ -2575,12 +2574,12 @@
           "available": true,
           "cost_cents": 2036
         }
-      }
+      },
+      "product_id": "6b2c34e930ad64d1cd0028a5"
     },
     "salo-ribbed-tee-black": {
       "name": "Salò Ribbed Tee",
       "colour": "Black",
-      "printify_product_id": "6b2c34e930ad64d1cd0028a5",
       "blueprint_id": 5356,
       "print_provider_id": 99,
       "sizes": {
@@ -2612,7 +2611,8 @@
           "available": true,
           "cost_cents": 2036
         }
-      }
+      },
+      "product_id": "6b2c34e930ad64d1cd0028a5"
     }
   }
 }
