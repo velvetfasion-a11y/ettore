@@ -614,5 +614,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/gubbio-crewneck-navy-front-sm.jpg",
   "url": "https://ettorehouse.com/product/gubbio-crewneck-navy/",
   "fabric": "85% organic ring-spun combed cotton, 15% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "mantova-tee-natural-raw": {
+  "name": "Mantova Tee",
+  "colour": "Natural Raw",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/mantova-tee-natural-raw-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/mantova-tee-natural-raw/",
+  "fabric": "100% organic combed ring-spun cotton single jersey, 180 g/m²"
+ },
+ "mantova-tee-navy": {
+  "name": "Mantova Tee",
+  "colour": "French Navy",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/mantova-tee-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/mantova-tee-navy/",
+  "fabric": "100% organic combed ring-spun cotton single jersey, 180 g/m²"
+ },
+ "volterra-hoodie-desert-dust": {
+  "name": "Volterra Hoodie",
+  "colour": "Desert Dust",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/volterra-hoodie-desert-dust-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/volterra-hoodie-desert-dust/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "volterra-hoodie-navy": {
+  "name": "Volterra Hoodie",
+  "colour": "French Navy",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/volterra-hoodie-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/volterra-hoodie-navy/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "salo-ribbed-tee-navy": {
+  "name": "Salò Ribbed Tee",
+  "colour": "French Navy",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/salo-ribbed-tee-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/salo-ribbed-tee-navy/",
+  "fabric": "100% organic combed ring-spun cotton single jersey, 180 g/m²"
+ },
+ "salo-ribbed-tee-black": {
+  "name": "Salò Ribbed Tee",
+  "colour": "Black",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/salo-ribbed-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/salo-ribbed-tee-black/",
+  "fabric": "100% organic combed ring-spun cotton single jersey, 180 g/m²"
  }
 }

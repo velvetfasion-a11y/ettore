@@ -2363,6 +2363,256 @@
         }
       },
       "product_id": "6b2bbec21573a7cb930f89e3"
+    },
+    "mantova-tee-natural-raw": {
+      "name": "Mantova Tee",
+      "colour": "Natural Raw",
+      "printify_product_id": "6b2c34b030ad64d1cd002872",
+      "blueprint_id": 1462,
+      "print_provider_id": 30,
+      "sizes": {
+        "S": {
+          "variant_id": 106012,
+          "variant_title": "Natural Raw / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "M": {
+          "variant_id": 106013,
+          "variant_title": "Natural Raw / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "L": {
+          "variant_id": 106014,
+          "variant_title": "Natural Raw / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "XL": {
+          "variant_id": 106015,
+          "variant_title": "Natural Raw / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "2XL": {
+          "variant_id": 106016,
+          "variant_title": "Natural Raw / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        }
+      }
+    },
+    "mantova-tee-navy": {
+      "name": "Mantova Tee",
+      "colour": "French Navy",
+      "printify_product_id": "6b2c34b030ad64d1cd002872",
+      "blueprint_id": 1462,
+      "print_provider_id": 30,
+      "sizes": {
+        "S": {
+          "variant_id": 105942,
+          "variant_title": "French Navy / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "M": {
+          "variant_id": 105943,
+          "variant_title": "French Navy / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "L": {
+          "variant_id": 105944,
+          "variant_title": "French Navy / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "XL": {
+          "variant_id": 105945,
+          "variant_title": "French Navy / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        },
+        "2XL": {
+          "variant_id": 105946,
+          "variant_title": "French Navy / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1667
+        }
+      }
+    },
+    "volterra-hoodie-desert-dust": {
+      "name": "Volterra Hoodie",
+      "colour": "Desert Dust",
+      "printify_product_id": "6b2c34c87c1460a2f2058fb2",
+      "blueprint_id": 1949,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 120833,
+          "variant_title": "S / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "M": {
+          "variant_id": 120834,
+          "variant_title": "M / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "L": {
+          "variant_id": 120835,
+          "variant_title": "L / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "XL": {
+          "variant_id": 120836,
+          "variant_title": "XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4378
+        },
+        "2XL": {
+          "variant_id": 120837,
+          "variant_title": "2XL / Desert Dust",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4378
+        }
+      }
+    },
+    "volterra-hoodie-navy": {
+      "name": "Volterra Hoodie",
+      "colour": "French Navy",
+      "printify_product_id": "6b2c34c87c1460a2f2058fb2",
+      "blueprint_id": 1949,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 120838,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "M": {
+          "variant_id": 120839,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "L": {
+          "variant_id": 120840,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4150
+        },
+        "XL": {
+          "variant_id": 120841,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4378
+        },
+        "2XL": {
+          "variant_id": 120842,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4378
+        }
+      }
+    },
+    "salo-ribbed-tee-navy": {
+      "name": "Salò Ribbed Tee",
+      "colour": "French Navy",
+      "printify_product_id": "6b2c34e930ad64d1cd0028a5",
+      "blueprint_id": 5356,
+      "print_provider_id": 99,
+      "sizes": {
+        "M": {
+          "variant_id": 244392,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "L": {
+          "variant_id": 244393,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "XL": {
+          "variant_id": 244394,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "2XL": {
+          "variant_id": 244395,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2036
+        }
+      }
+    },
+    "salo-ribbed-tee-black": {
+      "name": "Salò Ribbed Tee",
+      "colour": "Black",
+      "printify_product_id": "6b2c34e930ad64d1cd0028a5",
+      "blueprint_id": 5356,
+      "print_provider_id": 99,
+      "sizes": {
+        "M": {
+          "variant_id": 244372,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "L": {
+          "variant_id": 244373,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "XL": {
+          "variant_id": 244374,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1813
+        },
+        "2XL": {
+          "variant_id": 244375,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2036
+        }
+      }
     }
   }
 }

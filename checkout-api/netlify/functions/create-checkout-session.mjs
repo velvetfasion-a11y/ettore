@@ -86,6 +86,12 @@ const CATALOG = {
   "cortona-hoodie-black": { price: "price_1UpojRPc80AOEZ95lqUtnMlK", sizes: ["S", "M", "L", "XL", "2XL"] }, // Cortona Relaxed Hoodie 2190 kr
   "gubbio-crewneck-desert-dust": { price: "price_1UpojWPc80AOEZ95n7LBh3Y5", sizes: ["S", "M", "L", "XL", "2XL"] }, // Gubbio Crewneck 1790 kr
   "gubbio-crewneck-navy": { price: "price_1UpojYPc80AOEZ95Smyhn84M", sizes: ["S", "M", "L", "XL", "2XL"] }, // Gubbio Crewneck 1790 kr
+  "mantova-tee-natural-raw": { price: "price_1UpwZ5Pc80AOEZ95f38MMLHC", sizes: ["S", "M", "L", "XL", "2XL"] }, // Mantova Tee 1290 kr
+  "mantova-tee-navy": { price: "price_1UpwZ7Pc80AOEZ95vB2kYnWy", sizes: ["S", "M", "L", "XL", "2XL"] }, // Mantova Tee 1290 kr
+  "volterra-hoodie-desert-dust": { price: "price_1UpwZAPc80AOEZ95tLrNqtVK", sizes: ["S", "M", "L", "XL", "2XL"] }, // Volterra Hoodie 1990 kr
+  "volterra-hoodie-navy": { price: "price_1UpwZCPc80AOEZ95QSpI7LlQ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Volterra Hoodie 1990 kr
+  "salo-ribbed-tee-navy": { price: "price_1UpwZFPc80AOEZ95cnYAlsug", sizes: ["M", "L", "XL", "2XL"] }, // Salò Ribbed Tee 1190 kr
+  "salo-ribbed-tee-black": { price: "price_1UpwZHPc80AOEZ95SVuJiyeC", sizes: ["M", "L", "XL", "2XL"] }, // Salò Ribbed Tee 1190 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

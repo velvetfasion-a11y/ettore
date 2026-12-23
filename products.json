@@ -4169,6 +4169,334 @@
         "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110512/ettore-gubbio-crewneck.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "mantova-tee-natural-raw",
+      "name": "Mantova Tee",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34b030ad64d1cd002872",
+      "base_garment": "Stanley/Stella Creator 2.0 organic T-shirt (STTU169)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex T-shirt in 180 g/m² organic combed ring-spun cotton in natural raw, fabric-washed for a soft hand, with a neat ribbed crew neck, plain collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "180 g/m² organic combed cotton unisex T-shirt in natural raw with a plain collar and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/mantova-tee-natural-raw-front.jpg?v=1223n",
+        "assets/products/studio/mantova-tee-natural-raw-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/mantova-tee-natural-raw-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/mantova-tee-natural-raw-back-sm.jpg?v=1223n",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic combed ring-spun cotton single jersey, 180 g/m², fabric-washed",
+        "Medium fit with set-in sleeves and a neat ribbed crew neck",
+        "Plain collar with a tear-away label inside",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E4gB2pF8Wndeb1d78Zq1g",
+      "chart": "sttu169",
+      "fit": "Unisex medium fit. Take your usual size.",
+      "image_alts": [
+        "Mantova Tee in Natural Raw, front view on white",
+        "Mantova Tee in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Mantova Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/106014/102330/ettore-mantova-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/106014/102331/ettore-mantova-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "mantova-tee-navy",
+      "name": "Mantova Tee",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34b030ad64d1cd002872",
+      "base_garment": "Stanley/Stella Creator 2.0 organic T-shirt (STTU169)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex T-shirt in 180 g/m² organic combed ring-spun cotton in French navy, fabric-washed for a soft hand, with a neat ribbed crew neck, plain collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "180 g/m² organic combed cotton unisex T-shirt in French navy with a plain collar and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/mantova-tee-navy-front.jpg?v=1223n",
+        "assets/products/studio/mantova-tee-navy-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/mantova-tee-navy-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/mantova-tee-navy-back-sm.jpg?v=1223n",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic combed ring-spun cotton single jersey, 180 g/m², fabric-washed",
+        "Medium fit with set-in sleeves and a neat ribbed crew neck",
+        "Plain collar with a tear-away label inside",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY28tggvc8z3DBdZT8Zq1h",
+      "chart": "sttu169",
+      "fit": "Unisex medium fit. Take your usual size.",
+      "image_alts": [
+        "Mantova Tee in French Navy, front view on white",
+        "Mantova Tee in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Mantova Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102330/ettore-mantova-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102331/ettore-mantova-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "volterra-hoodie-desert-dust",
+      "name": "Volterra Hoodie",
+      "colour": "Desert Dust",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34c87c1460a2f2058fb2",
+      "base_garment": "Stanley/Stella Drummer 2.0 organic mid-weight hoodie (SASU009)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex mid-weight hoodie in 280 g/m² organic cotton brushed fleece in desert dust, with a double-lined hood, flat drawcords, a kangaroo pocket, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight unisex hoodie in desert dust with a double-lined hood and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/volterra-hoodie-desert-dust-front.jpg?v=1223n",
+        "assets/products/studio/volterra-hoodie-desert-dust-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/volterra-hoodie-desert-dust-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/volterra-hoodie-desert-dust-back-sm.jpg?v=1223n",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²",
+        "Double self-fabric-lined hood with flat drawcords and a kangaroo pocket",
+        "1×1 ribbed cuffs and bottom hem with flatlock topstitching",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E3cx3tJb4v4HF5tn8Zq1i",
+      "chart": "sasu009",
+      "fit": "Unisex medium fit. Take your usual size for a clean, easy silhouette.",
+      "image_alts": [
+        "Volterra Hoodie in Desert Dust, front view on white",
+        "Volterra Hoodie in Desert Dust, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Volterra Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120835/110558/ettore-volterra-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120835/110559/ettore-volterra-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "volterra-hoodie-navy",
+      "name": "Volterra Hoodie",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34c87c1460a2f2058fb2",
+      "base_garment": "Stanley/Stella Drummer 2.0 organic mid-weight hoodie (SASU009)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex mid-weight hoodie in 280 g/m² organic cotton brushed fleece in French navy, with a double-lined hood, flat drawcords, a kangaroo pocket, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight unisex hoodie in French navy with a double-lined hood and discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/volterra-hoodie-navy-front.jpg?v=1223n",
+        "assets/products/studio/volterra-hoodie-navy-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/volterra-hoodie-navy-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/volterra-hoodie-navy-back-sm.jpg?v=1223n",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²",
+        "Double self-fabric-lined hood with flat drawcords and a kangaroo pocket",
+        "1×1 ribbed cuffs and bottom hem with flatlock topstitching",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJeeVf1lBgoPca74pj8Zq1j",
+      "chart": "sasu009",
+      "fit": "Unisex medium fit. Take your usual size for a clean, easy silhouette.",
+      "image_alts": [
+        "Volterra Hoodie in French Navy, front view on white",
+        "Volterra Hoodie in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Volterra Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110558/ettore-volterra-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110559/ettore-volterra-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "salo-ribbed-tee-navy",
+      "name": "Salò Ribbed Tee",
+      "colour": "French Navy",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34e930ad64d1cd0028a5",
+      "base_garment": "Stanley/Stella Stella Muser women's organic ribbed-neck T-shirt (SATW002)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's T-shirt in 180 g/m² organic combed ring-spun cotton in French navy, cut with a fine 1×1 ribbed crew neck, side seams, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "180 g/m² organic combed cotton women's ribbed-neck T-shirt in French navy with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/salo-ribbed-tee-navy-front.jpg?v=1223n",
+        "assets/products/studio/salo-ribbed-tee-navy-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/salo-ribbed-tee-navy-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/salo-ribbed-tee-navy-back-sm.jpg?v=1223n",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic combed ring-spun cotton single jersey, 180 g/m², fabric-washed",
+        "Women's medium fit with set-in sleeves and side seams",
+        "Fine 1×1 ribbed crew neck with self-fabric neck tape inside",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x27sN0hx1tV7TR3lf8Zq1k",
+      "chart": "satw002",
+      "fit": "Women's medium fit. Take your usual size.",
+      "image_alts": [
+        "Salò Ribbed Tee in French Navy, front view on white",
+        "Salò Ribbed Tee in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Salò Ribbed Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120530/ettore-salo-ribbed-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "salo-ribbed-tee-black",
+      "name": "Salò Ribbed Tee",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2c34e930ad64d1cd0028a5",
+      "base_garment": "Stanley/Stella Stella Muser women's organic ribbed-neck T-shirt (SATW002)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's T-shirt in 180 g/m² organic combed ring-spun cotton in black, cut with a fine 1×1 ribbed crew neck, side seams, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "180 g/m² organic combed cotton women's ribbed-neck T-shirt in black with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/salo-ribbed-tee-black-front.jpg?v=1223n",
+        "assets/products/studio/salo-ribbed-tee-black-back.jpg?v=1223n"
+      ],
+      "thumb": "assets/products/studio/salo-ribbed-tee-black-front-sm.jpg?v=1223n",
+      "thumb2": "assets/products/studio/salo-ribbed-tee-black-back-sm.jpg?v=1223n",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% organic combed ring-spun cotton single jersey, 180 g/m², fabric-washed",
+        "Women's medium fit with set-in sleeves and side seams",
+        "Fine 1×1 ribbed crew neck with self-fabric neck tape inside",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRm9AV3tJ7Sjb63f3X8Zq1l",
+      "chart": "satw002",
+      "fit": "Women's medium fit. Take your usual size.",
+      "image_alts": [
+        "Salò Ribbed Tee in Black, front view on white",
+        "Salò Ribbed Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C inside out with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Salò Ribbed Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120530/ettore-salo-ribbed-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -4832,6 +5160,103 @@
         "2XL": [
           49.5,
           20.3
+        ]
+      }
+    },
+    "sttu169": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          49.5,
+          69,
+          22.5
+        ],
+        "M": [
+          53.5,
+          73,
+          24
+        ],
+        "L": [
+          56.5,
+          75,
+          24.5
+        ],
+        "XL": [
+          59.5,
+          77,
+          25
+        ],
+        "2XL": [
+          63.5,
+          79,
+          25.5
+        ]
+      }
+    },
+    "sasu009": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          50,
+          66,
+          63
+        ],
+        "M": [
+          54,
+          70,
+          65.5
+        ],
+        "L": [
+          57,
+          72,
+          67.5
+        ],
+        "XL": [
+          60,
+          74,
+          68
+        ],
+        "2XL": [
+          64,
+          76,
+          68.5
+        ]
+      }
+    },
+    "satw002": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "M": [
+          50.8,
+          61.6,
+          19.1
+        ],
+        "L": [
+          55.2,
+          63.5,
+          19.7
+        ],
+        "XL": [
+          59.7,
+          65.4,
+          19.7
+        ],
+        "2XL": [
+          64.8,
+          67.3,
+          21
         ]
       }
     }
