@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "audiences": [
     {
       "id": "all",
@@ -1139,6 +1139,10 @@
         "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181639/178558/ettore-sorrento-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181666/178558/ettore-sorrento-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b20bcd1f78814ddfa0d61d2/181644/178558/ettore-sorrento-tee.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "S",
+        "M"
       ]
     },
     {
@@ -2817,7 +2821,11 @@
       ],
       "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Ostuni Tote",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c8d36d06b88800b6350/119668/109910/ettore-ostuni-tote.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c8d36d06b88800b6350/119667/109910/ettore-ostuni-tote.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "ostuni-tote-black",
@@ -2861,7 +2869,11 @@
       ],
       "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Ostuni Tote",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c8d36d06b88800b6350/119668/109910/ettore-ostuni-tote.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c8d36d06b88800b6350/119667/109910/ettore-ostuni-tote.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "spoleto-beanie-black",
@@ -3111,7 +3123,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Alba Hoodie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c8e9d122d069a0e2e28/147985/111828/ettore-alba-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c8e9d122d069a0e2e28/147975/111828/ettore-alba-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "alba-hoodie-heather-grey",
@@ -3162,7 +3178,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Alba Hoodie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c8e9d122d069a0e2e28/147985/111828/ettore-alba-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c8e9d122d069a0e2e28/147975/111828/ettore-alba-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "matera-hoodie-black",
@@ -3215,7 +3235,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Matera Hoodie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c929d122d069a0e2e29/111999/105309/ettore-matera-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c929d122d069a0e2e29/111248/105309/ettore-matera-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "matera-hoodie-off-white",
@@ -3268,7 +3292,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Matera Hoodie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2a6c929d122d069a0e2e29/111999/105309/ettore-matera-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2a6c929d122d069a0e2e29/111248/105309/ettore-matera-hoodie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "lecce-shorts-charcoal",

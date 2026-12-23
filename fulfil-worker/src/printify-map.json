@@ -184,14 +184,14 @@
           "variant_id": 181586,
           "variant_title": "S / Natural Raw",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2845
         },
         "M": {
           "variant_id": 181608,
           "variant_title": "M / Natural Raw",
           "enabled": true,
-          "available": true,
+          "available": false,
           "cost_cents": 2845
         },
         "L": {
