@@ -831,5 +831,145 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "heavyweight-organic-zip-hoodies-weight-hardware-fit",
+    "published": "2026-12-23",
+    "seoTitle": "Heavyweight organic zip hoodies: weight, hardware and fit",
+    "title": "Heavyweight Organic Zip Hoodies: Weight, Hardware and Fit",
+    "desc": "How to choose a luxury organic cotton zip hoodie: fabric weight in g/m², metal zip hardware, structured hoods and how to layer a full-zip cleanly.",
+    "lede": "A full-zip hoodie is harder to get right than a pullover. When the fabric is too light or the zip tape ripples, it reads as gym wear immediately. Here is what separates a quiet, structured organic cotton zip hoodie from an ordinary one.",
+    "hero": {
+      "src": "assets/products/studio/fiesole-zip-hoodie-taupe-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Fiesole Zip Hoodie in taupe"
+    },
+    "minutes": 5,
+    "products": [
+      "fiesole-zip-hoodie-taupe",
+      "fiesole-zip-hoodie-natural-raw",
+      "cortona-hoodie-navy",
+      "cortona-hoodie-black",
+      "gubbio-crewneck-desert-dust",
+      "rapallo-tee-black",
+      "sestriere-sweatpant-black",
+      "ostuni-tote-oyster"
+    ],
+    "related": [
+      "how-to-choose-a-heavyweight-hoodie",
+      "how-to-choose-a-heavyweight-cotton-t-shirt",
+      "what-is-quiet-luxury-clothing",
+      "how-to-care-for-knitwear-and-sweatshirts"
+    ],
+    "sections": [
+      {
+        "h": "Why 350 g/m² is the sweet spot for a full-zip",
+        "p": [
+          "Because a full-zip hoodie opens down the centre, the front panels need enough density to hang straight rather than folding inward. Below 280 g/m², the zip track tends to wave after a few washes. Around 350 g/m², brushed organic cotton fleece carries its own weight cleanly — structured enough to wear open like a light jacket, yet soft enough to layer under an overcoat.",
+          "The {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie in taupe}} and {{p:fiesole-zip-hoodie-natural-raw|natural raw}} are cut from 350 g/m² brushed fleece (85% organic ring-spun combed cotton, 15% recycled polyester) so the front stays flat and the hood holds a clean arch at the collar."
+        ]
+      },
+      {
+        "h": "Hardware: the quiet details you notice up close",
+        "p": [
+          "Cheap zip hoodies give themselves away at the hardware: shiny plastic teeth, loose pullers and unlined eyelets. Look instead for a brushed metal zip set into tonal tape, metal-tipped drawcords and a double-layered self-fabric hood that sits neatly when worn down.",
+          "On the {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie}}, every metal detail is matte and restrained, paired with a small printed ETTORE logo in espresso brown at the left chest so nothing competes with the line of the zip."
+        ]
+      },
+      {
+        "h": "Full-zip vs pullover vs mid-weight crewneck",
+        "list": [
+          "Choose a full-zip like the Fiesole Zip Hoodie when you want an easy top layer over a heavyweight tee for travel, studio days or mild weather.",
+          "Choose a relaxed pullover like the Cortona Relaxed Hoodie (100% organic cotton, 350 g/m²) in French navy or black when you want a cleaner, unbroken front under a wool coat.",
+          "Choose a 280 g/m² mid-weight sweatshirt like the Gubbio Crewneck in desert dust or French navy when you want the same calm drape without a hood."
+        ]
+      },
+      {
+        "h": "Three clean ways to layer a heavyweight zip hoodie",
+        "p": [
+          "Wear the {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie in taupe}} open over the {{p:rapallo-tee-black|Rapallo Heavyweight Tee in black}} (240 g/m² dry-handfeel organic cotton) with {{p:sestriere-sweatpant-black|Sestriere Sweatpants in black}} for an unforced travel uniform that still looks sharp off the train.",
+          "For a lighter tonal look, pair the {{p:fiesole-zip-hoodie-natural-raw|Fiesole Zip Hoodie in natural raw}} with dark navy trousers or tailored wool and carry the {{p:ostuni-tote-oyster|Ostuni Tote in oyster}}. Prefer a pullover silhouette? The {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie in French navy}} and {{p:cortona-hoodie-black|black}} offer the same 350 g/m² weight in pure 100% organic cotton, while the {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck in desert dust}} slips effortlessly under a blazer."
+        ]
+      },
+      {
+        "h": "Looking after zip hardware in the wash",
+        "p": [
+          "Always close the zip completely and turn the hoodie inside out before washing at 30 °C on a gentle cycle. An open metal zip can catch the knit of lighter garments in the drum. Reshape flat on a towel and air dry to keep the zip tape straight and the fleece plush for years. Read our full {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|knitwear and sweatshirt care guide}} or browse all {{c:collection/tops/|organic cotton tops}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "quiet-luxury-dam-tidlosa-basplagg-ekologisk-bomull",
+    "lang": "sv",
+    "published": "2026-12-23",
+    "seoTitle": "Quiet luxury för dam: tidlösa basplagg i ekologisk bomull",
+    "title": "Quiet luxury för dam: tidlösa basplagg i ekologisk bomull",
+    "desc": "Guide till quiet luxury för dam: hur du bygger en avskalad kapselgarderob i ekologisk bomull med V-ringade och rundringade toppar, tunga hoodies och sköna byxor.",
+    "lede": "Quiet luxury handlar inte om att äga mer, utan om att varje basplagg i garderoben har rätt fall, lugn färg och material som håller säsong efter säsong. Här är nyckelplaggen i ekologisk bomull som gör vardagen enkel att klä.",
+    "hero": {
+      "src": "assets/products/studio/chiavari-tee-natural-raw-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Chiavari V-Neck Tee i natural raw"
+    },
+    "minutes": 5,
+    "products": [
+      "chiavari-tee-natural-raw",
+      "chiavari-tee-navy",
+      "pienza-tee-natural-raw",
+      "pienza-tee-black",
+      "alba-hoodie-black",
+      "alba-hoodie-heather-grey",
+      "gubbio-crewneck-navy",
+      "pleat-trouser",
+      "ostuni-tote-black",
+      "spoleto-beanie-navy"
+    ],
+    "related": [
+      "tidlosa-basplagg-ekologisk-bomull",
+      "old-money-klader-dam-och-herr",
+      "lyxig-hoodie-dam-och-herr",
+      "lyxiga-accessoarer-keps-mossa-tygvaska"
+    ],
+    "sections": [
+      {
+        "h": "Börja med halsringningen: V-ringat och öppet rundringat",
+        "p": [
+          "En vanlig miss i en minimalistisk damgarderob är att varje T-shirt har exakt samma höga, täta krage. En mjuk V-ringning eller en öppen rundringning ger genast ett luftigare, mer skräddat uttryck under kavaj, kappa eller stickat.",
+          "{{p:chiavari-tee-natural-raw|Chiavari V-Neck Tee i natural raw}} och {{p:chiavari-tee-navy|French navy}} är sydda i 100 % ekologisk kammad bomull (155 g/m²) med ren, mjukt ribbad V-ringning och diskret tryckt ETTORE-logotyp på vänster bröst. Föredrar du rundringning ger {{p:pienza-tee-natural-raw|Pienza Scoop Neck Tee i natural raw}} och {{p:pienza-tee-black|svart}} en mjuk, öppen linje som fungerar lika bra instoppad i kostymbyxor som till mjuka byxor hemma."
+        ]
+      },
+      {
+        "h": "Ett tungt mellanlager som håller formen",
+        "p": [
+          "När T-shirten sitter på plats behöver garderoben ett stadigt lager ovanpå. För en avslappnad siluett som ändå känns klädd är {{p:alba-hoodie-black|Alba Hoodie i svart}} och {{p:alba-hoodie-heather-grey|cool heather grey}} (300 g/m² ekologisk bomullsfleece med sänkt axel och dubbelsydd huva) ett självklart val för dam.",
+          "Vill du ha ett renare uttryck utan huva under en ullrock ger {{p:gubbio-crewneck-navy|Gubbio Crewneck i French navy}} (280 g/m² ekologisk bomullsfleece) ett lugnt fall med klassisk isydd ärm och liten tryckt logotyp i gräddvitt."
+        ]
+      },
+      {
+        "h": "Byxor och accessoarer som binder ihop helheten",
+        "p": [
+          "Kombinera mörka överdelar med ljusa byxor för tydlig kontrast: {{p:pleat-trouser|Capri Sweatpant i ivory}} (350 g/m² borstad ekologisk bomull) tillsammans med {{p:chiavari-tee-navy|Chiavari V-Neck Tee i French navy}} eller {{p:alba-hoodie-black|Alba Hoodie i svart}} skapar en lugn, exklusiv helhet på under en minut.",
+          "Avsluta med en enda avskalad accessoar — till exempel {{p:ostuni-tote-black|Ostuni Tote i svart}} i kraftig ekologisk bomullstwill (272 g/m²) till vardags, eller {{p:spoleto-beanie-navy|Spoleto Ribbed Beanie i marinblått}} med liten broderad ETTORE-logotyp under kallare dagar."
+        ]
+      },
+      {
+        "h": "Fyra tumregler för en kapselgarderob som alltid fungerar",
+        "list": [
+          "Håll paletten till 3–4 lugna toner (natural raw, ivory, French navy, svart och ljusgrått) så att alla plagg passar med varandra.",
+          "Variera tygets vikt: tunn, mjuk 155 g/m² jersey närmast kroppen och 280–350 g/m² borstad fleece som ytter- eller mellanlager.",
+          "Välj matta tyger och diskret märkning istället för stora tryck — det är detaljerna och passformen som bär plagget.",
+          "Låt varje plagg färdigställas med omtanke och vårda det i 30 °C utan torktumlare så behåller bomullen både färg och struktur."
+        ]
+      },
+      {
+        "h": "Utforska damkollektionen",
+        "p": [
+          "Alla plagg färdigställs på beställning och skickas med fri spårbar frakt inom EU samt 14 dagars ångerrätt. Se hela {{c:collection/women/|damkollektionen}} eller läs vidare i vår guide om {{c:journal/tidlosa-basplagg-ekologisk-bomull/|tidlösa basplagg i tung ekologisk bomull}}."
+        ]
+      }
+    ]
   }
 ];

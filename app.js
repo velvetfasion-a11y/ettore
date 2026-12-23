@@ -466,17 +466,66 @@
     return p.audience === audience || p.audience === "all";
   }
 
-  // Men and Women lead with knitwear and layers, then tees, trousers, and accessories last.
+  const isFullySoldOut = (p) => {
+    const sz = productSizes(p);
+    const so = soldOut(p);
+    return sz.length > 0 && sz.every((s) => so.includes(s));
+  };
+  const silhouetteOf = (p) => {
+    if (p.category === "accessories") return "accessories";
+    if (p.category === "bottoms") return "bottoms";
+    const n = p.name || "";
+    if (/zip|jacket|quarter-zip|quarter zip/i.test(n)) return "zips";
+    if (/hoodie/i.test(n)) return "hoodies";
+    if (/crewneck|sweatshirt/i.test(n)) return "crewnecks";
+    return "tees";
+  };
+  const SILHOUETTES = [
+    { id: "tees", label: "T-Shirts" },
+    { id: "crewnecks", label: "Crewnecks" },
+    { id: "hoodies", label: "Hoodies" },
+    { id: "zips", label: "Zip & Layers" },
+  ];
+  const slugHash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+
+  // Men and Women lead with knitwear and layers, then tees, trousers, and accessories last; sold-out pieces always trail in-stock pieces.
   const collRank = (p) => p.category === "accessories" ? 4 : p.category === "bottoms" ? 3 : /tee/i.test(p.name) ? 2 : /zip|jacket/i.test(p.name) ? 0 : 1;
   function collection(a, b) {
     const { audience, cat } = parseFilters(a, b);
-    const list = DATA.products.filter((p) => matchesAudience(p, audience) && (!cat || p.category === cat));
-    const audChips = (DATA.audiences || []).filter((x) => x.id === "all" || DATA.products.some((p) => matchesAudience(p, x.id))).map((x) =>
-      `<a class="chip ${audience === x.id ? "active" : ""}" href="${hrefFor(x.id, cat)}">${esc(x.label)}</a>`).join("");
-    const visibleCats = DATA.categories.filter((c) => DATA.products.some((p) => p.category === c.id));
-    const catChips = [`<a class="chip ${cat ? "" : "active"}" href="${hrefFor(audience, null)}">All</a>`]
-      .concat(visibleCats.map((c) => `<a class="chip ${cat === c.id ? "active" : ""}" href="${hrefFor(audience, c.id)}">${esc(c.label)}</a>`)).join("");
-    const title = cat ? catLabel(cat) : audience === "women" ? "Women" : audience === "men" ? "Men" : "The Collection";
+    const rawType = new URLSearchParams(location.search).get("type") || "";
+    const sil = (!cat || cat === "tops") && SILHOUETTES.some((s) => s.id === rawType) ? rawType : null;
+    const audPool = DATA.products.filter((p) => matchesAudience(p, audience));
+    const list = audPool.filter((p) => (!cat || p.category === cat) && (!sil || silhouetteOf(p) === sil));
+    const audChips = (DATA.audiences || []).filter((x) => x.id === "all" || DATA.products.some((p) => matchesAudience(p, x.id))).map((x) => {
+      const keepSil = sil && DATA.products.some((p) => matchesAudience(p, x.id) && (!cat || p.category === cat) && silhouetteOf(p) === sil);
+      const href = hrefFor(x.id, cat) + (keepSil ? `?type=${sil}` : "");
+      return `<a class="chip ${audience === x.id ? "active" : ""}" href="${href}">${esc(x.label)}</a>`;
+    }).join("");
+    const activeSils = SILHOUETTES.filter((s) => audPool.some((p) => p.category === "tops" && silhouetteOf(p) === s.id));
+    let catChips;
+    if (cat === "tops") {
+      catChips = [`<a class="chip ${sil ? "" : "active"}" href="${hrefFor(audience, "tops")}">All Tops</a>`]
+        .concat(activeSils.map((s) => `<a class="chip ${sil === s.id ? "active" : ""}" href="${hrefFor(audience, "tops")}?type=${s.id}">${esc(s.label)}</a>`))
+        .join("");
+    } else {
+      const otherCats = DATA.categories.filter((c) => c.id !== "tops" && audPool.some((p) => p.category === c.id));
+      catChips = [`<a class="chip ${!cat && !sil ? "active" : ""}" href="${hrefFor(audience, null)}">All</a>`]
+        .concat(activeSils.map((s) => `<a class="chip ${sil === s.id ? "active" : ""}" href="${hrefFor(audience, null)}?type=${s.id}">${esc(s.label)}</a>`))
+        .concat(otherCats.map((c) => `<a class="chip ${cat === c.id ? "active" : ""}" href="${hrefFor(audience, c.id)}">${esc(c.label)}</a>`))
+        .join("");
+    }
+    const silLabel = sil ? (SILHOUETTES.find((s) => s.id === sil) || {}).label : "";
+    const title = silLabel ? (audience !== "all" ? `${audience === "women" ? "Women" : "Men"} · ${silLabel}` : silLabel) : cat ? catLabel(cat) : audience === "women" ? "Women" : audience === "men" ? "Men" : "The Collection";
+    const sorted = groupByName(list).map((g, i) => ({ g, i })).sort((a, b) => {
+      const so = (isFullySoldOut(a.g.p) ? 1 : 0) - (isFullySoldOut(b.g.p) ? 1 : 0);
+      if (so) return so;
+      if (audience !== "all") {
+        const cr = collRank(a.g.p) - collRank(b.g.p);
+        if (cr) return cr;
+      }
+      return a.i - b.i;
+    }).map((o) => o.g);
+    const countText = `${list.length} ${list.length === 1 ? "piece" : "pieces"}`;
     return `
     <section class="page-head"><div class="wrap fade">
       <div class="eyebrow">ETTORE</div><h1>${esc(title)}</h1>
@@ -485,10 +534,11 @@
     <div class="filters-wrap">
       <nav class="filters-row" aria-label="Audience">${audChips}</nav>
       <nav class="filters-row" aria-label="Categories">${catChips}</nav>
+      <p class="filters-count">${esc(countText)}</p>
     </div>
     <section class="coll"><div class="wrap">${
-      list.length
-        ? `<div class="grid">${(audience === "all" ? groupByName(list) : groupByName(list).map((g, i) => ({ g, i })).sort((a, b) => collRank(a.g.p) - collRank(b.g.p) || a.i - b.i).map((o) => o.g)).map((g, i) => card(g, i < 4)).join("")}</div>`
+      sorted.length
+        ? `<div class="grid">${sorted.map((g, i) => card(g, i < 4)).join("")}</div>`
         : `<p class="empty">Nothing in this selection yet.</p>`
     }</div></section>`;
   }
@@ -599,18 +649,24 @@
       `<figure class="g2-s"><img src="${esc(images[0])}" alt="${esc(altFor(p))}" width="1200" height="1500" fetchpriority="high" decoding="async"></figure>`,
       `<figure class="g2-s g2-detail"><img src="${esc(images[0])}" alt="" style="transform-origin:${focus}" loading="lazy" decoding="async"><figcaption>${isMark ? "The ETTORE logo, up close" : "The detail, up close"}</figcaption></figure>`,
     ];
-    // Complete the look: one piece from each complementary category, same colour first.
-    const pool = DATA.products.filter((x) => x.name !== p.name);
+    // Complete the look: one in-stock piece from each complementary category, same colour first.
+    const pool = DATA.products.filter((x) => x.name !== p.name && !isFullySoldOut(x));
     const want = p.category === "bottoms" ? ["tops", "accessories", "tops"] : p.category === "accessories" ? ["tops", "bottoms", "accessories"] : ["bottoms", "accessories", "accessories"];
     const complete = [];
     want.forEach((c) => {
       const cands = pool.filter((x) => x.category === c && !complete.some((o) => o.name === x.name));
-      const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => /Ivory|Natural/.test(x.colour)) || cands[0];
+      const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => /Ivory|Natural|Oyster/.test(x.colour)) || cands[0];
       if (pick) complete.push(pick);
     });
-    // You may also like: related pieces first (same category, then the same audience), never the piece itself or the Complete the look picks.
-    const relScore = (x) => (x.category === p.category ? 0 : 2) + (x.audience === p.audience || x.audience === "all" || p.audience === "all" ? 0 : 1);
-    const more = rest.filter((x) => !complete.some((c) => c.name === x.name)).map((x, i) => ({ x, i })).sort((a, b) => relScore(a.x) - relScore(b.x) || a.i - b.i).map((o) => o.x).slice(0, 4);
+    // You may also like: in-stock related pieces first (same silhouette, then category & audience), deterministically varied per piece so newer silhouettes surface too.
+    const pSil = silhouetteOf(p);
+    const relScore = (x) => (silhouetteOf(x) === pSil ? 0 : x.category === p.category ? 1 : 3) + (x.audience === p.audience ? 0 : (x.audience === "all" || p.audience === "all") ? 0.5 : 1.5);
+    const seenMore = new Set(complete.map((c) => c.name));
+    const more = pool
+      .filter((x) => !seenMore.has(x.name))
+      .map((x) => ({ x, s: relScore(x), h: slugHash(p.slug + ":" + x.slug) }))
+      .sort((a, b) => a.s - b.s || a.h - b.h)
+      .reduce((acc, o) => { if (acc.length < 4 && !seenMore.has(o.x.name)) { seenMore.add(o.x.name); acc.push(o.x); } return acc; }, []);
     const whyItems = [...details.slice(0, 4), "Finished to order after you buy it: nothing is made in excess", "Free tracked shipping within the EU and 14 days to change your mind"];
 
     return `
