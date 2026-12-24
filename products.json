@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "audiences": [
     {
       "id": "all",
@@ -2111,6 +2111,9 @@
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118978/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2174b10ca1f5e386091779/118977/110600/ettore-asolo-fleece-quarter-zip.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "S"
       ]
     },
     {
