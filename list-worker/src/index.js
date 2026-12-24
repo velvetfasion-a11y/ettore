@@ -39,7 +39,7 @@ export const EMAILS = {
   2: {
     subject: "The fabric, and the mark",
     preview: "Brushed organic cotton, and the ETTORE logo placed with restraint.",
-    hero: { src: "/assets/products/amalfi-crewneck-natural-raw-detail.jpg", alt: "The collar and small ETTORE logo of the Amalfi Crewneck in natural raw, on white" },
+    hero: { src: "/assets/editorial/worn-women-amalfi-crewneck.jpg", alt: "A woman wearing the Amalfi Crewneck with the small gold ETTORE logo at the left chest" },
     blocks: [
       { t: "p", s: "Two details, and little else." },
       { t: "p", s: "The fabric. The Amalfi Crewneck and the Milano Hoodie are cut from brushed organic cotton at 350 g/m², with a ribbed neckline, cuffs and hem and a relaxed, medium fit. The Positano Tee is a loose-knit single jersey in organic cotton at 215 g/m², panel-washed for a soft, stable finish. Cloth of this weight keeps its line, wear after wear." },
