@@ -1118,5 +1118,216 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "how-to-build-a-neutral-menswear-capsule-wardrobe",
+    "published": "2026-12-24",
+    "seoTitle": "How to build a neutral menswear capsule wardrobe: five core pieces",
+    "title": "How to Build a Neutral Menswear Capsule Wardrobe (Five Core Pieces)",
+    "desc": "A neutral menswear capsule wardrobe built from five core pieces in organic cotton: a heavyweight tee, a crewneck, a relaxed hoodie, a zip layer and sweatpants, all in quiet tones.",
+    "lede": "A capsule wardrobe is not about owning less for its own sake. It is about choosing a few well-made pieces in colours that agree with each other, so that getting dressed in the morning takes no thought at all. For men, five pieces in neutral tones are enough to begin.",
+    "hero": {
+      "src": "assets/products/studio/gubbio-crewneck-navy-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Gubbio Crewneck in French navy"
+    },
+    "minutes": 5,
+    "products": [
+      "rapallo-tee-black",
+      "rapallo-tee-navy",
+      "mantova-tee-natural-raw",
+      "mantova-tee-navy",
+      "gubbio-crewneck-desert-dust",
+      "gubbio-crewneck-navy",
+      "cortona-hoodie-navy",
+      "cortona-hoodie-black",
+      "fiesole-zip-hoodie-natural-raw",
+      "fiesole-zip-hoodie-taupe",
+      "como-quarter-zip-desert-dust",
+      "sestriere-sweatpant-black",
+      "sestriere-sweatpant-grey-melange",
+      "sestriere-sweatpant-navy",
+      "ostuni-tote-oyster",
+      "ostuni-tote-black"
+    ],
+    "related": [
+      "quiet-luxury-essentials-for-men",
+      "old-money-outfits-for-men",
+      "how-to-wear-neutral-colours",
+      "heavyweight-quarter-zip-collar-weight-fit"
+    ],
+    "sections": [
+      {
+        "h": "Start with the colours, not the clothes",
+        "p": [
+          "The reason a capsule works is simple: every piece goes with every other piece. Neutral colours make that possible. Natural raw, desert dust, taupe, grey melange, French navy and black sit quietly together, so a tee, a crewneck and a pair of sweatpants chosen on different days still read as one wardrobe.",
+          "Keep the palette to three or four tones. If you mostly wear dark colours, French navy and black with natural raw as the light note is an easy base. If you prefer warmer shades, desert dust and taupe bring softness without looking styled. Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} goes through the combinations in more detail."
+        ]
+      },
+      {
+        "h": "One: the T-shirt",
+        "p": [
+          "Everything starts here, worn on its own or under every layer above it. A good capsule tee has a collar that keeps its shape and a fabric with enough weight to fall straight.",
+          "The {{p:rapallo-tee-navy|Rapallo Heavyweight Tee in French navy}} and {{p:rapallo-tee-black|Rapallo Heavyweight Tee in black}} are cut from 240 g/m² organic cotton jersey with a substantial ribbed collar and a relaxed unisex silhouette. For a lighter, softer everyday tee, the {{p:mantova-tee-natural-raw|Mantova Tee in natural raw}} and {{p:mantova-tee-navy|Mantova Tee in French navy}} use fabric-washed 180 g/m² organic cotton with a neat ribbed crew neck."
+        ]
+      },
+      {
+        "h": "Two: the crewneck",
+        "p": [
+          "The crewneck is the piece you reach for most: over a tee at home, under a coat outside, and tidy enough for dinner. Look for a clean collar, set-in or lightly dropped shoulders and ribbing that holds the hem.",
+          "The {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck in desert dust}} and {{p:gubbio-crewneck-navy|Gubbio Crewneck in French navy}} are made from 280 g/m² brushed organic cotton fleece with classic set-in sleeves, a weight that works indoors all year and layers easily under outerwear."
+        ]
+      },
+      {
+        "h": "Three: the relaxed hoodie",
+        "p": [
+          "A hoodie earns its place in a capsule when it looks considered rather than sporty: a double-layered hood, tonal drawcords and a fabric heavy enough to hold its line.",
+          "The {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie in French navy}} and {{p:cortona-hoodie-black|Cortona Relaxed Hoodie in black}} are cut from 350 g/m² organic cotton brushed fleece with dropped shoulders and wide ribbed cuffs and hem. Wear it with tailored trousers and leather shoes and it reads as relaxed, not casual."
+        ]
+      },
+      {
+        "h": "Four: the zip layer",
+        "p": [
+          "A zip layer gives you a collar and a sense of structure without a jacket. It is the piece that turns the same tee and sweatpants into something you could wear to lunch.",
+          "The {{p:fiesole-zip-hoodie-natural-raw|Fiesole Zip Hoodie in natural raw}} and {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie in taupe}} use 350 g/m² brushed organic cotton fleece with a full-length metal zip and a double-layered hood, so it works as a light outer layer. If you prefer a cleaner neckline, the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip in desert dust}} has a mock-neck collar in 280 g/m² brushed organic cotton. Our guide to the {{c:journal/heavyweight-quarter-zip-collar-weight-fit/|heavyweight quarter-zip}} explains what to look for in the collar and hardware."
+        ]
+      },
+      {
+        "h": "Five: the sweatpants",
+        "p": [
+          "The fifth piece is the one that makes the capsule comfortable. Sweatpants look refined when the fabric is dense, the leg is straight and the waistband sits flat.",
+          "The {{p:sestriere-sweatpant-navy|Sestriere Sweatpant in navy}}, {{p:sestriere-sweatpant-black|Sestriere Sweatpant in black}} and {{p:sestriere-sweatpant-grey-melange|Sestriere Sweatpant in grey melange}} are made from tightly knit 288 g/m² cotton-faced fleece with a ribbed waistband, flat drawstrings and cuffed legs, and carry a small ETTORE logo high on the left leg."
+        ]
+      },
+      {
+        "h": "How the five pieces work together",
+        "list": [
+          "Monday: Rapallo Heavyweight Tee with Sestriere Sweatpants in the same dark tone.",
+          "Office day without a suit: Mantova Tee under the Como Quarter-Zip, with tailored trousers.",
+          "Weekend: Gubbio Crewneck over a tee, with Sestriere Sweatpants and a wool coat.",
+          "Travel: Cortona Relaxed Hoodie or Fiesole Zip Hoodie as the layer you keep on.",
+          "Add the {{p:ostuni-tote-oyster|Ostuni Tote in oyster}} or {{p:ostuni-tote-black|Ostuni Tote in black}}, in certified organic cotton twill, to carry the day."
+        ]
+      },
+      {
+        "h": "Looking after the capsule",
+        "p": [
+          "Fewer, better pieces last longer when they are cared for. Wash at 30 °C inside out with similar colours, avoid the tumble dryer and let each piece rest between wears. Our guide on {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|caring for knitwear and sweatshirts}} covers the details."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with complimentary tracked shipping within the EU and 14-day returns. Browse the {{c:collection/men/|men's collection}}, or read more about {{c:journal/quiet-luxury-essentials-for-men/|quiet luxury essentials for men}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "herrklader-i-neutrala-farger-fem-basplagg",
+    "lang": "sv",
+    "published": "2026-12-24",
+    "seoTitle": "Herrkläder i neutrala färger: fem basplagg i ekologisk bomull",
+    "title": "Herrkläder i neutrala färger: fem basplagg i ekologisk bomull",
+    "desc": "Bygg en tidlös herrgarderob med fem basplagg i neutrala färger och ekologisk bomull: tung T-shirt, crewneck, avslappnad hoodie, zip-lager och mjukisbyxor som passar ihop.",
+    "lede": "En garderob i neutrala färger handlar inte om att äga lite, utan om att välja få, välgjorda plagg som passar ihop. För herrar räcker fem basplagg i ekologisk bomull för att komma långt: allt går att kombinera, och inget känns daterat nästa säsong.",
+    "hero": {
+      "src": "assets/products/studio/rapallo-tee-navy-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Rapallo Heavyweight Tee i French navy"
+    },
+    "minutes": 5,
+    "products": [
+      "rapallo-tee-navy",
+      "rapallo-tee-black",
+      "mantova-tee-natural-raw",
+      "mantova-tee-navy",
+      "gubbio-crewneck-navy",
+      "gubbio-crewneck-desert-dust",
+      "cortona-hoodie-black",
+      "cortona-hoodie-navy",
+      "fiesole-zip-hoodie-taupe",
+      "fiesole-zip-hoodie-natural-raw",
+      "como-quarter-zip-desert-dust",
+      "sestriere-sweatpant-grey-melange",
+      "sestriere-sweatpant-navy",
+      "sestriere-sweatpant-black",
+      "ostuni-tote-oyster",
+      "ostuni-tote-black"
+    ],
+    "related": [
+      "old-money-klader-dam-och-herr",
+      "tidlosa-basplagg-ekologisk-bomull",
+      "ekologisk-bomull-och-tygvikt-guide",
+      "how-to-build-a-neutral-menswear-capsule-wardrobe"
+    ],
+    "sections": [
+      {
+        "h": "Börja med färgerna",
+        "p": [
+          "Det som gör en kapselgarderob enkel är att varje plagg passar med alla andra. Neutrala färger gör det möjligt. Natural raw, desert dust, taupe, ljusgrått, French navy och svart ligger nära varandra i ton, så en T-shirt, en crewneck och ett par mjukisbyxor som köpts vid olika tillfällen ser ändå ut att höra ihop.",
+          "Håll dig till tre eller fyra toner. Klär du dig mest i mörkt är French navy och svart med natural raw som ljus kontrast en trygg grund. Gillar du varmare nyanser ger desert dust och taupe mjukhet utan att se stylat ut."
+        ]
+      },
+      {
+        "h": "Ett: T-shirten",
+        "p": [
+          "Allt börjar här, antingen buren för sig eller under alla lager ovanför. En bra bas-T-shirt har en halsringning som behåller formen och ett tyg med tillräcklig tyngd för att falla rakt.",
+          "{{p:rapallo-tee-navy|Rapallo Heavyweight Tee i French navy}} och {{p:rapallo-tee-black|Rapallo Heavyweight Tee i svart}} är gjorda i 240 g/m² ekologisk bomullsjersey med kraftig ribbad halsringning och avslappnad unisex-passform. Vill du ha en lättare vardags-T-shirt är {{p:mantova-tee-natural-raw|Mantova Tee i natural raw}} och {{p:mantova-tee-navy|Mantova Tee i French navy}} gjorda i mjuktvättad ekologisk bomull på 180 g/m² med nätt ribbad rundhals."
+        ]
+      },
+      {
+        "h": "Två: crewnecken",
+        "p": [
+          "Crewnecken är plagget man tar fram oftast: över en T-shirt hemma, under kappan ute och prydlig nog för middag. Leta efter en ren halsringning, isydda eller lätt nedhasade axlar och ribb som håller nederkanten.",
+          "{{p:gubbio-crewneck-navy|Gubbio Crewneck i French navy}} och {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck i desert dust}} är gjorda i 280 g/m² borstad ekologisk bomullsfleece med klassiska isydda ärmar, en vikt som fungerar inomhus året runt och lätt går under ytterkläder."
+        ]
+      },
+      {
+        "h": "Tre: den avslappnade hoodien",
+        "p": [
+          "En hoodie hör hemma i en tidlös garderob när den ser genomtänkt ut snarare än sportig: dubbelfodrad huva, ton i ton-snören och ett tyg som är tungt nog att hålla linjen.",
+          "{{p:cortona-hoodie-black|Cortona Relaxed Hoodie i svart}} och {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie i French navy}} är gjorda i 350 g/m² borstad ekologisk bomullsfleece med nedhasade axlar och bred ribb i ärmslut och nederkant. Med kostymbyxor och läderskor blir den avslappnad, inte slarvig."
+        ]
+      },
+      {
+        "h": "Fyra: ziplagret",
+        "p": [
+          "Ett lager med dragkedja ger krage och struktur utan kavaj. Det är plagget som gör samma T-shirt och mjukisbyxor till något du kan bära till lunch.",
+          "{{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie i taupe}} och {{p:fiesole-zip-hoodie-natural-raw|Fiesole Zip Hoodie i natural raw}} är gjorda i 350 g/m² borstad ekologisk bomullsfleece med hellång metalldragkedja och dubbelfodrad huva, så den fungerar som ett lätt ytterplagg. Föredrar du en renare halsringning har {{p:como-quarter-zip-desert-dust|Como Quarter-Zip i desert dust}} en ståkrage i 280 g/m² borstad ekologisk bomull."
+        ]
+      },
+      {
+        "h": "Fem: mjukisbyxorna",
+        "p": [
+          "Det femte plagget är det som gör garderoben bekväm. Mjukisbyxor ser eleganta ut när tyget är tätt, benet rakt och midjan ligger plant.",
+          "{{p:sestriere-sweatpant-grey-melange|Sestriere Sweatpant i grey melange}}, {{p:sestriere-sweatpant-navy|Sestriere Sweatpant i navy}} och {{p:sestriere-sweatpant-black|Sestriere Sweatpant i svart}} är gjorda i tätt stickad fleece på 288 g/m² med ribbad midja, platta snören och muddar vid bensluten, och har en liten ETTORE-logotyp högt på vänster ben."
+        ]
+      },
+      {
+        "h": "Så kombinerar du de fem plaggen",
+        "list": [
+          "Vardag: Rapallo Heavyweight Tee med Sestriere Sweatpant i samma mörka ton.",
+          "Kontorsdag utan kostym: Mantova Tee under Como Quarter-Zip, med kostymbyxor.",
+          "Helg: Gubbio Crewneck över en T-shirt, med Sestriere Sweatpant och en ullkappa.",
+          "Resa: Cortona Relaxed Hoodie eller Fiesole Zip Hoodie som lagret du behåller på.",
+          "Lägg till {{p:ostuni-tote-oyster|Ostuni Tote i oyster}} eller {{p:ostuni-tote-black|Ostuni Tote i svart}}, i certifierad ekologisk bomullstwill, för att bära med dig dagen."
+        ]
+      },
+      {
+        "h": "Skötsel som får plaggen att hålla",
+        "p": [
+          "Färre, bättre plagg håller längre när de vårdas rätt. Tvätta i 30 °C ut och in med liknande färger, undvik torktumlare och låt varje plagg vila mellan användningarna. Läs mer i vår guide om {{c:journal/ekologisk-bomull-och-tygvikt-guide/|ekologisk bomull och tygvikt}}."
+        ]
+      },
+      {
+        "h": "Utforska herrkollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se hela {{c:collection/men/|herrkollektionen}} eller läs vidare om {{c:journal/old-money-klader-dam-och-herr/|old money-kläder för dam och herr}}."
+        ]
+      }
+    ]
   }
 ];

@@ -21,7 +21,7 @@ const unsubUrl = (env, t) => (env.PUBLIC_BASE || "https://list.ettorehouse.com")
 
 // ---------- the three welcome emails ----------
 // Black on white, the ETTORE wordmark as text, no generated imagery. Email 1 opens with Julia's travertine campaign poster
-// and carries the welcome code; emails 2 and 3 use one real photo from the site each. The EE mark is always called "the ETTORE logo".
+// and carries the welcome code; Email 3 opens with Julia's Signature Collection campaign poster; Email 2 uses one real photo from the site. The EE mark is always called "the ETTORE logo".
 export const WELCOME_CODE = "WELCOME10";
 export const EMAILS = {
   1: {
@@ -50,7 +50,7 @@ export const EMAILS = {
   3: {
     subject: "Where to begin",
     preview: "Four pieces to start from, and how an order arrives.",
-    hero: { src: "/assets/catalog/seated.jpg", alt: "ETTORE, worn" },
+    hero: { src: "/assets/editorial/campaign-signature.jpg", alt: "ETTORE, The Signature Collection", fullMasthead: true },
     blocks: [
       { t: "p", s: "If you would like a place to begin, we would start here." },
       { t: "paras", items: [
