@@ -1329,5 +1329,234 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "how-to-layer-a-boxy-tee-long-sleeve-and-hoodie",
+    "published": "2026-12-24",
+    "seoTitle": "How to layer a boxy tee, long sleeve and hoodie in neutrals",
+    "title": "How to Layer a Boxy Tee, Long Sleeve and Hoodie: A Three-Layer Neutral Uniform",
+    "desc": "A practical guide to layering a boxy tee, a relaxed long sleeve tee and an organic cotton hoodie in ivory, espresso, black and French navy, finished with sweatpants or a polo.",
+    "lede": "Three layers, chosen well, do more for a winter wardrobe than a rail of single pieces. A boxy tee at the base, a relaxed long sleeve over it and a clean hoodie on top give you warmth you can adjust through the day, in colours that already agree with one another.",
+    "hero": {
+      "src": "assets/products/studio/parma-long-sleeve-espresso-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Parma Long Sleeve Tee in espresso, front view on white"
+    },
+    "minutes": 5,
+    "products": [
+      "treviso-boxy-tee-ivory",
+      "treviso-boxy-tee-black",
+      "parma-long-sleeve-ivory",
+      "parma-long-sleeve-espresso",
+      "bergamo-hoodie-black",
+      "bergamo-hoodie-navy",
+      "pleat-trouser",
+      "tropea-sweatpant-espresso",
+      "sculpt-shoulder"
+    ],
+    "related": [
+      "how-to-wear-neutral-colours",
+      "how-to-build-a-neutral-menswear-capsule-wardrobe",
+      "how-to-choose-a-heavyweight-cotton-t-shirt",
+      "how-to-choose-a-heavyweight-hoodie"
+    ],
+    "sections": [
+      {
+        "h": "Why three layers work",
+        "p": [
+          "Layering is less about adding bulk and more about controlling weight. Each layer should be a little heavier, or at least a little roomier, than the one beneath it, so the outfit keeps a clean line from the collar down.",
+          "A tee, a long sleeve and a hoodie follow that order naturally. The tee sits close at the neck, the long sleeve adds warmth along the arms, and the hoodie finishes the silhouette with a hood and a little more structure. Worn together they suit a cold morning; as the day warms, the hoodie comes off and the look still holds."
+        ]
+      },
+      {
+        "h": "Layer one: the boxy tee",
+        "fig": {
+          "src": "assets/products/studio/treviso-boxy-tee-ivory-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Treviso Boxy Tee in ivory, front view on white"
+        },
+        "p": [
+          "The base layer should have a collar that keeps its shape, because it is the part that shows at the neckline of everything above it. A boxy cut gives a little room through the body, which keeps the layers above from pulling.",
+          "The {{p:treviso-boxy-tee-ivory|Treviso Boxy Tee in ivory}} and {{p:treviso-boxy-tee-black|Treviso Boxy Tee in black}} are women's boxy tees in 207 g/m² garment-dyed cotton, with a relaxed, slightly cropped body, dropped shoulders and a ribbed crew neck. In ivory, the collar reads as a soft light line under darker layers; in black, it disappears neatly beneath a black hoodie."
+        ]
+      },
+      {
+        "h": "Layer two: the relaxed long sleeve",
+        "p": [
+          "The middle layer is the one you will wear most often on its own, so it should look finished without anything over it. A relaxed fit leaves space for the tee underneath without looking loose.",
+          "The {{p:parma-long-sleeve-ivory|Parma Long Sleeve Tee in ivory}} and {{p:parma-long-sleeve-espresso|Parma Long Sleeve Tee in espresso}} use the same 207 g/m² garment-dyed cotton as the Treviso, in a classic, relaxed fit with ribbed cuffs and a ribbed crew neck. Espresso is the warm anchor of the palette: it sits easily with ivory, black and French navy."
+        ]
+      },
+      {
+        "h": "Layer three: the hoodie",
+        "fig": {
+          "src": "assets/products/studio/bergamo-hoodie-navy-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Bergamo Hoodie in French navy, front view on white"
+        },
+        "p": [
+          "The top layer sets the tone of the outfit. A hoodie with side pockets rather than a front pouch keeps the front flat and uncluttered, which matters when there are already two layers beneath it.",
+          "The {{p:bergamo-hoodie-black|Bergamo Hoodie in black}} and {{p:bergamo-hoodie-navy|Bergamo Hoodie in French navy}} are made from 280 g/m² brushed fleece of organic cotton and recycled polyester, with a regular unisex fit, set-in sleeves, a double-layered hood with flat drawcords and slanted side seam pockets. The weight is enough for winter under a coat, and light enough to wear indoors."
+        ]
+      },
+      {
+        "h": "Choosing the colours",
+        "p": [
+          "Keep the three layers within a narrow range. Tonal dressing, where each layer is close in colour to the next, looks the most considered. Contrast works too, as long as it is deliberate: one light layer against two dark ones, never three competing shades.",
+          "Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} covers the wider palette."
+        ],
+        "list": [
+          "Light and warm: Treviso Boxy Tee in ivory under Parma Long Sleeve Tee in ivory, with Bergamo Hoodie in French navy on top.",
+          "Deep and tonal: Treviso Boxy Tee in black under Parma Long Sleeve Tee in espresso, with Bergamo Hoodie in black.",
+          "Soft contrast: Treviso Boxy Tee in ivory under Parma Long Sleeve Tee in espresso, with Bergamo Hoodie in French navy.",
+          "Two layers for milder days: Parma Long Sleeve Tee in ivory with Bergamo Hoodie in black, the ivory collar showing at the neck."
+        ]
+      },
+      {
+        "h": "Finishing the look below",
+        "p": [
+          "The lower half should be as quiet as the layers above. Sweatpants in the same family of colours keep the outfit relaxed and coherent.",
+          "The {{p:pleat-trouser|Capri Sweatpant in ivory}}, in brushed organic cotton at 350 g/m², pairs naturally with the ivory tee and long sleeve. For the darker combinations, the {{p:tropea-sweatpant-espresso|Tropea Sweatpant in espresso}} continues the warm brown tone of the Parma Long Sleeve Tee."
+        ]
+      },
+      {
+        "h": "A collar instead of a tee",
+        "p": [
+          "When the day calls for something sharper, swap the boxy tee for a polo and keep the long sleeve or hoodie as the outer layer. The {{p:sculpt-shoulder|Portofino Polo in ivory}}, in 240 g/m² organic cotton piqué with a ribbed collar, shows a neat collar above the neckline of a hoodie and works under a coat."
+        ]
+      },
+      {
+        "h": "Fit and proportion",
+        "list": [
+          "Let the collar of the base layer sit flat and visible; if it bunches, the layer above is too tight at the neck.",
+          "The Treviso Boxy Tee is slightly cropped, so it pairs best with high or mid-rise sweatpants.",
+          "Keep sleeves in order: the long sleeve cuff should extend to or just past the hoodie cuff, never disappear inside it.",
+          "Take your usual size in all three pieces; the Treviso can be sized down for a closer fit."
+        ]
+      },
+      {
+        "h": "Care for layered cotton",
+        "p": [
+          "Wash each piece at 30 °C inside out with similar colours, and dry flat or on a hanger away from direct heat. Garment-dyed cotton keeps its depth of colour longer when it is washed less often and aired between wears. More detail is in our guide to {{c:journal/how-to-care-for-knitwear-and-sweatshirts/|caring for knitwear and sweatshirts}}."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with complimentary tracked shipping within the EU and 14-day returns. Browse the {{c:collection/|full collection}}, or read how to build {{c:journal/how-to-build-a-neutral-menswear-capsule-wardrobe/|a neutral menswear capsule wardrobe}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie",
+    "lang": "sv",
+    "published": "2026-12-24",
+    "seoTitle": "Lager på lager: T-shirt, långärmad och hoodie",
+    "title": "Lager på lager i neutrala färger: T-shirt, långärmad och hoodie",
+    "desc": "En guide till att klä sig lager på lager med en boxig T-shirt, en långärmad T-shirt och en hoodie i ekologiska och neutrala toner, med rätt passform och proportioner.",
+    "lede": "Att klä sig lager på lager handlar om balans: varje lager ska ligga lugnt över det under, och färgerna ska höra ihop. Med en boxig T-shirt innerst, en långärmad T-shirt i mitten och en hoodie ytterst får du värme som går att anpassa under dagen, utan att siluetten blir tung.",
+    "hero": {
+      "src": "assets/products/studio/treviso-boxy-tee-ivory-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Treviso Boxy Tee i ivory, framifrån mot vit bakgrund"
+    },
+    "minutes": 5,
+    "products": [
+      "treviso-boxy-tee-ivory",
+      "treviso-boxy-tee-black",
+      "parma-long-sleeve-ivory",
+      "parma-long-sleeve-espresso",
+      "bergamo-hoodie-black",
+      "bergamo-hoodie-navy",
+      "amalfi-crewneck-latte",
+      "milano-hoodie-latte"
+    ],
+    "related": [
+      "herrklader-i-neutrala-farger-fem-basplagg",
+      "ekologisk-bomull-och-tygvikt-guide",
+      "lyxig-hoodie-dam-och-herr",
+      "quiet-luxury-dam-tidlosa-basplagg-ekologisk-bomull"
+    ],
+    "sections": [
+      {
+        "h": "Börja med ordningen på lagren",
+        "p": [
+          "Den enklaste regeln är att gå från lätt till tyngre. Det innersta lagret ska vara tunt och ha en krage som håller formen, eftersom det är den som syns i halsen. Mellanlagret ger värme längs armarna, och det yttersta lagret avslutar siluetten.",
+          "När varje lager är något rymligare än det under slipper tyget strama, och plaggen faller rakt."
+        ]
+      },
+      {
+        "h": "Lager ett: den boxiga T-shirten",
+        "p": [
+          "{{p:treviso-boxy-tee-ivory|Treviso Boxy Tee i ivory}} och {{p:treviso-boxy-tee-black|Treviso Boxy Tee i svart}} är boxiga T-shirts för dam i garment-dyed bomull på 207 g/m², med en avslappnad, något kortare kropp, nedhasade axlar och ribbad rundhals. Ivory ger en mjuk, ljus linje i halsen under mörkare lager, medan svart försvinner diskret under en svart hoodie."
+        ]
+      },
+      {
+        "h": "Lager två: den långärmade T-shirten",
+        "fig": {
+          "src": "assets/products/studio/parma-long-sleeve-ivory-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Parma Long Sleeve Tee i ivory, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Mellanlagret bärs ofta för sig självt, så det ska se färdigt ut även utan något över. {{p:parma-long-sleeve-ivory|Parma Long Sleeve Tee i ivory}} och {{p:parma-long-sleeve-espresso|Parma Long Sleeve Tee i espresso}} är gjorda i samma garment-dyed bomull på 207 g/m², med klassisk, avslappnad passform, ribbade muddar och ribbad rundhals. Espresso är palettens varma ankare och fungerar lika bra med ivory som med svart och marinblått."
+        ]
+      },
+      {
+        "h": "Lager tre: hoodien",
+        "fig": {
+          "src": "assets/products/studio/bergamo-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Bergamo Hoodie i svart, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:bergamo-hoodie-black|Bergamo Hoodie i svart}} och {{p:bergamo-hoodie-navy|Bergamo Hoodie i marinblått}} är gjorda i borstad fleece på 280 g/m² av ekologisk bomull och återvunnen polyester, med normal unisexpassform, dubblerad huva med platta snören och snedställda sidfickor i sömmen i stället för magficka. Den släta framsidan håller helheten ren när det redan finns två lager under.",
+          "Vill du ha en tyngre känsla är {{p:milano-hoodie-latte|Milano Hoodie i latte}}, i borstad ekologisk bomull på 350 g/m² med dubblerad huva, ett varmare ytterlager i en ljus, mjuk ton."
+        ]
+      },
+      {
+        "h": "Crewnecken som lugnt mellanlager",
+        "p": [
+          "En crewneck kan ersätta den långärmade T-shirten när det är kallare. {{p:amalfi-crewneck-latte|Amalfi Crewneck i latte}}, i borstad ekologisk bomull på 350 g/m² med ribbad hals, muddar och nederkant, bärs över en T-shirt och under en kappa, och latte ligger nära ivory i ton."
+        ]
+      },
+      {
+        "h": "Färger som hör ihop",
+        "list": [
+          "Ljust och varmt: Treviso Boxy Tee i ivory under Parma Long Sleeve Tee i ivory, med Bergamo Hoodie i marinblått överst.",
+          "Mörkt och ton i ton: Treviso Boxy Tee i svart under Parma Long Sleeve Tee i espresso, med Bergamo Hoodie i svart.",
+          "Mjuk kontrast: Treviso Boxy Tee i ivory under Parma Long Sleeve Tee i espresso, med Bergamo Hoodie i marinblått.",
+          "Ljusa neutrala toner: Amalfi Crewneck i latte över Treviso Boxy Tee i ivory, med Milano Hoodie i latte när det blir kallt."
+        ]
+      },
+      {
+        "h": "Passform och proportioner",
+        "list": [
+          "Låt kragen på det innersta lagret ligga plant och synas; om den veckar sig är lagret ovanför för trångt i halsen.",
+          "Treviso Boxy Tee är något kortare och passar därför bäst med byxor i hög eller mellanhög midja.",
+          "Håll ordning på ärmarna: mudden på den långärmade T-shirten ska nå fram till eller strax förbi hoodiens mudd.",
+          "Välj din vanliga storlek i alla tre plaggen; Treviso kan tas en storlek mindre för en närmare passform."
+        ]
+      },
+      {
+        "h": "Skötsel",
+        "p": [
+          "Tvätta plaggen i 30 °C ut och in med liknande färger och låt dem torka plant eller på galge. Garment-dyed bomull behåller sin djupa färg längre om den tvättas mer sällan och vädras mellan användningarna. Läs mer i vår guide om {{c:journal/ekologisk-bomull-och-tygvikt-guide/|ekologisk bomull och tygvikt}}."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se hela {{c:collection/|kollektionen}} eller läs om {{c:journal/herrklader-i-neutrala-farger-fem-basplagg/|herrkläder i neutrala färger}}."
+        ]
+      }
+    ]
   }
 ];

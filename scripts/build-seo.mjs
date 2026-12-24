@@ -35,6 +35,9 @@ const OG_DEFAULT = { url: abs("assets/brand/og.jpg"), w: 1200, h: 630, alt: "ETT
 const fit = (...c) => { const t = c.map((x) => x.replace(/\s+/g, " ").trim()); return t.find((x) => x.length <= 158) || clip(t[t.length - 1]); };
 const TYPES = [[/bergamo/i, "Organic Cotton Side-Pocket Hoodie"], [/treviso/i, "Garment-Dyed Boxy Tee"], [/parma/i, "Garment-Dyed Long Sleeve Tee"], [/mantova/i, "Organic Cotton Tee"], [/volterra/i, "Organic Cotton Hoodie"], [/ribbed tee/i, "Organic Ribbed-Neck Tee"], [/chiavari/i, "Organic V-Neck Tee"], [/cortona/i, "Organic Cotton Hoodie"], [/gubbio/i, "Organic Cotton Crewneck"], [/pienza/i, "Organic Cotton Tee"], [/fiesole/i, "Organic Cotton Zip Hoodie"], [/rapallo/i, "Organic Cotton Tee"], [/lerici/i, "Heavyweight Cotton Tee"], [/camogli/i, "Organic Rib Baby Tee"], [/procida/i, "Organic Cotton Crewneck"], [/sirmione/i, "Garment-Dyed Zip Hoodie"], [/tropea/i, "Garment-Dyed Sweatpants"], [/sestriere/i, "Fleece Sweatpants"], [/taormina/i, "Heavyweight Cotton Tee"], [/varenna/i, "Organic Long Sleeve"], [/cervinia/i, "Pigment-Dyed Hoodie"], [/ischia/i, "Cotton Bucket Hat"], [/stresa/i, "Organic Cotton Cap"], [/corduroy cap/i, "Cotton Corduroy Cap"], [/shorts/i, "Fleece Sweat Shorts"], [/polo/i, "Organic Cotton Polo"], [/quarter-zip/i, "Quarter-Zip Pullover"], [/sweatpant/i, "Organic Cotton Sweatpants"], [/beanie/i, "Rib-Knit Beanie"], [/tee/i, "Organic Cotton T-Shirt"], [/zip jacket/i, "Zip Jacket"], [/crewneck/i, "Crewneck Sweatshirt"], [/hoodie/i, "Organic Cotton Hoodie"], [/tote/i, "Organic Cotton Tote Bag"]];
 const typeFor = (p) => (TYPES.find(([re]) => re.test(p.name)) || [, ""])[1];
+// Keep product <title> tags at 68 characters or fewer (search results truncate longer titles).
+const TITLE_TYPE_SHORT = { "Organic Cotton Side-Pocket Hoodie": "Organic Cotton Hoodie", "Garment-Dyed Long Sleeve Tee": "Relaxed Long Sleeve Tee" };
+const titleFor = (p) => { const base = p.name + ", " + p.colour; const t = typeFor(p); const full = base + (t ? " · " + t : "") + " · ETTORE"; if (full.length <= 68 || !t) return full; return base + " · " + (TITLE_TYPE_SHORT[t] || t) + " · ETTORE"; };
 const EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"];
 const crumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) });
 const SHIP = "Finished to order, free shipping within the EU.";
@@ -153,7 +156,7 @@ for (const p of products) {
     } } : {}),
   }, crumbLd([["ETTORE", SITE], crumbFirst.length ? [crumbFirst[0], abs(crumbFirst[1])] : null, [p.name + ", " + p.colour, url]].filter(Boolean))];
   add({
-    path: "product/" + p.slug + "/", title: p.name + ", " + p.colour + (typeFor(p) ? " · " + typeFor(p) : "") + " · ETTORE",
+    path: "product/" + p.slug + "/", title: titleFor(p),
     desc: (() => {
       const base = fit(summary + (p.price ? " " + kr(p.price) + ". " : " ") + SHIP, summary + (p.price ? " " + kr(p.price) + ". " : " ") + "Free shipping in the EU.", summary + (p.price ? " " + kr(p.price) + "." : ""), summary);
       if (p.colour && !base.toLowerCase().includes(p.colour.toLowerCase())) return clip(p.name + " in " + p.colour + ". " + summary);

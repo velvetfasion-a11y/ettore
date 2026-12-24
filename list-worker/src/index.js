@@ -38,13 +38,15 @@ export const EMAILS = {
   },
   2: {
     subject: "The fabric, and the mark",
-    preview: "Brushed organic cotton, and one small logo.",
-    hero: { src: "/assets/products/positano-tee-latte-detail.jpg", alt: "Detail of the ETTORE collar" },
+    preview: "Brushed organic cotton, and the ETTORE logo placed with restraint.",
+    hero: { src: "/assets/products/amalfi-crewneck-natural-raw-detail.jpg", alt: "The collar and small ETTORE logo of the Amalfi Crewneck in natural raw, on white" },
     blocks: [
       { t: "p", s: "Two details, and little else." },
-      { t: "p", s: "The fabric. The Amalfi Crewneck and the Milano Hoodie are cut from brushed organic cotton at 350 g/m², with a ribbed neckline, cuffs and hem and a relaxed, medium fit. The Positano Tee is a loose-knit single jersey in organic cotton at 215 g/m², panel-washed for a soft, stable finish." },
-      { t: "p", s: "The mark. The ETTORE logo appears once on a piece, small and placed with restraint. Each product page shows exactly where it sits, and the label is printed inside the neck." },
+      { t: "p", s: "The fabric. The Amalfi Crewneck and the Milano Hoodie are cut from brushed organic cotton at 350 g/m², with a ribbed neckline, cuffs and hem and a relaxed, medium fit. The Positano Tee is a loose-knit single jersey in organic cotton at 215 g/m², panel-washed for a soft, stable finish. Cloth of this weight keeps its line, wear after wear." },
+      { t: "p", s: "The mark. The ETTORE logo appears once on a piece, small, printed and placed with restraint. Each product page shows exactly where it sits, and the label is printed inside the neck." },
       { t: "p", s: "Care is simple. Wash similar colours together, inside out, and follow the care label inside the garment." },
+      { t: "link", s: "See the Amalfi Crewneck", href: SITE + "/product/amalfi-crewneck-natural-raw/" },
+      { t: "link", s: "How to care for knitwear and sweatshirts", href: SITE + "/journal/how-to-care-for-knitwear-and-sweatshirts/" },
     ],
   },
   3: {

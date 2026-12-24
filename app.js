@@ -489,6 +489,15 @@
     { id: "hoodies", label: "Hoodies" },
     { id: "zips", label: "Zip & Layers" },
   ];
+  // Colour families so "Complete the look" pairs French navy with navy, washed black with black, espresso with brown tones, and so on.
+  const colourFamily = (c) => {
+    const s = String(c || "").toLowerCase();
+    if (/navy/.test(s)) return "navy";
+    if (/black|charcoal/.test(s)) return "dark";
+    if (/espresso|cocoa|brown|walnut|taupe/.test(s)) return "brown";
+    if (/grey|heather/.test(s)) return "grey";
+    return "light";
+  };
   const slugHash = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
 
   // Men and Women lead with knitwear and layers, then tees, trousers, and accessories last; sold-out pieces always trail in-stock pieces.
@@ -658,7 +667,7 @@
     const complete = [];
     want.forEach((c) => {
       const cands = pool.filter((x) => x.category === c && !complete.some((o) => o.name === x.name));
-      const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => /Ivory|Natural|Oyster/.test(x.colour)) || cands[0];
+      const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => colourFamily(x.colour) === colourFamily(p.colour)) || cands.find((x) => /Ivory|Natural|Oyster/.test(x.colour)) || cands[0];
       if (pick) complete.push(pick);
     });
     // You may also like: in-stock related pieces first (same silhouette, then category & audience), deterministically varied per piece so newer silhouettes surface too.
