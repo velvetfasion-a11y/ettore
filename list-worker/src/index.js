@@ -20,14 +20,14 @@ const token = () => [...crypto.getRandomValues(new Uint8Array(24))].map((b) => b
 const unsubUrl = (env, t) => (env.PUBLIC_BASE || "https://list.ettorehouse.com") + "/unsubscribe?t=" + t;
 
 // ---------- the three welcome emails ----------
-// Black on white, the ETTORE wordmark as text, no generated imagery. Email 1 carries the welcome code; emails 2 and 3 use one
-// real photo from the site each. The EE mark is always called "the ETTORE logo".
+// Black on white, the ETTORE wordmark as text, no generated imagery. Email 1 opens with Julia's travertine campaign poster
+// and carries the welcome code; emails 2 and 3 use one real photo from the site each. The EE mark is always called "the ETTORE logo".
 export const WELCOME_CODE = "WELCOME10";
 export const EMAILS = {
   1: {
     subject: "Welcome to ETTORE",
     preview: "Your welcome code for 10% off your first order is inside.",
-    hero: null,
+    hero: { src: "/assets/editorial/campaign-travertine.jpg", alt: "ETTORE — quiet luxury essentials in stone and warm neutrals", fullMasthead: true },
     blocks: [
       { t: "p", s: "Welcome." },
       { t: "p", s: "ETTORE is a small house for quiet, considered essentials, in a palette of warm neutrals taken from stone, milk coffee and dry earth. Each piece is named for a place we return to, and each is finished to order." },
@@ -81,13 +81,13 @@ export function buildEmail(env, n, t) {
     if (b.t === "link") return '<p style="margin:4px 0 24px;' + SERIF + '"><a href="' + b.href + '" style="color:' + INK + ';text-decoration:underline;text-underline-offset:4px;">' + esc(b.s) + "</a></p>";
     return '<p style="margin:0 0 20px;' + SERIF + '">' + esc(b.s) + "</p>";
   };
-  const hero = e.hero ? '<tr><td><img src="' + SITE + e.hero.src + '" width="600" alt="' + esc(e.hero.alt) + '" style="display:block;border:0;width:100%;height:auto;"></td></tr>' : "";
+  const hero = e.hero ? '<tr><td' + (e.hero.fullMasthead ? ' style="padding:24px 0 0;"' : '') + '><a href="' + SITE + '/" style="text-decoration:none;color:' + INK + ';"><img src="' + SITE + e.hero.src + '" width="600" alt="' + esc(e.hero.alt) + '" style="display:block;border:0;width:100%;height:auto;font-family:Georgia,\'Times New Roman\',serif;font-size:20px;letter-spacing:.36em;color:' + INK + ';text-align:center;"></a></td></tr>' : "";
   const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>' + esc(e.subject) + '</title></head>' +
     '<body style="margin:0;padding:0;background:#ffffff;">' +
     '<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#ffffff;">' + esc(e.preview) + "&#847;&zwnj;&nbsp;".repeat(30) + "</div>" +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;"><tr><td align="center" style="padding:0 16px;">' +
     '<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;">' +
-    '<tr><td align="center" style="padding:48px 0 40px;"><a href="' + SITE + '/" style="font-family:Georgia,\'Times New Roman\',serif;font-size:22px;letter-spacing:.46em;padding-left:.46em;color:' + INK + ';text-decoration:none;">ETTORE</a></td></tr>' + hero +
+    (e.hero && e.hero.fullMasthead ? "" : '<tr><td align="center" style="padding:48px 0 40px;"><a href="' + SITE + '/" style="font-family:Georgia,\'Times New Roman\',serif;font-size:22px;letter-spacing:.46em;padding-left:.46em;color:' + INK + ';text-decoration:none;">ETTORE</a></td></tr>') + hero +
     '<tr><td style="padding:40px 8px 8px;">' + e.blocks.map(html_).join("") +
     '<p style="margin:12px 0 8px;' + SERIF + '">With care,<br>ETTORE</p></td></tr>' +
     '<tr><td style="padding:40px 8px 48px;border-top:1px solid ' + RULE + ';"><p style="margin:24px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.7;color:' + MUTED + ';">You are receiving this because you joined the ETTORE list. <a href="' + u + '" style="color:' + MUTED + ';text-decoration:underline;">Unsubscribe</a> at any time.<br>' + esc(SELLER) + "</p></td></tr>" +

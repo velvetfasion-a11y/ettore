@@ -971,5 +971,152 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "heavyweight-quarter-zip-collar-weight-fit",
+    "published": "2026-12-24",
+    "seoTitle": "The heavyweight quarter-zip: collar, fabric weight and fit",
+    "title": "The Heavyweight Quarter-Zip: Collar Structure, Fabric Weight and Fit",
+    "desc": "What separates a refined quarter-zip from sportswear: collar height and structure, brushed cotton fleece weight (237–280 g/m²), zip hardware and how to size it cleanly.",
+    "lede": "A quarter-zip sits in the narrow space between knitwear and a sweatshirt. When the collar holds its line and the fleece has real weight, it replaces a blazer over a white tee. Here is what to look for before you choose one.",
+    "hero": {
+      "src": "assets/products/studio/como-quarter-zip-desert-dust-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Como Quarter-Zip in desert dust"
+    },
+    "minutes": 5,
+    "products": [
+      "como-quarter-zip-desert-dust",
+      "asolo-quarter-zip-black",
+      "asolo-quarter-zip-grey-melange",
+      "curve-quarter-zip",
+      "verona-zip-jacket-desert-dust",
+      "fiesole-zip-hoodie-taupe",
+      "fiesole-zip-hoodie-natural-raw"
+    ],
+    "related": [
+      "how-to-style-ettore-quarter-zip",
+      "heavyweight-organic-zip-hoodies-weight-hardware-fit",
+      "quiet-luxury-essentials-for-men",
+      "how-to-care-for-knitwear-and-sweatshirts"
+    ],
+    "sections": [
+      {
+        "h": "Why the collar decides everything",
+        "p": [
+          "The first thing people notice on a quarter-zip is the collar. On a thin fleece, a half-open zip makes the neck fold forward and lose its shape within an hour. A well-cut mock neck or stand collar uses double-layered fabric or dense rib so the two halves frame the collarbone evenly when worn open, and sit cleanly upright when zipped.",
+          "Our {{p:como-quarter-zip-desert-dust|Como Quarter-Zip in desert dust}} is cut from 280 g/m² brushed organic cotton (85% organic cotton, 15% recycled polyester) with a neat mock-neck collar that stays composed over a T-shirt or fine shirt. For a deeper, warmer tone, the {{p:curve-quarter-zip|Bellagio Quarter-Zip in cocoa}} pairs the same 280 g/m² cotton-faced fleece with a ribbed collar, twill neck tape and a metal zip."
+        ]
+      },
+      {
+        "h": "Fabric weight: 237 g/m² vs 280 g/m² and when to wear each",
+        "p": [
+          "Weight in grams per square metre (g/m²) tells you how a quarter-zip drapes and how much warmth it carries across seasons:",
+          "Around 235–240 g/m² is the sweet spot for indoor wear, travel and layering under an overcoat without bulk. The {{p:asolo-quarter-zip-black|Asolo Quarter-Zip in black}} and {{p:asolo-quarter-zip-grey-melange|Asolo Quarter-Zip in grey melange}} use 237 g/m² cotton-faced fleece with a stand collar, tonal zip and a small tonal-contrast ETTORE logo at the left chest.",
+          "At 280 g/m², brushed organic cotton fleece holds its own silhouette as a standalone top layer from autumn through spring. Both the {{p:como-quarter-zip-desert-dust|Como Quarter-Zip}} and the {{p:curve-quarter-zip|Bellagio Quarter-Zip}} sit at 280 g/m² — substantial enough to smooth the line over the shoulders while staying comfortable indoors."
+        ]
+      },
+      {
+        "h": "Hardware, seams and quiet branding",
+        "list": [
+          "Zipper tone: a matching tonal zip (as on the Asolo Quarter-Zip) disappears into the garment for a minimal, monochrome line; a brushed metal zip (as on the Bellagio Quarter-Zip) adds quiet contrast against deep cocoa.",
+          "Cuffs and hem: dense 1×1 rib keeps the sleeves neatly seated at the wrist and stops the waist from flaring out.",
+          "Restrained mark: one small ETTORE logo at the left chest — crisp and discreet on every piece — with nothing on the back so the silhouette stays uninterrupted."
+        ]
+      },
+      {
+        "h": "When to step up to a full-zip layer",
+        "p": [
+          "If you want the same clean stand-collar architecture with the option to wear the piece completely open, look to the {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket in desert dust}} — cut in the same 280 g/m² brushed organic cotton with welt pockets and a full-length metal zip.",
+          "For colder weekends or a heavier outer layer, the {{p:fiesole-zip-hoodie-taupe|Fiesole Zip Hoodie in taupe}} and {{p:fiesole-zip-hoodie-natural-raw|natural raw}} step up to 350 g/m² organic brushed fleece with brushed metal hardware and a double-layered hood."
+        ]
+      },
+      {
+        "h": "Fit and care notes",
+        "p": [
+          "A quarter-zip looks sharpest in a medium or slightly relaxed fit where the shoulder seam meets the edge of the shoulder and the hem lands just below the waistband. Check the flat garment measurements in centimetres on each product page before ordering, and wash inside out at 30 °C with the zip closed so the teeth never catch the cotton face. Explore all zip layers in the {{c:collection/tops/|Tops & Knitwear collection}}, or read {{c:journal/how-to-style-ettore-quarter-zip/|five ways to style an ETTORE quarter-zip}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ekologisk-bomull-och-tygvikt-guide",
+    "lang": "sv",
+    "published": "2026-12-24",
+    "seoTitle": "Ekologisk bomull och tygvikt (g/m²): guide till plagg som håller",
+    "title": "Ekologisk bomull och tygvikt: så väljer du plagg som håller formen",
+    "desc": "Vad g/m² betyder på T-shirts, crewnecks och hoodies i ekologisk bomull: jämför 155, 180, 240, 280 och 350 g/m² för att välja rätt fall, säsong och livslängd.",
+    "lede": "Två bomullsplagg kan se likadana ut på galgen men kännas helt olika efter fem tvättar. Skillnaden sitter i fiberkvaliteten och tygets vikt i gram per kvadratmeter (g/m²). Här är guiden som gör det enkelt att välja rätt.",
+    "hero": {
+      "src": "assets/products/studio/gubbio-crewneck-desert-dust-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Gubbio Crewneck i desert dust"
+    },
+    "minutes": 5,
+    "products": [
+      "rapallo-tee-black",
+      "mantova-tee-natural-raw",
+      "pienza-tee-natural-raw",
+      "chiavari-tee-navy",
+      "gubbio-crewneck-desert-dust",
+      "orvieto-crewneck-navy",
+      "cortona-hoodie-navy",
+      "volterra-hoodie-desert-dust",
+      "alba-hoodie-black",
+      "matera-hoodie-off-white"
+    ],
+    "related": [
+      "quiet-luxury-dam-tidlosa-basplagg-ekologisk-bomull",
+      "old-money-klader-dam-och-herr",
+      "lyxig-hoodie-dam-och-herr",
+      "how-to-care-for-knitwear-and-sweatshirts"
+    ],
+    "sections": [
+      {
+        "h": "Vad betyder egentligen g/m²?",
+        "p": [
+          "Tygvikt mäts i gram per kvadratmeter (g/m² eller GSM). Ju högre siffra, desto tätare stickat eller borstat är tyget. Högre vikt är inte automatiskt bättre i varje läge — en tunn 155 g/m² jersey faller mjukt under kavaj och kofta, medan en 350 g/m² hoodie bär upp sin egen siluett som ytterlager.",
+          "När bomullen dessutom är ekologisk och kammad (ring-spun combed) tas de kortaste fibrerna bort innan garnet spinns. Resultatet blir en jämnare yta som noppar mindre och behåller både färg och struktur längre."
+        ]
+      },
+      {
+        "h": "T-shirts: 155, 180 eller 240 g/m²",
+        "list": [
+          "155 g/m² — lätt och följsam för lager på lager. Våra damtoppar {{p:pienza-tee-natural-raw|Pienza Scoop Neck Tee i natural raw}} och {{p:chiavari-tee-navy|Chiavari V-Neck Tee i French navy}} är stickade i 100% kammad ekologisk bomull på 155 g/m², perfekta närmast kroppen eller under en öppen stickad tröja.",
+          "180 g/m² — balanserad vardagsvikt året runt. {{p:mantova-tee-natural-raw|Mantova Tee i natural raw}} (180 g/m², förkrympt och mjuktvättad) ger en ren, rak linje utan att kännas vare sig tunn eller stel.",
+          "240 g/m² — tung jersey med krispig, torr handkänsla. {{p:rapallo-tee-black|Rapallo Heavyweight Tee i svart}} i 240 g/m² ekologisk bomull har rejäl 1×1-ribb i halsringningen och faller arkitektoniskt på egen hand."
+        ]
+      },
+      {
+        "h": "Crewnecks: 280 g/m² mot 350 g/m²",
+        "p": [
+          "För en klassisk crewneck som fungerar inomhus hela året och glider lätt under kappa är 280 g/m² borstad ekologisk fleece ett tryggt val. {{p:gubbio-crewneck-desert-dust|Gubbio Crewneck i desert dust}} (85% ekologisk bomull, 15% återvunnen polyester) ger mjuk insida och nätt passform vid axel och midja.",
+          "Vill du istället ha ett tyngre, mer skulpturalt fall väljer du 350 g/m² French terry. {{p:orvieto-crewneck-navy|Orvieto Crewneck i French navy}} är stickad i 100% ekologisk bomull på 350 g/m² med nedhasade axlar och djup ribb i ärmslut och nederkant."
+        ]
+      },
+      {
+        "h": "Hoodies: 280, 300 eller 350 g/m²",
+        "p": [
+          "En bra hoodie känns direkt i huvan och muddarna. Vid 280 g/m² får du en smidig allround-hoodie som {{p:volterra-hoodie-desert-dust|Volterra Hoodie i desert dust}} med dubbelfodrad huva. Vid 300 g/m² ger {{p:alba-hoodie-black|Alba Hoodie i svart}} en något mer strukturerad, kvinnlig mid-length-siluett.",
+          "För maximal tyngd och värme ligger 350 g/m² i topp: både {{p:cortona-hoodie-navy|Cortona Relaxed Hoodie i French navy}} (100% ekologisk bomull, avslappnad passform) och {{p:matera-hoodie-off-white|Matera Hoodie i off white}} (350 g/m² förkrympt borstad fleece med metallavslut på snörena) håller formen år efter år. Samtliga plagg bär en liten, diskret tryckt ETTORE-logotyp på vänster bröst och är helt rena på ryggen."
+        ]
+      },
+      {
+        "h": "Så får du ekologisk bomull att hålla formen",
+        "list": [
+          "Tvätta i 30 °C ut och in med liknande färger så skonas både ytan och den tryckta logotypen.",
+          "Undvik torktumlare — plantorka eller hängtorka på bred galge så slipper muddar och axelsömmar dra sig.",
+          "Låt plagget vila ett dygn mellan användningarna; naturfibrer rätar ut sig av sig själva i frisk luft."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg hos ETTORE färdigställs på beställning inom EU och levereras med fri spårbar frakt samt 14 dagars ångerrätt. Utforska hela {{c:collection/|kollektionen}}, eller gå direkt till {{c:collection/men/|herr}} och {{c:collection/women/|dam}}."
+        ]
+      }
+    ]
   }
 ];
