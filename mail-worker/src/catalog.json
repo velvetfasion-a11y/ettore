@@ -662,5 +662,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/salo-ribbed-tee-black-front-sm.jpg",
   "url": "https://ettorehouse.com/product/salo-ribbed-tee-black/",
   "fabric": "100% organic combed ring-spun cotton single jersey, 180 g/m²"
+ },
+ "bergamo-hoodie-black": {
+  "name": "Bergamo Hoodie",
+  "colour": "Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/bergamo-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/bergamo-hoodie-black/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "bergamo-hoodie-navy": {
+  "name": "Bergamo Hoodie",
+  "colour": "French Navy",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/bergamo-hoodie-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/bergamo-hoodie-navy/",
+  "fabric": "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²"
+ },
+ "treviso-boxy-tee-ivory": {
+  "name": "Treviso Boxy Tee",
+  "colour": "Ivory",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/treviso-boxy-tee-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/treviso-boxy-tee-ivory/",
+  "fabric": "100% ring-spun cotton, garment-dyed, 207 g/m²"
+ },
+ "treviso-boxy-tee-black": {
+  "name": "Treviso Boxy Tee",
+  "colour": "Black",
+  "price": 1190,
+  "image": "https://ettorehouse.com/assets/products/studio/treviso-boxy-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/treviso-boxy-tee-black/",
+  "fabric": "100% ring-spun cotton, garment-dyed, 207 g/m²"
+ },
+ "parma-long-sleeve-ivory": {
+  "name": "Parma Long Sleeve Tee",
+  "colour": "Ivory",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/parma-long-sleeve-ivory-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/parma-long-sleeve-ivory/",
+  "fabric": "100% ring-spun cotton, garment-dyed, 207 g/m²"
+ },
+ "parma-long-sleeve-espresso": {
+  "name": "Parma Long Sleeve Tee",
+  "colour": "Espresso",
+  "price": 1590,
+  "image": "https://ettorehouse.com/assets/products/studio/parma-long-sleeve-espresso-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/parma-long-sleeve-espresso/",
+  "fabric": "100% ring-spun cotton, garment-dyed, 207 g/m²"
  }
 }

@@ -2613,6 +2613,270 @@
         }
       },
       "product_id": "6b2c34e930ad64d1cd0028a5"
+    },
+    "bergamo-hoodie-black": {
+      "name": "Bergamo Hoodie",
+      "colour": "Black",
+      "product_id": "6b2d4dca76c910e07b019f99",
+      "blueprint_id": 2694,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 148159,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "M": {
+          "variant_id": 148158,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "L": {
+          "variant_id": 148160,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "XL": {
+          "variant_id": 148161,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "2XL": {
+          "variant_id": 148162,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4735
+        }
+      }
+    },
+    "bergamo-hoodie-navy": {
+      "name": "Bergamo Hoodie",
+      "colour": "French Navy",
+      "product_id": "6b2d4dca76c910e07b019f99",
+      "blueprint_id": 2694,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 148164,
+          "variant_title": "S / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "M": {
+          "variant_id": 148163,
+          "variant_title": "M / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "L": {
+          "variant_id": 148165,
+          "variant_title": "L / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "XL": {
+          "variant_id": 148166,
+          "variant_title": "XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4508
+        },
+        "2XL": {
+          "variant_id": 148167,
+          "variant_title": "2XL / French Navy",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4735
+        }
+      }
+    },
+    "treviso-boxy-tee-ivory": {
+      "name": "Treviso Boxy Tee",
+      "colour": "Ivory",
+      "product_id": "6b2d4ffc168cb4c2df0836a6",
+      "blueprint_id": 1393,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 103836,
+          "variant_title": "S / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "M": {
+          "variant_id": 103837,
+          "variant_title": "M / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "L": {
+          "variant_id": 103838,
+          "variant_title": "L / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "XL": {
+          "variant_id": 103839,
+          "variant_title": "XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "2XL": {
+          "variant_id": 103840,
+          "variant_title": "2XL / Ivory",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2078
+        }
+      }
+    },
+    "treviso-boxy-tee-black": {
+      "name": "Treviso Boxy Tee",
+      "colour": "Black",
+      "product_id": "6b2d4ffc168cb4c2df0836a6",
+      "blueprint_id": 1393,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 115088,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "M": {
+          "variant_id": 115089,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "L": {
+          "variant_id": 115090,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "XL": {
+          "variant_id": 115091,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1873
+        },
+        "2XL": {
+          "variant_id": 115092,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2078
+        }
+      }
+    },
+    "parma-long-sleeve-ivory": {
+      "name": "Parma Long Sleeve Tee",
+      "colour": "Ivory",
+      "product_id": "6b2d4ee3075c93d28b1009ec",
+      "blueprint_id": 710,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 98827,
+          "variant_title": "Ivory / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "M": {
+          "variant_id": 98828,
+          "variant_title": "Ivory / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "L": {
+          "variant_id": 98829,
+          "variant_title": "Ivory / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "XL": {
+          "variant_id": 98830,
+          "variant_title": "Ivory / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "2XL": {
+          "variant_id": 98831,
+          "variant_title": "Ivory / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2471
+        }
+      }
+    },
+    "parma-long-sleeve-espresso": {
+      "name": "Parma Long Sleeve Tee",
+      "colour": "Espresso",
+      "product_id": "6b2d4ee3075c93d28b1009ec",
+      "blueprint_id": 710,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 115216,
+          "variant_title": "Espresso / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "M": {
+          "variant_id": 115217,
+          "variant_title": "Espresso / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "L": {
+          "variant_id": 115218,
+          "variant_title": "Espresso / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "XL": {
+          "variant_id": 115219,
+          "variant_title": "Espresso / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2232
+        },
+        "2XL": {
+          "variant_id": 115220,
+          "variant_title": "Espresso / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2471
+        }
+      }
     }
   }
 }

@@ -92,6 +92,12 @@ const CATALOG = {
   "volterra-hoodie-navy": { price: "price_1UpwZCPc80AOEZ95QSpI7LlQ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Volterra Hoodie 1990 kr
   "salo-ribbed-tee-navy": { price: "price_1UpwZFPc80AOEZ95cnYAlsug", sizes: ["M", "L", "XL", "2XL"] }, // Salò Ribbed Tee 1190 kr
   "salo-ribbed-tee-black": { price: "price_1UpwZHPc80AOEZ95SVuJiyeC", sizes: ["M", "L", "XL", "2XL"] }, // Salò Ribbed Tee 1190 kr
+  "bergamo-hoodie-black": { price: "price_1UqFWuPc80AOEZ95NznSjsyX", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bergamo Hoodie 2190 kr
+  "bergamo-hoodie-navy": { price: "price_1UqFWwPc80AOEZ958DVqqXY8", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bergamo Hoodie 2190 kr
+  "treviso-boxy-tee-ivory": { price: "price_1UqFWzPc80AOEZ95HqYE0QAq", sizes: ["S", "M", "L", "XL", "2XL"] }, // Treviso Boxy Tee 1190 kr
+  "treviso-boxy-tee-black": { price: "price_1UqFX2Pc80AOEZ95SMJHsVnd", sizes: ["S", "M", "L", "XL", "2XL"] }, // Treviso Boxy Tee 1190 kr
+  "parma-long-sleeve-ivory": { price: "price_1UqFX5Pc80AOEZ95BI1wGu9K", sizes: ["S", "M", "L", "XL", "2XL"] }, // Parma Long Sleeve Tee 1590 kr
+  "parma-long-sleeve-espresso": { price: "price_1UqFX8Pc80AOEZ95VvN0ZN69", sizes: ["S", "M", "L", "XL", "2XL"] }, // Parma Long Sleeve Tee 1590 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

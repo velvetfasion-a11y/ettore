@@ -4497,6 +4497,338 @@
         "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120530/ettore-salo-ribbed-tee.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "bergamo-hoodie-black",
+      "name": "Bergamo Hoodie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4dca76c910e07b019f99",
+      "base_garment": "Stanley/Stella Sounder organic side-pocket hoodie (SASU012)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex mid-weight hoodie in 280 g/m² organic cotton brushed fleece in black, with a double-layered hood, flat drawcords, slanted side seam pockets instead of a front pouch, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight unisex hoodie in black with slanted side seam pockets and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/bergamo-hoodie-black-front.jpg?v=1224e",
+        "assets/products/studio/bergamo-hoodie-black-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/bergamo-hoodie-black-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/bergamo-hoodie-black-back-sm.jpg?v=1224e",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²",
+        "Regular unisex fit with set-in sleeves",
+        "Double-layered hood with flat drawcords and stitched eyelets",
+        "Slanted side seam pockets, with no front pouch",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w28t9S72xZdeb6xr8Zq1m",
+      "chart": "sasu012",
+      "fit": "Regular unisex fit. Take your usual size.",
+      "image_alts": [
+        "Bergamo Hoodie in Black, front view on white",
+        "Bergamo Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Bergamo Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148160/111881/ettore-bergamo-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148160/111887/ettore-bergamo-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "bergamo-hoodie-navy",
+      "name": "Bergamo Hoodie",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4dca76c910e07b019f99",
+      "base_garment": "Stanley/Stella Sounder organic side-pocket hoodie (SASU012)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex mid-weight hoodie in 280 g/m² organic cotton brushed fleece in French navy, with a double-layered hood, flat drawcords, slanted side seam pockets instead of a front pouch, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "280 g/m² organic cotton mid-weight unisex hoodie in French navy with slanted side seam pockets and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/bergamo-hoodie-navy-front.jpg?v=1224e",
+        "assets/products/studio/bergamo-hoodie-navy-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/bergamo-hoodie-navy-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/bergamo-hoodie-navy-back-sm.jpg?v=1224e",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% organic ring-spun combed cotton, 20% recycled polyester brushed fleece, 280 g/m²",
+        "Regular unisex fit with set-in sleeves",
+        "Double-layered hood with flat drawcords and stitched eyelets",
+        "Slanted side seam pockets, with no front pouch",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi28t5BR8Wn0rp3lf8Zq1n",
+      "chart": "sasu012",
+      "fit": "Regular unisex fit. Take your usual size.",
+      "image_alts": [
+        "Bergamo Hoodie in French Navy, front view on white",
+        "Bergamo Hoodie in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Bergamo Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111881/ettore-bergamo-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111887/ettore-bergamo-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "treviso-boxy-tee-ivory",
+      "name": "Treviso Boxy Tee",
+      "colour": "Ivory",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4ffc168cb4c2df0836a6",
+      "base_garment": "Comfort Colors women's boxy T-shirt (3023CL)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A women's boxy T-shirt in 207 g/m² garment-dyed ring-spun cotton in ivory, with a relaxed, slightly cropped body, dropped shoulders, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "207 g/m² garment-dyed cotton women's boxy T-shirt in ivory with a relaxed, slightly cropped cut and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/treviso-boxy-tee-ivory-front.jpg?v=1224e",
+        "assets/products/studio/treviso-boxy-tee-ivory-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/treviso-boxy-tee-ivory-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/treviso-boxy-tee-ivory-back-sm.jpg?v=1224e",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, garment-dyed, 207 g/m²",
+        "Women's boxy fit with a relaxed, slightly cropped body and dropped shoulders",
+        "Ribbed crew neck",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w00lggvc8z5LJ7Bv8Zq1o",
+      "chart": "cc3023cl",
+      "fit": "Women's boxy, relaxed fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Treviso Boxy Tee in Ivory, front view on white",
+        "Treviso Boxy Tee in Ivory, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Treviso Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/103838/100714/ettore-treviso-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/103838/100715/ettore-treviso-boxy-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "treviso-boxy-tee-black",
+      "name": "Treviso Boxy Tee",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4ffc168cb4c2df0836a6",
+      "base_garment": "Comfort Colors women's boxy T-shirt (3023CL)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's boxy T-shirt in 207 g/m² garment-dyed ring-spun cotton in black, with a relaxed, slightly cropped body, dropped shoulders, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "207 g/m² garment-dyed cotton women's boxy T-shirt in black with a relaxed, slightly cropped cut and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/treviso-boxy-tee-black-front.jpg?v=1224e",
+        "assets/products/studio/treviso-boxy-tee-black-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/treviso-boxy-tee-black-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/treviso-boxy-tee-black-back-sm.jpg?v=1224e",
+      "price": 1190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, garment-dyed, 207 g/m²",
+        "Women's boxy fit with a relaxed, slightly cropped body and dropped shoulders",
+        "Ribbed crew neck",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/28EbJ3c0f1tV7TR1d78Zq1p",
+      "chart": "cc3023cl",
+      "fit": "Women's boxy, relaxed fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Treviso Boxy Tee in Black, front view on white",
+        "Treviso Boxy Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Treviso Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100714/ettore-treviso-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100715/ettore-treviso-boxy-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "parma-long-sleeve-ivory",
+      "name": "Parma Long Sleeve Tee",
+      "colour": "Ivory",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4ee3075c93d28b1009ec",
+      "base_garment": "Comfort Colors garment-dyed long sleeve T-shirt (6014)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex long sleeve T-shirt in 207 g/m² garment-dyed ring-spun cotton in ivory, with a relaxed classic fit, ribbed cuffs, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "207 g/m² garment-dyed cotton unisex long sleeve T-shirt in ivory with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/parma-long-sleeve-ivory-front.jpg?v=1224e",
+        "assets/products/studio/parma-long-sleeve-ivory-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/parma-long-sleeve-ivory-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/parma-long-sleeve-ivory-back-sm.jpg?v=1224e",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, garment-dyed, 207 g/m²",
+        "Classic, relaxed fit with ribbed cuffs",
+        "Ribbed crew neck",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZu4gB4xNegH4HF7Bv8Zq1q",
+      "chart": "cc6014",
+      "fit": "Classic, relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Parma Long Sleeve Tee in Ivory, front view on white",
+        "Parma Long Sleeve Tee in Ivory, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Parma Long Sleeve Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/98829/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/98829/108631/ettore-parma-long-sleeve-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "parma-long-sleeve-espresso",
+      "name": "Parma Long Sleeve Tee",
+      "colour": "Espresso",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2d4ee3075c93d28b1009ec",
+      "base_garment": "Comfort Colors garment-dyed long sleeve T-shirt (6014)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex long sleeve T-shirt in 207 g/m² garment-dyed ring-spun cotton in espresso, with a relaxed classic fit, ribbed cuffs, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "207 g/m² garment-dyed cotton unisex long sleeve T-shirt in espresso with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/parma-long-sleeve-espresso-front.jpg?v=1224e",
+        "assets/products/studio/parma-long-sleeve-espresso-back.jpg?v=1224e"
+      ],
+      "thumb": "assets/products/studio/parma-long-sleeve-espresso-front-sm.jpg?v=1224e",
+      "thumb2": "assets/products/studio/parma-long-sleeve-espresso-back-sm.jpg?v=1224e",
+      "price": 1590,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton, garment-dyed, 207 g/m²",
+        "Classic, relaxed fit with ribbed cuffs",
+        "Ribbed crew neck",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJefZj3tJc8zeif0938Zq1r",
+      "chart": "cc6014",
+      "fit": "Classic, relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Parma Long Sleeve Tee in Espresso, front view on white",
+        "Parma Long Sleeve Tee in Espresso, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Parma Long Sleeve Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108631/ettore-parma-long-sleeve-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -5257,6 +5589,108 @@
           64.8,
           67.3,
           21
+        ]
+      }
+    },
+    "sasu012": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          50,
+          68,
+          63.5
+        ],
+        "M": [
+          54,
+          70,
+          65.5
+        ],
+        "L": [
+          58,
+          72,
+          67.5
+        ],
+        "XL": [
+          63,
+          75,
+          68
+        ],
+        "2XL": [
+          68,
+          77.5,
+          68.5
+        ]
+      }
+    },
+    "cc3023cl": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          46.4,
+          50.8,
+          39.7
+        ],
+        "M": [
+          51.4,
+          53.3,
+          41.9
+        ],
+        "L": [
+          55.9,
+          55.9,
+          44.1
+        ],
+        "XL": [
+          61,
+          58.4,
+          46.7
+        ],
+        "2XL": [
+          66,
+          61,
+          48.9
+        ]
+      }
+    },
+    "cc6014": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          47,
+          67.6,
+          81
+        ],
+        "M": [
+          51.4,
+          71.1,
+          85.7
+        ],
+        "L": [
+          55.9,
+          74.6,
+          90.5
+        ],
+        "XL": [
+          61,
+          78.1,
+          94.6
+        ],
+        "2XL": [
+          66,
+          80.3,
+          98.4
         ]
       }
     }
