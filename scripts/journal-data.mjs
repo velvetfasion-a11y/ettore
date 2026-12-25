@@ -1823,5 +1823,260 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "quiet-luxury-womens-sweatshirt-fit-proportions-and-everyday-totes",
+    "published": "2026-12-25",
+    "seoTitle": "Women's Sweatshirt Proportions and Everyday Totes",
+    "title": "Women's Sweatshirt Proportions and Everyday Canvas Totes",
+    "desc": "A practical guide to boxy, slightly cropped women's sweatshirt proportions, and how to pair them with heavyweight organic cotton canvas totes for everyday wear.",
+    "lede": "A sweatshirt looks considered when its proportions are deliberate. Where the hem falls, how wide the shoulder sits and how full the sleeve is decide whether a relaxed piece reads as easy or unfinished. A well-made tote completes the same idea: one quiet shape, carried every day.",
+    "hero": {
+      "src": "assets/products/studio/vicenza-crewneck-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Vicenza Crewneck in Bone, front view on white"
+    },
+    "products": [
+      "vicenza-crewneck-bone",
+      "vicenza-crewneck-black",
+      "alba-hoodie-black",
+      "amalfi-crewneck-latte",
+      "salo-ribbed-tee-navy",
+      "cremona-tote-navy",
+      "cremona-tote-black",
+      "ostuni-tote-oyster",
+      "signature-tote-natural"
+    ],
+    "related": [
+      "quiet-luxury-essentials-for-women",
+      "quiet-luxury-accessories-caps-beanies-and-totes",
+      "how-to-style-ettore",
+      "boxig-sweatshirt-dam-och-tygvaska-i-kraftig-ekologisk-bomull"
+    ],
+    "sections": [
+      {
+        "h": "Why proportion matters more than decoration",
+        "p": [
+          "In a quiet wardrobe, the cut does the work that ornament does elsewhere. A boxy body gives ease through the torso, a slightly cropped hem keeps the line short and neat, and a dropped shoulder softens the outline. Together they make a sweatshirt look chosen rather than simply comfortable.",
+          "The balance to watch is length against width. A wide body that also runs long can overwhelm; a shorter hem lets the width feel intentional. The pieces below show three different answers, from cropped to mid-length to relaxed."
+        ]
+      },
+      {
+        "h": "Boxy and slightly cropped: the Vicenza Crewneck",
+        "fig": {
+          "src": "assets/products/studio/vicenza-crewneck-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Vicenza Crewneck in Black, front view on white"
+        },
+        "p": [
+          "The {{p:vicenza-crewneck-bone|Vicenza Crewneck in bone}} and {{p:vicenza-crewneck-black|black}} is a women's fleece crewneck with a boxy, slightly cropped fit, dropped shoulders and balloon sleeves gathered into ribbed cuffs. The neckline, cuffs and hem are finished in 1×1 rib, and a discreet ETTORE logo is printed at the left chest.",
+          "Because the hem sits a little higher, the crewneck pairs naturally with high-waisted trousers, where a narrow band of the waistband or a clean line at the hip keeps the proportions balanced. Take your usual size; the boxy cut already gives room."
+        ]
+      },
+      {
+        "h": "Mid-length: the Alba Hoodie",
+        "fig": {
+          "src": "assets/products/studio/alba-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Alba Hoodie in Black, front view on white"
+        },
+        "p": [
+          "When you want coverage without bulk, the {{p:alba-hoodie-black|Alba Hoodie in black}} offers a women's mid-length cut in 300 g/m² brushed organic cotton fleece, with dropped shoulders and a double-layered hood with a tonal drawcord. It is clean on the back.",
+          "A mid-length hem works well over straight or wide trousers. Keep the drawcord tucked into the hood so the neckline stays calm."
+        ]
+      },
+      {
+        "h": "Relaxed: the Amalfi Crewneck",
+        "fig": {
+          "src": "assets/products/studio/amalfi-crewneck-latte-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Amalfi Crewneck in Latte, front view on white"
+        },
+        "p": [
+          "The {{p:amalfi-crewneck-latte|Amalfi Crewneck in latte}} is cut in heavy, brushed organic cotton at 350 g/m², with a relaxed, easy fall and ribbed neckline, cuffs and hem. It is a unisex piece, and on a smaller frame the relaxed fit gives the same generous ease.",
+          "Wear it with slim or straight trousers so the fuller body is balanced below, or over a shirt with the collar showing."
+        ]
+      },
+      {
+        "h": "A lighter layer underneath: the Salò Ribbed Tee",
+        "fig": {
+          "src": "assets/products/studio/salo-ribbed-tee-navy-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Salò Ribbed Tee in French Navy, front view on white"
+        },
+        "p": [
+          "Under an open layer, or on its own in milder weather, the {{p:salo-ribbed-tee-navy|Salò Ribbed Tee in French navy}} is a women's medium-fit T-shirt in 180 g/m² organic combed cotton, with a fine ribbed crew neck. Its closer line is a useful contrast to a boxy sweatshirt worn over the shoulders."
+        ]
+      },
+      {
+        "h": "The everyday tote: heavyweight organic canvas",
+        "fig": {
+          "src": "assets/products/studio/cremona-tote-navy-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Cremona Tote in French Navy, front view on white"
+        },
+        "p": [
+          "A tote should hold its shape the way a good sweatshirt holds its line. The {{p:cremona-tote-navy|Cremona Tote in French navy}} and {{p:cremona-tote-black|black}} is made from 340 g/m² OCS-certified organic cotton canvas, about 38 × 42 cm, with long self-fabric handles and a discreet ETTORE logo printed at the centre of the front. The weight of the canvas lets it stand rather than collapse.",
+          "French navy is an easy companion to black, bone and ivory, and it gives a neutral outfit one deep, quiet colour."
+        ]
+      },
+      {
+        "h": "Two further totes for the day",
+        "p": [
+          "The {{p:ostuni-tote-oyster|Ostuni Tote in oyster}} is a structured 23-litre carryall in 272 g/m² organic cotton twill, with a flat gusseted base and long straps that sit comfortably on the shoulder. It is the roomiest of the three.",
+          "The {{p:signature-tote-natural|Firenze Tote in natural}} is a sturdy tote in 305 g/m² organic cotton canvas, about 32 × 37 × 18 cm, with long web handles. It is soft enough to fold away when it is not in use."
+        ],
+        "list": [
+          "Vicenza Crewneck in bone with the Ostuni Tote in oyster: light, warm neutrals for daytime.",
+          "Vicenza Crewneck in black with the Cremona Tote in French navy: deep tones, clean lines.",
+          "Alba Hoodie in black with the Firenze Tote in natural: a soft contrast of dark and natural.",
+          "Amalfi Crewneck in latte with the Cremona Tote in black: relaxed volume above, structure in the hand."
+        ]
+      },
+      {
+        "h": "A few closing notes",
+        "list": [
+          "Let one proportion lead: if the sweatshirt is boxy, keep the trouser line clean.",
+          "Stay within one or two colour families.",
+          "Choose a tote whose canvas is heavy enough to keep its shape when full.",
+          "Wash cotton pieces inside out at 30 °C and dry them flat to keep ribs and hems in shape."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with complimentary tracked shipping within the EU and 14 days to change your mind. See the {{c:collection/women/|women's collection}} or read about {{c:journal/quiet-luxury-accessories-caps-beanies-and-totes/|quiet luxury accessories}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "boxig-sweatshirt-dam-och-tygvaska-i-kraftig-ekologisk-bomull",
+    "lang": "sv",
+    "published": "2026-12-25",
+    "seoTitle": "Boxig sweatshirt dam och tygväska i ekologisk bomull",
+    "title": "Boxig sweatshirt dam och tygväska i kraftig ekologisk bomull",
+    "desc": "En stillsam guide till boxiga, lätt croppade sweatshirts för dam och kraftiga tygväskor i ekologisk bomull, och hur du kombinerar dem till vardags.",
+    "lede": "En sweatshirt ser genomtänkt ut när proportionerna är medvetna. Var nederkanten slutar, hur bred axeln är och hur fyllig ärmen faller avgör om ett avslappnat plagg känns ledigt eller ofärdigt. En välgjord tygväska fullbordar samma tanke: en lugn form som följer med varje dag.",
+    "hero": {
+      "src": "assets/products/studio/vicenza-crewneck-black-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Vicenza Crewneck i svart, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "vicenza-crewneck-black",
+      "vicenza-crewneck-bone",
+      "cremona-tote-navy",
+      "cremona-tote-black",
+      "alba-hoodie-black",
+      "amalfi-crewneck-latte",
+      "ostuni-tote-oyster"
+    ],
+    "related": [
+      "quiet-luxury-dam-tidlosa-basplagg-ekologisk-bomull",
+      "lyxiga-accessoarer-keps-mossa-tygvaska",
+      "quiet-luxury-womens-sweatshirt-fit-proportions-and-everyday-totes"
+    ],
+    "sections": [
+      {
+        "h": "Därför betyder proportionerna mer än detaljerna",
+        "p": [
+          "I en stillsam garderob gör passformen det arbete som utsmyckning gör på andra håll. En boxig kropp ger ledighet över bålen, en lätt croppad nederkant håller linjen kort och prydlig, och en nedhasad axel mjukar upp siluetten. Tillsammans får de en sweatshirt att se vald ut, inte bara bekväm.",
+          "Balansen att hålla ögonen på är längd mot vidd. En bred modell som också är lång kan ta över; en kortare nederkant gör att vidden känns avsiktlig."
+        ]
+      },
+      {
+        "h": "Boxig och lätt croppad: Vicenza Crewneck",
+        "fig": {
+          "src": "assets/products/studio/vicenza-crewneck-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Vicenza Crewneck i bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:vicenza-crewneck-black|Vicenza Crewneck i svart}} och {{p:vicenza-crewneck-bone|bone}} är en sweatshirt för dam i fleece med boxig, lätt croppad passform, nedhasade axlar och ballongärmar som samlas i ribbade ärmslut. Halsringning, ärmslut och nederkant är i 1×1-ribb, och en diskret ETTORE-logotyp är tryckt på vänstra bröstet.",
+          "Eftersom nederkanten slutar lite högre passar crewnecken naturligt till byxor med hög midja, där en ren linje vid höften håller proportionerna i balans. Välj din vanliga storlek; den boxiga passformen ger redan utrymme."
+        ]
+      },
+      {
+        "h": "Mellanlång: Alba Hoodie",
+        "fig": {
+          "src": "assets/products/studio/alba-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Alba Hoodie i svart, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "När du vill ha täckning utan tyngd ger {{p:alba-hoodie-black|Alba Hoodie i svart}} en mellanlång dammodell i borstad ekologisk bomullsfleece på 300 g/m², med nedhasade axlar och dubbel huva med dragsko i samma ton. Ryggen är helt ren.",
+          "En mellanlång nederkant fungerar fint över raka eller vida byxor. Låt dragskon ligga inne i huvan så att halsen hålls lugn."
+        ]
+      },
+      {
+        "h": "Avslappnad: Amalfi Crewneck",
+        "fig": {
+          "src": "assets/products/studio/amalfi-crewneck-latte-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Amalfi Crewneck i latte, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:amalfi-crewneck-latte|Amalfi Crewneck i latte}} är gjord i tung, borstad ekologisk bomull på 350 g/m², med ett avslappnat och ledigt fall och ribbad hals, ärmslut och nederkant. Det är ett unisex-plagg, och på en mindre kropp ger den avslappnade passformen samma generösa ledighet.",
+          "Bär den med smala eller raka byxor så att den fylligare överdelen balanseras nedtill."
+        ]
+      },
+      {
+        "h": "Tygväskan för varje dag: kraftig ekologisk canvas",
+        "fig": {
+          "src": "assets/products/studio/cremona-tote-navy-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Cremona Tote i french navy, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "En tygväska bör hålla formen på samma sätt som en bra sweatshirt håller sin linje. {{p:cremona-tote-navy|Cremona Tote i french navy}} och {{p:cremona-tote-black|svart}} är gjord i OCS-certifierad ekologisk bomullscanvas på 340 g/m², cirka 38 × 42 cm, med långa handtag i samma tyg och en diskret ETTORE-logotyp tryckt mitt på framsidan. Tyngden i väven gör att väskan står stadigt i stället för att sjunka ihop.",
+          "French navy är en enkel följeslagare till svart, bone och ivory och ger en neutral klädsel en djup, stillsam färg."
+        ]
+      },
+      {
+        "h": "Ostuni Tote: rymlig och strukturerad",
+        "fig": {
+          "src": "assets/products/studio/ostuni-tote-oyster-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Ostuni Tote i oyster, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:ostuni-tote-oyster|Ostuni Tote i oyster}} är en strukturerad väska på 23 liter i ekologisk bomullstwill på 272 g/m², med plan botten med sidokilar och långa handtag som vilar bekvämt på axeln."
+        ],
+        "list": [
+          "Vicenza Crewneck i bone med Ostuni Tote i oyster: ljusa, varma neutrala toner för dagen.",
+          "Vicenza Crewneck i svart med Cremona Tote i french navy: djupa toner och rena linjer.",
+          "Alba Hoodie i svart med Cremona Tote i svart: ton i ton, lugnt och samlat.",
+          "Amalfi Crewneck i latte med Cremona Tote i svart: avslappnad volym upptill, stadga i handen."
+        ]
+      },
+      {
+        "h": "Några avslutande råd",
+        "list": [
+          "Låt en proportion leda: är sweatshirten boxig, håll byxans linje ren.",
+          "Håll dig inom en eller två färgfamiljer.",
+          "Välj en tygväska vars väv är tillräckligt kraftig för att hålla formen när den är full.",
+          "Tvätta bomullsplagg ut och in i 30 °C och låt dem torka plant, så behåller ribb och nederkanter formen."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se {{c:collection/women/|damkollektionen}} eller läs om {{c:journal/lyxiga-accessoarer-keps-mossa-tygvaska/|tidlösa accessoarer}}."
+        ]
+      }
+    ]
   }
 ];
