@@ -758,5 +758,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front-sm.jpg",
   "url": "https://ettorehouse.com/product/pavia-long-sleeve-pocket-tee-bone/",
   "fabric": "80% ring-spun cotton, 20% polyester, 305 g/m²"
+ },
+ "cremona-tote-black": {
+  "name": "Cremona Tote",
+  "colour": "Black",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/cremona-tote-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cremona-tote-black/",
+  "fabric": "100% OCS-certified organic cotton canvas, 340 g/m²"
+ },
+ "cremona-tote-navy": {
+  "name": "Cremona Tote",
+  "colour": "French Navy",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/cremona-tote-navy-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/cremona-tote-navy/",
+  "fabric": "100% OCS-certified organic cotton canvas, 340 g/m²"
+ },
+ "vicenza-crewneck-black": {
+  "name": "Vicenza Crewneck",
+  "colour": "Black",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/vicenza-crewneck-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/vicenza-crewneck-black/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece"
+ },
+ "vicenza-crewneck-bone": {
+  "name": "Vicenza Crewneck",
+  "colour": "Bone",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/vicenza-crewneck-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/vicenza-crewneck-bone/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece"
+ },
+ "trieste-raglan-tee-heather-charcoal": {
+  "name": "Trieste Raglan Tee",
+  "colour": "Heather Charcoal",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/trieste-raglan-tee-heather-charcoal-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/trieste-raglan-tee-heather-charcoal/",
+  "fabric": "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²"
+ },
+ "trieste-raglan-tee-heather-bone": {
+  "name": "Trieste Raglan Tee",
+  "colour": "Heather Bone",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/trieste-raglan-tee-heather-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/trieste-raglan-tee-heather-bone/",
+  "fabric": "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²"
  }
 }

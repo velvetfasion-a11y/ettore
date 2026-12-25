@@ -104,6 +104,12 @@ const CATALOG = {
   "urbino-henley-heather-bone": { price: "price_1UqU7JPc80AOEZ95pG6LOO7D", sizes: ["S", "M", "L", "XL", "2XL"] }, // Urbino Henley 1290 kr
   "pavia-long-sleeve-pocket-tee-black": { price: "price_1UqU7PPc80AOEZ954DIVpIlf", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pavia Long Sleeve Pocket Tee 1890 kr
   "pavia-long-sleeve-pocket-tee-bone": { price: "price_1UqU7TPc80AOEZ95Gk4x0zJ9", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pavia Long Sleeve Pocket Tee 1890 kr
+  "cremona-tote-black": { price: "price_1UqbVnPc80AOEZ95xneu4oCm", sizes: ["One size"] }, // Cremona Tote 1090 kr
+  "cremona-tote-navy": { price: "price_1UqbVqPc80AOEZ95WFrnF2bG", sizes: ["One size"] }, // Cremona Tote 1090 kr
+  "vicenza-crewneck-black": { price: "price_1UqbVtPc80AOEZ95ozBQY5xl", sizes: ["S", "M", "L", "XL", "2XL"] }, // Vicenza Crewneck 1890 kr
+  "vicenza-crewneck-bone": { price: "price_1UqbVwPc80AOEZ95QpqCqfmW", sizes: ["S", "M", "L", "XL", "2XL"] }, // Vicenza Crewneck 1890 kr
+  "trieste-raglan-tee-heather-charcoal": { price: "price_1UqbVzPc80AOEZ95Q9WaoOet", sizes: ["S", "M", "L", "XL", "2XL"] }, // Trieste Raglan Tee 1290 kr
+  "trieste-raglan-tee-heather-bone": { price: "price_1UqbW2Pc80AOEZ95SQdRfLZe", sizes: ["S", "M", "L", "XL", "2XL"] }, // Trieste Raglan Tee 1290 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

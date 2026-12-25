@@ -3141,6 +3141,214 @@
           "cost_cents": 3298
         }
       }
+    },
+    "cremona-tote-black": {
+      "name": "Cremona Tote",
+      "colour": "Black",
+      "product_id": "6b2e9964deb5d2312d083f49",
+      "blueprint_id": 731,
+      "print_provider_id": 26,
+      "sizes": {
+        "One size": {
+          "variant_id": 79434,
+          "variant_title": "Black / 15\" x 16.5\"",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1300
+        }
+      }
+    },
+    "cremona-tote-navy": {
+      "name": "Cremona Tote",
+      "colour": "French Navy",
+      "product_id": "6b2e9964deb5d2312d083f49",
+      "blueprint_id": 731,
+      "print_provider_id": 26,
+      "sizes": {
+        "One size": {
+          "variant_id": 79436,
+          "variant_title": "French Navy / 15\" x 16.5\"",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1300
+        }
+      }
+    },
+    "vicenza-crewneck-black": {
+      "name": "Vicenza Crewneck",
+      "colour": "Black",
+      "product_id": "6b2e98aa218e01187f07b6e3",
+      "blueprint_id": 6356,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280551,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "M": {
+          "variant_id": 280515,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "L": {
+          "variant_id": 280511,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "XL": {
+          "variant_id": 280558,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "2XL": {
+          "variant_id": 280562,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3798
+        }
+      }
+    },
+    "vicenza-crewneck-bone": {
+      "name": "Vicenza Crewneck",
+      "colour": "Bone",
+      "product_id": "6b2e98aa218e01187f07b6e3",
+      "blueprint_id": 6356,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280552,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "M": {
+          "variant_id": 280559,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "L": {
+          "variant_id": 280563,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "XL": {
+          "variant_id": 280549,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3419
+        },
+        "2XL": {
+          "variant_id": 280560,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3798
+        }
+      }
+    },
+    "trieste-raglan-tee-heather-charcoal": {
+      "name": "Trieste Raglan Tee",
+      "colour": "Heather Charcoal",
+      "product_id": "6b2e9a2f630e5284d00b9536",
+      "blueprint_id": 5949,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261580,
+          "variant_title": "S / Heather Charcoal/ Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "M": {
+          "variant_id": 261594,
+          "variant_title": "M / Heather Charcoal/ Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "L": {
+          "variant_id": 261552,
+          "variant_title": "L / Heather Charcoal/ Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "XL": {
+          "variant_id": 261589,
+          "variant_title": "XL / Heather Charcoal/ Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "2XL": {
+          "variant_id": 261599,
+          "variant_title": "2XL / Heather Charcoal/ Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2278
+        }
+      }
+    },
+    "trieste-raglan-tee-heather-bone": {
+      "name": "Trieste Raglan Tee",
+      "colour": "Heather Bone",
+      "product_id": "6b2e9a2f630e5284d00b9536",
+      "blueprint_id": 5949,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261588,
+          "variant_title": "S / Heather Bone/ Heather Army",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "M": {
+          "variant_id": 261579,
+          "variant_title": "M / Heather Bone/ Heather Army",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "L": {
+          "variant_id": 261584,
+          "variant_title": "L / Heather Bone/ Heather Army",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "XL": {
+          "variant_id": 261549,
+          "variant_title": "XL / Heather Bone/ Heather Army",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1891
+        },
+        "2XL": {
+          "variant_id": 261576,
+          "variant_title": "2XL / Heather Bone/ Heather Army",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2278
+        }
+      }
     }
   }
 }

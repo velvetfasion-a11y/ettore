@@ -5161,6 +5161,328 @@
         "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157911/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "cremona-tote-black",
+      "name": "Cremona Tote",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e9964deb5d2312d083f49",
+      "base_garment": "Westford Mill organic cotton tote bag (W801)",
+      "decoration": "Printed cream ETTORE logo, front",
+      "description": "A clean tote in black heavyweight organic cotton canvas at 340 g/m², with long self-fabric handles that sit easily on the shoulder. Roomy enough for the day, with a discreet cream ETTORE logo printed at the centre of the front.",
+      "summary": "340 g/m² heavyweight organic cotton canvas tote in black with long handles and a discreet cream ETTORE logo printed on the front.",
+      "images": [
+        "assets/products/studio/cremona-tote-black-front.jpg?v=1225e",
+        "assets/products/studio/cremona-tote-black-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/cremona-tote-black-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/cremona-tote-black-back-sm.jpg?v=1225e",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% OCS-certified organic cotton canvas, 340 g/m²",
+        "Open main compartment with long self-fabric handles",
+        "About 38 × 42 cm, handles about 67 cm",
+        "A discreet cream ETTORE logo, printed at the centre of the front",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY8wRe8n0pR0rp7Bv8Zq1y",
+      "chart": "wmw801",
+      "image_alts": [
+        "Cremona Tote in Black, front view on white",
+        "Cremona Tote in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Cremona Tote",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45008/ettore-cremona-tote.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45013/ettore-cremona-tote.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "cremona-tote-navy",
+      "name": "Cremona Tote",
+      "colour": "French Navy",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e9964deb5d2312d083f49",
+      "base_garment": "Westford Mill organic cotton tote bag (W801)",
+      "decoration": "Printed cream ETTORE logo, front",
+      "description": "A clean tote in French navy heavyweight organic cotton canvas at 340 g/m², with long self-fabric handles that sit easily on the shoulder. Roomy enough for the day, with a discreet cream ETTORE logo printed at the centre of the front.",
+      "summary": "340 g/m² heavyweight organic cotton canvas tote in French navy with long handles and a discreet cream ETTORE logo printed on the front.",
+      "images": [
+        "assets/products/studio/cremona-tote-navy-front.jpg?v=1225e",
+        "assets/products/studio/cremona-tote-navy-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/cremona-tote-navy-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/cremona-tote-navy-back-sm.jpg?v=1225e",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% OCS-certified organic cotton canvas, 340 g/m²",
+        "Open main compartment with long self-fabric handles",
+        "About 38 × 42 cm, handles about 67 cm",
+        "A discreet cream ETTORE logo, printed at the centre of the front",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVqbJ3fcrgoP5LJ4pj8Zq1z",
+      "chart": "wmw801",
+      "image_alts": [
+        "Cremona Tote in French Navy, front view on white",
+        "Cremona Tote in French Navy, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean, or hand wash cold and dry flat. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Cremona Tote",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79436/45009/ettore-cremona-tote.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79436/45014/ettore-cremona-tote.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "vicenza-crewneck-black",
+      "name": "Vicenza Crewneck",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e98aa218e01187f07b6e3",
+      "base_garment": "American Apparel Women's ReFlex Fleece Crewneck Sweatshirt (RF494)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's crewneck sweatshirt in black soft fleece of combed ring-spun cotton and recycled polyester, with a boxy, slightly cropped fit, dropped shoulders and balloon sleeves, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Women's fleece crewneck sweatshirt in black with a boxy, slightly cropped fit, balloon sleeves and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/vicenza-crewneck-black-front.jpg?v=1225e",
+        "assets/products/studio/vicenza-crewneck-black-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/vicenza-crewneck-black-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/vicenza-crewneck-black-back-sm.jpg?v=1225e",
+      "price": 1890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece",
+        "Boxy, slightly cropped fit with dropped shoulders",
+        "Balloon sleeves with ribbed cuffs",
+        "1×1 ribbed neckline, cuffs and hem",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cI9AV7JZ3C3eifcVP8Zq1A",
+      "chart": "aarf494",
+      "fit": "Boxy, slightly cropped fit. Take your usual size.",
+      "image_alts": [
+        "Vicenza Crewneck in Black, front view on white",
+        "Vicenza Crewneck in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Vicenza Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280511/161593/ettore-vicenza-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280511/161594/ettore-vicenza-crewneck.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "vicenza-crewneck-bone",
+      "name": "Vicenza Crewneck",
+      "colour": "Bone",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e98aa218e01187f07b6e3",
+      "base_garment": "American Apparel Women's ReFlex Fleece Crewneck Sweatshirt (RF494)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A women's crewneck sweatshirt in bone soft fleece of combed ring-spun cotton and recycled polyester, with a boxy, slightly cropped fit, dropped shoulders and balloon sleeves, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Women's fleece crewneck sweatshirt in bone with a boxy, slightly cropped fit, balloon sleeves and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/vicenza-crewneck-bone-front.jpg?v=1225e",
+        "assets/products/studio/vicenza-crewneck-bone-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/vicenza-crewneck-bone-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/vicenza-crewneck-bone-back-sm.jpg?v=1225e",
+      "price": 1890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece",
+        "Boxy, slightly cropped fit with dropped shoulders",
+        "Balloon sleeves with ribbed cuffs",
+        "1×1 ribbed neckline, cuffs and hem",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B67sN8O33C33DBbRL8Zq1B",
+      "chart": "aarf494",
+      "fit": "Boxy, slightly cropped fit. Take your usual size.",
+      "image_alts": [
+        "Vicenza Crewneck in Bone, front view on white",
+        "Vicenza Crewneck in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Vicenza Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161593/ettore-vicenza-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161594/ettore-vicenza-crewneck.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "trieste-raglan-tee-heather-charcoal",
+      "name": "Trieste Raglan Tee",
+      "colour": "Heather Charcoal",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e9a2f630e5284d00b9536",
+      "base_garment": "American Apparel CVC three-quarter sleeve tee (2003CVC)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex three-quarter sleeve tee in heather charcoal with black sleeves soft heathered cotton and recycled polyester at 156 g/m², with a relaxed fit, contrasting raglan sleeves and a ribbed collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "156 g/m² heathered cotton-blend unisex three-quarter sleeve raglan tee in heather charcoal with black sleeves with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/trieste-raglan-tee-heather-charcoal-front.jpg?v=1225e",
+        "assets/products/studio/trieste-raglan-tee-heather-charcoal-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/trieste-raglan-tee-heather-charcoal-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/trieste-raglan-tee-heather-charcoal-back-sm.jpg?v=1225e",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²",
+        "Relaxed unisex fit with side seams",
+        "Contrasting three-quarter raglan sleeves and ribbed collar",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/28EfZj6FV8Wn8XV8Fz8Zq1C",
+      "chart": "aa2003cvc",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Trieste Raglan Tee in Heather Charcoal, front view on white",
+        "Trieste Raglan Tee in Heather Charcoal, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Trieste Raglan Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261552/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261552/218778/ettore-trieste-raglan-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "trieste-raglan-tee-heather-bone",
+      "name": "Trieste Raglan Tee",
+      "colour": "Heather Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e9a2f630e5284d00b9536",
+      "base_garment": "American Apparel CVC three-quarter sleeve tee (2003CVC)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex three-quarter sleeve tee in heather bone with heather army sleeves soft heathered cotton and recycled polyester at 156 g/m², with a relaxed fit, contrasting raglan sleeves and a ribbed collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "156 g/m² heathered cotton-blend unisex three-quarter sleeve raglan tee in heather bone with heather army sleeves with a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/trieste-raglan-tee-heather-bone-front.jpg?v=1225e",
+        "assets/products/studio/trieste-raglan-tee-heather-bone-back.jpg?v=1225e"
+      ],
+      "thumb": "assets/products/studio/trieste-raglan-tee-heather-bone-front-sm.jpg?v=1225e",
+      "thumb2": "assets/products/studio/trieste-raglan-tee-heather-bone-back-sm.jpg?v=1225e",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²",
+        "Relaxed unisex fit with side seams",
+        "Contrasting three-quarter raglan sleeves and ribbed collar",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/14AeVf6FVdcDdeb1d78Zq1D",
+      "chart": "aa2003cvc",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Trieste Raglan Tee in Heather Bone, front view on white",
+        "Trieste Raglan Tee in Heather Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Trieste Raglan Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/218778/ettore-trieste-raglan-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -6113,6 +6435,88 @@
           68.6,
           81.3,
           92.7
+        ]
+      }
+    },
+    "wmw801": {
+      "columns": [
+        "Width",
+        "Height",
+        "Handle length"
+      ],
+      "rows": {
+        "One size": [
+          38.1,
+          41.9,
+          66.8
+        ]
+      }
+    },
+    "aarf494": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          54.6,
+          57.2,
+          84.5
+        ],
+        "M": [
+          57.2,
+          58.4,
+          84.9
+        ],
+        "L": [
+          59.7,
+          59.7,
+          87.6
+        ],
+        "XL": [
+          64.8,
+          61.0,
+          88.3
+        ],
+        "2XL": [
+          64.8,
+          62.2,
+          88.9
+        ]
+      }
+    },
+    "aa2003cvc": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          45.7,
+          71.8,
+          56.5
+        ],
+        "M": [
+          50.8,
+          74.3,
+          58.4
+        ],
+        "L": [
+          55.9,
+          76.8,
+          60.0
+        ],
+        "XL": [
+          61.0,
+          79.4,
+          61.6
+        ],
+        "2XL": [
+          66.0,
+          81.9,
+          63.2
         ]
       }
     }
