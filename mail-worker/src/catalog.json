@@ -710,5 +710,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/parma-long-sleeve-espresso-front-sm.jpg",
   "url": "https://ettorehouse.com/product/parma-long-sleeve-espresso/",
   "fabric": "100% ring-spun cotton, garment-dyed, 207 g/m²"
+ },
+ "modena-mock-neck-tee-black": {
+  "name": "Modena Mock Neck Tee",
+  "colour": "Black",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/modena-mock-neck-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/modena-mock-neck-tee-black/",
+  "fabric": "100% ring-spun cotton pique, 220 g/m²"
+ },
+ "modena-mock-neck-tee-bone": {
+  "name": "Modena Mock Neck Tee",
+  "colour": "Bone",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/modena-mock-neck-tee-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/modena-mock-neck-tee-bone/",
+  "fabric": "100% ring-spun cotton pique, 220 g/m²"
+ },
+ "urbino-henley-black": {
+  "name": "Urbino Henley",
+  "colour": "Black",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/urbino-henley-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/urbino-henley-black/",
+  "fabric": "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²"
+ },
+ "urbino-henley-heather-bone": {
+  "name": "Urbino Henley",
+  "colour": "Heather Bone",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/urbino-henley-heather-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/urbino-henley-heather-bone/",
+  "fabric": "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²"
+ },
+ "pavia-long-sleeve-pocket-tee-black": {
+  "name": "Pavia Long Sleeve Pocket Tee",
+  "colour": "Black",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/pavia-long-sleeve-pocket-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pavia-long-sleeve-pocket-tee-black/",
+  "fabric": "80% ring-spun cotton, 20% polyester, 305 g/m²"
+ },
+ "pavia-long-sleeve-pocket-tee-bone": {
+  "name": "Pavia Long Sleeve Pocket Tee",
+  "colour": "Bone",
+  "price": 1890,
+  "image": "https://ettorehouse.com/assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pavia-long-sleeve-pocket-tee-bone/",
+  "fabric": "80% ring-spun cotton, 20% polyester, 305 g/m²"
  }
 }

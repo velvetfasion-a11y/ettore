@@ -2877,6 +2877,270 @@
           "cost_cents": 2471
         }
       }
+    },
+    "modena-mock-neck-tee-black": {
+      "name": "Modena Mock Neck Tee",
+      "colour": "Black",
+      "product_id": "6b2e28a62a895cf7410ad224",
+      "blueprint_id": 5948,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261564,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "M": {
+          "variant_id": 261550,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "L": {
+          "variant_id": 261555,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "XL": {
+          "variant_id": 261567,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "2XL": {
+          "variant_id": 261565,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2492
+        }
+      }
+    },
+    "modena-mock-neck-tee-bone": {
+      "name": "Modena Mock Neck Tee",
+      "colour": "Bone",
+      "product_id": "6b2e28a62a895cf7410ad224",
+      "blueprint_id": 5948,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261559,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "M": {
+          "variant_id": 261551,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "L": {
+          "variant_id": 261546,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "XL": {
+          "variant_id": 261569,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2105
+        },
+        "2XL": {
+          "variant_id": 261562,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2492
+        }
+      }
+    },
+    "urbino-henley-black": {
+      "name": "Urbino Henley",
+      "colour": "Black",
+      "product_id": "6b2e28b4faabc9158e01a65c",
+      "blueprint_id": 5950,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261623,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "M": {
+          "variant_id": 261627,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "L": {
+          "variant_id": 261605,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "XL": {
+          "variant_id": 261607,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "2XL": {
+          "variant_id": 261636,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2294
+        }
+      }
+    },
+    "urbino-henley-heather-bone": {
+      "name": "Urbino Henley",
+      "colour": "Heather Bone",
+      "product_id": "6b2e28b4faabc9158e01a65c",
+      "blueprint_id": 5950,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 261634,
+          "variant_title": "S / Heather Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "M": {
+          "variant_id": 261612,
+          "variant_title": "M / Heather Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "L": {
+          "variant_id": 261625,
+          "variant_title": "L / Heather Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "XL": {
+          "variant_id": 261621,
+          "variant_title": "XL / Heather Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1908
+        },
+        "2XL": {
+          "variant_id": 261631,
+          "variant_title": "2XL / Heather Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2294
+        }
+      }
+    },
+    "pavia-long-sleeve-pocket-tee-black": {
+      "name": "Pavia Long Sleeve Pocket Tee",
+      "colour": "Black",
+      "product_id": "6b2e2b656f289cb79b0696cc",
+      "blueprint_id": 6175,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 272276,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "M": {
+          "variant_id": 272293,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "L": {
+          "variant_id": 272269,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "XL": {
+          "variant_id": 272303,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "2XL": {
+          "variant_id": 272271,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3298
+        }
+      }
+    },
+    "pavia-long-sleeve-pocket-tee-bone": {
+      "name": "Pavia Long Sleeve Pocket Tee",
+      "colour": "Bone",
+      "product_id": "6b2e2b656f289cb79b0696cc",
+      "blueprint_id": 6175,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 272266,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "M": {
+          "variant_id": 272283,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "L": {
+          "variant_id": 272324,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "XL": {
+          "variant_id": 272332,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2911
+        },
+        "2XL": {
+          "variant_id": 272294,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3298
+        }
+      }
     }
   }
 }

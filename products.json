@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "audiences": [
     {
       "id": "all",
@@ -4829,6 +4829,338 @@
         "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108631/ettore-parma-long-sleeve-tee.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "modena-mock-neck-tee-black",
+      "name": "Modena Mock Neck Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e28a62a895cf7410ad224",
+      "base_garment": "American Apparel heavyweight pique mock neck T-shirt (1PQ)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex mock neck T-shirt in 220 g/m² heavyweight ring-spun cotton pique in black, with a relaxed fit, a ribbed mock neck collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "220 g/m² heavyweight cotton pique unisex mock neck T-shirt in black with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/modena-mock-neck-tee-black-front.jpg?v=1225a",
+        "assets/products/studio/modena-mock-neck-tee-black-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/modena-mock-neck-tee-black-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/modena-mock-neck-tee-black-back-sm.jpg?v=1225a",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton pique, 220 g/m²",
+        "Relaxed unisex fit with side seams",
+        "Ribbed mock neck collar with a taped neck",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNi7sNc0fb4veif5tn8Zq1s",
+      "chart": "aa1pq",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Modena Mock Neck Tee in Black, front view on white",
+        "Modena Mock Neck Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Modena Mock Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261555/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261555/162735/ettore-modena-mock-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "modena-mock-neck-tee-bone",
+      "name": "Modena Mock Neck Tee",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e28a62a895cf7410ad224",
+      "base_garment": "American Apparel heavyweight pique mock neck T-shirt (1PQ)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex mock neck T-shirt in 220 g/m² heavyweight ring-spun cotton pique in bone, with a relaxed fit, a ribbed mock neck collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "220 g/m² heavyweight cotton pique unisex mock neck T-shirt in bone with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/modena-mock-neck-tee-bone-front.jpg?v=1225a",
+        "assets/products/studio/modena-mock-neck-tee-bone-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/modena-mock-neck-tee-bone-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/modena-mock-neck-tee-bone-back-sm.jpg?v=1225a",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton pique, 220 g/m²",
+        "Relaxed unisex fit with side seams",
+        "Ribbed mock neck collar with a taped neck",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w28t0hx1tV4HF3lf8Zq1t",
+      "chart": "aa1pq",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Modena Mock Neck Tee in Bone, front view on white",
+        "Modena Mock Neck Tee in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Modena Mock Neck Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162735/ettore-modena-mock-neck-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "urbino-henley-black",
+      "name": "Urbino Henley",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e28b4faabc9158e01a65c",
+      "base_garment": "American Apparel CVC henley T-shirt (2004CVC)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex henley T-shirt in 156 g/m² combed ring-spun cotton and recycled polyester in black, with a relaxed fit, a slim placket with dyed-to-match buttons, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "156 g/m² cotton-blend unisex henley T-shirt in black with a slim button placket and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/urbino-henley-black-front.jpg?v=1225a",
+        "assets/products/studio/urbino-henley-black-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/urbino-henley-black-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/urbino-henley-black-back-sm.jpg?v=1225a",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²",
+        "Relaxed unisex fit with taped neck and shoulders",
+        "Slim placket with dyed-to-match buttons",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cIaEZfcrfkLca7aNH8Zq1u",
+      "chart": "aa2004cvc",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Urbino Henley in Black, front view on white",
+        "Urbino Henley in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Urbino Henley",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261605/159717/ettore-urbino-henley.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261605/159718/ettore-urbino-henley.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "urbino-henley-heather-bone",
+      "name": "Urbino Henley",
+      "colour": "Heather Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e28b4faabc9158e01a65c",
+      "base_garment": "American Apparel CVC henley T-shirt (2004CVC)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex henley T-shirt in 156 g/m² combed ring-spun cotton and recycled polyester in heather bone, with a relaxed fit, a slim placket with dyed-to-match buttons, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "156 g/m² cotton-blend unisex henley T-shirt in heather bone with a slim button placket and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/urbino-henley-heather-bone-front.jpg?v=1225a",
+        "assets/products/studio/urbino-henley-heather-bone-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/urbino-henley-heather-bone-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/urbino-henley-heather-bone-back-sm.jpg?v=1225a",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²",
+        "Relaxed unisex fit with taped neck and shoulders",
+        "Slim placket with dyed-to-match buttons",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B66oJaWbdcDa1Z4pj8Zq1v",
+      "chart": "aa2004cvc",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Urbino Henley in Heather Bone, front view on white",
+        "Urbino Henley in Heather Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Urbino Henley",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159717/ettore-urbino-henley.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159718/ettore-urbino-henley.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pavia-long-sleeve-pocket-tee-black",
+      "name": "Pavia Long Sleeve Pocket Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e2b656f289cb79b0696cc",
+      "base_garment": "American Apparel super heavyweight long sleeve pocket T-shirt (9410)",
+      "decoration": "Printed ETTORE logo in cream on the left chest pocket",
+      "description": "A unisex long sleeve T-shirt in 305 g/m² super heavyweight ring-spun cotton and polyester in black, with an oversized fit, a wide ribbed collar, ribbed cuffs, a left chest pocket, and a discreet cream ETTORE logo printed on the pocket.",
+      "summary": "305 g/m² super heavyweight unisex long sleeve T-shirt in black with a left chest pocket and a discreet ETTORE logo printed on the pocket.",
+      "images": [
+        "assets/products/studio/pavia-long-sleeve-pocket-tee-black-front.jpg?v=1225a",
+        "assets/products/studio/pavia-long-sleeve-pocket-tee-black-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/pavia-long-sleeve-pocket-tee-black-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/pavia-long-sleeve-pocket-tee-black-back-sm.jpg?v=1225a",
+      "price": 1890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% ring-spun cotton, 20% polyester, 305 g/m²",
+        "Oversized fit with rolled-forward drop shoulders",
+        "Wide 2x2 ribbed collar and ribbed cuffs",
+        "Left chest pocket",
+        "A discreet cream ETTORE logo, printed on the left chest pocket",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZu6oJggvegH0rp5tn8Zq1w",
+      "chart": "aa9410",
+      "fit": "Oversized fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Pavia Long Sleeve Pocket Tee in Black, front view on white",
+        "Pavia Long Sleeve Pocket Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pavia Long Sleeve Pocket Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272269/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272269/157911/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pavia-long-sleeve-pocket-tee-bone",
+      "name": "Pavia Long Sleeve Pocket Tee",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2e2b656f289cb79b0696cc",
+      "base_garment": "American Apparel super heavyweight long sleeve pocket T-shirt (9410)",
+      "decoration": "Printed ETTORE logo in espresso-brown on the left chest pocket",
+      "description": "A unisex long sleeve T-shirt in 305 g/m² super heavyweight ring-spun cotton and polyester in bone, with an oversized fit, a wide ribbed collar, ribbed cuffs, a left chest pocket, and a discreet espresso-brown ETTORE logo printed on the pocket.",
+      "summary": "305 g/m² super heavyweight unisex long sleeve T-shirt in bone with a left chest pocket and a discreet ETTORE logo printed on the pocket.",
+      "images": [
+        "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front.jpg?v=1225a",
+        "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-back.jpg?v=1225a"
+      ],
+      "thumb": "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front-sm.jpg?v=1225a",
+      "thumb2": "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-back-sm.jpg?v=1225a",
+      "price": 1890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% ring-spun cotton, 20% polyester, 305 g/m²",
+        "Oversized fit with rolled-forward drop shoulders",
+        "Wide 2x2 ribbed collar and ribbed cuffs",
+        "Left chest pocket",
+        "A discreet espresso-brown ETTORE logo, printed on the left chest pocket",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/5kQaEZggva0r4HF8Fz8Zq1x",
+      "chart": "aa9410",
+      "fit": "Oversized fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Pavia Long Sleeve Pocket Tee in Bone, front view on white",
+        "Pavia Long Sleeve Pocket Tee in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pavia Long Sleeve Pocket Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157911/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -5691,6 +6023,96 @@
           66,
           80.3,
           98.4
+        ]
+      }
+    },
+    "aa1pq": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          48.3,
+          71.1
+        ],
+        "M": [
+          53.3,
+          73.7
+        ],
+        "L": [
+          58.4,
+          76.2
+        ],
+        "XL": [
+          63.5,
+          78.7
+        ],
+        "2XL": [
+          68.6,
+          81.3
+        ]
+      }
+    },
+    "aa2004cvc": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          45.7,
+          71.8
+        ],
+        "M": [
+          50.8,
+          74.3
+        ],
+        "L": [
+          55.9,
+          76.8
+        ],
+        "XL": [
+          61.0,
+          79.4
+        ],
+        "2XL": [
+          66.0,
+          81.9
+        ]
+      }
+    },
+    "aa9410": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          49.5,
+          71.1,
+          85.1
+        ],
+        "M": [
+          53.3,
+          73.7,
+          87.0
+        ],
+        "L": [
+          58.4,
+          76.2,
+          89.5
+        ],
+        "XL": [
+          63.5,
+          78.7,
+          92.1
+        ],
+        "2XL": [
+          68.6,
+          81.3,
+          92.7
         ]
       }
     }

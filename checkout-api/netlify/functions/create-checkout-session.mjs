@@ -98,6 +98,12 @@ const CATALOG = {
   "treviso-boxy-tee-black": { price: "price_1UqFX2Pc80AOEZ95SMJHsVnd", sizes: ["S", "M", "L", "XL", "2XL"] }, // Treviso Boxy Tee 1190 kr
   "parma-long-sleeve-ivory": { price: "price_1UqFX5Pc80AOEZ95BI1wGu9K", sizes: ["S", "M", "L", "XL", "2XL"] }, // Parma Long Sleeve Tee 1590 kr
   "parma-long-sleeve-espresso": { price: "price_1UqFX8Pc80AOEZ95VvN0ZN69", sizes: ["S", "M", "L", "XL", "2XL"] }, // Parma Long Sleeve Tee 1590 kr
+  "modena-mock-neck-tee-black": { price: "price_1UqU73Pc80AOEZ95qKCyF9gQ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Modena Mock Neck Tee 1490 kr
+  "modena-mock-neck-tee-bone": { price: "price_1UqU79Pc80AOEZ956DNLhMLX", sizes: ["S", "M", "L", "XL", "2XL"] }, // Modena Mock Neck Tee 1490 kr
+  "urbino-henley-black": { price: "price_1UqU7EPc80AOEZ95eAnC7PiQ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Urbino Henley 1290 kr
+  "urbino-henley-heather-bone": { price: "price_1UqU7JPc80AOEZ95pG6LOO7D", sizes: ["S", "M", "L", "XL", "2XL"] }, // Urbino Henley 1290 kr
+  "pavia-long-sleeve-pocket-tee-black": { price: "price_1UqU7PPc80AOEZ954DIVpIlf", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pavia Long Sleeve Pocket Tee 1890 kr
+  "pavia-long-sleeve-pocket-tee-bone": { price: "price_1UqU7TPc80AOEZ95Gk4x0zJ9", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pavia Long Sleeve Pocket Tee 1890 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.
