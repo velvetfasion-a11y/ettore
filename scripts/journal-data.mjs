@@ -1558,5 +1558,270 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "mock-neck-henley-and-polo-elevated-necklines-for-minimalist-wardrobes",
+    "lang": "en",
+    "published": "2026-12-25",
+    "seoTitle": "Mock Neck, Henley and Polo: Elevated Necklines",
+    "title": "Mock Neck, Henley and Polo: Elevated Necklines for Minimalist Wardrobes",
+    "desc": "How to dress up a neutral wardrobe without a blazer: mock neck, henley, polo and quarter-zip necklines in quiet tones, paired with relaxed sweatpants.",
+    "lede": "A blazer is not the only way to make a simple outfit look considered. Often the difference sits at the neckline. A collar that stands, a placket with a few buttons or a quarter zip gives a plain top a finished line, so the rest of the outfit can stay relaxed and neutral.",
+    "hero": {
+      "src": "assets/products/studio/modena-mock-neck-tee-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Modena Mock Neck Tee in Bone, front view on white"
+    },
+    "products": [
+      "modena-mock-neck-tee-bone",
+      "modena-mock-neck-tee-black",
+      "urbino-henley-heather-bone",
+      "urbino-henley-black",
+      "sculpt-shoulder",
+      "como-quarter-zip-desert-dust",
+      "pavia-long-sleeve-pocket-tee-bone",
+      "pavia-long-sleeve-pocket-tee-black",
+      "signature-sweatpants-latte",
+      "tropea-sweatpant-ivory",
+      "tropea-sweatpant-espresso"
+    ],
+    "related": [
+      "how-to-layer-a-boxy-tee-long-sleeve-and-hoodie",
+      "how-to-build-a-neutral-menswear-capsule-wardrobe",
+      "how-to-style-ettore-quarter-zip",
+      "how-to-wear-neutral-colours"
+    ],
+    "sections": [
+      {
+        "h": "Why the neckline does the work",
+        "p": [
+          "On a plain crew-neck tee, the eye travels straight down to the hem. A higher or structured neckline stops it at the collar, which frames the face and gives the top a clear shape. That is why a mock neck or a polo can look dressed even with soft trousers and flat shoes.",
+          "The rule is simple: the more relaxed the rest of the outfit, the cleaner the neckline should be. Keep colours close, let the fabric hold its form, and leave the collar as the one detail that speaks."
+        ]
+      },
+      {
+        "h": "The mock neck: the most formal of the relaxed tops",
+        "fig": {
+          "src": "assets/products/studio/modena-mock-neck-tee-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Modena Mock Neck Tee in Black, front view on white"
+        },
+        "p": [
+          "A short, ribbed collar that stands just above the base of the neck reads almost like a fine knit. {{p:modena-mock-neck-tee-bone|The Modena Mock Neck Tee in Bone}} and {{p:modena-mock-neck-tee-black|Black}} are cut from 220 g/m² cotton piqué with a relaxed unisex fit and a taped neck, so the collar keeps its line through the day. A discreet ETTORE logo is printed at the left chest.",
+          "Wear Bone with ivory or latte trousers for a soft, tonal look, or Black with charcoal when you want something sharper. Either way, the collar does what a shirt collar would, without the stiffness."
+        ]
+      },
+      {
+        "h": "The henley: softer, with a little ease",
+        "fig": {
+          "src": "assets/products/studio/urbino-henley-heather-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Urbino Henley in Heather Bone, front view on white"
+        },
+        "p": [
+          "A henley has no collar, but the slim button placket gives the neckline structure. {{p:urbino-henley-heather-bone|The Urbino Henley in Heather Bone}} and {{p:urbino-henley-black|Black}} are made from a 156 g/m² cotton blend with a relaxed unisex fit and dyed-to-match buttons, so the placket stays quiet.",
+          "Keep the buttons closed for a neat line, or open the top one at home or on a warm day. Heather Bone is a warm, pale neutral that sits easily next to ivory, latte and bone."
+        ]
+      },
+      {
+        "h": "The polo: a collar for lunch and dinner",
+        "fig": {
+          "src": "assets/products/studio/portofino-polo-ivory-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Portofino Polo in Ivory, front view on white"
+        },
+        "p": [
+          "{{p:sculpt-shoulder|The Portofino Polo}} is a women's polo in 240 g/m² organic cotton piqué, panel-washed for a soft, settled hand, with a ribbed collar, ribbed cuffs and a clean two-button placket. In Ivory, it moves easily from a long lunch to an evening out.",
+          "Leave the top button open and let the collar lie flat. With tailored trousers it replaces a blouse; with sweatpants it keeps a relaxed outfit from looking unfinished."
+        ]
+      },
+      {
+        "h": "The quarter-zip: a neckline with a layer built in",
+        "fig": {
+          "src": "assets/products/studio/como-quarter-zip-desert-dust-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Como Quarter-Zip in Desert Dust, front view on white"
+        },
+        "p": [
+          "When the weather cools, {{p:como-quarter-zip-desert-dust|the Como Quarter-Zip in Desert Dust}} brings the same idea in a warmer cloth: 280 g/m² brushed organic cotton with a neat mock-neck collar and a quarter zip. Closed, the collar stands cleanly; opened a little, it shows the neckline of the tee beneath.",
+          "Desert Dust is a warm neutral that pairs naturally with Bone, Heather Bone and Ivory."
+        ]
+      },
+      {
+        "h": "The long-sleeve pocket tee: weight instead of a collar",
+        "fig": {
+          "src": "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pavia Long Sleeve Pocket Tee in Bone, front view on white"
+        },
+        "p": [
+          "Not every elevated top needs a collar. {{p:pavia-long-sleeve-pocket-tee-bone|The Pavia Long Sleeve Pocket Tee in Bone}} and {{p:pavia-long-sleeve-pocket-tee-black|Black}} are 305 g/m² super heavyweight cotton with an oversized fit, rolled-forward drop shoulders and a wide ribbed collar. The weight gives the tee a substantial drape, and the left chest pocket carries a small printed ETTORE logo.",
+          "Because the fit is oversized, take your usual size, or size down for a closer line. It works well under the Como Quarter-Zip when the collar of the tee stays flat."
+        ]
+      },
+      {
+        "h": "Pairing with sweatpants",
+        "p": [
+          "The contrast between a structured neckline and a soft trouser is what makes this way of dressing work. {{p:signature-sweatpants-latte|The Capri Sweatpant in Latte}}, in 350 g/m² brushed organic cotton with an easy drawcord waist and ribbed cuffs, holds a straight line. {{p:tropea-sweatpant-ivory|The Tropea Sweatpant in Ivory}} and {{p:tropea-sweatpant-espresso|Espresso}} are lighter, garment-dyed cotton fleece with a relaxed fit and a washed colour.",
+          "Tuck the drawcord inside the waistband, and choose a sweatpant that falls straight rather than bunching at the ankle."
+        ],
+        "list": [
+          "Modena Mock Neck Tee in Bone with the Capri Sweatpant in Latte: warm, tonal and quietly formal.",
+          "Urbino Henley in Heather Bone with the Tropea Sweatpant in Ivory: soft and light, for daytime.",
+          "Portofino Polo in Ivory with the Tropea Sweatpant in Espresso: a pale collar against a deep brown.",
+          "Modena Mock Neck Tee in Black with the Tropea Sweatpant in Espresso, and the Como Quarter-Zip over the Pavia Long Sleeve Pocket Tee when it turns cold."
+        ]
+      },
+      {
+        "h": "A few finishing notes",
+        "list": [
+          "Keep jewellery minimal, or leave it off; the neckline is already the detail.",
+          "Choose shoes with a clean shape, such as plain leather loafers or simple leather trainers.",
+          "Stay within one colour family where you can. Our guide to {{c:journal/how-to-wear-neutral-colours/|wearing neutral colours}} covers the combinations.",
+          "Wash cotton tops inside out at 30 °C and dry them flat so collars and plackets keep their shape."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with complimentary tracked shipping within the EU and 14 days to change your mind. See the full {{c:collection/|collection}}, or read about {{c:journal/how-to-layer-a-boxy-tee-long-sleeve-and-hoodie/|layering a boxy tee, long sleeve and hoodie}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "henley-mock-neck-och-pike-sa-lyfter-du-en-minimalistisk-garderob",
+    "lang": "sv",
+    "published": "2026-12-25",
+    "seoTitle": "Henley, mock neck och piké: minimalistisk garderob",
+    "title": "Henley, mock neck och piké: så lyfter du en minimalistisk garderob",
+    "desc": "Så klär du upp en neutral garderob utan kavaj: henley, mock neck, piké och half zip i lugna toner, tillsammans med avslappnade sweatpants.",
+    "lede": "En kavaj är inte det enda sättet att få en enkel klädsel att se genomtänkt ut. Ofta avgörs helheten vid halsen. En krage som står upp, en knappslå eller en half zip ger en enkel överdel en färdig linje, så att resten av klädseln kan förbli avslappnad och neutral.",
+    "hero": {
+      "src": "assets/products/studio/urbino-henley-heather-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Urbino Henley i heather bone, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "urbino-henley-heather-bone",
+      "urbino-henley-black",
+      "modena-mock-neck-tee-bone",
+      "modena-mock-neck-tee-black",
+      "sculpt-shoulder",
+      "como-quarter-zip-desert-dust",
+      "pavia-long-sleeve-pocket-tee-bone",
+      "pavia-long-sleeve-pocket-tee-black",
+      "signature-sweatpants-latte",
+      "tropea-sweatpant-ivory"
+    ],
+    "related": [
+      "lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie",
+      "herrklader-i-neutrala-farger-fem-basplagg",
+      "tidlosa-basplagg-ekologisk-bomull",
+      "mock-neck-henley-and-polo-elevated-necklines-for-minimalist-wardrobes"
+    ],
+    "sections": [
+      {
+        "h": "Därför gör halsringningen skillnad",
+        "p": [
+          "På en enkel T-shirt med rund hals vandrar blicken rakt ner mot nederkanten. En högre eller mer strukturerad halsringning stoppar blicken vid kragen, ramar in ansiktet och ger överdelen en tydlig form. Därför kan en pikétröja eller en tröja med mock neck se klädd ut även till mjuka byxor och platta skor.",
+          "Regeln är enkel: ju mer avslappnad resten av klädseln är, desto renare bör halsringningen vara. Håll färgerna nära varandra och låt kragen vara den enda detaljen som syns."
+        ]
+      },
+      {
+        "h": "Henley: mjuk, med lite struktur",
+        "p": [
+          "En henley saknar krage, men den smala knappslån ger halsen stadga. {{p:urbino-henley-heather-bone|Urbino Henley i heather bone}} och {{p:urbino-henley-black|svart}} är gjorda i en bomullsblandning på 156 g/m² med avslappnad unisexpassform och knappar i samma ton som tyget, så att slån hålls diskret.",
+          "Låt knapparna vara knäppta för en ren linje. Heather bone är en varm, ljus neutral ton som passar fint intill ivory, latte och bone."
+        ]
+      },
+      {
+        "h": "Mock neck: den mest formella av de avslappnade överdelarna",
+        "fig": {
+          "src": "assets/products/studio/modena-mock-neck-tee-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Modena Mock Neck Tee i bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "En kort, ribbad krage som står strax över halsens bas påminner om en finstickad tröja. {{p:modena-mock-neck-tee-bone|Modena Mock Neck Tee i bone}} och {{p:modena-mock-neck-tee-black|svart}} är gjorda i bomullspiké på 220 g/m² med avslappnad unisexpassform och förstärkt hals, så att kragen behåller sin linje under dagen. En diskret ETTORE-logotyp är tryckt på vänstra bröstet.",
+          "Bär bone med byxor i ivory eller latte för en mjuk, ton i ton-look, eller svart med charcoal när du vill ha något skarpare."
+        ]
+      },
+      {
+        "h": "Piké: en krage för lunch och middag",
+        "fig": {
+          "src": "assets/products/studio/portofino-polo-ivory-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Portofino Polo i ivory, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:sculpt-shoulder|Portofino Polo}} är en pikétröja för dam i ekologisk bomullspiké på 240 g/m², tvättad för en mjuk och lugn känsla, med ribbad krage, ribbade ärmslut och en ren knappslå med två knappar. I ivory fungerar den lika bra till en lång lunch som till kvällen.",
+          "Låt den översta knappen vara öppen och kragen ligga plant. Till sweatpants hindrar den en avslappnad klädsel från att se ofärdig ut."
+        ]
+      },
+      {
+        "h": "Half zip: en halsringning med ett lager inbyggt",
+        "fig": {
+          "src": "assets/products/studio/como-quarter-zip-desert-dust-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Como Quarter-Zip i desert dust, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "När det blir svalare ger {{p:como-quarter-zip-desert-dust|Como Quarter-Zip i desert dust}} samma idé i ett varmare tyg: borstad ekologisk bomull på 280 g/m² med en nätt krage och half zip. Stängd står kragen rent; lite öppnad visar den halsen på T-shirten under.",
+          "Desert dust är en varm neutral ton som passar naturligt med bone, heather bone och ivory."
+        ]
+      },
+      {
+        "h": "Långärmad fick-T-shirt: tyngd i stället för krage",
+        "fig": {
+          "src": "assets/products/studio/pavia-long-sleeve-pocket-tee-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pavia Long Sleeve Pocket Tee i bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Alla uppklädda överdelar behöver inte en krage. {{p:pavia-long-sleeve-pocket-tee-bone|Pavia Long Sleeve Pocket Tee i bone}} och {{p:pavia-long-sleeve-pocket-tee-black|svart}} är gjorda i extra tung bomull på 305 g/m² med oversized passform, framåtflyttade nedhasade axlar och bred ribbad hals. Tyngden ger T-shirten ett stadigt fall, och bröstfickan bär en liten tryckt ETTORE-logotyp.",
+          "Eftersom passformen är oversized väljer du din vanliga storlek, eller en storlek mindre för en närmare linje."
+        ]
+      },
+      {
+        "h": "Kombinera med sweatpants",
+        "p": [
+          "Kontrasten mellan en strukturerad halsringning och en mjuk byxa är det som får den här klädstilen att fungera. {{p:signature-sweatpants-latte|Capri Sweatpant i latte}}, i borstad ekologisk bomull på 350 g/m² med dragsko i midjan och ribbade benslut, håller en rak linje. {{p:tropea-sweatpant-ivory|Tropea Sweatpant i ivory}} är en lättare, garment-dyed sweatpant i bomullsfleece med avslappnad passform.",
+          "Stoppa in dragskon i midjan och välj en sweatpant som faller rakt i stället för att vecka sig vid ankeln."
+        ],
+        "list": [
+          "Modena Mock Neck Tee i bone med Capri Sweatpant i latte: varmt, ton i ton och stillsamt formellt.",
+          "Urbino Henley i heather bone med Tropea Sweatpant i ivory: mjukt och ljust för dagen.",
+          "Portofino Polo i ivory med mörka byxor: en ljus krage mot en djupare ton.",
+          "Modena Mock Neck Tee i svart med Como Quarter-Zip över Pavia Long Sleeve Pocket Tee när det blir kallt."
+        ]
+      },
+      {
+        "h": "Några avslutande råd",
+        "list": [
+          "Håll smyckena minimala eller hoppa över dem; halsringningen är redan detaljen.",
+          "Välj skor med ren form, som enkla loafers i läder eller stilrena lädersneakers.",
+          "Håll dig inom en färgfamilj när det går.",
+          "Tvätta bomullsplagg ut och in i 30 °C och låt dem torka plant, så behåller kragar och knappslåar formen."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se hela {{c:collection/|kollektionen}} eller läs om {{c:journal/lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie/|lager på lager i neutrala färger}}."
+        ]
+      }
+    ]
   }
 ];
