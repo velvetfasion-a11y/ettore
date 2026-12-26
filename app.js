@@ -666,10 +666,25 @@
     const pool = DATA.products.filter((x) => x.name !== p.name && !isFullySoldOut(x));
     const want = p.category === "bottoms" ? ["tops", "accessories", "tops"] : p.category === "accessories" ? ["tops", "bottoms", "accessories"] : ["bottoms", "accessories", "accessories"];
     const complete = [];
+    // Accessory sub-types (beanie, cap, bucket hat, tote): never show two accessories of the same sub-type side by side,
+    // and never suggest an accessory of the same sub-type as the piece being viewed.
+    const accessorySubtype = (x) => {
+      const s = `${x.slug || ""} ${x.name || ""}`.toLowerCase();
+      if (/beanie/.test(s)) return "beanie";
+      if (/bucket/.test(s)) return "bucket-hat";
+      if (/\bcap\b/.test(s)) return "cap";
+      if (/tote|bag/.test(s)) return "tote";
+      return "other";
+    };
+    const usedSubtypes = new Set(p.category === "accessories" ? [accessorySubtype(p)] : []);
     want.forEach((c) => {
-      const cands = pool.filter((x) => x.category === c && !complete.some((o) => o.name === x.name));
+      let cands = pool.filter((x) => x.category === c && !complete.some((o) => o.name === x.name));
+      if (c === "accessories") cands = cands.filter((x) => !usedSubtypes.has(accessorySubtype(x)));
       const pick = cands.find((x) => x.colour === p.colour) || cands.find((x) => colourFamily(x.colour) === colourFamily(p.colour)) || cands.find((x) => /Ivory|Natural|Oyster/.test(x.colour)) || cands[0];
-      if (pick) complete.push(pick);
+      if (pick) {
+        complete.push(pick);
+        if (pick.category === "accessories") usedSubtypes.add(accessorySubtype(pick));
+      }
     });
     // You may also like: in-stock related pieces first (same silhouette, then category & audience), deterministically varied per piece so newer silhouettes surface too.
     const pSil = silhouetteOf(p);

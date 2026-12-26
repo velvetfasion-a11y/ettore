@@ -2078,5 +2078,270 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "drawcord-free-hoodies-and-lightweight-fleece-for-year-round-layering",
+    "published": "2026-12-26",
+    "seoTitle": "Drawcord-Free Hoodies and Lightweight Fleece",
+    "title": "Drawcord-Free Hoodies and Lightweight Fleece for Year-Round Layering",
+    "desc": "A practical guide to drawcord-free hoodies, lightweight transitional fleece and understated knit accessories for layering through every season.",
+    "lede": "A hoodie does not need weight or hardware to look considered. A clean hood without drawcords, a lighter fleece that sits flat under a coat, and one quiet knit accessory are often all it takes to carry the same piece from early spring to late autumn, and through mild winter days indoors.",
+    "hero": {
+      "src": "assets/products/studio/aosta-hoodie-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Aosta Hoodie in Bone with a drawcord-free hood, front view on white"
+    },
+    "products": [
+      "aosta-hoodie-bone",
+      "aosta-hoodie-black",
+      "rimini-crewneck-bone",
+      "rimini-crewneck-black",
+      "brescia-beanie-grey",
+      "brescia-beanie-black",
+      "bergamo-hoodie-black",
+      "bergamo-hoodie-navy",
+      "sestriere-sweatpant-black",
+      "sestriere-sweatpant-grey-melange",
+      "sestriere-sweatpant-navy"
+    ],
+    "related": [
+      "how-to-choose-a-heavyweight-hoodie",
+      "how-to-layer-a-boxy-tee-long-sleeve-and-hoodie",
+      "quiet-luxury-accessories-caps-beanies-and-totes",
+      "hoodie-utan-dragsko-och-latt-fleece-for-arets-alla-sasonger"
+    ],
+    "sections": [
+      {
+        "h": "Why a drawcord-free hood looks calmer",
+        "p": [
+          "Drawcords are practical, but they add lines, knots and movement around the face. A hood finished without them falls in one smooth shape and keeps the neckline quiet, which is why it sits so easily under an overcoat or a tailored jacket.",
+          "The difference is most visible in profile. Without cords, the hood reads as part of the garment rather than a detail added to it. It is a small decision, but it changes how relaxed the whole outfit feels."
+        ]
+      },
+      {
+        "h": "The Aosta Hoodie: lightweight fleece, clean hood",
+        "fig": {
+          "src": "assets/products/studio/aosta-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Aosta Hoodie in Black, front view on white"
+        },
+        "p": [
+          "The {{p:aosta-hoodie-bone|Aosta Hoodie in bone}} and {{p:aosta-hoodie-black|black}} is a unisex hoodie in lightweight 3-end fleece, 258 g/m², made from 70% combed ring-spun cotton and 30% recycled polyester. The hood is unlined and drawcord-free, the fit is relaxed with dropped shoulders, and a front pouch pocket, ribbed cuffs and a ribbed hem finish the shape.",
+          "A discreet ETTORE logo is printed at the left chest, in espresso-brown on bone and in cream on black, and the back is plain. The lighter weight makes it easy to wear on its own in spring and autumn, or as a middle layer when the temperature drops. Take your usual size."
+        ]
+      },
+      {
+        "h": "The Rimini Crewneck: the same fleece without a hood",
+        "fig": {
+          "src": "assets/products/studio/rimini-crewneck-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Rimini Crewneck in Bone, front view on white"
+        },
+        "p": [
+          "For days when a hood is more than you need, the {{p:rimini-crewneck-bone|Rimini Crewneck in bone}} and {{p:rimini-crewneck-black|black}} uses the same lightweight 258 g/m² fleece, with a relaxed unisex fit, dropped shoulders and a ribbed collar, cuffs and hem. The same discreet ETTORE logo is printed at the left chest.",
+          "Because the fabric is lighter than a heavyweight sweatshirt, the crewneck layers under a jacket without adding bulk at the shoulders, and it works on its own through the warmer months. Worn with matching sweatpants, it becomes a tonal set that looks deliberate without effort."
+        ]
+      },
+      {
+        "h": "When you want more weight: the Bergamo Hoodie",
+        "fig": {
+          "src": "assets/products/studio/bergamo-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Bergamo Hoodie in Black, front view on white"
+        },
+        "p": [
+          "Lightweight fleece is not the answer for every day. When you want a little more substance, the {{p:bergamo-hoodie-black|Bergamo Hoodie in black}} and {{p:bergamo-hoodie-navy|French navy}} is a mid-weight unisex hoodie in 280 g/m² brushed fleece of 80% organic cotton and 20% recycled polyester, with a regular fit, set-in sleeves and slanted side seam pockets instead of a front pouch.",
+          "Its double-layered hood has flat drawcords. Keep them tucked or hanging evenly, and the line stays neat. Choosing between the Aosta and the Bergamo comes down to the season and the layers around it: lighter for transitional months and indoor wear, mid-weight for colder days."
+        ]
+      },
+      {
+        "h": "The base: Sestriere Sweatpant",
+        "fig": {
+          "src": "assets/products/studio/sestriere-sweatpant-grey-melange-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Sestriere Sweatpant in Grey Melange, front view on white"
+        },
+        "p": [
+          "A lighter top pairs well with a sweatpant that holds its shape. The {{p:sestriere-sweatpant-black|Sestriere Sweatpant in black}}, {{p:sestriere-sweatpant-grey-melange|grey melange}} and {{p:sestriere-sweatpant-navy|navy}} is a heavyweight fleece sweatpant, 288 g/m², with a dense cotton face, a soft brushed inside, a ribbed waistband and cuffed legs.",
+          "Match black with black for a single column of colour, or pair bone with grey melange for a softer contrast. Navy sits naturally beside both black and bone."
+        ]
+      },
+      {
+        "h": "An understated knit: the Brescia Beanie",
+        "fig": {
+          "src": "assets/products/studio/brescia-beanie-grey-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Brescia Beanie in Grey, front view on white"
+        },
+        "p": [
+          "One accessory is enough. The {{p:brescia-beanie-grey|Brescia Beanie in grey}} and {{p:brescia-beanie-black|black}} is a cuffed knit beanie in a soft, breathable blend of 60% cotton and 40% acrylic, with a small cream ETTORE logo at the centre of the cuff. One size fits most.",
+          "Grey is the natural companion to grey melange and to bone; black keeps a dark outfit tonal. Wear the cuff folded once, sitting just above the ears, and let it be the only accessory."
+        ]
+      },
+      {
+        "h": "Layering through the year",
+        "list": [
+          "Spring. The Rimini Crewneck in bone with the Sestriere Sweatpant in grey melange, sleeves pushed back once.",
+          "Summer evenings. The Aosta Hoodie in bone over a plain tee, worn open at the neck with the hood down.",
+          "Autumn. The Aosta Hoodie in black with the Sestriere Sweatpant in black and the Brescia Beanie in black, tonal from head to toe.",
+          "Mild winter days. The Bergamo Hoodie in French navy under a wool coat, with the Sestriere Sweatpant in navy.",
+          "Travel. Lightweight fleece folds flat and layers easily, so one hoodie covers a cool morning and a warm afternoon."
+        ]
+      },
+      {
+        "h": "A few closing notes",
+        "list": [
+          "Let the hood lie flat. A drawcord-free hood needs no adjustment to look finished.",
+          "Keep to one or two colour families across the outfit.",
+          "Choose lighter fleece when the piece will sit under other layers.",
+          "Wash fleece inside out at 30 °C and dry it flat, so the ribs and the hood keep their shape."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with free tracked shipping within the EU and 14 days to change your mind. See {{c:collection/|the collection}}, or read our guide to {{c:journal/how-to-layer-a-boxy-tee-long-sleeve-and-hoodie/|layering a tee, a long sleeve and a hoodie}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hoodie-utan-dragsko-och-latt-fleece-for-arets-alla-sasonger",
+    "lang": "sv",
+    "published": "2026-12-26",
+    "seoTitle": "Hoodie utan dragsko och lätt fleece för alla säsonger",
+    "title": "Hoodie utan dragsko och lätt fleece för årets alla säsonger",
+    "desc": "En stillsam guide till hoodies utan dragsko, lätt fleece för övergångssäsongerna och diskreta stickade accessoarer för lager på lager året runt.",
+    "lede": "En hoodie behöver varken tyngd eller detaljer för att se genomtänkt ut. En ren huva utan dragsko, en lättare fleece som ligger slätt under kappan och en enda diskret stickad accessoar räcker ofta för att samma plagg ska fungera från tidig vår till sen höst, och under milda vinterdagar inomhus.",
+    "hero": {
+      "src": "assets/products/studio/aosta-hoodie-black-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Aosta Hoodie i svart med huva utan dragsko, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "aosta-hoodie-black",
+      "aosta-hoodie-bone",
+      "rimini-crewneck-black",
+      "rimini-crewneck-bone",
+      "brescia-beanie-grey",
+      "brescia-beanie-black",
+      "bergamo-hoodie-black",
+      "bergamo-hoodie-navy",
+      "sestriere-sweatpant-black",
+      "sestriere-sweatpant-grey-melange",
+      "sestriere-sweatpant-navy"
+    ],
+    "related": [
+      "lyxig-hoodie-dam-och-herr",
+      "lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie",
+      "lyxiga-accessoarer-keps-mossa-tygvaska",
+      "drawcord-free-hoodies-and-lightweight-fleece-for-year-round-layering"
+    ],
+    "sections": [
+      {
+        "h": "Därför ser en huva utan dragsko lugnare ut",
+        "p": [
+          "Dragskor är praktiska, men de ger linjer, knutar och rörelse runt ansiktet. En huva som är sydd utan dem faller i en enda mjuk form och håller halsen lugn, och därför fungerar den så väl under en kappa eller en skräddad jacka.",
+          "Skillnaden syns tydligast från sidan. Utan snören blir huvan en del av plagget snarare än en detalj som lagts till. Det är ett litet val, men det förändrar hur avslappnad hela klädseln känns."
+        ]
+      },
+      {
+        "h": "Aosta Hoodie: lätt fleece och ren huva",
+        "fig": {
+          "src": "assets/products/studio/aosta-hoodie-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Aosta Hoodie i bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:aosta-hoodie-black|Aosta Hoodie i svart}} och {{p:aosta-hoodie-bone|bone}} är en unisex-hoodie i lätt 3-trådig fleece på 258 g/m², gjord av 70 % kammad ringspunnen bomull och 30 % återvunnen polyester. Huvan är ofodrad och saknar dragsko, passformen är avslappnad med nedhasade axlar, och en magficka framtill, ribbade ärmslut och ribbad nederkant avslutar formen.",
+          "En diskret ETTORE-logotyp är tryckt på vänstra bröstet, i krämvitt på svart och i espressobrunt på bone, och ryggen är helt ren. Den lättare vikten gör den enkel att bära för sig själv under vår och höst, eller som mellanlager när det blir kallare. Välj din vanliga storlek."
+        ]
+      },
+      {
+        "h": "Rimini Crewneck: samma fleece utan huva",
+        "fig": {
+          "src": "assets/products/studio/rimini-crewneck-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Rimini Crewneck i svart, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Dagar då en huva är mer än du behöver finns {{p:rimini-crewneck-black|Rimini Crewneck i svart}} och {{p:rimini-crewneck-bone|bone}} i samma lätta fleece på 258 g/m², med avslappnad unisex-passform, nedhasade axlar och ribbad hals, ärmslut och nederkant. Samma diskreta ETTORE-logotyp är tryckt på vänstra bröstet.",
+          "Eftersom tyget är lättare än i en kraftig sweatshirt går crewnecken att bära under en jacka utan att det bygger på vid axlarna, och den fungerar för sig själv under de varmare månaderna. Tillsammans med matchande sweatpants blir den ett set ton i ton som ser medvetet ut utan ansträngning."
+        ]
+      },
+      {
+        "h": "När du vill ha mer tyngd: Bergamo Hoodie",
+        "fig": {
+          "src": "assets/products/studio/bergamo-hoodie-navy-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Bergamo Hoodie i french navy, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Lätt fleece är inte svaret varje dag. När du vill ha lite mer stadga är {{p:bergamo-hoodie-black|Bergamo Hoodie i svart}} och {{p:bergamo-hoodie-navy|french navy}} en medeltung unisex-hoodie i borstad fleece på 280 g/m² av 80 % ekologisk bomull och 20 % återvunnen polyester, med rak passform, isydda ärmar och snedställda sidofickor i sömmen i stället för magficka.",
+          "Den dubbla huvan har platta dragskor. Låt dem vara instoppade eller hänga jämnt, så hålls linjen prydlig. Valet mellan Aosta och Bergamo handlar om säsong och om lagren runt omkring: lättare för övergångsmånaderna och inomhus, medeltung för kallare dagar."
+        ]
+      },
+      {
+        "h": "Basen: Sestriere Sweatpant",
+        "fig": {
+          "src": "assets/products/studio/sestriere-sweatpant-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Sestriere Sweatpant i svart, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "En lättare överdel passar bra till sweatpants som håller formen. {{p:sestriere-sweatpant-black|Sestriere Sweatpant i svart}}, {{p:sestriere-sweatpant-grey-melange|gråmelerad}} och {{p:sestriere-sweatpant-navy|marinblå}} är kraftiga sweatpants i fleece på 288 g/m², med tät bomullsyta, mjukt borstad insida, ribbad midja och muddar vid bensluten.",
+          "Matcha svart med svart för en enda sammanhängande färg, eller kombinera bone med gråmelerat för en mjukare kontrast. Marinblått fungerar naturligt bredvid både svart och bone."
+        ]
+      },
+      {
+        "h": "En diskret mössa: Brescia Beanie",
+        "fig": {
+          "src": "assets/products/studio/brescia-beanie-grey-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Brescia Beanie i grått, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "En accessoar räcker. {{p:brescia-beanie-grey|Brescia Beanie i grått}} och {{p:brescia-beanie-black|svart}} är en stickad mössa med uppvikt kant i en mjuk och luftig blandning av 60 % bomull och 40 % akryl, med en liten ETTORE-logotyp i krämvitt mitt på kanten. One size passar de flesta.",
+          "Grått är den naturliga följeslagaren till gråmelerat och bone, medan svart håller en mörk klädsel ton i ton. Vik upp kanten en gång, låt mössan sitta strax ovanför öronen och låt den vara den enda accessoaren."
+        ]
+      },
+      {
+        "h": "Lager på lager genom året",
+        "list": [
+          "Vår. Rimini Crewneck i bone med Sestriere Sweatpant i gråmelerat, med ärmarna uppskjutna en gång.",
+          "Sommarkvällar. Aosta Hoodie i bone över en enkel t-shirt, med huvan nedfälld.",
+          "Höst. Aosta Hoodie i svart med Sestriere Sweatpant i svart och Brescia Beanie i svart, ton i ton från topp till tå.",
+          "Milda vinterdagar. Bergamo Hoodie i french navy under en yllekappa, med Sestriere Sweatpant i marinblått.",
+          "På resa. Lätt fleece viks platt och är enkel att kombinera i lager, så en hoodie räcker för en sval morgon och en varm eftermiddag."
+        ]
+      },
+      {
+        "h": "Några avslutande råd",
+        "list": [
+          "Låt huvan ligga plant. En huva utan dragsko behöver inte justeras för att se färdig ut.",
+          "Håll dig till en eller två färgfamiljer i hela klädseln.",
+          "Välj lättare fleece när plagget ska bäras under andra lager.",
+          "Tvätta fleece ut och in i 30 °C och låt det torka plant, så behåller ribb och huva formen."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se hela {{c:collection/|kollektionen}} eller läs om {{c:journal/lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie/|lager på lager i neutrala färger}}."
+        ]
+      }
+    ]
   }
 ];
