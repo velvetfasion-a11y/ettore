@@ -2343,5 +2343,240 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "heavyweight-vs-garment-dyed-cotton-tees-what-makes-a-t-shirt-hold-its-shape",
+    "published": "2026-12-26",
+    "seoTitle": "Heavyweight vs Garment-Dyed Cotton Tees",
+    "title": "Heavyweight vs Garment-Dyed Cotton Tees: What Makes a T-Shirt Hold Its Shape",
+    "desc": "A quiet guide to heavyweight and garment-dyed cotton tees: fabric weight, collar construction, fit and tonal cap pairings, and how to choose the right one.",
+    "lede": "A good T-shirt is judged by how it holds its line: a collar that stays flat, shoulders that fall where they should, and a body that keeps its shape after washing. Fabric weight and the way the cotton is dyed decide most of that. This guide compares structured heavyweight jersey with garment-dyed heavyweight cotton, and shows how each pairs with a quiet cotton cap.",
+    "hero": {
+      "src": "assets/products/studio/arezzo-heavyweight-tee-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Arezzo Heavyweight Tee in Bone, front view on white"
+    },
+    "products": [
+      "arezzo-heavyweight-tee-bone",
+      "arezzo-heavyweight-tee-black",
+      "pistoia-garment-dyed-tee-faded-cream",
+      "pistoia-garment-dyed-tee-faded-black",
+      "savona-cap-dark-grey",
+      "savona-cap-black",
+      "wordmark-tee-natural-raw",
+      "wordmark-tee-latte",
+      "treviso-boxy-tee-ivory",
+      "treviso-boxy-tee-black"
+    ],
+    "related": [
+      "how-to-choose-a-heavyweight-cotton-t-shirt",
+      "how-to-layer-a-boxy-tee-long-sleeve-and-hoodie",
+      "quiet-luxury-accessories-caps-beanies-and-totes",
+      "tung-bomull-och-plaggfargade-t-shirts-sa-hittar-du-ratt-passform"
+    ],
+    "sections": [
+      {
+        "h": "What makes a T-shirt hold its shape",
+        "p": [
+          "Three things decide whether a T-shirt keeps its form: the weight of the fabric, the construction of the collar, and the cut through the shoulders. A heavier jersey resists twisting and clings less, so the body hangs straight. A collar with enough rib, supported by tape at the neck and shoulders, stays round instead of stretching into a wide oval.",
+          "Weight is usually given in grams per square metre. Around 200 g/m² is a substantial cotton tee; above 300 g/m² the fabric becomes dense enough to hold a sculpted, oversized line on its own. Neither is better in every case. The choice depends on whether you want structure or softness."
+        ]
+      },
+      {
+        "h": "Structured heavyweight jersey: the Arezzo Heavyweight Tee",
+        "fig": {
+          "src": "assets/products/studio/arezzo-heavyweight-tee-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Arezzo Heavyweight Tee in Black, front view on white"
+        },
+        "p": [
+          "The {{p:arezzo-heavyweight-tee-bone|Arezzo Heavyweight Tee in bone}} and {{p:arezzo-heavyweight-tee-black|black}} is a unisex super heavyweight tee, 305 g/m², in 80% ring-spun cotton and 20% polyester. The fit is oversized, with rolled-forward drop shoulders and side seams, and the collar is a wide 2x2 rib with a taped neck and shoulders.",
+          "That density is what gives the tee its architecture. The shoulders sit slightly forward, the sleeves hold a clean edge, and the body falls away from the torso rather than following it. A discreet ETTORE logo is printed at the left chest, in espresso-brown on bone and in cream on black, and the back is plain. It is oversized, so take your usual size, or size down for a closer fit."
+        ]
+      },
+      {
+        "h": "Garment-dyed heavyweight cotton: the Pistoia Garment-Dyed Tee",
+        "fig": {
+          "src": "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pistoia Garment-Dyed Tee in Faded Cream, front view on white"
+        },
+        "p": [
+          "Garment dyeing colours the tee after it has been sewn, rather than dyeing the yarn first. The colour settles unevenly in the seams and along the ribs, which gives a softly faded, lived-in surface, and the fabric relaxes into a gentler hand.",
+          "The {{p:pistoia-garment-dyed-tee-faded-black|Pistoia Garment-Dyed Tee in faded black}} and {{p:pistoia-garment-dyed-tee-faded-cream|faded cream}} is a unisex heavyweight tee in 100% cotton, 203 g/m², with a relaxed fit, a wide ribbed collar and a taped neck and shoulders. The same discreet ETTORE logo is printed at the left chest. It is lighter than the Arezzo, so it drapes a little more and feels softer from the first wear, while the taped collar keeps the neckline neat. Take your usual size."
+        ]
+      },
+      {
+        "h": "How to choose between them",
+        "list": [
+          "Choose heavyweight jersey when you want a crisp, structured silhouette that stands slightly away from the body, and an oversized line that keeps its shape.",
+          "Choose garment-dyed cotton when you prefer a softer, relaxed fit and a gently faded colour that looks settled rather than new.",
+          "Look at the collar. A wide rib with taped neck and shoulders is the detail that keeps a tee looking considered after many washes.",
+          "Think about the rest of the outfit. A structured tee suits straight, tailored trousers; a garment-dyed tee sits easily with relaxed denim or soft sweatpants."
+        ]
+      },
+      {
+        "h": "Two more cotton tees: Positano and Treviso",
+        "fig": {
+          "src": "assets/products/studio/treviso-boxy-tee-ivory-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Treviso Boxy Tee in Ivory, front view on white"
+        },
+        "p": [
+          "The {{p:wordmark-tee-natural-raw|Positano Tee in natural raw}} and {{p:wordmark-tee-latte|latte}} is a relaxed tee in 100% organic cotton single jersey, 215 g/m², panel-washed, with a ribbed neckline and a back neck tape. A brown ETTORE wordmark is printed on the chest, a quieter alternative when you want the name rather than the small logo.",
+          "For women, the {{p:treviso-boxy-tee-ivory|Treviso Boxy Tee in ivory}} and {{p:treviso-boxy-tee-black|black}} is a garment-dyed tee in 100% ring-spun cotton, 207 g/m², with a relaxed, slightly cropped boxy body, dropped shoulders and a ribbed crew neck. It shows how garment dyeing works in a shorter, wider proportion."
+        ]
+      },
+      {
+        "h": "Tonal cap pairings: the Savona Cap",
+        "fig": {
+          "src": "assets/products/studio/savona-cap-dark-grey-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Savona Cap in Dark Grey, front view on white"
+        },
+        "p": [
+          "A cap finishes a tee outfit best when it stays in the same colour family. The {{p:savona-cap-dark-grey|Savona Cap in dark grey}} and {{p:savona-cap-black|black}} is an unstructured cotton twill dad cap with a low-profile six-panel crown, a curved visor and a self-fabric strap with an antique-brass buckle. A small cream ETTORE logo sits at the centre front. One size, adjustable.",
+          "Pair the Arezzo in black or the Pistoia in faded black with the Savona in black for one continuous dark tone. The dark grey Savona softens the Arezzo in bone and sits naturally beside the Pistoia in faded cream, where the contrast stays quiet."
+        ]
+      },
+      {
+        "h": "Wearing them well",
+        "list": [
+          "Keep the collar flat. Do not stretch it when pulling the tee over your head.",
+          "Let an oversized tee fall from the shoulder; a half tuck works if the hem is long.",
+          "Stay within one or two colour families, and let the cap follow the tee.",
+          "Wash cotton tees inside out at 30 °C and dry them flat, so the collar and the shoulders keep their shape."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with free tracked shipping within the EU and 14 days to change your mind. See {{c:collection/tops/|the T-shirts}}, or read our guide to {{c:journal/how-to-choose-a-heavyweight-cotton-t-shirt/|choosing a heavyweight cotton T-shirt}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tung-bomull-och-plaggfargade-t-shirts-sa-hittar-du-ratt-passform",
+    "lang": "sv",
+    "published": "2026-12-26",
+    "seoTitle": "Tung bomull och plaggfärgade t-shirts",
+    "title": "Tung bomull och plaggfärgade t-shirts: så hittar du rätt passform",
+    "desc": "En stillsam guide till t-shirts i tung bomull och plaggfärgad bomull: tygets vikt, kragens konstruktion, passform och kepsar i samma färgton.",
+    "lede": "En bra t-shirt känns igen på hur den håller linjen: en krage som ligger plant, axlar som faller där de ska och en kropp som behåller formen efter tvätt. Tygets vikt och hur bomullen färgas avgör det mesta. Här jämför vi strukturerad tung jersey med plaggfärgad tung bomull och visar hur båda kan bäras med en diskret keps i bomull.",
+    "hero": {
+      "src": "assets/products/studio/pistoia-garment-dyed-tee-faded-black-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Pistoia Garment-Dyed Tee i Faded Black, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "arezzo-heavyweight-tee-black",
+      "arezzo-heavyweight-tee-bone",
+      "pistoia-garment-dyed-tee-faded-black",
+      "pistoia-garment-dyed-tee-faded-cream",
+      "savona-cap-black",
+      "savona-cap-dark-grey",
+      "wordmark-tee-natural-raw",
+      "wordmark-tee-latte",
+      "treviso-boxy-tee-black",
+      "treviso-boxy-tee-ivory"
+    ],
+    "related": [
+      "heavyweight-vs-garment-dyed-cotton-tees-what-makes-a-t-shirt-hold-its-shape",
+      "lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie",
+      "ekologisk-bomull-och-tygvikt-guide",
+      "lyxiga-accessoarer-keps-mossa-tygvaska"
+    ],
+    "sections": [
+      {
+        "h": "Det som får en t-shirt att hålla formen",
+        "p": [
+          "Tre saker avgör om en t-shirt behåller sin form: tygets vikt, kragens konstruktion och skärningen över axlarna. En tyngre jersey vrider sig mindre och följer kroppen mindre, så plagget hänger rakt. En krage med tillräckligt bred ribb, förstärkt med band i nacke och axlar, förblir rund i stället för att tänjas ut.",
+          "Vikten anges oftast i gram per kvadratmeter. Runt 200 g/m² är en rejäl t-shirt i bomull; över 300 g/m² blir tyget så tätt att det håller en skulpterad, oversized linje av sig självt. Ingen av dem är bäst i alla lägen. Valet beror på om du vill ha struktur eller mjukhet."
+        ]
+      },
+      {
+        "h": "Strukturerad tung jersey: Arezzo Heavyweight Tee",
+        "fig": {
+          "src": "assets/products/studio/arezzo-heavyweight-tee-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Arezzo Heavyweight Tee i Bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:arezzo-heavyweight-tee-bone|Arezzo Heavyweight Tee i bone}} och {{p:arezzo-heavyweight-tee-black|svart}} är en unisex-t-shirt i extra tung kvalitet, 305 g/m², av 80 % ringspunnen bomull och 20 % polyester. Passformen är oversized, med axlar som rullar framåt och sidsömmar, och kragen är en bred 2x2-ribb med band i nacke och axlar.",
+          "Tätheten ger t-shirten dess arkitektur. Axlarna ligger något framåt, ärmarna håller en ren kant och kroppen faller ut från bålen i stället för att följa den. En diskret ETTORE-logotyp är tryckt på vänster bröst, i espressobrun på bone och i creme på svart, och ryggen är enfärgad. Modellen är oversized, så välj din vanliga storlek eller gå ner en storlek för en tajtare passform."
+        ]
+      },
+      {
+        "h": "Plaggfärgad tung bomull: Pistoia Garment-Dyed Tee",
+        "fig": {
+          "src": "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pistoia Garment-Dyed Tee i Faded Cream, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Plaggfärgning innebär att t-shirten färgas efter att den sytts, i stället för att garnet färgas först. Färgen lägger sig ojämnt i sömmar och längs ribben, vilket ger en mjukt blekt yta med en använd känsla, och tyget blir följsammare.",
+          "{{p:pistoia-garment-dyed-tee-faded-black|Pistoia Garment-Dyed Tee i faded black}} och {{p:pistoia-garment-dyed-tee-faded-cream|faded cream}} är en unisex-t-shirt i tung bomull, 100 % bomull, 203 g/m², med avslappnad passform, bred ribbad krage och band i nacke och axlar. Samma diskreta ETTORE-logotyp är tryckt på vänster bröst. Den är lättare än Arezzo, faller därför lite mjukare och känns mjuk redan från första användningen, medan den förstärkta kragen håller halslinjen prydlig. Välj din vanliga storlek."
+        ]
+      },
+      {
+        "h": "Så väljer du mellan dem",
+        "list": [
+          "Välj tung jersey när du vill ha en krispig, strukturerad silhuett som står något ut från kroppen och en oversized linje som behåller formen.",
+          "Välj plaggfärgad bomull när du föredrar en mjukare, avslappnad passform och en lätt blekt färg som ser inarbetad ut snarare än ny.",
+          "Titta på kragen. En bred ribb med band i nacke och axlar är detaljen som får en t-shirt att se genomtänkt ut efter många tvättar.",
+          "Tänk på resten av klädseln. En strukturerad t-shirt passar till raka, skräddade byxor; en plaggfärgad t-shirt fungerar fint med avslappnade jeans eller mjuka sweatpants."
+        ]
+      },
+      {
+        "h": "Två t-shirts till i bomull: Positano och Treviso",
+        "fig": {
+          "src": "assets/products/studio/positano-tee-natural-raw-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Positano Tee i Natural Raw, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:wordmark-tee-natural-raw|Positano Tee i natural raw}} och {{p:wordmark-tee-latte|latte}} är en avslappnad t-shirt i 100 % ekologisk bomullsjersey, 215 g/m², paneltvättad, med ribbad halsringning och band i nacken. En brun ETTORE-ordmärkning är tryckt på bröstet, ett stillsammare alternativ när du vill ha namnet snarare än den lilla logotypen.",
+          "För damer är {{p:treviso-boxy-tee-ivory|Treviso Boxy Tee i ivory}} och {{p:treviso-boxy-tee-black|svart}} en plaggfärgad t-shirt i 100 % ringspunnen bomull, 207 g/m², med en avslappnad, något kort boxig kropp, nedhasade axlar och ribbad rund hals. Den visar hur plaggfärgning fungerar i en kortare och bredare proportion."
+        ]
+      },
+      {
+        "h": "Kepsar i samma färgton: Savona Cap",
+        "fig": {
+          "src": "assets/products/studio/savona-cap-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Savona Cap i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "En keps fulländar en t-shirtklädsel bäst när den håller sig inom samma färgfamilj. {{p:savona-cap-dark-grey|Savona Cap i mörkgrått}} och {{p:savona-cap-black|svart}} är en ostrukturerad dad cap i bomullstwill med låg sexpanelad krona, böjd skärm och ett band i samma tyg med spänne i antik mässing. En liten ETTORE-logotyp i creme sitter mitt fram. En storlek, justerbar.",
+          "Bär Arezzo i svart eller Pistoia i faded black med Savona i svart för en sammanhängande mörk ton. Savona i mörkgrått mjukar upp Arezzo i bone och ligger naturligt intill Pistoia i faded cream, där kontrasten förblir lågmäld."
+        ]
+      },
+      {
+        "h": "Så bär du dem",
+        "list": [
+          "Låt kragen ligga plant. Tänj inte ut den när du drar t-shirten över huvudet.",
+          "Låt en oversized t-shirt falla från axeln; en halv instoppning fungerar om fållen är lång.",
+          "Håll dig till en eller två färgfamiljer och låt kepsen följa t-shirten.",
+          "Tvätta bomulls-t-shirts ut och in i 30 °C och låt dem torka plant, så behåller krage och axlar formen."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se {{c:collection/tops/|t-shirtarna}} eller läs om {{c:journal/ekologisk-bomull-och-tygvikt-guide/|ekologisk bomull och tygets vikt}}."
+        ]
+      }
+    ]
   }
 ];
