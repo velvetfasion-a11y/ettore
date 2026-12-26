@@ -3557,6 +3557,214 @@
           "cost_cents": 3742
         }
       }
+    },
+    "savona-cap-dark-grey": {
+      "name": "Savona Cap",
+      "colour": "Dark Grey",
+      "product_id": "6b2fe9f4ff4190879004f4ea",
+      "blueprint_id": 1447,
+      "print_provider_id": 410,
+      "sizes": {
+        "One size": {
+          "variant_id": 105373,
+          "variant_title": "Dark Grey / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2136
+        }
+      }
+    },
+    "savona-cap-black": {
+      "name": "Savona Cap",
+      "colour": "Black",
+      "product_id": "6b2fe9f4ff4190879004f4ea",
+      "blueprint_id": 1447,
+      "print_provider_id": 410,
+      "sizes": {
+        "One size": {
+          "variant_id": 105372,
+          "variant_title": "Black / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2136
+        }
+      }
+    },
+    "arezzo-heavyweight-tee-black": {
+      "name": "Arezzo Heavyweight Tee",
+      "colour": "Black",
+      "product_id": "6b2febc763070d648509caf3",
+      "blueprint_id": 7751,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 327462,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "M": {
+          "variant_id": 327452,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "L": {
+          "variant_id": 327449,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "XL": {
+          "variant_id": 327454,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "2XL": {
+          "variant_id": 327458,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2895
+        }
+      }
+    },
+    "arezzo-heavyweight-tee-bone": {
+      "name": "Arezzo Heavyweight Tee",
+      "colour": "Bone",
+      "product_id": "6b2febc763070d648509caf3",
+      "blueprint_id": 7751,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 327461,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "M": {
+          "variant_id": 327465,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "L": {
+          "variant_id": 327488,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "XL": {
+          "variant_id": 327466,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2508
+        },
+        "2XL": {
+          "variant_id": 327467,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2895
+        }
+      }
+    },
+    "pistoia-garment-dyed-tee-faded-black": {
+      "name": "Pistoia Garment-Dyed Tee",
+      "colour": "Faded Black",
+      "product_id": "6b2fed0ae70c4b16e70ced68",
+      "blueprint_id": 1476,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 108937,
+          "variant_title": "Faded Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "M": {
+          "variant_id": 108938,
+          "variant_title": "Faded Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "L": {
+          "variant_id": 108939,
+          "variant_title": "Faded Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "XL": {
+          "variant_id": 108940,
+          "variant_title": "Faded Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "2XL": {
+          "variant_id": 108941,
+          "variant_title": "Faded Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1895
+        }
+      }
+    },
+    "pistoia-garment-dyed-tee-faded-cream": {
+      "name": "Pistoia Garment-Dyed Tee",
+      "colour": "Faded Cream",
+      "product_id": "6b2fed0ae70c4b16e70ced68",
+      "blueprint_id": 1476,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 108925,
+          "variant_title": "Faded Cream / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "M": {
+          "variant_id": 108926,
+          "variant_title": "Faded Cream / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "L": {
+          "variant_id": 108927,
+          "variant_title": "Faded Cream / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "XL": {
+          "variant_id": 108928,
+          "variant_title": "Faded Cream / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1597
+        },
+        "2XL": {
+          "variant_id": 108929,
+          "variant_title": "Faded Cream / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1895
+        }
+      }
     }
   }
 }

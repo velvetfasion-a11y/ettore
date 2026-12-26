@@ -5805,6 +5805,328 @@
         "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162300/ettore-aosta-hoodie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162301/ettore-aosta-hoodie.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "savona-cap-dark-grey",
+      "name": "Savona Cap",
+      "colour": "Dark Grey",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2fe9f4ff4190879004f4ea",
+      "base_garment": "Yupoong Classic Dad Cap (6245CM)",
+      "decoration": "Embroidered cream ETTORE logo, centre front",
+      "description": "An unstructured six-panel dad cap in dark grey soft cotton twill, low in profile, with a curved visor and a self-fabric strap closed by an antique-brass buckle. A small cream ETTORE logo is embroidered at the centre front.",
+      "summary": "Unstructured cotton twill dad cap in dark grey with a small cream ETTORE logo embroidered at the centre front.",
+      "images": [
+        "assets/products/studio/savona-cap-dark-grey-front.jpg?v=1226c",
+        "assets/products/studio/savona-cap-dark-grey-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/savona-cap-dark-grey-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/savona-cap-dark-grey-back-sm.jpg?v=1226c",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton twill",
+        "Unstructured six-panel crown with a low profile and curved visor",
+        "Self-fabric strap with an antique-brass buckle",
+        "A small cream ETTORE logo, embroidered at the centre front",
+        "One size, for a head circumference of about 53–63 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/cNiaEZ9S7dcD2zx3lf8Zq1K",
+      "chart": "yp6245",
+      "fit": "One size, adjustable.",
+      "image_alts": [
+        "Savona Cap in Dark Grey, front view on white",
+        "Savona Cap in Dark Grey, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Savona Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102307/ettore-savona-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102724/ettore-savona-cap.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "savona-cap-black",
+      "name": "Savona Cap",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2fe9f4ff4190879004f4ea",
+      "base_garment": "Yupoong Classic Dad Cap (6245CM)",
+      "decoration": "Embroidered cream ETTORE logo, centre front",
+      "description": "An unstructured six-panel dad cap in black soft cotton twill, low in profile, with a curved visor and a self-fabric strap closed by an antique-brass buckle. A small cream ETTORE logo is embroidered at the centre front.",
+      "summary": "Unstructured cotton twill dad cap in black with a small cream ETTORE logo embroidered at the centre front.",
+      "images": [
+        "assets/products/studio/savona-cap-black-front.jpg?v=1226c",
+        "assets/products/studio/savona-cap-black-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/savona-cap-black-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/savona-cap-black-back-sm.jpg?v=1226c",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton twill",
+        "Unstructured six-panel crown with a low profile and curved visor",
+        "Self-fabric strap with an antique-brass buckle",
+        "A small cream ETTORE logo, embroidered at the centre front",
+        "One size, for a head circumference of about 53–63 cm"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVq4gBggv0pRgqn0938Zq1L",
+      "chart": "yp6245",
+      "fit": "One size, adjustable.",
+      "image_alts": [
+        "Savona Cap in Black, front view on white",
+        "Savona Cap in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Savona Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105372/102307/ettore-savona-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105372/102724/ettore-savona-cap.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "arezzo-heavyweight-tee-black",
+      "name": "Arezzo Heavyweight Tee",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2febc763070d648509caf3",
+      "base_garment": "American Apparel Unisex Super Heavyweight Tee (9001)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A super heavyweight tee in black dense 80/20 ring-spun cotton and polyester, with an oversized fit, rolled-forward drop shoulders and a wide ribbed collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Super heavyweight oversized tee in black with a wide ribbed collar and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/arezzo-heavyweight-tee-black-front.jpg?v=1226c",
+        "assets/products/studio/arezzo-heavyweight-tee-black-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/arezzo-heavyweight-tee-black-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/arezzo-heavyweight-tee-black-back-sm.jpg?v=1226c",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% ring-spun cotton, 20% polyester, super heavyweight, 305 g/m²",
+        "Oversized fit with rolled-forward drop shoulders and side seams",
+        "Wide 2x2 ribbed collar with a taped neck and shoulders",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/4gMaEZ6FV4G78XV0938Zq1M",
+      "chart": "aa9001",
+      "fit": "Oversized fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Arezzo Heavyweight Tee in Black, front view on white",
+        "Arezzo Heavyweight Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Arezzo Heavyweight Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327449/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327449/157866/ettore-arezzo-heavyweight-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "arezzo-heavyweight-tee-bone",
+      "name": "Arezzo Heavyweight Tee",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2febc763070d648509caf3",
+      "base_garment": "American Apparel Unisex Super Heavyweight Tee (9001)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A super heavyweight tee in bone dense 80/20 ring-spun cotton and polyester, with an oversized fit, rolled-forward drop shoulders and a wide ribbed collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Super heavyweight oversized tee in bone with a wide ribbed collar and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/arezzo-heavyweight-tee-bone-front.jpg?v=1226c",
+        "assets/products/studio/arezzo-heavyweight-tee-bone-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/arezzo-heavyweight-tee-bone-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/arezzo-heavyweight-tee-bone-back-sm.jpg?v=1226c",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "80% ring-spun cotton, 20% polyester, super heavyweight, 305 g/m²",
+        "Oversized fit with rolled-forward drop shoulders and side seams",
+        "Wide 2x2 ribbed collar with a taped neck and shoulders",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B6dRb0hxa0r8XV6xr8Zq1N",
+      "chart": "aa9001",
+      "fit": "Oversized fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Arezzo Heavyweight Tee in Bone, front view on white",
+        "Arezzo Heavyweight Tee in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Arezzo Heavyweight Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157866/ettore-arezzo-heavyweight-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pistoia-garment-dyed-tee-faded-black",
+      "name": "Pistoia Garment-Dyed Tee",
+      "colour": "Faded Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2fed0ae70c4b16e70ced68",
+      "base_garment": "American Apparel Unisex Garment-Dyed Heavyweight Cotton Tee (1301GD)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A heavyweight cotton tee in faded black, garment-dyed for a soft, gently faded finish, with a relaxed fit, a wide ribbed collar and taped neck and shoulders, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Garment-dyed heavyweight cotton tee in faded black with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/pistoia-garment-dyed-tee-faded-black-front.jpg?v=1226c",
+        "assets/products/studio/pistoia-garment-dyed-tee-faded-black-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/pistoia-garment-dyed-tee-faded-black-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/pistoia-garment-dyed-tee-faded-black-back-sm.jpg?v=1226c",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton, garment-dyed, heavyweight, 203 g/m²",
+        "Relaxed fit with a softly faded, vintage-washed finish",
+        "Wide ribbed collar with a taped neck and shoulders",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY6oJ1lBa0reif1d78Zq1O",
+      "chart": "aa1301gd",
+      "fit": "Relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Pistoia Garment-Dyed Tee in Faded Black, front view on white",
+        "Pistoia Garment-Dyed Tee in Faded Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pistoia Garment-Dyed Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104526/ettore-pistoia-garment-dyed-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pistoia-garment-dyed-tee-faded-cream",
+      "name": "Pistoia Garment-Dyed Tee",
+      "colour": "Faded Cream",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2fed0ae70c4b16e70ced68",
+      "base_garment": "American Apparel Unisex Garment-Dyed Heavyweight Cotton Tee (1301GD)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A heavyweight cotton tee in faded cream, garment-dyed for a soft, gently faded finish, with a relaxed fit, a wide ribbed collar and taped neck and shoulders, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Garment-dyed heavyweight cotton tee in faded cream with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front.jpg?v=1226c",
+        "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-back.jpg?v=1226c"
+      ],
+      "thumb": "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front-sm.jpg?v=1226c",
+      "thumb2": "assets/products/studio/pistoia-garment-dyed-tee-faded-cream-back-sm.jpg?v=1226c",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton, garment-dyed, heavyweight, 203 g/m²",
+        "Relaxed fit with a softly faded, vintage-washed finish",
+        "Wide ribbed collar with a taped neck and shoulders",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x2cN79S74G72zxaNH8Zq1P",
+      "chart": "aa1301gd",
+      "fit": "Relaxed fit. Take your usual size.",
+      "image_alts": [
+        "Pistoia Garment-Dyed Tee in Faded Cream, front view on white",
+        "Pistoia Garment-Dyed Tee in Faded Cream, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pistoia Garment-Dyed Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104526/ettore-pistoia-garment-dyed-tee.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -6907,6 +7229,84 @@
           71.1,
           81.3,
           96.5
+        ]
+      }
+    },
+    "yp6245": {
+      "columns": [
+        "Head circumference"
+      ],
+      "rows": {
+        "One size": [
+          "53–63"
+        ]
+      }
+    },
+    "aa9001": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          50,
+          71,
+          45
+        ],
+        "M": [
+          53,
+          74,
+          47
+        ],
+        "L": [
+          58,
+          76,
+          50
+        ],
+        "XL": [
+          64,
+          79,
+          52
+        ],
+        "2XL": [
+          69,
+          81,
+          53
+        ]
+      }
+    },
+    "aa1301gd": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          45.7,
+          67.3,
+          40.6
+        ],
+        "M": [
+          50.8,
+          72.4,
+          45.1
+        ],
+        "L": [
+          55.9,
+          76.7,
+          49.5
+        ],
+        "XL": [
+          61.0,
+          80.0,
+          52.7
+        ],
+        "2XL": [
+          66.0,
+          82.6,
+          55.3
         ]
       }
     }

@@ -854,5 +854,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/aosta-hoodie-bone-front-sm.jpg",
   "url": "https://ettorehouse.com/product/aosta-hoodie-bone/",
   "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece, 258 g/m²"
+ },
+ "savona-cap-dark-grey": {
+  "name": "Savona Cap",
+  "colour": "Dark Grey",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/savona-cap-dark-grey-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/savona-cap-dark-grey/",
+  "fabric": "100% cotton twill"
+ },
+ "savona-cap-black": {
+  "name": "Savona Cap",
+  "colour": "Black",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/savona-cap-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/savona-cap-black/",
+  "fabric": "100% cotton twill"
+ },
+ "arezzo-heavyweight-tee-black": {
+  "name": "Arezzo Heavyweight Tee",
+  "colour": "Black",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/arezzo-heavyweight-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/arezzo-heavyweight-tee-black/",
+  "fabric": "80% ring-spun cotton, 20% polyester, 305 g/m²"
+ },
+ "arezzo-heavyweight-tee-bone": {
+  "name": "Arezzo Heavyweight Tee",
+  "colour": "Bone",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/arezzo-heavyweight-tee-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/arezzo-heavyweight-tee-bone/",
+  "fabric": "80% ring-spun cotton, 20% polyester, 305 g/m²"
+ },
+ "pistoia-garment-dyed-tee-faded-black": {
+  "name": "Pistoia Garment-Dyed Tee",
+  "colour": "Faded Black",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/pistoia-garment-dyed-tee-faded-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pistoia-garment-dyed-tee-faded-black/",
+  "fabric": "100% cotton, garment-dyed, 203 g/m²"
+ },
+ "pistoia-garment-dyed-tee-faded-cream": {
+  "name": "Pistoia Garment-Dyed Tee",
+  "colour": "Faded Cream",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pistoia-garment-dyed-tee-faded-cream/",
+  "fabric": "100% cotton, garment-dyed, 203 g/m²"
  }
 }

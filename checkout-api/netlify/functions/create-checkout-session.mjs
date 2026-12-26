@@ -116,6 +116,12 @@ const CATALOG = {
   "rimini-crewneck-bone": { price: "price_1UqqFEPc80AOEZ953IsbIwOM", sizes: ["S", "M", "L", "XL", "2XL"] }, // Rimini Crewneck 1790 kr
   "aosta-hoodie-black": { price: "price_1UqqFHPc80AOEZ95m3iK8HZW", sizes: ["S", "M", "L", "XL", "2XL"] }, // Aosta Hoodie 1990 kr
   "aosta-hoodie-bone": { price: "price_1UqqFLPc80AOEZ95GxXB5J0m", sizes: ["S", "M", "L", "XL", "2XL"] }, // Aosta Hoodie 1990 kr
+  "savona-cap-dark-grey": { price: "price_1Uqy1lPc80AOEZ95xoIGeLiC", sizes: ["One size"] }, // Savona Cap 790 kr
+  "savona-cap-black": { price: "price_1Uqy1oPc80AOEZ9551GePtin", sizes: ["One size"] }, // Savona Cap 790 kr
+  "arezzo-heavyweight-tee-black": { price: "price_1Uqy1sPc80AOEZ95FykTkKLF", sizes: ["S", "M", "L", "XL", "2XL"] }, // Arezzo Heavyweight Tee 1490 kr
+  "arezzo-heavyweight-tee-bone": { price: "price_1Uqy1wPc80AOEZ95HPH2yfpu", sizes: ["S", "M", "L", "XL", "2XL"] }, // Arezzo Heavyweight Tee 1490 kr
+  "pistoia-garment-dyed-tee-faded-black": { price: "price_1Uqy20Pc80AOEZ95LYQyV5xX", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pistoia Garment-Dyed Tee 1290 kr
+  "pistoia-garment-dyed-tee-faded-cream": { price: "price_1Uqy24Pc80AOEZ95bnDjGZVZ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pistoia Garment-Dyed Tee 1290 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.
