@@ -110,6 +110,12 @@ const CATALOG = {
   "vicenza-crewneck-bone": { price: "price_1UqbVwPc80AOEZ95QpqCqfmW", sizes: ["S", "M", "L", "XL", "2XL"] }, // Vicenza Crewneck 1890 kr
   "trieste-raglan-tee-heather-charcoal": { price: "price_1UqbVzPc80AOEZ95Q9WaoOet", sizes: ["S", "M", "L", "XL", "2XL"] }, // Trieste Raglan Tee 1290 kr
   "trieste-raglan-tee-heather-bone": { price: "price_1UqbW2Pc80AOEZ95SQdRfLZe", sizes: ["S", "M", "L", "XL", "2XL"] }, // Trieste Raglan Tee 1290 kr
+  "brescia-beanie-grey": { price: "price_1UqqF4Pc80AOEZ95nDXpjxJh", sizes: ["One size"] }, // Brescia Beanie 790 kr
+  "brescia-beanie-black": { price: "price_1UqqF8Pc80AOEZ95yEcIEYlM", sizes: ["One size"] }, // Brescia Beanie 790 kr
+  "rimini-crewneck-black": { price: "price_1UqqFBPc80AOEZ95kEQ90TZp", sizes: ["S", "M", "L", "XL", "2XL"] }, // Rimini Crewneck 1790 kr
+  "rimini-crewneck-bone": { price: "price_1UqqFEPc80AOEZ953IsbIwOM", sizes: ["S", "M", "L", "XL", "2XL"] }, // Rimini Crewneck 1790 kr
+  "aosta-hoodie-black": { price: "price_1UqqFHPc80AOEZ95m3iK8HZW", sizes: ["S", "M", "L", "XL", "2XL"] }, // Aosta Hoodie 1990 kr
+  "aosta-hoodie-bone": { price: "price_1UqqFLPc80AOEZ95GxXB5J0m", sizes: ["S", "M", "L", "XL", "2XL"] }, // Aosta Hoodie 1990 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

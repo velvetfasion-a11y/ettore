@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "audiences": [
     {
       "id": "all",
@@ -5483,6 +5483,328 @@
         "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/218778/ettore-trieste-raglan-tee.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "brescia-beanie-grey",
+      "name": "Brescia Beanie",
+      "colour": "Grey",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f783460adb597ab08ed95",
+      "base_garment": "OTTO Cap knit beanie (82-480)",
+      "decoration": "Embroidered cream ETTORE logo, front cuff",
+      "description": "A cuffed knit beanie in grey soft, breathable cotton-blend knit, with a folded cuff and a small cream ETTORE logo embroidered at the centre of the cuff. Clean at the back.",
+      "summary": "Cotton-blend cuffed knit beanie in grey with a small cream ETTORE logo embroidered on the front cuff.",
+      "images": [
+        "assets/products/studio/brescia-beanie-grey-front.jpg?v=1226a",
+        "assets/products/studio/brescia-beanie-grey-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/brescia-beanie-grey-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/brescia-beanie-grey-back-sm.jpg?v=1226a",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "60% cotton, 40% acrylic knit, soft and breathable",
+        "Cuffed unisex style, one size fits most",
+        "A small cream ETTORE logo, embroidered at the centre of the cuff",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/8x2cN7c0f5KbgqnbRL8Zq1E",
+      "chart": "beanie1107",
+      "fit": "One size fits most.",
+      "image_alts": [
+        "Brescia Beanie in Grey, front view on white",
+        "Brescia Beanie in Grey, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
+      "supplier_title": "ETTORE Brescia Beanie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118233/109442/ettore-brescia-beanie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118233/109443/ettore-brescia-beanie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "brescia-beanie-black",
+      "name": "Brescia Beanie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f783460adb597ab08ed95",
+      "base_garment": "OTTO Cap knit beanie (82-480)",
+      "decoration": "Embroidered cream ETTORE logo, front cuff",
+      "description": "A cuffed knit beanie in black soft, breathable cotton-blend knit, with a folded cuff and a small cream ETTORE logo embroidered at the centre of the cuff. Clean at the back.",
+      "summary": "Cotton-blend cuffed knit beanie in black with a small cream ETTORE logo embroidered on the front cuff.",
+      "images": [
+        "assets/products/studio/brescia-beanie-black-front.jpg?v=1226a",
+        "assets/products/studio/brescia-beanie-black-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/brescia-beanie-black-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/brescia-beanie-black-back-sm.jpg?v=1226a",
+      "price": 790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "60% cotton, 40% acrylic knit, soft and breathable",
+        "Cuffed unisex style, one size fits most",
+        "A small cream ETTORE logo, embroidered at the centre of the cuff",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/14AcN7d4j4G7a1ZaNH8Zq1F",
+      "chart": "beanie1107",
+      "fit": "One size fits most.",
+      "image_alts": [
+        "Brescia Beanie in Black, front view on white",
+        "Brescia Beanie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
+      "supplier_title": "ETTORE Brescia Beanie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109442/ettore-brescia-beanie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109443/ettore-brescia-beanie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "rimini-crewneck-black",
+      "name": "Rimini Crewneck",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f785397930cf32a0a2a29",
+      "base_garment": "American Apparel ReFlex Fleece Unisex Crewneck Sweatshirt (RF496)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex crewneck sweatshirt in black soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, dropped shoulders and ribbed cuffs and hem, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex crewneck sweatshirt in black with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/rimini-crewneck-black-front.jpg?v=1226a",
+        "assets/products/studio/rimini-crewneck-black-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/rimini-crewneck-black-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/rimini-crewneck-black-back-sm.jpg?v=1226a",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Ribbed collar, cuffs and hem",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B64gBaWb8Wngqn5tn8Zq1G",
+      "chart": "aarf496",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Rimini Crewneck in Black, front view on white",
+        "Rimini Crewneck in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Rimini Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149032/142357/ettore-rimini-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149032/142358/ettore-rimini-crewneck.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "rimini-crewneck-bone",
+      "name": "Rimini Crewneck",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f785397930cf32a0a2a29",
+      "base_garment": "American Apparel ReFlex Fleece Unisex Crewneck Sweatshirt (RF496)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex crewneck sweatshirt in bone soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, dropped shoulders and ribbed cuffs and hem, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex crewneck sweatshirt in bone with a relaxed fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/rimini-crewneck-bone-front.jpg?v=1226a",
+        "assets/products/studio/rimini-crewneck-bone-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/rimini-crewneck-bone-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/rimini-crewneck-bone-back-sm.jpg?v=1226a",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Ribbed collar, cuffs and hem",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/14A14pfcr3C38XVaNH8Zq1H",
+      "chart": "aarf496",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Rimini Crewneck in Bone, front view on white",
+        "Rimini Crewneck in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Rimini Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142357/ettore-rimini-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142358/ettore-rimini-crewneck.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "aosta-hoodie-black",
+      "name": "Aosta Hoodie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f7872c5cd7c88110d9778",
+      "base_garment": "American Apparel ReFlex Fleece Hoodie (RF498)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex hoodie in black soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, a drawcord-free unlined hood and a front pouch pocket, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex hoodie in black with a drawcord-free hood, a front pouch pocket and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/aosta-hoodie-black-front.jpg?v=1226a",
+        "assets/products/studio/aosta-hoodie-black-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/aosta-hoodie-black-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/aosta-hoodie-black-back-sm.jpg?v=1226a",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Drawcord-free, unlined hood",
+        "Front pouch pocket with ribbed cuffs and hem",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU8wRaWb3C3fmj2hb8Zq1I",
+      "chart": "aarf498",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Aosta Hoodie in Black, front view on white",
+        "Aosta Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Aosta Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280589/162300/ettore-aosta-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280589/162301/ettore-aosta-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "aosta-hoodie-bone",
+      "name": "Aosta Hoodie",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b2f7872c5cd7c88110d9778",
+      "base_garment": "American Apparel ReFlex Fleece Hoodie (RF498)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex hoodie in bone soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, a drawcord-free unlined hood and a front pouch pocket, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex hoodie in bone with a drawcord-free hood, a front pouch pocket and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/aosta-hoodie-bone-front.jpg?v=1226a",
+        "assets/products/studio/aosta-hoodie-bone-back.jpg?v=1226a"
+      ],
+      "thumb": "assets/products/studio/aosta-hoodie-bone-front-sm.jpg?v=1226a",
+      "thumb2": "assets/products/studio/aosta-hoodie-bone-back-sm.jpg?v=1226a",
+      "price": 1990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Drawcord-free, unlined hood",
+        "Front pouch pocket with ribbed cuffs and hem",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cI7sNe8n4G7gqn3lf8Zq1J",
+      "chart": "aarf498",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Aosta Hoodie in Bone, front view on white",
+        "Aosta Hoodie in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Aosta Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162300/ettore-aosta-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162301/ettore-aosta-hoodie.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -6517,6 +6839,74 @@
           66.0,
           81.9,
           63.2
+        ]
+      }
+    },
+    "aarf496": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          50.8,
+          71.1,
+          86.4
+        ],
+        "M": [
+          55.9,
+          73.7,
+          88.9
+        ],
+        "L": [
+          61.0,
+          76.2,
+          91.4
+        ],
+        "XL": [
+          66.0,
+          78.7,
+          94.0
+        ],
+        "2XL": [
+          71.1,
+          81.3,
+          96.5
+        ]
+      }
+    },
+    "aarf498": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          50.8,
+          71.1,
+          86.4
+        ],
+        "M": [
+          55.9,
+          73.7,
+          88.9
+        ],
+        "L": [
+          61.0,
+          76.2,
+          91.4
+        ],
+        "XL": [
+          66.0,
+          78.7,
+          94.0
+        ],
+        "2XL": [
+          71.1,
+          81.3,
+          96.5
         ]
       }
     }

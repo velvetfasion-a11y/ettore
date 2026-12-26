@@ -3349,6 +3349,214 @@
           "cost_cents": 2278
         }
       }
+    },
+    "brescia-beanie-grey": {
+      "name": "Brescia Beanie",
+      "colour": "Grey",
+      "product_id": "6b2f783460adb597ab08ed95",
+      "blueprint_id": 1728,
+      "print_provider_id": 410,
+      "sizes": {
+        "One size": {
+          "variant_id": 118233,
+          "variant_title": "Gray / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1655
+        }
+      }
+    },
+    "brescia-beanie-black": {
+      "name": "Brescia Beanie",
+      "colour": "Black",
+      "product_id": "6b2f783460adb597ab08ed95",
+      "blueprint_id": 1728,
+      "print_provider_id": 410,
+      "sizes": {
+        "One size": {
+          "variant_id": 118231,
+          "variant_title": "Black / One size",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1655
+        }
+      }
+    },
+    "rimini-crewneck-black": {
+      "name": "Rimini Crewneck",
+      "colour": "Black",
+      "product_id": "6b2f785397930cf32a0a2a29",
+      "blueprint_id": 2734,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 149030,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "M": {
+          "variant_id": 149031,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "L": {
+          "variant_id": 149032,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "XL": {
+          "variant_id": 149033,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "2XL": {
+          "variant_id": 149034,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4317
+        }
+      }
+    },
+    "rimini-crewneck-bone": {
+      "name": "Rimini Crewneck",
+      "colour": "Bone",
+      "product_id": "6b2f785397930cf32a0a2a29",
+      "blueprint_id": 2734,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 149046,
+          "variant_title": "Bone / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "M": {
+          "variant_id": 149047,
+          "variant_title": "Bone / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "L": {
+          "variant_id": 149048,
+          "variant_title": "Bone / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "XL": {
+          "variant_id": 149049,
+          "variant_title": "Bone / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3947
+        },
+        "2XL": {
+          "variant_id": 149050,
+          "variant_title": "Bone / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 4317
+        }
+      }
+    },
+    "aosta-hoodie-black": {
+      "name": "Aosta Hoodie",
+      "colour": "Black",
+      "product_id": "6b2f7872c5cd7c88110d9778",
+      "blueprint_id": 6358,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280580,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "M": {
+          "variant_id": 280638,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "L": {
+          "variant_id": 280589,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "XL": {
+          "variant_id": 280601,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "2XL": {
+          "variant_id": 280623,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3742
+        }
+      }
+    },
+    "aosta-hoodie-bone": {
+      "name": "Aosta Hoodie",
+      "colour": "Bone",
+      "product_id": "6b2f7872c5cd7c88110d9778",
+      "blueprint_id": 6358,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280598,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "M": {
+          "variant_id": 280642,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "L": {
+          "variant_id": 280625,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "XL": {
+          "variant_id": 280609,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3355
+        },
+        "2XL": {
+          "variant_id": 280615,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3742
+        }
+      }
     }
   }
 }

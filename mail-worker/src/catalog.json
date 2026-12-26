@@ -806,5 +806,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/trieste-raglan-tee-heather-bone-front-sm.jpg",
   "url": "https://ettorehouse.com/product/trieste-raglan-tee-heather-bone/",
   "fabric": "60% combed ring-spun cotton, 40% recycled polyester, 156 g/m²"
+ },
+ "brescia-beanie-grey": {
+  "name": "Brescia Beanie",
+  "colour": "Grey",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/brescia-beanie-grey-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/brescia-beanie-grey/",
+  "fabric": "60% cotton, 40% acrylic knit"
+ },
+ "brescia-beanie-black": {
+  "name": "Brescia Beanie",
+  "colour": "Black",
+  "price": 790,
+  "image": "https://ettorehouse.com/assets/products/studio/brescia-beanie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/brescia-beanie-black/",
+  "fabric": "60% cotton, 40% acrylic knit"
+ },
+ "rimini-crewneck-black": {
+  "name": "Rimini Crewneck",
+  "colour": "Black",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/rimini-crewneck-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/rimini-crewneck-black/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece, 258 g/m²"
+ },
+ "rimini-crewneck-bone": {
+  "name": "Rimini Crewneck",
+  "colour": "Bone",
+  "price": 1790,
+  "image": "https://ettorehouse.com/assets/products/studio/rimini-crewneck-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/rimini-crewneck-bone/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece, 258 g/m²"
+ },
+ "aosta-hoodie-black": {
+  "name": "Aosta Hoodie",
+  "colour": "Black",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/aosta-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/aosta-hoodie-black/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece, 258 g/m²"
+ },
+ "aosta-hoodie-bone": {
+  "name": "Aosta Hoodie",
+  "colour": "Bone",
+  "price": 1990,
+  "image": "https://ettorehouse.com/assets/products/studio/aosta-hoodie-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/aosta-hoodie-bone/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, lightweight fleece, 258 g/m²"
  }
 }
