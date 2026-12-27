@@ -2578,5 +2578,266 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "cropped-and-boxy-tees-with-clean-zip-hoodies-effortless-everyday-layering",
+    "published": "2026-12-27",
+    "seoTitle": "Cropped and Boxy Tees with Clean Zip Hoodies",
+    "title": "Cropped and Boxy Tees with Clean Zip Hoodies: Effortless Everyday Layering",
+    "desc": "A quiet guide to cropped and boxy cotton tees layered under drawcord-free zip hoodies and structured outerwear, in bone, creme and faded black.",
+    "lede": "A cropped or boxy tee changes the proportions of everything worn over it. The shorter hem leaves room for a relaxed layer above, and a zip hoodie without a drawcord keeps that layer clean. This guide shows how to combine the two, and how a structured zip jacket or a boxy crewneck completes the look in neutral tones.",
+    "hero": {
+      "src": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Viterbo Garment-Dyed Cropped Tee in Faded Bone, front view on white"
+    },
+    "products": [
+      "viterbo-garment-dyed-cropped-tee-faded-bone",
+      "viterbo-garment-dyed-cropped-tee-faded-black",
+      "tivoli-boxy-tee-creme",
+      "tivoli-boxy-tee-black",
+      "pesaro-zip-hoodie-bone",
+      "pesaro-zip-hoodie-black",
+      "verona-zip-jacket-desert-dust",
+      "vicenza-crewneck-bone",
+      "vicenza-crewneck-black"
+    ],
+    "related": [
+      "heavyweight-vs-garment-dyed-cotton-tees-what-makes-a-t-shirt-hold-its-shape",
+      "drawcord-free-hoodies-and-lightweight-fleece-for-year-round-layering",
+      "how-to-layer-a-boxy-tee-long-sleeve-and-hoodie",
+      "croppad-och-boxig-t-shirt-med-zip-hoodie-enkla-lager-i-neutrala-toner"
+    ],
+    "sections": [
+      {
+        "h": "Why a shorter tee layers well",
+        "p": [
+          "A long tee bunches under a sweatshirt or jacket and shows below the hem in uneven folds. A cropped or boxy tee ends higher, around the hip, so the layer above falls straight and the line between the two pieces stays deliberate. The wider body also balances a relaxed hoodie, because both pieces share the same easy volume.",
+          "The effect is quiet rather than revealing. With a high-waisted trouser or a straight jean, the cropped hem meets the waistband, and the outfit reads as proportion rather than exposure."
+        ]
+      },
+      {
+        "h": "Garment-dyed and structured: the Viterbo Garment-Dyed Cropped Tee",
+        "fig": {
+          "src": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Viterbo Garment-Dyed Cropped Tee in Faded Black, front view on white"
+        },
+        "p": [
+          "The {{p:viterbo-garment-dyed-cropped-tee-faded-bone|Viterbo Garment-Dyed Cropped Tee in faded bone}} and {{p:viterbo-garment-dyed-cropped-tee-faded-black|faded black}} is a women's cropped tee in 100% garment-dyed heavyweight cotton, 203 g/m². The fit is boxy and cropped, with rolled-forward shoulders, and the ribbed collar is supported by a taped neck and shoulders.",
+          "Garment dyeing gives the cotton a soft, gently faded surface, so the tee sits naturally beside washed fleece and brushed outerwear. A discreet ETTORE logo is printed at the left chest, in espresso-brown on faded bone and in cream on faded black, and the back is plain."
+        ]
+      },
+      {
+        "h": "Soft and relaxed: the Tivoli Boxy Tee",
+        "fig": {
+          "src": "assets/products/studio/tivoli-boxy-tee-creme-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Tivoli Boxy Tee in Creme, front view on white"
+        },
+        "p": [
+          "The {{p:tivoli-boxy-tee-creme|Tivoli Boxy Tee in creme}} and {{p:tivoli-boxy-tee-black|black}} is a women's boxy tee in 100% ring-spun cotton fine jersey, 153 g/m². The body is relaxed and slightly cropped at mid-length, with a ribbed collar and a taped neck and shoulders.",
+          "The lighter jersey drapes more softly than heavyweight cotton, which makes it easy to wear under a zip hoodie without adding bulk. Choose Viterbo when you want structure and a clearly cropped line, and Tivoli when you prefer a softer, slightly longer boxy cut."
+        ]
+      },
+      {
+        "h": "A clean second layer: the Pesaro Zip Hoodie",
+        "fig": {
+          "src": "assets/products/studio/pesaro-zip-hoodie-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pesaro Zip Hoodie in Bone, front view on white"
+        },
+        "p": [
+          "The {{p:pesaro-zip-hoodie-bone|Pesaro Zip Hoodie in bone}} and {{p:pesaro-zip-hoodie-black|black}} is a unisex full-zip hoodie in lightweight 3-end fleece, 258 g/m², of 70% combed ring-spun cotton and 30% recycled polyester. The fit is relaxed with dropped shoulders, the full zip matches the fabric, and the unlined hood has no drawcord.",
+          "Without a drawcord, the hood lies flat against the back and the neckline stays uninterrupted. Left open, the zip frames the tee beneath and shows a narrow column of its colour. Closed to the collar, the hoodie becomes a clean, simple top in its own right. A discreet ETTORE logo is printed at the left chest."
+        ]
+      },
+      {
+        "h": "Structured outerwear: the Verona Zip Jacket",
+        "fig": {
+          "src": "assets/products/studio/verona-zip-jacket-desert-dust-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Verona Zip Jacket in Desert Dust, front view on white"
+        },
+        "p": [
+          "For cooler days, the {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket in desert dust}} adds a firmer outer layer. It is a medium-fit zip-through in 85% organic cotton and 15% recycled polyester, brushed inside, 280 g/m², with a stand collar, a full-length metal zip, welt pockets and ribbed cuffs and hem.",
+          "Worn over a cropped tee, with or without the zip hoodie in between, the stand collar keeps the neckline neat. Desert dust is a warm neutral that sits easily with faded bone, creme and black."
+        ]
+      },
+      {
+        "h": "An alternative layer: the Vicenza Crewneck",
+        "fig": {
+          "src": "assets/products/studio/vicenza-crewneck-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Vicenza Crewneck in Bone, front view on white"
+        },
+        "p": [
+          "When a zip is not needed, the {{p:vicenza-crewneck-bone|Vicenza Crewneck in bone}} and {{p:vicenza-crewneck-black|black}} offers the same relaxed ease. It is a women's crewneck in lightweight fleece of 70% combed ring-spun cotton and 30% recycled polyester, with a boxy, slightly cropped fit, dropped shoulders and balloon sleeves with ribbed cuffs.",
+          "Because the crewneck is itself slightly cropped, it pairs naturally with a cropped tee and a high waist, keeping the proportions short and balanced from shoulder to hem."
+        ]
+      },
+      {
+        "h": "Neutral combinations that work",
+        "list": [
+          "Tonal light. Viterbo in faded bone under Pesaro in bone, with the zip open. The two light tones differ just enough to show the layers.",
+          "Soft contrast. Tivoli in creme under Pesaro in black, left open, so the pale tee shows as a narrow line down the front.",
+          "All dark. Viterbo or Tivoli in faded black or black under Pesaro in black, finished with the Verona Zip Jacket for structure.",
+          "Warm neutral. Tivoli in creme with the Vicenza Crewneck in bone, and the Verona Zip Jacket in desert dust over the top on colder mornings."
+        ]
+      },
+      {
+        "h": "A few closing notes",
+        "list": [
+          "Let the cropped hem meet the waistband of a high-waisted trouser or jean.",
+          "Leave the zip hoodie open or close it fully; a half-open zip looks less considered.",
+          "Keep the hood flat. A hood without a drawcord needs no adjustment.",
+          "Stay within one or two colour families across the outfit.",
+          "Wash cotton and fleece inside out at 30 °C and dry flat, so collars, ribs and the hood keep their shape."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order, with free tracked shipping within the EU and 14 days to change your mind. See the {{c:collection/women/|women's collection}} or read about {{c:journal/drawcord-free-hoodies-and-lightweight-fleece-for-year-round-layering/|drawcord-free hoodies and lightweight fleece}}."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "croppad-och-boxig-t-shirt-med-zip-hoodie-enkla-lager-i-neutrala-toner",
+    "lang": "sv",
+    "published": "2026-12-27",
+    "seoTitle": "Croppad och boxig t-shirt med zip-hoodie",
+    "title": "Croppad och boxig t-shirt med zip-hoodie: enkla lager i neutrala toner",
+    "desc": "En stillsam guide till croppade och boxiga t-shirts i bomull under zip-hoodies utan dragsko och strukturerade ytterplagg, i bone, creme och faded black.",
+    "lede": "En croppad eller boxig t-shirt förändrar proportionerna i allt som bärs över den. Den kortare fållen ger plats åt ett avslappnat lager ovanpå, och en zip-hoodie utan dragsko håller det lagret rent. Här visar vi hur de två kombineras, och hur en strukturerad zip-jacka eller en boxig crewneck fulländar klädseln i neutrala toner.",
+    "hero": {
+      "src": "assets/products/studio/tivoli-boxy-tee-creme-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Tivoli Boxy Tee i Creme, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "viterbo-garment-dyed-cropped-tee-faded-bone",
+      "viterbo-garment-dyed-cropped-tee-faded-black",
+      "tivoli-boxy-tee-creme",
+      "tivoli-boxy-tee-black",
+      "pesaro-zip-hoodie-bone",
+      "pesaro-zip-hoodie-black",
+      "verona-zip-jacket-desert-dust",
+      "vicenza-crewneck-bone",
+      "vicenza-crewneck-black"
+    ],
+    "related": [
+      "tung-bomull-och-plaggfargade-t-shirts-sa-hittar-du-ratt-passform",
+      "hoodie-utan-dragsko-och-latt-fleece-for-arets-alla-sasonger",
+      "lager-pa-lager-i-neutrala-farger-t-shirt-langarmad-och-hoodie",
+      "cropped-and-boxy-tees-with-clean-zip-hoodies-effortless-everyday-layering"
+    ],
+    "sections": [
+      {
+        "h": "Varför en kortare t-shirt fungerar i lager",
+        "p": [
+          "En lång t-shirt korvar sig under en sweatshirt eller jacka och sticker fram under fållen i ojämna veck. En croppad eller boxig t-shirt slutar högre upp, kring höften, så att lagret ovanpå faller rakt och övergången mellan plaggen blir medveten. Den vidare kroppen balanserar också en avslappnad hoodie, eftersom båda plaggen har samma lediga volym.",
+          "Effekten är stillsam snarare än avslöjande. Med en byxa eller ett par jeans med hög midja möter den croppade fållen linningen, och klädseln läses som proportion snarare än exponering."
+        ]
+      },
+      {
+        "h": "Plaggfärgad och strukturerad: Viterbo Garment-Dyed Cropped Tee",
+        "fig": {
+          "src": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Viterbo Garment-Dyed Cropped Tee i Faded Bone, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:viterbo-garment-dyed-cropped-tee-faded-bone|Viterbo Garment-Dyed Cropped Tee i faded bone}} och {{p:viterbo-garment-dyed-cropped-tee-faded-black|faded black}} är en croppad t-shirt för dam i 100 % plaggfärgad, tung bomull, 203 g/m². Passformen är boxig och croppad med framåtrullade axlar, och den ribbade kragen stöds av tejp i nacke och axlar.",
+          "Plaggfärgningen ger bomullen en mjuk, lätt blekt yta, så att t-shirten naturligt hör ihop med tvättad fleece och borstade ytterplagg. En diskret ETTORE-logotyp är tryckt på vänster bröst, i espressobrun på faded bone och i creme på faded black, och ryggen är enfärgad."
+        ]
+      },
+      {
+        "h": "Mjuk och avslappnad: Tivoli Boxy Tee",
+        "fig": {
+          "src": "assets/products/studio/tivoli-boxy-tee-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Tivoli Boxy Tee i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:tivoli-boxy-tee-creme|Tivoli Boxy Tee i creme}} och {{p:tivoli-boxy-tee-black|svart}} är en boxig t-shirt för dam i fintrikå av 100 % ringspunnen bomull, 153 g/m². Kroppen är avslappnad och lätt croppad i mellanlängd, med ribbad krage och tejp i nacke och axlar.",
+          "Den lättare trikån faller mjukare än tung bomull, vilket gör den enkel att bära under en zip-hoodie utan att det blir klumpigt. Välj Viterbo när du vill ha struktur och en tydligt croppad linje, och Tivoli när du föredrar en mjukare, något längre boxig skärning."
+        ]
+      },
+      {
+        "h": "Ett rent andra lager: Pesaro Zip Hoodie",
+        "fig": {
+          "src": "assets/products/studio/pesaro-zip-hoodie-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Pesaro Zip Hoodie i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:pesaro-zip-hoodie-bone|Pesaro Zip Hoodie i bone}} och {{p:pesaro-zip-hoodie-black|svart}} är en zip-hoodie för alla i lätt 3-trådsfleece, 258 g/m², av 70 % kammad ringspunnen bomull och 30 % återvunnen polyester. Passformen är avslappnad med nedhasade axlar, dragkedjan har samma färg som tyget och den ofodrade huvan saknar dragsko.",
+          "Utan dragsko ligger huvan plant mot ryggen och halslinjen förblir obruten. Öppen ramar dragkedjan in t-shirten under och visar en smal rand av dess färg. Stängd upp till kragen blir hoodien en ren och enkel överdel i sig. En diskret ETTORE-logotyp är tryckt på vänster bröst."
+        ]
+      },
+      {
+        "h": "Strukturerat ytterplagg: Verona Zip Jacket",
+        "fig": {
+          "src": "assets/products/studio/verona-zip-jacket-desert-dust-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Verona Zip Jacket i Desert Dust, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "Kallare dagar ger {{p:verona-zip-jacket-desert-dust|Verona Zip Jacket i desert dust}} ett fastare yttre lager. Det är en jacka med dragkedja i medium passform, 85 % ekologisk bomull och 15 % återvunnen polyester, borstad insida, 280 g/m², med ståkrage, hellång metalldragkedja, passpoalfickor samt ribbade muddar och fåll.",
+          "Över en croppad t-shirt, med eller utan zip-hoodien emellan, håller ståkragen halslinjen prydlig. Desert dust är en varm neutral ton som passar lätt ihop med faded bone, creme och svart."
+        ]
+      },
+      {
+        "h": "Ett alternativt lager: Vicenza Crewneck",
+        "fig": {
+          "src": "assets/products/studio/vicenza-crewneck-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Vicenza Crewneck i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "När ingen dragkedja behövs ger {{p:vicenza-crewneck-bone|Vicenza Crewneck i bone}} och {{p:vicenza-crewneck-black|svart}} samma avslappnade känsla. Det är en crewneck för dam i lätt fleece av 70 % kammad ringspunnen bomull och 30 % återvunnen polyester, med boxig, lätt croppad passform, nedhasade axlar och ballongärmar med ribbade muddar.",
+          "Eftersom crewnecken själv är lätt croppad passar den naturligt med en croppad t-shirt och hög midja, och håller proportionerna korta och balanserade från axel till fåll."
+        ]
+      },
+      {
+        "h": "Neutrala kombinationer som fungerar",
+        "list": [
+          "Ton i ton, ljust. Viterbo i faded bone under Pesaro i bone, med öppen dragkedja. De två ljusa tonerna skiljer sig precis tillräckligt för att lagren ska synas.",
+          "Mjuk kontrast. Tivoli i creme under Pesaro i svart, öppen, så att den ljusa t-shirten syns som en smal linje framtill.",
+          "Helt mörkt. Viterbo eller Tivoli i faded black eller svart under Pesaro i svart, avslutat med Verona Zip Jacket för struktur.",
+          "Varm neutral. Tivoli i creme med Vicenza Crewneck i bone och Verona Zip Jacket i desert dust överst på kallare morgnar."
+        ]
+      },
+      {
+        "h": "Några avslutande råd",
+        "list": [
+          "Låt den croppade fållen möta linningen på en byxa eller jeans med hög midja.",
+          "Låt zip-hoodien vara öppen eller stäng den helt; en halvöppen dragkedja ser mindre genomtänkt ut.",
+          "Låt huvan ligga plant. En huva utan dragsko behöver inte justeras.",
+          "Håll dig till en eller två färgfamiljer i hela klädseln.",
+          "Tvätta bomull och fleece ut och in i 30 °C och låt torka plant, så behåller kragar, ribb och huva formen."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se {{c:collection/women/|damkollektionen}} eller läs om {{c:journal/hoodie-utan-dragsko-och-latt-fleece-for-arets-alla-sasonger/|hoodie utan dragsko och lätt fleece}}."
+        ]
+      }
+    ]
   }
 ];
