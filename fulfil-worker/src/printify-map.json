@@ -3765,6 +3765,270 @@
           "cost_cents": 1895
         }
       }
+    },
+    "viterbo-garment-dyed-cropped-tee-faded-black": {
+      "name": "Viterbo Garment-Dyed Cropped Tee",
+      "colour": "Faded Black",
+      "product_id": "6b30cc656c40b3d72f0d49fe",
+      "blueprint_id": 5784,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 257395,
+          "variant_title": "S / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "M": {
+          "variant_id": 257409,
+          "variant_title": "M / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "L": {
+          "variant_id": 257400,
+          "variant_title": "L / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "XL": {
+          "variant_id": 257387,
+          "variant_title": "XL / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "2XL": {
+          "variant_id": 257405,
+          "variant_title": "2XL / Faded Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2262
+        }
+      }
+    },
+    "viterbo-garment-dyed-cropped-tee-faded-bone": {
+      "name": "Viterbo Garment-Dyed Cropped Tee",
+      "colour": "Faded Bone",
+      "product_id": "6b30cc656c40b3d72f0d49fe",
+      "blueprint_id": 5784,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 257414,
+          "variant_title": "S / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "M": {
+          "variant_id": 257402,
+          "variant_title": "M / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "L": {
+          "variant_id": 257418,
+          "variant_title": "L / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "XL": {
+          "variant_id": 257406,
+          "variant_title": "XL / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1875
+        },
+        "2XL": {
+          "variant_id": 257410,
+          "variant_title": "2XL / Faded Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2262
+        }
+      }
+    },
+    "tivoli-boxy-tee-black": {
+      "name": "Tivoli Boxy Tee",
+      "colour": "Black",
+      "product_id": "6b30cc932ef9f65e5f04d9cf",
+      "blueprint_id": 5783,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 257312,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "M": {
+          "variant_id": 257339,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "L": {
+          "variant_id": 257326,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "XL": {
+          "variant_id": 257359,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "2XL": {
+          "variant_id": 257306,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1982
+        }
+      }
+    },
+    "tivoli-boxy-tee-creme": {
+      "name": "Tivoli Boxy Tee",
+      "colour": "Creme",
+      "product_id": "6b30cc932ef9f65e5f04d9cf",
+      "blueprint_id": 5783,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 257370,
+          "variant_title": "S / Creme",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "M": {
+          "variant_id": 257366,
+          "variant_title": "M / Creme",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "L": {
+          "variant_id": 257337,
+          "variant_title": "L / Creme",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1595
+        },
+        "XL": {
+          "variant_id": 257375,
+          "variant_title": "XL / Creme",
+          "enabled": true,
+          "available": false,
+          "cost_cents": 1595
+        },
+        "2XL": {
+          "variant_id": 257362,
+          "variant_title": "2XL / Creme",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 1982
+        }
+      }
+    },
+    "pesaro-zip-hoodie-black": {
+      "name": "Pesaro Zip Hoodie",
+      "colour": "Black",
+      "product_id": "6b30cb4b2ef9f65e5f04d938",
+      "blueprint_id": 6357,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280568,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "M": {
+          "variant_id": 280585,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": false,
+          "cost_cents": 3565
+        },
+        "L": {
+          "variant_id": 280593,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "XL": {
+          "variant_id": 280581,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "2XL": {
+          "variant_id": 280569,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3944
+        }
+      }
+    },
+    "pesaro-zip-hoodie-bone": {
+      "name": "Pesaro Zip Hoodie",
+      "colour": "Bone",
+      "product_id": "6b30cb4b2ef9f65e5f04d938",
+      "blueprint_id": 6357,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280582,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "M": {
+          "variant_id": 280578,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "L": {
+          "variant_id": 280629,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "XL": {
+          "variant_id": 280591,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3565
+        },
+        "2XL": {
+          "variant_id": 280596,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3944
+        }
+      }
     }
   }
 }

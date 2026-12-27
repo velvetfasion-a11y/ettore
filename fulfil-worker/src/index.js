@@ -166,9 +166,15 @@ export async function liveStock(env, { fresh = false } = {}) {
     const row = await env.DB.prepare("SELECT value, updated_ms FROM stock_cache WHERE key='printify'").first().catch(() => null);
     if (row && Date.now() - row.updated_ms < STOCK_TTL) { stockMem = { at: row.updated_ms, data: JSON.parse(row.value) }; return stockMem.data; }
   }
-  const ids = [...new Set(CANON_SLUGS.map((s) => MAP.products[s].product_id))];
+  // Read the shop catalogue in pages (50 products per request) instead of one request per product,
+  // so the refresh stays within the Worker's subrequest limit as the catalogue grows.
   const byId = {};
-  await Promise.all(ids.map(async (id) => { const r = await printify(env, "GET", `/shops/${env.PRINTIFY_SHOP_ID}/products/${id}.json`); if (r.ok) byId[id] = r.data; }));
+  for (let page = 1; page <= 10; page++) {
+    const r = await printify(env, "GET", `/shops/${env.PRINTIFY_SHOP_ID}/products.json?limit=50&page=${page}`);
+    if (!r.ok) break;
+    for (const pr of r.data?.data || []) byId[pr.id] = pr;
+    if (!r.data?.next_page_url) break;
+  }
   if (!Object.keys(byId).length) throw new Error("printify_unreachable");
   const data = { updated: new Date().toISOString(), products: soldOutFrom(MAP, byId, CANON_SLUGS) };
   stockMem = { at: Date.now(), data };

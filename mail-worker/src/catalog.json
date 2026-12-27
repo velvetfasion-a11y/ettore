@@ -902,5 +902,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/pistoia-garment-dyed-tee-faded-cream-front-sm.jpg",
   "url": "https://ettorehouse.com/product/pistoia-garment-dyed-tee-faded-cream/",
   "fabric": "100% cotton, garment-dyed, 203 g/m²"
+ },
+ "viterbo-garment-dyed-cropped-tee-faded-black": {
+  "name": "Viterbo Garment-Dyed Cropped Tee",
+  "colour": "Faded Black",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/viterbo-garment-dyed-cropped-tee-faded-black/",
+  "fabric": "100% cotton, garment-dyed, 203 g/m²"
+ },
+ "viterbo-garment-dyed-cropped-tee-faded-bone": {
+  "name": "Viterbo Garment-Dyed Cropped Tee",
+  "colour": "Faded Bone",
+  "price": 1290,
+  "image": "https://ettorehouse.com/assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/viterbo-garment-dyed-cropped-tee-faded-bone/",
+  "fabric": "100% cotton, garment-dyed, 203 g/m²"
+ },
+ "tivoli-boxy-tee-black": {
+  "name": "Tivoli Boxy Tee",
+  "colour": "Black",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/tivoli-boxy-tee-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/tivoli-boxy-tee-black/",
+  "fabric": "100% ring-spun cotton, 153 g/m²"
+ },
+ "tivoli-boxy-tee-creme": {
+  "name": "Tivoli Boxy Tee",
+  "colour": "Creme",
+  "price": 1090,
+  "image": "https://ettorehouse.com/assets/products/studio/tivoli-boxy-tee-creme-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/tivoli-boxy-tee-creme/",
+  "fabric": "100% ring-spun cotton, 153 g/m²"
+ },
+ "pesaro-zip-hoodie-black": {
+  "name": "Pesaro Zip Hoodie",
+  "colour": "Black",
+  "price": 2090,
+  "image": "https://ettorehouse.com/assets/products/studio/pesaro-zip-hoodie-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pesaro-zip-hoodie-black/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, 258 g/m²"
+ },
+ "pesaro-zip-hoodie-bone": {
+  "name": "Pesaro Zip Hoodie",
+  "colour": "Bone",
+  "price": 2090,
+  "image": "https://ettorehouse.com/assets/products/studio/pesaro-zip-hoodie-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/pesaro-zip-hoodie-bone/",
+  "fabric": "70% combed ring-spun cotton, 30% recycled polyester, 258 g/m²"
  }
 }

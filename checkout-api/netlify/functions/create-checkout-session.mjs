@@ -122,6 +122,12 @@ const CATALOG = {
   "arezzo-heavyweight-tee-bone": { price: "price_1Uqy1wPc80AOEZ95HPH2yfpu", sizes: ["S", "M", "L", "XL", "2XL"] }, // Arezzo Heavyweight Tee 1490 kr
   "pistoia-garment-dyed-tee-faded-black": { price: "price_1Uqy20Pc80AOEZ95LYQyV5xX", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pistoia Garment-Dyed Tee 1290 kr
   "pistoia-garment-dyed-tee-faded-cream": { price: "price_1Uqy24Pc80AOEZ95bnDjGZVZ", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pistoia Garment-Dyed Tee 1290 kr
+  "viterbo-garment-dyed-cropped-tee-faded-black": { price: "price_1UrCuSPc80AOEZ953GG7xcEP", sizes: ["S", "M", "L", "XL", "2XL"] }, // Viterbo Garment-Dyed Cropped Tee 1290 kr
+  "viterbo-garment-dyed-cropped-tee-faded-bone": { price: "price_1UrCuUPc80AOEZ950ITANtEk", sizes: ["S", "M", "L", "XL", "2XL"] }, // Viterbo Garment-Dyed Cropped Tee 1290 kr
+  "tivoli-boxy-tee-black": { price: "price_1UrCuXPc80AOEZ95DRkLOasX", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tivoli Boxy Tee 1090 kr
+  "tivoli-boxy-tee-creme": { price: "price_1UrCuaPc80AOEZ95zT2Tr9vd", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tivoli Boxy Tee 1090 kr
+  "pesaro-zip-hoodie-black": { price: "price_1UrCufPc80AOEZ95n5mVXAzL", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pesaro Zip Hoodie 2090 kr
+  "pesaro-zip-hoodie-bone": { price: "price_1UrCuhPc80AOEZ9529XALDZI", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pesaro Zip Hoodie 2090 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

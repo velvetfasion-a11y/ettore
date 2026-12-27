@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "audiences": [
     {
       "id": "all",
@@ -6127,6 +6127,338 @@
         "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104526/ettore-pistoia-garment-dyed-tee.jpg?camera_label=back"
       ]
+    },
+    {
+      "slug": "viterbo-garment-dyed-cropped-tee-faded-black",
+      "name": "Viterbo Garment-Dyed Cropped Tee",
+      "colour": "Faded Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cc656c40b3d72f0d49fe",
+      "base_garment": "American Apparel Women's Garment-Dyed Heavyweight Cropped Tee (1302GD)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's cropped tee in faded black heavyweight cotton, garment-dyed for a soft, gently faded finish, with a boxy fit, rolled-forward shoulders and a ribbed collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Garment-dyed heavyweight cotton women's cropped tee in faded black with a boxy fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-front.jpg?v=1227a",
+        "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-black-back-sm.jpg?v=1227a",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton, garment-dyed, heavyweight, 203 g/m²",
+        "Women's boxy, cropped fit with rolled-forward shoulders",
+        "Ribbed collar with a taped neck and shoulders",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B6fZj7JZb4vdeb2hb8Zq1Q",
+      "chart": "aa1302gd",
+      "fit": "Women's boxy, cropped fit. Take your usual size.",
+      "image_alts": [
+        "Viterbo Garment-Dyed Cropped Tee in Faded Black, front view on white",
+        "Viterbo Garment-Dyed Cropped Tee in Faded Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Viterbo Garment-Dyed Cropped Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158810/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "viterbo-garment-dyed-cropped-tee-faded-bone",
+      "name": "Viterbo Garment-Dyed Cropped Tee",
+      "colour": "Faded Bone",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cc656c40b3d72f0d49fe",
+      "base_garment": "American Apparel Women's Garment-Dyed Heavyweight Cropped Tee (1302GD)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A women's cropped tee in faded bone heavyweight cotton, garment-dyed for a soft, gently faded finish, with a boxy fit, rolled-forward shoulders and a ribbed collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Garment-dyed heavyweight cotton women's cropped tee in faded bone with a boxy fit and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-front.jpg?v=1227a",
+        "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/viterbo-garment-dyed-cropped-tee-faded-bone-back-sm.jpg?v=1227a",
+      "price": 1290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% cotton, garment-dyed, heavyweight, 203 g/m²",
+        "Women's boxy, cropped fit with rolled-forward shoulders",
+        "Ribbed collar with a taped neck and shoulders",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/9B69AV2pF2xZfmj0938Zq1R",
+      "chart": "aa1302gd",
+      "fit": "Women's boxy, cropped fit. Take your usual size.",
+      "image_alts": [
+        "Viterbo Garment-Dyed Cropped Tee in Faded Bone, front view on white",
+        "Viterbo Garment-Dyed Cropped Tee in Faded Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Viterbo Garment-Dyed Cropped Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158810/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "tivoli-boxy-tee-black",
+      "name": "Tivoli Boxy Tee",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cc932ef9f65e5f04d9cf",
+      "base_garment": "American Apparel Women's Fine Jersey Boxy Tee (102)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A women's boxy tee in black soft fine jersey of ring-spun cotton, with a relaxed, slightly cropped mid-length cut and a ribbed collar, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Soft fine jersey women's boxy tee in black with a relaxed, slightly cropped cut and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/tivoli-boxy-tee-black-front.jpg?v=1227a",
+        "assets/products/studio/tivoli-boxy-tee-black-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/tivoli-boxy-tee-black-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/tivoli-boxy-tee-black-back-sm.jpg?v=1227a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton fine jersey, 153 g/m²",
+        "Women's boxy fit with a relaxed, slightly cropped mid-length body",
+        "Ribbed collar with a taped neck and shoulders",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sY6oJ0hx6Ofa1Z4pj8Zq1S",
+      "chart": "aa102",
+      "fit": "Women's boxy, relaxed fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Tivoli Boxy Tee in Black, front view on white",
+        "Tivoli Boxy Tee in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Tivoli Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257326/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257326/159326/ettore-tivoli-boxy-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "tivoli-boxy-tee-creme",
+      "name": "Tivoli Boxy Tee",
+      "colour": "Creme",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cc932ef9f65e5f04d9cf",
+      "base_garment": "American Apparel Women's Fine Jersey Boxy Tee (102)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A women's boxy tee in creme soft fine jersey of ring-spun cotton, with a relaxed, slightly cropped mid-length cut and a ribbed collar, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Soft fine jersey women's boxy tee in creme with a relaxed, slightly cropped cut and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/tivoli-boxy-tee-creme-front.jpg?v=1227a",
+        "assets/products/studio/tivoli-boxy-tee-creme-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/tivoli-boxy-tee-creme-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/tivoli-boxy-tee-creme-back-sm.jpg?v=1227a",
+      "price": 1090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "100% ring-spun cotton fine jersey, 153 g/m²",
+        "Women's boxy fit with a relaxed, slightly cropped mid-length body",
+        "Ribbed collar with a taped neck and shoulders",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cI7sNaWb7Sj4HF4pj8Zq1T",
+      "chart": "aa102",
+      "fit": "Women's boxy, relaxed fit. Take your usual size; size down for a closer fit.",
+      "image_alts": [
+        "Tivoli Boxy Tee in Creme, front view on white",
+        "Tivoli Boxy Tee in Creme, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Tivoli Boxy Tee",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159326/ettore-tivoli-boxy-tee.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pesaro-zip-hoodie-black",
+      "name": "Pesaro Zip Hoodie",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cb4b2ef9f65e5f04d938",
+      "base_garment": "American Apparel Unisex ReFlex Fleece Full-Zip Hoodie (RF497)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "A unisex full-zip hoodie in black soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, a drawcord-free unlined hood, a colour-matched zip and side pockets, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex full-zip hoodie in black with a drawcord-free hood and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/pesaro-zip-hoodie-black-front.jpg?v=1227a",
+        "assets/products/studio/pesaro-zip-hoodie-black-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/pesaro-zip-hoodie-black-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/pesaro-zip-hoodie-black-back-sm.jpg?v=1227a",
+      "price": 2090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Full zip in a matching colour, with a drawcord-free, unlined hood",
+        "Side pockets with ribbed cuffs and hem",
+        "A discreet cream ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/fZu28taWbgoPdebf3X8Zq1U",
+      "chart": "aarf497",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Pesaro Zip Hoodie in Black, front view on white",
+        "Pesaro Zip Hoodie in Black, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pesaro Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161801/ettore-pesaro-zip-hoodie.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "pesaro-zip-hoodie-bone",
+      "name": "Pesaro Zip Hoodie",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b30cb4b2ef9f65e5f04d938",
+      "base_garment": "American Apparel Unisex ReFlex Fleece Full-Zip Hoodie (RF497)",
+      "decoration": "Printed left-chest ETTORE logo in espresso-brown",
+      "description": "A unisex full-zip hoodie in bone soft lightweight fleece of combed ring-spun cotton and recycled polyester, with a relaxed fit, a drawcord-free unlined hood, a colour-matched zip and side pockets, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Lightweight fleece unisex full-zip hoodie in bone with a drawcord-free hood and a discreet left-chest ETTORE logo.",
+      "images": [
+        "assets/products/studio/pesaro-zip-hoodie-bone-front.jpg?v=1227a",
+        "assets/products/studio/pesaro-zip-hoodie-bone-back.jpg?v=1227a"
+      ],
+      "thumb": "assets/products/studio/pesaro-zip-hoodie-bone-front-sm.jpg?v=1227a",
+      "thumb2": "assets/products/studio/pesaro-zip-hoodie-bone-back-sm.jpg?v=1227a",
+      "price": 2090,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "70% combed ring-spun cotton, 30% recycled polyester, lightweight 3-end fleece, 258 g/m²",
+        "Relaxed unisex fit with dropped shoulders",
+        "Full zip in a matching colour, with a drawcord-free, unlined hood",
+        "Side pockets with ribbed cuffs and hem",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest",
+        "Nothing on the back"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVqbJ3c0fc8zgqn0938Zq1V",
+      "chart": "aarf497",
+      "fit": "Relaxed unisex fit. Take your usual size.",
+      "image_alts": [
+        "Pesaro Zip Hoodie in Bone, front view on white",
+        "Pesaro Zip Hoodie in Bone, back view on white"
+      ],
+      "image_sources": [
+        "printify-mockup",
+        "printify-mockup"
+      ],
+      "care": "Wash at 30 °C, inside out, with similar colours. Dry flat; do not tumble dry. Iron on the reverse, never directly over the print.",
+      "supplier_title": "ETTORE Pesaro Zip Hoodie",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161801/ettore-pesaro-zip-hoodie.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -7307,6 +7639,96 @@
           66.0,
           82.6,
           55.3
+        ]
+      }
+    },
+    "aa1302gd": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          49.5,
+          44.5
+        ],
+        "M": [
+          52.1,
+          47.0
+        ],
+        "L": [
+          57.2,
+          49.5
+        ],
+        "XL": [
+          62.2,
+          52.1
+        ],
+        "2XL": [
+          67.3,
+          54.6
+        ]
+      }
+    },
+    "aa102": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "S": [
+          48.3,
+          50.8
+        ],
+        "M": [
+          50.8,
+          53.3
+        ],
+        "L": [
+          55.9,
+          55.9
+        ],
+        "XL": [
+          61.0,
+          58.4
+        ],
+        "2XL": [
+          66.0,
+          61.0
+        ]
+      }
+    },
+    "aarf497": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          53.3,
+          71.1,
+          86.4
+        ],
+        "M": [
+          55.9,
+          73.7,
+          88.9
+        ],
+        "L": [
+          61.0,
+          76.2,
+          91.4
+        ],
+        "XL": [
+          66.0,
+          78.7,
+          94.0
+        ],
+        "2XL": [
+          71.1,
+          81.3,
+          96.5
         ]
       }
     }
