@@ -2919,7 +2919,11 @@
       ],
       "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
       "supplier_title": "ETTORE Spoleto Ribbed Beanie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa3eb1902acb66406a6a3/119474/109868/ettore-spoleto-ribbed-beanie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa3eb1902acb66406a6a3/119478/109868/ettore-spoleto-ribbed-beanie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "spoleto-beanie-navy",
@@ -2965,7 +2969,11 @@
       ],
       "care": "Hand wash cold and reshape while damp. Dry flat; do not tumble dry or iron.",
       "supplier_title": "ETTORE Spoleto Ribbed Beanie",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa3eb1902acb66406a6a3/119474/109868/ettore-spoleto-ribbed-beanie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa3eb1902acb66406a6a3/119478/109868/ettore-spoleto-ribbed-beanie.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "signature-tote-natural",
@@ -3347,7 +3355,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Lecce Shorts",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa49d2e018b76ac0f320f/110292/108470/ettore-lecce-shorts.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa49d2e018b76ac0f320f/110295/108470/ettore-lecce-shorts.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "lecce-shorts-ivory",
@@ -3398,7 +3410,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Lecce Shorts",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa49d2e018b76ac0f320f/110292/108470/ettore-lecce-shorts.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa49d2e018b76ac0f320f/110295/108470/ettore-lecce-shorts.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "orvieto-crewneck-black",
@@ -3449,7 +3465,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Orvieto Crewneck",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa49f6b21e0dfee0dfd69/148097/111855/ettore-orvieto-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa49f6b21e0dfee0dfd69/148102/111855/ettore-orvieto-crewneck.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "orvieto-crewneck-navy",
@@ -3500,7 +3520,11 @@
       ],
       "care": "Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the print.",
       "supplier_title": "ETTORE Orvieto Crewneck",
-      "supplier_visible": true
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b2aa49f6b21e0dfee0dfd69/148097/111855/ettore-orvieto-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2aa49f6b21e0dfee0dfd69/148102/111855/ettore-orvieto-crewneck.jpg?camera_label=front"
+      ]
     },
     {
       "slug": "pienza-tee-natural-raw",
@@ -3554,8 +3578,8 @@
       "supplier_title": "ETTORE Pienza Scoop Neck Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181029/ettore-pienza-scoop-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182076/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -3611,7 +3635,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182076/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182076/181029/ettore-pienza-scoop-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b83c9b88a6223900cad91/182046/181028/ettore-pienza-scoop-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -3667,7 +3691,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206741/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206741/219571/ettore-fiesole-zip-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -3722,8 +3746,8 @@
       "supplier_title": "ETTORE Fiesole Zip Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219571/ettore-fiesole-zip-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206741/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b83cd11ffe60cd200b2b5/206857/219570/ettore-fiesole-zip-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -3779,7 +3803,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112079/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112079/105554/ettore-rapallo-heavyweight-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -3834,8 +3858,8 @@
       "supplier_title": "ETTORE Rapallo Heavyweight Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105554/ettore-rapallo-heavyweight-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112079/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2b84196fb31d9ca2062722/112080/105553/ettore-rapallo-heavyweight-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -3891,7 +3915,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182114/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182114/181242/ettore-chiavari-v-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -3946,8 +3970,8 @@
       "supplier_title": "ETTORE Chiavari V-Neck Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181242/ettore-chiavari-v-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182114/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbe1a4d3bdad45402be61/182121/181241/ettore-chiavari-v-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4001,8 +4025,8 @@
       "supplier_title": "ETTORE Cortona Relaxed Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111886/ettore-cortona-relaxed-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148037/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4057,7 +4081,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148037/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148037/111886/ettore-cortona-relaxed-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbebf93b1b4485f0b2bb0/148042/111885/ettore-cortona-relaxed-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4112,7 +4136,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120887/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120887/110512/ettore-gubbio-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110511/ettore-gubbio-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -4166,8 +4190,8 @@
       "supplier_title": "ETTORE Gubbio Crewneck",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110512/ettore-gubbio-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120887/110511/ettore-gubbio-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2bbec21573a7cb930f89e3/120892/110511/ettore-gubbio-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -4222,7 +4246,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/106014/102330/ettore-mantova-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/106014/102331/ettore-mantova-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102330/ettore-mantova-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4276,8 +4300,8 @@
       "supplier_title": "ETTORE Mantova Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102330/ettore-mantova-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102331/ettore-mantova-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/106014/102330/ettore-mantova-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34b030ad64d1cd002872/105944/102330/ettore-mantova-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4332,7 +4356,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120835/110558/ettore-volterra-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120835/110559/ettore-volterra-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110558/ettore-volterra-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4386,8 +4410,8 @@
       "supplier_title": "ETTORE Volterra Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110558/ettore-volterra-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110559/ettore-volterra-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120835/110558/ettore-volterra-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34c87c1460a2f2058fb2/120840/110558/ettore-volterra-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4440,8 +4464,8 @@
       "supplier_title": "ETTORE Salò Ribbed Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120530/ettore-salo-ribbed-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120529/ettore-salo-ribbed-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4495,7 +4519,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120529/ettore-salo-ribbed-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244373/120530/ettore-salo-ribbed-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2c34e930ad64d1cd0028a5/244393/120529/ettore-salo-ribbed-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4551,7 +4575,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148160/111881/ettore-bergamo-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148160/111887/ettore-bergamo-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111881/ettore-bergamo-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4606,8 +4630,8 @@
       "supplier_title": "ETTORE Bergamo Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111881/ettore-bergamo-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111887/ettore-bergamo-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148160/111881/ettore-bergamo-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4dca76c910e07b019f99/148165/111881/ettore-bergamo-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -4662,7 +4686,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/103838/100714/ettore-treviso-boxy-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/103838/100715/ettore-treviso-boxy-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100714/ettore-treviso-boxy-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4716,8 +4740,8 @@
       "supplier_title": "ETTORE Treviso Boxy Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100714/ettore-treviso-boxy-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100715/ettore-treviso-boxy-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/103838/100714/ettore-treviso-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ffc168cb4c2df0836a6/115090/100714/ettore-treviso-boxy-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4772,7 +4796,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/98829/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/98829/108631/ettore-parma-long-sleeve-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4826,8 +4850,8 @@
       "supplier_title": "ETTORE Parma Long Sleeve Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108631/ettore-parma-long-sleeve-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/98829/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2d4ee3075c93d28b1009ec/115218/108630/ettore-parma-long-sleeve-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4882,7 +4906,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261555/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261555/162735/ettore-modena-mock-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4936,8 +4960,8 @@
       "supplier_title": "ETTORE Modena Mock Neck Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162735/ettore-modena-mock-neck-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261555/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28a62a895cf7410ad224/261546/162734/ettore-modena-mock-neck-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -4992,7 +5016,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261605/159717/ettore-urbino-henley.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261605/159718/ettore-urbino-henley.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159717/ettore-urbino-henley.jpg?camera_label=front"
       ]
     },
     {
@@ -5046,8 +5070,8 @@
       "supplier_title": "ETTORE Urbino Henley",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159717/ettore-urbino-henley.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159718/ettore-urbino-henley.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261605/159717/ettore-urbino-henley.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e28b4faabc9158e01a65c/261625/159717/ettore-urbino-henley.jpg?camera_label=front"
       ]
     },
     {
@@ -5103,7 +5127,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272269/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272269/157911/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -5158,8 +5182,8 @@
       "supplier_title": "ETTORE Pavia Long Sleeve Pocket Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157911/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272269/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e2b656f289cb79b0696cc/272324/157910/ettore-pavia-long-sleeve-pocket-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -5208,8 +5232,8 @@
       "supplier_title": "ETTORE Cremona Tote",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45008/ettore-cremona-tote.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45013/ettore-cremona-tote.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79436/45009/ettore-cremona-tote.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45008/ettore-cremona-tote.jpg?camera_label=front"
       ]
     },
     {
@@ -5259,7 +5283,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79436/45009/ettore-cremona-tote.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79436/45014/ettore-cremona-tote.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e9964deb5d2312d083f49/79434/45008/ettore-cremona-tote.jpg?camera_label=front"
       ]
     },
     {
@@ -5315,7 +5339,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280511/161593/ettore-vicenza-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280511/161594/ettore-vicenza-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161593/ettore-vicenza-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -5370,8 +5394,8 @@
       "supplier_title": "ETTORE Vicenza Crewneck",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161593/ettore-vicenza-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161594/ettore-vicenza-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280511/161593/ettore-vicenza-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e98aa218e01187f07b6e3/280563/161593/ettore-vicenza-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -5426,7 +5450,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261552/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261552/218778/ettore-trieste-raglan-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/217940/ettore-trieste-raglan-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -5480,8 +5504,8 @@
       "supplier_title": "ETTORE Trieste Raglan Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/218778/ettore-trieste-raglan-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261552/217940/ettore-trieste-raglan-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2e9a2f630e5284d00b9536/261584/217940/ettore-trieste-raglan-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -5531,7 +5555,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118233/109442/ettore-brescia-beanie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118233/109443/ettore-brescia-beanie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109442/ettore-brescia-beanie.jpg?camera_label=front"
       ]
     },
     {
@@ -5580,8 +5604,8 @@
       "supplier_title": "ETTORE Brescia Beanie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109442/ettore-brescia-beanie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109443/ettore-brescia-beanie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118233/109442/ettore-brescia-beanie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f783460adb597ab08ed95/118231/109442/ettore-brescia-beanie.jpg?camera_label=front"
       ]
     },
     {
@@ -5636,7 +5660,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149032/142357/ettore-rimini-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149032/142358/ettore-rimini-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142357/ettore-rimini-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -5690,8 +5714,8 @@
       "supplier_title": "ETTORE Rimini Crewneck",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142357/ettore-rimini-crewneck.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142358/ettore-rimini-crewneck.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149032/142357/ettore-rimini-crewneck.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f785397930cf32a0a2a29/149048/142357/ettore-rimini-crewneck.jpg?camera_label=front"
       ]
     },
     {
@@ -5747,7 +5771,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280589/162300/ettore-aosta-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280589/162301/ettore-aosta-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162300/ettore-aosta-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -5802,8 +5826,8 @@
       "supplier_title": "ETTORE Aosta Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162300/ettore-aosta-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162301/ettore-aosta-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280589/162300/ettore-aosta-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2f7872c5cd7c88110d9778/280625/162300/ettore-aosta-hoodie.jpg?camera_label=front"
       ]
     },
     {
@@ -5853,8 +5877,8 @@
       "supplier_title": "ETTORE Savona Cap",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102307/ettore-savona-cap.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102724/ettore-savona-cap.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105372/102307/ettore-savona-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102307/ettore-savona-cap.jpg?camera_label=front"
       ]
     },
     {
@@ -5905,7 +5929,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105372/102307/ettore-savona-cap.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105372/102724/ettore-savona-cap.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2fe9f4ff4190879004f4ea/105373/102307/ettore-savona-cap.jpg?camera_label=front"
       ]
     },
     {
@@ -5960,7 +5984,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327449/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327449/157866/ettore-arezzo-heavyweight-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6014,8 +6038,8 @@
       "supplier_title": "ETTORE Arezzo Heavyweight Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157866/ettore-arezzo-heavyweight-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327449/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2febc763070d648509caf3/327488/157865/ettore-arezzo-heavyweight-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6069,8 +6093,8 @@
       "supplier_title": "ETTORE Pistoia Garment-Dyed Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104526/ettore-pistoia-garment-dyed-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6125,7 +6149,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108927/104526/ettore-pistoia-garment-dyed-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b2fed0ae70c4b16e70ced68/108939/104525/ettore-pistoia-garment-dyed-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6179,8 +6203,8 @@
       "supplier_title": "ETTORE Viterbo Garment-Dyed Cropped Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158810/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6235,7 +6259,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158810/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6290,7 +6314,7 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257326/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257326/159326/ettore-tivoli-boxy-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front"
       ]
     },
     {
@@ -6344,8 +6368,11 @@
       "supplier_title": "ETTORE Tivoli Boxy Tee",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159326/ettore-tivoli-boxy-tee.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257326/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cc932ef9f65e5f04d9cf/257337/159325/ettore-tivoli-boxy-tee.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "XL"
       ]
     },
     {
@@ -6401,7 +6428,10 @@
       "supplier_visible": true,
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161801/ettore-pesaro-zip-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "M"
       ]
     },
     {
@@ -6456,8 +6486,8 @@
       "supplier_title": "ETTORE Pesaro Zip Hoodie",
       "supplier_visible": true,
       "supplier_images": [
-        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
-        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161801/ettore-pesaro-zip-hoodie.jpg?camera_label=back"
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front"
       ]
     }
   ],
@@ -7371,11 +7401,11 @@
           76.8
         ],
         "XL": [
-          61.0,
+          61,
           79.4
         ],
         "2XL": [
-          66.0,
+          66,
           81.9
         ]
       }
@@ -7395,7 +7425,7 @@
         "M": [
           53.3,
           73.7,
-          87.0
+          87
         ],
         "L": [
           58.4,
@@ -7452,7 +7482,7 @@
         ],
         "XL": [
           64.8,
-          61.0,
+          61,
           88.3
         ],
         "2XL": [
@@ -7482,15 +7512,15 @@
         "L": [
           55.9,
           76.8,
-          60.0
+          60
         ],
         "XL": [
-          61.0,
+          61,
           79.4,
           61.6
         ],
         "2XL": [
-          66.0,
+          66,
           81.9,
           63.2
         ]
@@ -7514,14 +7544,14 @@
           88.9
         ],
         "L": [
-          61.0,
+          61,
           76.2,
           91.4
         ],
         "XL": [
-          66.0,
+          66,
           78.7,
-          94.0
+          94
         ],
         "2XL": [
           71.1,
@@ -7548,14 +7578,14 @@
           88.9
         ],
         "L": [
-          61.0,
+          61,
           76.2,
           91.4
         ],
         "XL": [
-          66.0,
+          66,
           78.7,
-          94.0
+          94
         ],
         "2XL": [
           71.1,
@@ -7631,12 +7661,12 @@
           49.5
         ],
         "XL": [
-          61.0,
-          80.0,
+          61,
+          80,
           52.7
         ],
         "2XL": [
-          66.0,
+          66,
           82.6,
           55.3
         ]
@@ -7654,7 +7684,7 @@
         ],
         "M": [
           52.1,
-          47.0
+          47
         ],
         "L": [
           57.2,
@@ -7689,12 +7719,12 @@
           55.9
         ],
         "XL": [
-          61.0,
+          61,
           58.4
         ],
         "2XL": [
-          66.0,
-          61.0
+          66,
+          61
         ]
       }
     },
@@ -7716,14 +7746,14 @@
           88.9
         ],
         "L": [
-          61.0,
+          61,
           76.2,
           91.4
         ],
         "XL": [
-          66.0,
+          66,
           78.7,
-          94.0
+          94
         ],
         "2XL": [
           71.1,

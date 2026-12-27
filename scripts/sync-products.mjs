@@ -56,7 +56,7 @@ async function syncPrintify(data) {
     if (!r.next_page_url || page >= (r.last_page || page)) break;
   }
   log(`Printify: ${remote.length} remote product(s)`);
-  for (const p of data.products.filter((x) => x.supplier === "printify")) {
+  for (const p of data.products.filter((x) => String(x.supplier || "").toLowerCase() === "printify")) {
     let rp = p.supplier_product_id && remote.find((r) => r.id === p.supplier_product_id);
     if (!rp) {
       // Try a title match, e.g. "ETTORE Cap" for the cap draft.
