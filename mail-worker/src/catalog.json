@@ -950,5 +950,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/pesaro-zip-hoodie-bone-front-sm.jpg",
   "url": "https://ettorehouse.com/product/pesaro-zip-hoodie-bone/",
   "fabric": "70% combed ring-spun cotton, 30% recycled polyester, 258 g/m²"
+ },
+ "ferrara-polo-collar-crewneck-black": {
+  "name": "Ferrara Polo Collar Crewneck",
+  "colour": "Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/ferrara-polo-collar-crewneck-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ferrara-polo-collar-crewneck-black/",
+  "fabric": "440 GSM 3-end reactive-dyed cotton-blend fleece"
+ },
+ "ferrara-polo-collar-crewneck-cacao": {
+  "name": "Ferrara Polo Collar Crewneck",
+  "colour": "Cacao",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/ferrara-polo-collar-crewneck-cacao-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ferrara-polo-collar-crewneck-cacao/",
+  "fabric": "440 GSM 3-end reactive-dyed cotton-blend fleece"
+ },
+ "ravenna-fleece-sweatpant-black": {
+  "name": "Ravenna Fleece Sweatpant",
+  "colour": "Black",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/ravenna-fleece-sweatpant-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ravenna-fleece-sweatpant-black/",
+  "fabric": "258 GSM 3-end ReFlex fleece (70% combed ring-spun US cotton, 30% recycled polyester)"
+ },
+ "ravenna-fleece-sweatpant-bone": {
+  "name": "Ravenna Fleece Sweatpant",
+  "colour": "Bone",
+  "price": 1690,
+  "image": "https://ettorehouse.com/assets/products/studio/ravenna-fleece-sweatpant-bone-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/ravenna-fleece-sweatpant-bone/",
+  "fabric": "258 GSM 3-end ReFlex fleece (70% combed ring-spun US cotton, 30% recycled polyester)"
+ },
+ "sanremo-corduroy-cap-black": {
+  "name": "Sanremo Corduroy Cap",
+  "colour": "Black",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/sanremo-corduroy-cap-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sanremo-corduroy-cap-black/",
+  "fabric": "100% cotton 8-wale Partridge corduroy"
+ },
+ "sanremo-corduroy-cap-khaki": {
+  "name": "Sanremo Corduroy Cap",
+  "colour": "Khaki",
+  "price": 890,
+  "image": "https://ettorehouse.com/assets/products/studio/sanremo-corduroy-cap-khaki-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/sanremo-corduroy-cap-khaki/",
+  "fabric": "100% cotton 8-wale Partridge corduroy"
  }
 }

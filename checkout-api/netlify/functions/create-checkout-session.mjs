@@ -128,6 +128,12 @@ const CATALOG = {
   "tivoli-boxy-tee-creme": { price: "price_1UrCuaPc80AOEZ95zT2Tr9vd", sizes: ["S", "M", "L", "XL", "2XL"] }, // Tivoli Boxy Tee 1090 kr
   "pesaro-zip-hoodie-black": { price: "price_1UrCufPc80AOEZ95n5mVXAzL", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pesaro Zip Hoodie 2090 kr
   "pesaro-zip-hoodie-bone": { price: "price_1UrCuhPc80AOEZ9529XALDZI", sizes: ["S", "M", "L", "XL", "2XL"] }, // Pesaro Zip Hoodie 2090 kr
+  "ferrara-polo-collar-crewneck-black": { price: "price_1UrKLCPc80AOEZ95ZONRqNY1", sizes: ["S", "M", "L", "XL", "2XL"] }, // Ferrara Polo Collar Crewneck 2190 kr
+  "ferrara-polo-collar-crewneck-cacao": { price: "price_1UrKLGPc80AOEZ95J7t1TqIl", sizes: ["S", "M", "L", "XL", "2XL"] }, // Ferrara Polo Collar Crewneck 2190 kr
+  "ravenna-fleece-sweatpant-black": { price: "price_1UrKLIPc80AOEZ95AyIj0pOU", sizes: ["S", "M", "L", "XL", "2XL"] }, // Ravenna Fleece Sweatpant 1690 kr
+  "ravenna-fleece-sweatpant-bone": { price: "price_1UrKLLPc80AOEZ957nu9a0WY", sizes: ["S", "M", "L", "XL", "2XL"] }, // Ravenna Fleece Sweatpant 1690 kr
+  "sanremo-corduroy-cap-black": { price: "price_1UrKLOPc80AOEZ95PAPHvdo9", sizes: ["One size"] }, // Sanremo Corduroy Cap 890 kr
+  "sanremo-corduroy-cap-khaki": { price: "price_1UrKLRPc80AOEZ95rr00c8Qv", sizes: ["One size"] }, // Sanremo Corduroy Cap 890 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

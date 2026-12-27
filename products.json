@@ -6492,6 +6492,328 @@
         "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280593/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b30cb4b2ef9f65e5f04d938/280629/161800/ettore-pesaro-zip-hoodie.jpg?camera_label=front"
       ]
+    },
+    {
+      "slug": "ferrara-polo-collar-crewneck-black",
+      "name": "Ferrara Polo Collar Crewneck",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c1fa50b1664180db66b",
+      "base_garment": "Lane Seven Element Polo Collar Crewneck (LS24012)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Cut from ultra-heavyweight 440 GSM 3-end reactive-dyed fleece, the Ferrara Polo Collar Crewneck pairs a structured fold-down polo collar and clean buttonless placket with a concealed continuous pass-through side-seam pocket. Finished with ribbed cuffs and hem and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Heavyweight 440 GSM polo-collar fleece crewneck in black with a concealed side-seam pocket and a small cream ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/ferrara-polo-collar-crewneck-black-front.jpg?v=1227e",
+        "assets/products/studio/ferrara-polo-collar-crewneck-black-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/ferrara-polo-collar-crewneck-black-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/ferrara-polo-collar-crewneck-black-back-sm.jpg?v=1227e",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "440 GSM (13 oz) 3-end reactive-dyed heavyweight fleece",
+        "Structured fold-down polo collar with a clean buttonless placket",
+        "Concealed continuous pass-through pocket hidden in the side seams",
+        "Ribbed cuffs and hem with a relaxed drape",
+        "A discreet cream ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/aFa3cx2pFgoPfmj5tn8Zq1W",
+      "chart": "ls24012",
+      "fit": "Relaxed heavyweight fit; true to size.",
+      "image_alts": [
+        "Ferrara Polo Collar Crewneck in Black, front view on white",
+        "Ferrara Polo Collar Crewneck in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat or tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Ferrara Polo Collar Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c1fa50b1664180db66b/410605/163811/ettore-ferrara-polo-collar-crewneck.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b313c1fa50b1664180db66b/410612/163811/ettore-ferrara-polo-collar-crewneck.jpg?camera_label=left-chest"
+      ]
+    },
+    {
+      "slug": "ferrara-polo-collar-crewneck-cacao",
+      "name": "Ferrara Polo Collar Crewneck",
+      "colour": "Cacao",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c1fa50b1664180db66b",
+      "base_garment": "Lane Seven Element Polo Collar Crewneck (LS24012)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Cut from ultra-heavyweight 440 GSM 3-end reactive-dyed fleece in a deep cacao shade, the Ferrara Polo Collar Crewneck pairs a structured fold-down polo collar and clean buttonless placket with a concealed continuous pass-through side-seam pocket. Finished with ribbed cuffs and hem and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Heavyweight 440 GSM polo-collar fleece crewneck in deep cacao with a concealed side-seam pocket and a small cream ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/ferrara-polo-collar-crewneck-cacao-front.jpg?v=1227e",
+        "assets/products/studio/ferrara-polo-collar-crewneck-cacao-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/ferrara-polo-collar-crewneck-cacao-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/ferrara-polo-collar-crewneck-cacao-back-sm.jpg?v=1227e",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "440 GSM (13 oz) 3-end reactive-dyed heavyweight fleece",
+        "Structured fold-down polo collar with a clean buttonless placket",
+        "Concealed continuous pass-through pocket hidden in the side seams",
+        "Ribbed cuffs and hem with a relaxed drape",
+        "A discreet cream ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cI5kFc0f5Kb1vt9JD8Zq1X",
+      "chart": "ls24012",
+      "fit": "Relaxed heavyweight fit; true to size.",
+      "image_alts": [
+        "Ferrara Polo Collar Crewneck in Cacao, front view on white",
+        "Ferrara Polo Collar Crewneck in Cacao, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat or tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Ferrara Polo Collar Crewneck",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c1fa50b1664180db66b/410605/163811/ettore-ferrara-polo-collar-crewneck.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b313c1fa50b1664180db66b/410612/163811/ettore-ferrara-polo-collar-crewneck.jpg?camera_label=left-chest"
+      ]
+    },
+    {
+      "slug": "ravenna-fleece-sweatpant-black",
+      "name": "Ravenna Fleece Sweatpant",
+      "colour": "Black",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c24ae32a136fb041ff7",
+      "base_garment": "American Apparel ReFlex Fleece Sweatpants (RF491)",
+      "decoration": "Printed cream ETTORE logo, high on the left leg",
+      "description": "Cut in 258 GSM 3-end ReFlex fleece blending combed ring-spun cotton with recycled polyester, the Ravenna Fleece Sweatpant is built to pair cleanly with the Pesaro Zip Hoodie and Rimini Crewneck. Designed with an elasticated tonal drawcord waistband, side-seam pockets, elasticated ankle cuffs, and a discreet cream ETTORE logo printed high on the left leg.",
+      "summary": "Relaxed 258 GSM ReFlex fleece sweatpants in black with a small cream ETTORE logo printed high on the left thigh.",
+      "images": [
+        "assets/products/studio/ravenna-fleece-sweatpant-black-front.jpg?v=1227e",
+        "assets/products/studio/ravenna-fleece-sweatpant-black-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/ravenna-fleece-sweatpant-black-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/ravenna-fleece-sweatpant-black-back-sm.jpg?v=1227e",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "258 GSM (7.6 oz) 3-end ReFlex fleece: 70% combed ring-spun US cotton, 30% recycled polyester",
+        "Relaxed leg tapering cleanly to elasticated ankle cuffs",
+        "Elasticated waistband with tonal drawcord and side-seam pockets",
+        "Matches the Pesaro Zip Hoodie and Rimini Crewneck in Black",
+        "A discreet cream ETTORE logo, printed high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sYbJ33tJa0rdeb8Fz8Zq1Y",
+      "chart": "aarf491",
+      "fit": "Relaxed tapered fit; true to size.",
+      "image_alts": [
+        "Ravenna Fleece Sweatpant in Black, front view on white",
+        "Ravenna Fleece Sweatpant in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Ravenna Fleece Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c24ae32a136fb041ff7/280525/130516/ettore-ravenna-fleece-sweatpant.jpg?camera_label=front-left-leg",
+        "https://images-api.printify.com/mockup/6b313c24ae32a136fb041ff7/280539/130516/ettore-ravenna-fleece-sweatpant.jpg?camera_label=front-left-leg"
+      ]
+    },
+    {
+      "slug": "ravenna-fleece-sweatpant-bone",
+      "name": "Ravenna Fleece Sweatpant",
+      "colour": "Bone",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c24ae32a136fb041ff7",
+      "base_garment": "American Apparel ReFlex Fleece Sweatpants (RF491)",
+      "decoration": "Printed espresso-brown ETTORE logo, high on the left leg",
+      "description": "Cut in 258 GSM 3-end ReFlex fleece blending combed ring-spun cotton with recycled polyester, the Ravenna Fleece Sweatpant in warm bone pairs seamlessly with the Pesaro Zip Hoodie and Rimini Crewneck. Designed with an elasticated tonal drawcord waistband, side-seam pockets, elasticated ankle cuffs, and a discreet espresso-brown ETTORE logo printed high on the left leg.",
+      "summary": "Relaxed 258 GSM ReFlex fleece sweatpants in warm bone with a small espresso-brown ETTORE logo printed high on the left thigh.",
+      "images": [
+        "assets/products/studio/ravenna-fleece-sweatpant-bone-front.jpg?v=1227e",
+        "assets/products/studio/ravenna-fleece-sweatpant-bone-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/ravenna-fleece-sweatpant-bone-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/ravenna-fleece-sweatpant-bone-back-sm.jpg?v=1227e",
+      "price": 1690,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "258 GSM (7.6 oz) 3-end ReFlex fleece: 70% combed ring-spun US cotton, 30% recycled polyester",
+        "Relaxed leg tapering cleanly to elasticated ankle cuffs",
+        "Elasticated waistband with tonal drawcord and side-seam pockets",
+        "Matches the Pesaro Zip Hoodie and Rimini Crewneck in Bone",
+        "A discreet espresso-brown ETTORE logo, printed high on the left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/7sYbJ38O31tV8XVaNH8Zq1Z",
+      "chart": "aarf491",
+      "fit": "Relaxed tapered fit; true to size.",
+      "image_alts": [
+        "Ravenna Fleece Sweatpant in Bone, front view on white",
+        "Ravenna Fleece Sweatpant in Bone, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Ravenna Fleece Sweatpant",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c24ae32a136fb041ff7/280525/130516/ettore-ravenna-fleece-sweatpant.jpg?camera_label=front-left-leg",
+        "https://images-api.printify.com/mockup/6b313c24ae32a136fb041ff7/280539/130516/ettore-ravenna-fleece-sweatpant.jpg?camera_label=front-left-leg"
+      ]
+    },
+    {
+      "slug": "sanremo-corduroy-cap-black",
+      "name": "Sanremo Corduroy Cap",
+      "colour": "Black",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c283b38c2db5e06540a",
+      "base_garment": "AS Colour Class Cord Cap (1152)",
+      "decoration": "Embroidered cream ETTORE logo, centre front",
+      "description": "Crafted in 100% cotton 8-wale Partridge corduroy, the Sanremo Corduroy Cap brings rich vertical texture to an unstructured six-panel mid-profile crown. Finished with a flat peak, tonal under-peak, adjustable corduroy strap with a brushed metal clasp, and a discreet cream ETTORE logo embroidered at the centre front.",
+      "summary": "Unstructured 8-wale cotton corduroy six-panel cap in black with a metal clasp strap and a small cream ETTORE logo embroidered at the centre front.",
+      "images": [
+        "assets/products/studio/sanremo-corduroy-cap-black-front.jpg?v=1227e",
+        "assets/products/studio/sanremo-corduroy-cap-black-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/sanremo-corduroy-cap-black-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/sanremo-corduroy-cap-black-back-sm.jpg?v=1227e",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton 8-wale Partridge corduroy",
+        "Unstructured six-panel mid-profile crown with flat peak and tonal under-peak",
+        "Adjustable self-fabric corduroy strap with brushed metal clasp fastener",
+        "A discreet cream ETTORE logo, embroidered at the centre front",
+        "One size, adjustable"
+      ],
+      "stripe_link": "https://buy.stripe.com/3cI6oJe8n6Of2zxdZT8Zq20",
+      "chart": "asc1152",
+      "fit": "One size, adjustable metal clasp.",
+      "image_alts": [
+        "Sanremo Corduroy Cap in Black, front view on white",
+        "Sanremo Corduroy Cap in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Sanremo Corduroy Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245531/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245533/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front"
+      ]
+    },
+    {
+      "slug": "sanremo-corduroy-cap-khaki",
+      "name": "Sanremo Corduroy Cap",
+      "colour": "Khaki",
+      "audience": "all",
+      "category": "accessories",
+      "supplier": "Printify",
+      "supplier_product_id": "6b313c283b38c2db5e06540a",
+      "base_garment": "AS Colour Class Cord Cap (1152)",
+      "decoration": "Embroidered espresso-brown ETTORE logo, centre front",
+      "description": "Crafted in 100% cotton 8-wale Partridge corduroy in warm sand khaki, the Sanremo Corduroy Cap brings rich vertical texture to an unstructured six-panel mid-profile crown. Finished with a flat peak, tonal under-peak, adjustable corduroy strap with a brushed metal clasp, and a discreet espresso-brown ETTORE logo embroidered at the centre front.",
+      "summary": "Unstructured 8-wale cotton corduroy six-panel cap in warm khaki with a metal clasp strap and a small espresso-brown ETTORE logo embroidered at the centre front.",
+      "images": [
+        "assets/products/studio/sanremo-corduroy-cap-khaki-front.jpg?v=1227e",
+        "assets/products/studio/sanremo-corduroy-cap-khaki-back.jpg?v=1227e"
+      ],
+      "thumb": "assets/products/studio/sanremo-corduroy-cap-khaki-front-sm.jpg?v=1227e",
+      "thumb2": "assets/products/studio/sanremo-corduroy-cap-khaki-back-sm.jpg?v=1227e",
+      "price": 890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "One size"
+      ],
+      "details": [
+        "100% cotton 8-wale Partridge corduroy",
+        "Unstructured six-panel mid-profile crown with flat peak and tonal under-peak",
+        "Adjustable self-fabric corduroy strap with brushed metal clasp fastener",
+        "A discreet espresso-brown ETTORE logo, embroidered at the centre front",
+        "One size, adjustable"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E7sNfcr6Offmj3lf8Zq21",
+      "chart": "asc1152",
+      "fit": "One size, adjustable metal clasp.",
+      "image_alts": [
+        "Sanremo Corduroy Cap in Khaki, front view on white",
+        "Sanremo Corduroy Cap in Khaki, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Spot clean with a damp cloth and reshape while damp. Do not machine wash or tumble dry.",
+      "supplier_title": "ETTORE Sanremo Corduroy Cap",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245531/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245533/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front"
+      ]
     }
   ],
   "size_charts": {
@@ -7762,6 +8084,78 @@
           71.1,
           81.3,
           96.5
+        ]
+      }
+    },
+    "ls24012": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          55.9,
+          68.6,
+          86.4
+        ],
+        "M": [
+          59.7,
+          71.1,
+          88.9
+        ],
+        "L": [
+          63.5,
+          73.7,
+          91.4
+        ],
+        "XL": [
+          67.3,
+          76.2,
+          94
+        ],
+        "2XL": [
+          71.1,
+          78.7,
+          96.5
+        ]
+      }
+    },
+    "aarf491": {
+      "columns": [
+        "Waist (relaxed)",
+        "Inseam"
+      ],
+      "rows": {
+        "S": [
+          36.8,
+          76.2
+        ],
+        "M": [
+          40.6,
+          77.5
+        ],
+        "L": [
+          44.5,
+          78.7
+        ],
+        "XL": [
+          48.3,
+          80
+        ],
+        "2XL": [
+          52.1,
+          81.3
+        ]
+      }
+    },
+    "asc1152": {
+      "columns": [
+        "Circumference"
+      ],
+      "rows": {
+        "One size": [
+          "54–62 cm (adjustable)"
         ]
       }
     }

@@ -4029,6 +4029,214 @@
           "cost_cents": 3944
         }
       }
+    },
+    "ferrara-polo-collar-crewneck-black": {
+      "name": "Ferrara Polo Collar Crewneck",
+      "colour": "Black",
+      "product_id": "6b313c1fa50b1664180db66b",
+      "blueprint_id": 11081,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 410603,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "M": {
+          "variant_id": 410604,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "L": {
+          "variant_id": 410605,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "XL": {
+          "variant_id": 410606,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "2XL": {
+          "variant_id": 410607,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3326
+        }
+      }
+    },
+    "ferrara-polo-collar-crewneck-cacao": {
+      "name": "Ferrara Polo Collar Crewneck",
+      "colour": "Cacao",
+      "product_id": "6b313c1fa50b1664180db66b",
+      "blueprint_id": 11081,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 410610,
+          "variant_title": "CACAO / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "M": {
+          "variant_id": 410611,
+          "variant_title": "CACAO / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "L": {
+          "variant_id": 410612,
+          "variant_title": "CACAO / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "XL": {
+          "variant_id": 410613,
+          "variant_title": "CACAO / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3178
+        },
+        "2XL": {
+          "variant_id": 410614,
+          "variant_title": "CACAO / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3326
+        }
+      }
+    },
+    "ravenna-fleece-sweatpant-black": {
+      "name": "Ravenna Fleece Sweatpant",
+      "colour": "Black",
+      "product_id": "6b313c24ae32a136fb041ff7",
+      "blueprint_id": 6355,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280510,
+          "variant_title": "S / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "M": {
+          "variant_id": 280505,
+          "variant_title": "M / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "L": {
+          "variant_id": 280525,
+          "variant_title": "L / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "XL": {
+          "variant_id": 280530,
+          "variant_title": "XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "2XL": {
+          "variant_id": 280516,
+          "variant_title": "2XL / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3873
+        }
+      }
+    },
+    "ravenna-fleece-sweatpant-bone": {
+      "name": "Ravenna Fleece Sweatpant",
+      "colour": "Bone",
+      "product_id": "6b313c24ae32a136fb041ff7",
+      "blueprint_id": 6355,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 280508,
+          "variant_title": "S / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "M": {
+          "variant_id": 280517,
+          "variant_title": "M / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "L": {
+          "variant_id": 280539,
+          "variant_title": "L / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "XL": {
+          "variant_id": 280513,
+          "variant_title": "XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3487
+        },
+        "2XL": {
+          "variant_id": 280531,
+          "variant_title": "2XL / Bone",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 3873
+        }
+      }
+    },
+    "sanremo-corduroy-cap-black": {
+      "name": "Sanremo Corduroy Cap",
+      "colour": "Black",
+      "product_id": "6b313c283b38c2db5e06540a",
+      "blueprint_id": 5411,
+      "print_provider_id": 217,
+      "sizes": {
+        "One size": {
+          "variant_id": 245531,
+          "variant_title": "One size / Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2298
+        }
+      }
+    },
+    "sanremo-corduroy-cap-khaki": {
+      "name": "Sanremo Corduroy Cap",
+      "colour": "Khaki",
+      "product_id": "6b313c283b38c2db5e06540a",
+      "blueprint_id": 5411,
+      "print_provider_id": 217,
+      "sizes": {
+        "One size": {
+          "variant_id": 245533,
+          "variant_title": "One size / Khaki",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2298
+        }
+      }
     }
   }
 }
