@@ -2839,5 +2839,210 @@ export const ARTICLES = [
         ]
       }
     ]
+  },
+  {
+    "slug": "heavyweight-polo-crewnecks-matching-fleece-sets-and-corduroy-caps",
+    "published": "2026-12-27",
+    "seoTitle": "Polo-Collar Crewnecks, Fleece Sets and Corduroy Caps",
+    "title": "Heavyweight Polo-Collar Crewnecks, Matching Fleece Sets and Corduroy Caps",
+    "desc": "How a 440 GSM polo-collar crewneck, a 258 GSM matching fleece sweatpant set and an 8-wale corduroy cap bring structure and texture to everyday dressing.",
+    "lede": "Casual dressing looks deliberate when every piece carries its own architecture: a collar that holds a clean line without buttons, fleece trousers cut from the exact fabric as the top above them, and a wide-wale corduroy cap that adds quiet texture. This guide covers how to wear ETTORE's Ferrara Polo Collar Crewneck, Ravenna Fleece Sweatpant and Sanremo Corduroy Cap together and separately.",
+    "hero": {
+      "src": "assets/products/studio/ferrara-polo-collar-crewneck-cacao-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Ferrara Polo Collar Crewneck in Cacao, front view on white"
+    },
+    "products": [
+      "ferrara-polo-collar-crewneck-cacao",
+      "ferrara-polo-collar-crewneck-black",
+      "ravenna-fleece-sweatpant-bone",
+      "ravenna-fleece-sweatpant-black",
+      "sanremo-corduroy-cap-khaki",
+      "sanremo-corduroy-cap-black",
+      "rimini-crewneck-bone",
+      "rimini-crewneck-black",
+      "pesaro-zip-hoodie-bone",
+      "pesaro-zip-hoodie-black"
+    ],
+    "sections": [
+      {
+        "h": "Why fabric weight and texture do the styling",
+        "p": [
+          "When a wardrobe stays within black, cacao, bone and khaki, visual interest comes from structure and surface rather than pattern. A dense 440 g/m² fleece holds a crisp shoulder and collar all day; a lighter 258 g/m² fleece drapes smoothly down the leg; and 8-wale cotton corduroy introduces soft vertical ribbing that catches natural light without feeling loud.",
+          "Combining those three weights gives an outfit quiet depth. Heavy fleece anchors the upper body, midweight matching fleece keeps trousers streamlined, and corduroy finishes the silhouette at the crown."
+        ]
+      },
+      {
+        "h": "Structured knitwear without buttons: the Ferrara Polo Collar Crewneck",
+        "fig": {
+          "src": "assets/products/studio/ferrara-polo-collar-crewneck-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Ferrara Polo Collar Crewneck in Black, front view on white"
+        },
+        "p": [
+          "The {{p:ferrara-polo-collar-crewneck-cacao|Ferrara Polo Collar Crewneck in cacao}} and {{p:ferrara-polo-collar-crewneck-black|black}} bridges the gap between a classic sweatshirt and a tailored knit. Cut from 440 GSM (13 oz) 3-end reactive-dyed heavyweight fleece, it features a structured fold-down polo collar with a clean buttonless placket, ribbed cuffs and hem, and a discreet cream ETTORE logo at the left chest.",
+          "A continuous pass-through pocket is concealed inside the side seams rather than stitched across the front, keeping the torso completely uninterrupted. Wear it solo over tailored trousers or dark denim, or let the collar sit neatly above a wool coat."
+        ]
+      },
+      {
+        "h": "Matching 258 GSM sets: the Ravenna Fleece Sweatpant",
+        "fig": {
+          "src": "assets/products/studio/ravenna-fleece-sweatpant-bone-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Ravenna Fleece Sweatpant in Bone, front view on white"
+        },
+        "p": [
+          "The {{p:ravenna-fleece-sweatpant-bone|Ravenna Fleece Sweatpant in bone}} and {{p:ravenna-fleece-sweatpant-black|black}} is cut from 258 GSM (7.6 oz) 3-end ReFlex fleece: 70% combed ring-spun US cotton and 30% recycled polyester. The leg is relaxed through the thigh and tapers cleanly to elasticated ankle cuffs, with side-seam pockets, a tonal drawcord and a discreet ETTORE logo high on the left leg.",
+          "Because Ravenna shares the exact 258 GSM fleece and dye lots as the {{p:rimini-crewneck-bone|Rimini Crewneck}} and the {{p:pesaro-zip-hoodie-bone|Pesaro Zip Hoodie}} in both {{p:rimini-crewneck-black|black}} and bone, the pieces form a true head-to-toe set with zero shade drift between top and trouser."
+        ]
+      },
+      {
+        "h": "Quiet texture at the crown: the Sanremo Corduroy Cap",
+        "fig": {
+          "src": "assets/products/studio/sanremo-corduroy-cap-khaki-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Sanremo Corduroy Cap in Khaki, front view on white"
+        },
+        "p": [
+          "The {{p:sanremo-corduroy-cap-khaki|Sanremo Corduroy Cap in khaki}} and {{p:sanremo-corduroy-cap-black|black}} is made from 100% cotton 8-wale Partridge corduroy. Its unstructured six-panel mid-profile crown settles naturally with wear, paired with a flat peak, tonal under-peak and a self-fabric corduroy strap secured by a brushed metal clasp.",
+          "Finished with a small ETTORE logo at the centre front — espresso-brown on khaki and cream on black — the cap adds tactile warmth to smooth fleece and heavyweight cotton without competing with the rest of the look."
+        ]
+      },
+      {
+        "h": "Four tonal combinations to wear now",
+        "list": [
+          "Deep cacao and bone. Ferrara Polo Collar Crewneck in cacao over Ravenna Fleece Sweatpant in bone, finished with the Sanremo Corduroy Cap in khaki for a warm earth-and-cream palette.",
+          "Monochrome black. Ferrara Polo Collar Crewneck in black with Ravenna Fleece Sweatpant in black and the Sanremo Corduroy Cap in black; three different textures keep an all-black outfit dimensional.",
+          "Exact-match light set. Rimini Crewneck in bone with Ravenna Fleece Sweatpant in bone, layered under an open Pesaro Zip Hoodie in bone or black on cooler mornings.",
+          "Travel uniform. Pesaro Zip Hoodie in black over a crisp tee, paired with Ravenna Fleece Sweatpant in black and the Sanremo Corduroy Cap in khaki to soften the dark base."
+        ]
+      },
+      {
+        "h": "Care and longevity",
+        "list": [
+          "Wash 440 GSM and 258 GSM fleece inside out at 30 °C on a gentle cycle and dry flat so collars, cuffs and waistbands keep their tension.",
+          "Avoid fabric softener on reactive-dyed heavyweight cotton; it coats the fibres and dulls the dry, structured handfeel.",
+          "Spot-clean 8-wale cotton corduroy with a soft damp cloth and brush lightly along the wale to keep the nap even."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE garment is finished to order, with free tracked EU delivery and 14-day returns. Browse the {{c:collection/|full collection}} or read our guide to {{c:journal/cropped-and-boxy-tees-with-clean-zip-hoodies-effortless-everyday-layering/|cropped and boxy tees layered with clean zip hoodies}}."
+        ]
+      }
+    ],
+    "related": [
+      "cropped-and-boxy-tees-with-clean-zip-hoodies-effortless-everyday-layering",
+      "how-to-style-ettore-sweatpants",
+      "how-to-wear-neutral-colours"
+    ]
+  },
+  {
+    "slug": "tung-polokrage-crewneck-matchande-fleece-set-och-manchesterkeps",
+    "lang": "sv",
+    "published": "2026-12-27",
+    "seoTitle": "Polokrage-crewneck, matchande fleece-set och manchesterkeps",
+    "title": "Tung polokrage-crewneck, matchande fleece-set och manchesterkeps: struktur i vardagen",
+    "desc": "Så skapar en 440 g/m² crewneck med polokrage, matchande 258 g/m² fleecebyxor och en 8-wale manchesterkeps djup och balans i svart, cacao, bone och khaki.",
+    "lede": "Avslappnad klädsel känns genomtänkt när varje plagg har egen arkitektur: en krage som håller linjen utan knappar, fleecebyxor i exakt samma tyg som tröjan ovanpå och en keps i bredspårig manchester som tillför textur. Här går vi igenom hur ETTOREs Ferrara Polo Collar Crewneck, Ravenna Fleece Sweatpant och Sanremo Corduroy Cap bärs tillsammans och var för sig.",
+    "hero": {
+      "src": "assets/products/studio/ferrara-polo-collar-crewneck-black-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Ferrara Polo Collar Crewneck i Black, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "ferrara-polo-collar-crewneck-black",
+      "ferrara-polo-collar-crewneck-cacao",
+      "ravenna-fleece-sweatpant-black",
+      "ravenna-fleece-sweatpant-bone",
+      "sanremo-corduroy-cap-black",
+      "sanremo-corduroy-cap-khaki",
+      "rimini-crewneck-black",
+      "rimini-crewneck-bone",
+      "pesaro-zip-hoodie-black",
+      "pesaro-zip-hoodie-bone"
+    ],
+    "sections": [
+      {
+        "h": "När tygvikt och yta gör jobbet",
+        "p": [
+          "I en palett av svart, cacao, bone och khaki kommer uttrycket från material och fall snarare än mönster. En kraftig fleece på 440 g/m² håller axel och krage på plats hela dagen, en smidigare fleece på 258 g/m² ger ett mjukt fall längs benet, och 8-wale bomullsmanchester skapar en lugn vertikal struktur som fångar ljuset.",
+          "Genom att kombinera dessa tre kvaliteter får en enkel vardagsklädsel tydlig tyngd och balans, utan att kännas överarbetad."
+        ]
+      },
+      {
+        "h": "Struktur utan knappar: Ferrara Polo Collar Crewneck",
+        "fig": {
+          "src": "assets/products/studio/ferrara-polo-collar-crewneck-cacao-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Ferrara Polo Collar Crewneck i Cacao, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:ferrara-polo-collar-crewneck-cacao|Ferrara Polo Collar Crewneck i cacao}} och {{p:ferrara-polo-collar-crewneck-black|svart}} förenar känslan av en tung sweatshirt med linjerna hos en polotröja. Den är sydd i 440 g/m² (13 oz) reaktivfärgad 3-trådsfleece med nedvikt polokrage, ren knapplös knäppning, ribbade muddar och en diskret krämfärgad ETTORE-logotyp på vänster bröst.",
+          "En dold genomgående ficka ligger infälld i sidsömmarna i stället för utanpå magen, så att fronten förblir helt slät. Bär den direkt till raka byxor eller låt kragen vila snyggt över en ullrock."
+        ]
+      },
+      {
+        "h": "Exakt matchat fleece-set: Ravenna Fleece Sweatpant",
+        "fig": {
+          "src": "assets/products/studio/ravenna-fleece-sweatpant-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Ravenna Fleece Sweatpant i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:ravenna-fleece-sweatpant-black|Ravenna Fleece Sweatpant i svart}} och {{p:ravenna-fleece-sweatpant-bone|bone}} är sydd i 258 g/m² (7,6 oz) 3-tråds ReFlex-fleece av 70 % kammad ringspunnen bomull och 30 % återvunnen polyester. Passformen är avslappnad över låret med lätt avsmalnande ben mot elastiska benslut, sidofickor, ton-i-ton-dragsko och en diskret ETTORE-logotyp högt på vänster ben.",
+          "Eftersom Ravenna använder exakt samma 258 g/m² fleece och färgbad som {{p:rimini-crewneck-black|Rimini Crewneck}} och {{p:pesaro-zip-hoodie-black|Pesaro Zip Hoodie}} i både svart och {{p:rimini-crewneck-bone|bone}}, får du ett helt enhetligt set utan nyansskillnad mellan överdel och byxa."
+        ]
+      },
+      {
+        "h": "Bredspårig textur: Sanremo Corduroy Cap",
+        "fig": {
+          "src": "assets/products/studio/sanremo-corduroy-cap-black-front.jpg",
+          "w": 1200,
+          "h": 1600,
+          "alt": "ETTORE Sanremo Corduroy Cap i Black, framifrån mot vit bakgrund"
+        },
+        "p": [
+          "{{p:sanremo-corduroy-cap-black|Sanremo Corduroy Cap i svart}} och {{p:sanremo-corduroy-cap-khaki|khaki}} är gjord i 100 % bomull, 8-wale Partridge-manchester. Den ostrukturerade sex-panelskonstruktionen formar sig mjukt efter huvudet, med rak skärm, matchande undersida och ett justerbart band i samma manchester med borstat metallspänne.",
+          "Med en liten ETTORE-logotyp mitt fram — krämfärgad på svart och espressobrun på khaki — bryter kepsen av släta fleeceytor med en varm, taktil finish."
+        ]
+      },
+      {
+        "h": "Fyra tonala kombinationer för vardag och resa",
+        "list": [
+          "Cacao och bone. Ferrara Polo Collar Crewneck i cacao med Ravenna Fleece Sweatpant i bone och Sanremo Corduroy Cap i khaki för en mjuk jordtonad helhet.",
+          "Helt i svart med skilda ytor. Ferrara Polo Collar Crewneck i svart, Ravenna Fleece Sweatpant i svart och Sanremo Corduroy Cap i svart — tung fleece, smidig fleece och manchester håller helheten levande.",
+          "Ljust helset. Rimini Crewneck i bone tillsammans med Ravenna Fleece Sweatpant i bone, kompletterat med en öppen Pesaro Zip Hoodie i bone eller svart.",
+          "Reseklädsel. Pesaro Zip Hoodie i svart över en ren t-shirt, med Ravenna Fleece Sweatpant i svart och Sanremo Corduroy Cap i khaki som mjuk kontrast."
+        ]
+      },
+      {
+        "h": "Skötsel som bevarar formen",
+        "list": [
+          "Tvätta både 440 g/m² och 258 g/m² fleece ut och in i 30 °C på skonsamt program och låt torka plant, så behåller krage, muddar och midja sin spänst.",
+          "Undvik sköljmedel på tung reaktivfärgad bomullsfleece för att bevara den torra, strukturerade ytan.",
+          "Torka av manchesterkepsen punktvis med en lätt fuktad trasa och borsta försiktigt längs spåren."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se {{c:collection/|hela kollektionen}} eller läs vår guide om {{c:journal/croppad-och-boxig-t-shirt-med-zip-hoodie-enkla-lager-i-neutrala-toner/|croppad och boxig t-shirt med zip-hoodie}}."
+        ]
+      }
+    ],
+    "related": [
+      "croppad-och-boxig-t-shirt-med-zip-hoodie-enkla-lager-i-neutrala-toner",
+      "lyxig-hoodie-dam-och-herr",
+      "tidlosa-basplagg-ekologisk-bomull"
+    ]
   }
 ];

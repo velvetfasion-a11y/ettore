@@ -494,7 +494,7 @@
     const s = String(c || "").toLowerCase();
     if (/navy/.test(s)) return "navy";
     if (/black|charcoal/.test(s)) return "dark";
-    if (/espresso|cocoa|brown|walnut|taupe/.test(s)) return "brown";
+    if (/espresso|cocoa|cacao|brown|walnut|taupe/.test(s)) return "brown";
     if (/heather bone|\bbone\b/.test(s)) return "light";
     if (/grey|heather/.test(s)) return "grey";
     return "light";
