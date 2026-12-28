@@ -3044,5 +3044,174 @@ export const ARTICLES = [
       "lyxig-hoodie-dam-och-herr",
       "tidlosa-basplagg-ekologisk-bomull"
     ]
+  },
+  {
+    "slug": "chore-jackets-organic-rib-tanks-and-heavyweight-fleece-joggers",
+    "published": "2026-12-28",
+    "seoTitle": "Chore Jackets, Organic Rib Tanks and Fleece Joggers",
+    "title": "How to Style a Cotton Drill Chore Jacket with Organic Rib Tanks and Fleece Joggers",
+    "desc": "How a washed cotton drill chore jacket, a structured 2x2 organic rib tank and a 350 GSM brushed fleece jogger create an effortless three-layer uniform.",
+    "lede": "The quietest way to elevate everyday dressing is contrast in hand-feel rather than contrast in colour. Pairing crisp washed cotton drill over a close-fitting ribbed organic base layer and substantial brushed fleece trousers creates proportion, structure and ease in three considered pieces. This guide explores how to wear ETTORE's Padova Chore Jacket, Siracusa Organic Rib Tank and Bologna Organic Jogger together and across the wider wardrobe.",
+    "hero": {
+      "src": "assets/products/studio/padova-chore-jacket-army-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Padova Chore Jacket in Army, front view on white"
+    },
+    "products": [
+      "padova-chore-jacket-army",
+      "padova-chore-jacket-black",
+      "siracusa-organic-rib-tank-bone",
+      "siracusa-organic-rib-tank-black",
+      "bologna-organic-jogger-latte",
+      "bologna-organic-jogger-natural-raw",
+      "amalfi-crewneck-latte",
+      "amalfi-crewneck-natural-raw",
+      "tropea-sweatpant-espresso",
+      "ravenna-fleece-sweatpant-bone"
+    ],
+    "sections": [
+      {
+        "h": "Why three distinct cotton textures work together",
+        "p": [
+          "When an outfit stays within muted neutrals — army olive, black, warm bone, latte and undyed natural raw — fabric architecture carries the look. A heavyweight washed drill outer layer holds a clean shoulder and collar line, a 2x2 ribbed knit sits smoothly against the body without bulk, and 350 GSM brushed fleece adds weight and clean drape from the hip to the ankle.",
+          "Each piece in this capsule is cut to stand alone and to layer without fighting for space, finished only with a discreet ETTORE logo."
+        ]
+      },
+      {
+        "h": "Structured outerwear with ease: the Padova Chore Jacket",
+        "p": [
+          "Cut from heavyweight washed 100% cotton drill, the {{p:padova-chore-jacket-army|Padova Chore Jacket in Army}} and {{p:padova-chore-jacket-black|Padova Chore Jacket in Black}} translate traditional workwear utility into quiet Italian tailoring. A pointed shirt collar, straight relaxed cuffs, four generous patch pockets and matte natural corozo buttons give the jacket presence whether worn buttoned as an overshirt or left open over knitwear.",
+          "The washed drill softens immediately at the seams while retaining enough body to frame relaxed trousers cleanly."
+        ]
+      },
+      {
+        "h": "The refined foundation: the Siracusa Organic Rib Tank",
+        "p": [
+          "Designed for women who want a base layer that holds its line wash after wash, the {{p:siracusa-organic-rib-tank-bone|Siracusa Organic Rib Tank in Bone}} and {{p:siracusa-organic-rib-tank-black|Siracusa Organic Rib Tank in Black}} are knitted from structured 2x2 ribbed organic cotton with wide self-fabric binding at the neckline and armholes.",
+          "Because the rib lies flat without clinging or twisting, it slips effortlessly beneath an open chore jacket, a heavyweight crewneck or a zip layer, and reads equally composed worn solo in warmer interiors."
+        ]
+      },
+      {
+        "h": "Substantial 350 GSM drape: the Bologna Organic Jogger",
+        "p": [
+          "Most joggers lose their silhouette after a few wears because the fleece is too light. The {{p:bologna-organic-jogger-latte|Bologna Organic Jogger in Latte}} and {{p:bologna-organic-jogger-natural-raw|Bologna Organic Jogger in Natural Raw}} use 350 GSM brushed 3-end fleece in 80% organic combed ring-spun cotton and 20% recycled polyester for a smooth outer face and structured tapered leg.",
+          "Dyed-to-match flat drawcords, clean side-seam pockets, a rear patch pocket and neat ribbed cuffs keep the finish quiet enough to pair with tailored outerwear, leather loafers or minimal trainers."
+        ]
+      },
+      {
+        "h": "Four tonal combinations to wear now",
+        "list": [
+          "Earth and bone. Padova Chore Jacket in Army worn open over the Siracusa Organic Rib Tank in Bone and Bologna Organic Jogger in Natural Raw for a calm, sunlit palette.",
+          "Warm monochrome. Bologna Organic Jogger in Latte paired with the {{p:amalfi-crewneck-latte|Amalfi Crewneck in Latte}}, anchored by the Padova Chore Jacket in Black when heading outdoors.",
+          "Evening minimal. Padova Chore Jacket in Black buttoned halfway over the Siracusa Organic Rib Tank in Black and {{p:ravenna-fleece-sweatpant-bone|Ravenna Fleece Sweatpant in Bone}} for crisp light-and-dark contrast.",
+          "Olive and espresso. Padova Chore Jacket in Army paired with the {{p:tropea-sweatpant-espresso|Tropea Sweatpant in Espresso}} and a light base layer for grounded weekend utility."
+        ]
+      },
+      {
+        "h": "Care and longevity",
+        "list": [
+          "Wash the Padova Chore Jacket cold on a gentle cycle with buttons fastened and hang to dry; the washed cotton drill develops a softer hand without losing its collar structure.",
+          "Wash the Siracusa Organic Rib Tank and 350 GSM Bologna Organic Jogger inside out at 30 °C and reshape while damp so the 2x2 rib and ankle cuffs keep their recovery.",
+          "Skip fabric softener on organic brushed fleece and heavy cotton drill to preserve breathability and crisp surface texture."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order with free tracked EU shipping and 14-day returns. Browse the {{c:collection/|full collection}} or read our previous guide on {{c:journal/heavyweight-polo-crewnecks-matching-fleece-sets-and-corduroy-caps/|heavyweight polo-collar crewnecks, matching fleece sets and corduroy caps}}."
+        ]
+      }
+    ],
+    "related": [
+      "heavyweight-polo-crewnecks-matching-fleece-sets-and-corduroy-caps",
+      "how-to-style-ettore-sweatpants",
+      "how-to-wear-neutral-colours"
+    ]
+  },
+  {
+    "slug": "chore-jacket-ekologiskt-ribblinne-och-tunga-fleecejoggers",
+    "lang": "sv",
+    "published": "2026-12-28",
+    "seoTitle": "Chore jacket, ekologiskt ribblinne och fleecejoggers",
+    "title": "Chore jacket i bomullstwill, ekologiskt ribblinne och tunga fleecejoggers",
+    "desc": "Så bygger du en avskalad vardagsuniform med en tvättad chore jacket i kraftig bomull, ett 2x2-ribbat ekologiskt linne och 350 g/m² borstade fleecejoggers.",
+    "lede": "Det mest effektfulla sättet att lyfta vardagsplagg är kontrast i materialkänsla snarare än i färg. En tvättad chore jacket i kraftig bomullstwill över ett strukturerat ekologiskt ribblinne och borstade fleecejoggers i 350 g/m² ger både tydlig siluett och avslappnad komfort. I den här guiden visar vi hur du bär ETTOREs Padova Chore Jacket, Siracusa Organic Rib Tank och Bologna Organic Jogger tillsammans och var för sig.",
+    "hero": {
+      "src": "assets/products/studio/padova-chore-jacket-black-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Padova Chore Jacket i Black, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "padova-chore-jacket-black",
+      "padova-chore-jacket-army",
+      "siracusa-organic-rib-tank-black",
+      "siracusa-organic-rib-tank-bone",
+      "bologna-organic-jogger-latte",
+      "bologna-organic-jogger-natural-raw",
+      "amalfi-crewneck-latte",
+      "amalfi-crewneck-natural-raw",
+      "tropea-sweatpant-espresso",
+      "ravenna-fleece-sweatpant-bone"
+    ],
+    "sections": [
+      {
+        "h": "Därför fungerar tre olika bomullsstrukturer i samma outfit",
+        "p": [
+          "När färgskalan hålls lugn och tonal — svart, dämpad army-oliv, varm bone, latte och ofärgad natural raw — är det tygernas fall och yta som skapar uttrycket. Kraftig tvättad bomullstwill ger struktur kring axlar och krage, 2x2-ribbad ekologisk bomull ligger slätt närmast kroppen utan att bylsa sig, och tung borstad fleece ger tyngd från höft till ankel.",
+          "Varje plagg är utformat för att fungera lika väl ensamt som i lager, med endast en diskret ETTORE-logotyp."
+        ]
+      },
+      {
+        "h": "Strukturerat ytterplagg med lätthet: Padova Chore Jacket",
+        "p": [
+          "{{p:padova-chore-jacket-black|Padova Chore Jacket i svart}} och {{p:padova-chore-jacket-army|Padova Chore Jacket i army}} är sydda i kraftig tvättad 100 % bomullstwill med klassisk skjortkrage, raka ärmslut, fyra rymliga utanpåfickor och matta knappar i naturlig corozo.",
+          "Den tvättade ytan gör jackan följsam redan från första användningen samtidigt som tyngden håller linjerna rena, både knäppt som overshirt och öppen över stickat eller ribbat baslager."
+        ]
+      },
+      {
+        "h": "Det rena baslagret: Siracusa Organic Rib Tank",
+        "p": [
+          "För dam är {{p:siracusa-organic-rib-tank-black|Siracusa Organic Rib Tank i svart}} och {{p:siracusa-organic-rib-tank-bone|Siracusa Organic Rib Tank i bone}} stickade i strukturerad 2x2-ribbad ekologisk bomull med bred kantning i eget tyg kring halsringning och ärmhål.",
+          "Linnet är förtvättat för att behålla formen tvätt efter tvätt och fungerar lika naturligt under en öppen chore jacket eller crewneck som buret för sig självt."
+        ]
+      },
+      {
+        "h": "Tung 350 g/m²-fleece med rent fall: Bologna Organic Jogger",
+        "p": [
+          "{{p:bologna-organic-jogger-latte|Bologna Organic Jogger i latte}} och {{p:bologna-organic-jogger-natural-raw|Bologna Organic Jogger i natural raw}} är sydda i 350 g/m² borstad tretrådsfleece av 80 % ekologisk kammad ringspunnen bomull och 20 % återvunnen polyester.",
+          "Med färgmatchade platta dragskor, diskreta sidfickor, bakficka och strama ribbmuddar vid ankeln får byxan ett rent, avsmalnande fall som matchar lika bra med ytterjacka som med mjukare fleece."
+        ]
+      },
+      {
+        "h": "Fyra tonala kombinationer för vardag och resa",
+        "list": [
+          "Svart och naturvitt. Padova Chore Jacket i svart buren öppen över Siracusa Organic Rib Tank i svart och Bologna Organic Jogger i natural raw för en skarp, avskalad kontrast.",
+          "Jordtonat lager på lager. Padova Chore Jacket i army över Siracusa Organic Rib Tank i bone och Bologna Organic Jogger i latte för en varm, sammanhållen helhet.",
+          "Helset i latte. Bologna Organic Jogger i latte tillsammans med {{p:amalfi-crewneck-latte|Amalfi Crewneck i latte}}, kompletterad med Padova Chore Jacket i svart som ytterplagg.",
+          "Oliv och espresso. Padova Chore Jacket i army ihop med {{p:tropea-sweatpant-espresso|Tropea Sweatpant i espresso}} för en dämpad vardagsuniform."
+        ]
+      },
+      {
+        "h": "Skötsel som bevarar form och yta",
+        "list": [
+          "Tvätta Padova Chore Jacket kallt på skonsamt program med knapparna knäppta och låt hängtorka så bevarar krage och fickor sin skarpa form.",
+          "Tvätta Siracusa Organic Rib Tank och Bologna Organic Jogger ut och in i 30 °C och sträck lätt i fuktigt tillstånd så håller 2x2-ribban och ankelmuddarna spänsten.",
+          "Undvik sköljmedel på både tung bomullstwill och borstad ekologisk fleece för att behålla tygernas naturliga struktur."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning, med fri spårbar frakt inom EU och 14 dagars ångerrätt. Se {{c:collection/|hela kollektionen}} eller läs vår föregående guide om {{c:journal/tung-polokrage-crewneck-matchande-fleece-set-och-manchesterkeps/|tung polokrage-crewneck, matchande fleece-set och manchesterkeps}}."
+        ]
+      }
+    ],
+    "related": [
+      "tung-polokrage-crewneck-matchande-fleece-set-och-manchesterkeps",
+      "tidlosa-basplagg-ekologisk-bomull",
+      "lyxig-hoodie-dam-och-herr"
+    ]
   }
 ];
