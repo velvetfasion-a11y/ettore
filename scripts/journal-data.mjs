@@ -3213,5 +3213,175 @@ export const ARTICLES = [
       "tidlosa-basplagg-ekologisk-bomull",
       "lyxig-hoodie-dam-och-herr"
     ]
+  },
+  {
+    "slug": "straight-cotton-twill-trousers-fine-knit-cardigans-and-pique-polos",
+    "lang": "en",
+    "published": "2026-12-28",
+    "seoTitle": "Straight Twill Trousers, Knit Cardigans and Pique Polos",
+    "title": "How to Style Straight Cotton Twill Trousers, Fine-Knit Cardigans and Pique Polos",
+    "desc": "A quiet luxury guide to pairing tailored straight-leg cotton twill trousers with a fine-gauge open-front knit cardigan and a crisp combed cotton pique polo.",
+    "lede": "A well-edited wardrobe relies on pieces that sit neatly between casual fleece and formal tailoring. Structured cotton twill trousers, a fine-gauge open-front knit cardigan and a combed cotton pique polo bring clean lines, breathable texture and effortless versatility from morning meetings to late dinners. Here is how to wear ETTORE's Perugia Straight Trouser, Merano Knit Cardigan and Livorno Pique Polo together and across the rest of your wardrobe.",
+    "hero": {
+      "src": "assets/products/studio/perugia-straight-trouser-army-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Perugia Straight Trouser in Army, front view on white background"
+    },
+    "products": [
+      "perugia-straight-trouser-black",
+      "perugia-straight-trouser-army",
+      "merano-knit-cardigan-black",
+      "merano-knit-cardigan-birch",
+      "livorno-pique-polo-black",
+      "livorno-pique-polo-white",
+      "padova-chore-jacket-army",
+      "padova-chore-jacket-black",
+      "siracusa-organic-rib-tank-bone",
+      "bormio-cap-dark-brown"
+    ],
+    "sections": [
+      {
+        "h": "Why tailored twill, fine knitwear and pique belong together",
+        "p": [
+          "Most casual wardrobes lean heavily on jersey and fleece, which feel relaxed but can lose structure when an occasion calls for a sharper line. Introducing three distinct weaves — matte heavyweight cotton twill, fine-gauge cotton-blend knitwear and breathable combed cotton pique — creates immediate visual depth without relying on loud colour or overt branding.",
+          "Each silhouette is anchored by restrained proportions and a single discreet ETTORE logo, so the pieces transition smoothly between workdays, travel and quiet weekends."
+        ]
+      },
+      {
+        "h": "Perugia Straight Trouser: structured cotton twill from hip to ankle",
+        "p": [
+          "A good straight-leg trouser should hold a clean vertical line without clinging at the calf or pooling heavily over the shoe. The {{p:perugia-straight-trouser-black|Perugia Straight Trouser in Black}} and {{p:perugia-straight-trouser-army|Perugia Straight Trouser in Army}} are cut from structured heavyweight cotton twill with a smooth matte finish, a tailored waistband with belt loops, a tonal button, a YKK zip fly, slanted side pockets and neat back jet pockets.",
+          "Finished with a small cream ETTORE logo at the upper left leg, Perugia pairs just as naturally with a crisp polo and leather loafers as it does with an open chore jacket and minimal trainers."
+        ]
+      },
+      {
+        "h": "Merano Knit Cardigan: fine-gauge drape for women",
+        "p": [
+          "An open-front cardigan earns its place when the knit has enough recovery to keep its collar line and pocket edges crisp all day. The women's {{p:merano-knit-cardigan-birch|Merano Knit Cardigan in Birch}} and {{p:merano-knit-cardigan-black|Merano Knit Cardigan in Black}} are knitted in a refined cotton, nylon and spandex fine-gauge blend with fully-fashioned armholes, a clean ribbed placket, two structured square patch pockets and wide ribbed cuffs and hem.",
+          "Wear Merano draped over a fitted rib tank for tonal warmth or layered over a collared polo when you want a softly tailored silhouette with zero bulk. A small ETTORE logo sits discreetly at the left chest."
+        ]
+      },
+      {
+        "h": "Livorno Pique Polo: crisp combed cotton structure",
+        "p": [
+          "Pique cotton is defined by its subtle honeycomb weave, which lets air circulate while giving the collar and placket crisp architectural body. The {{p:livorno-pique-polo-white|Livorno Pique Polo in White}} and {{p:livorno-pique-polo-black|Livorno Pique Polo in Black}} are made from preshrunk combed cotton pique with a structured knit collar, a two-button tonal placket, subtle side hem splits and double-needle stitched hems.",
+          "A small ETTORE logo at the left chest — espresso brown on White and cream on Black — keeps the front composed whether worn tucked into straight twill trousers or loose over relaxed bottoms."
+        ]
+      },
+      {
+        "h": "Four tonal combinations to wear now",
+        "list": [
+          "Olive and crisp white. Perugia Straight Trouser in Army paired with the Livorno Pique Polo in White and topped with the {{p:padova-chore-jacket-army|Padova Chore Jacket in Army}} for a grounded tonal uniform.",
+          "Warm birch and black. Merano Knit Cardigan in Birch layered over the {{p:siracusa-organic-rib-tank-bone|Siracusa Organic Rib Tank in Bone}} and Perugia Straight Trouser in Black for calm contrast.",
+          "All-black precision. Livorno Pique Polo in Black worn tucked into the Perugia Straight Trouser in Black, finished with the Merano Knit Cardigan in Black or {{p:padova-chore-jacket-black|Padova Chore Jacket in Black}}.",
+          "Weekend olive. Perugia Straight Trouser in Army with the Livorno Pique Polo in Black and the {{p:bormio-cap-dark-brown|Bormio Corduroy Cap in Dark Brown}} for relaxed daytime structure."
+        ]
+      },
+      {
+        "h": "Care and longevity",
+        "list": [
+          "Wash the Perugia Straight Trouser inside out at 30 °C with the zip fastened and hang from the waistband so the heavyweight cotton twill dries with a straight, crisp fall.",
+          "Wash the Merano Knit Cardigan on a cool gentle cycle inside a mesh laundry bag and dry flat on a towel to preserve the fine-gauge knit and square pocket lines.",
+          "Wash the Livorno Pique Polo cold with buttons closed, reshape the knit collar while damp and air dry away from direct heat so the combed cotton pique retains its breathability."
+        ]
+      },
+      {
+        "h": "Explore the collection",
+        "p": [
+          "Every ETTORE piece is finished to order with free tracked EU shipping and 14-day returns. Browse the {{c:collection/|full collection}} or read our previous guide on {{c:journal/chore-jackets-organic-rib-tanks-and-heavyweight-fleece-joggers/|cotton drill chore jackets, organic rib tanks and heavyweight fleece joggers}}."
+        ]
+      }
+    ],
+    "related": [
+      "chore-jackets-organic-rib-tanks-and-heavyweight-fleece-joggers",
+      "mock-neck-henley-and-polo-elevated-necklines-for-minimalist-wardrobes",
+      "how-to-wear-neutral-colours"
+    ]
+  },
+  {
+    "slug": "raka-bomullstwillbyxor-finstickad-kofta-och-piketshirt",
+    "lang": "sv",
+    "published": "2026-12-28",
+    "seoTitle": "Raka bomullstwillbyxor, finstickad kofta och pikétröja",
+    "title": "Raka bomullstwillbyxor, finstickad kofta och pikétröja: skräddad vardagsgarderob",
+    "desc": "Så kombinerar du raka byxor i kraftig bomullstwill med en finstickad öppen kofta för dam och en klassisk pikétröja i kammad bomullspiké i dämpade nyanser.",
+    "lede": "En genomtänkt garderob bygger på plagg som balanserar precis mellan avslappnad fleece och formell skrädderi. Raka byxor i strukturerad bomullstwill, en finstickad öppen kofta och en krispig pikétröja i kammad bomull ger rena linjer och naturlig struktur från morgonmöte till sen middag. I den här guiden visar vi hur du bär ETTOREs Perugia Straight Trouser, Merano Knit Cardigan och Livorno Pique Polo tillsammans och i resten av garderoben.",
+    "hero": {
+      "src": "assets/products/studio/merano-knit-cardigan-birch-front.jpg",
+      "w": 1200,
+      "h": 1600,
+      "alt": "ETTORE Merano Knit Cardigan i Birch, framifrån mot vit bakgrund"
+    },
+    "products": [
+      "perugia-straight-trouser-black",
+      "perugia-straight-trouser-army",
+      "merano-knit-cardigan-black",
+      "merano-knit-cardigan-birch",
+      "livorno-pique-polo-black",
+      "livorno-pique-polo-white",
+      "padova-chore-jacket-army",
+      "padova-chore-jacket-black",
+      "siracusa-organic-rib-tank-bone",
+      "bormio-cap-dark-brown"
+    ],
+    "sections": [
+      {
+        "h": "Varför strukturerad twill, finstickat och piké lyfter helheten",
+        "p": [
+          "När vardagsgarderoben enbart består av mjuk jersey och fleece saknas ofta den skärpa som gör en outfit klädd utan att kännas stel. Genom att kombinera tre tydliga materialstrukturer — matt kraftig bomullstwill, finstickad bomullsblandning och luftig bomullspiké — skapas djup och elegans i helt dämpade toner.",
+          "Varje siluett har återhållsamma proportioner och en diskret ETTORE-logga, vilket gör plaggen lika självklara på kontoret som på resan eller helgen."
+        ]
+      },
+      {
+        "h": "Perugia Straight Trouser: rak siluett i kraftig bomullstwill",
+        "p": [
+          "En välsydd rak byxa ska falla rent från höft till ankel utan att strama över vaden. {{p:perugia-straight-trouser-black|Perugia Straight Trouser i Black}} och {{p:perugia-straight-trouser-army|Perugia Straight Trouser i Army}} är sydda i strukturerad kraftig bomullstwill med matt finish, linning med hällor, ton-i-ton-knapp, YKK-dragkedja, snedställda sidfickor och nätta passpoalfickor bak.",
+          "Med en liten krämfärgad ETTORE-logga upptill på vänster ben fungerar Perugia lika väl med piké och loafers som med en öppen chore jacket och minimalistiska sneakers."
+        ]
+      },
+      {
+        "h": "Merano Knit Cardigan: finstickad kofta med skarpt fall",
+        "p": [
+          "En öppen kofta ser som bäst ut när stickningen har tillräcklig spänst för att hålla framkant och fickor raka hela dagen. Damkoftan {{p:merano-knit-cardigan-birch|Merano Knit Cardigan i Birch}} och {{p:merano-knit-cardigan-black|Merano Knit Cardigan i Black}} är finstickade i en följsam blandning av bomull, nylon och elastan med formstickade ärmhål, ribbad framkant, två fyrkantiga påsydda framfickor samt breda ribbade muddar och nederkant.",
+          "Bär Merano över ett ribbat linne för mjuk ton-i-ton-värme eller över en pikékrage när du vill ha en mjukt skräddad siluett utan tyngd. En diskret ETTORE-logga sitter på vänster bröst."
+        ]
+      },
+      {
+        "h": "Livorno Pique Polo: kammad bomullspiké med krispig krage",
+        "p": [
+          "Bomullspiké kännetecknas av sin lätta våffelstruktur som andas samtidigt som kragen och knappslån behåller sin form. {{p:livorno-pique-polo-white|Livorno Pique Polo i White}} och {{p:livorno-pique-polo-black|Livorno Pique Polo i Black}} är gjorda i förkrympt kammad bomullspiké med strukturerad stickad krage, två tonade knappar, små sprund i sidorna och dubbelsydda fållar.",
+          "En liten ETTORE-logga på vänster bröst — espressobrun på White och krämfärgad på Black — håller uttrycket lugnt både instoppad i twillbyxor och buren löst."
+        ]
+      },
+      {
+        "h": "Fyra tonala kombinationer att bära nu",
+        "list": [
+          "Olivgrönt och krispigt vitt. Perugia Straight Trouser i Army tillsammans med Livorno Pique Polo i White och {{p:padova-chore-jacket-army|Padova Chore Jacket i Army}} för en lugn, sammanhållen siluett.",
+          "Varm björkton och svart. Merano Knit Cardigan i Birch över {{p:siracusa-organic-rib-tank-bone|Siracusa Organic Rib Tank i Bone}} och Perugia Straight Trouser i Black.",
+          "Helt i svart. Livorno Pique Polo i Black instoppad i Perugia Straight Trouser i Black, kompletterad med Merano Knit Cardigan i Black eller {{p:padova-chore-jacket-black|Padova Chore Jacket i Black}}.",
+          "Avslappnad vardag. Perugia Straight Trouser i Army med Livorno Pique Polo i Black och {{p:bormio-cap-dark-brown|Bormio Corduroy Cap i Dark Brown}}."
+        ]
+      },
+      {
+        "h": "Skötsel som bevarar passformen",
+        "list": [
+          "Tvätta Perugia Straight Trouser ut och in i 30 °C med stängd dragkedja och hängtorka från linningen så behåller bomullstwillen sitt raka fall.",
+          "Tvätta Merano Knit Cardigan på skonsamt kallt program i tvättpåse och plantorka på handduk så håller det finstickade plagget och fickorna formen.",
+          "Tvätta Livorno Pique Polo kallt med knäppta knappar, forma kragen lätt i fuktigt tillstånd och lufttorka bort från direkt värme."
+        ]
+      },
+      {
+        "h": "Utforska kollektionen",
+        "p": [
+          "Varje plagg från ETTORE färdigställs på beställning med fri spårbar frakt inom EU och 14 dagars ångerrätt. Utforska {{c:collection/|hela kollektionen}} eller läs vår tidigare guide om {{c:journal/chore-jacket-ekologiskt-ribblinne-och-tunga-fleecejoggers/|chore jacket i bomullstwill, ekologiskt ribblinne och tunga fleecejoggers}}."
+        ]
+      }
+    ],
+    "related": [
+      "chore-jacket-ekologiskt-ribblinne-och-tunga-fleecejoggers",
+      "henley-mock-neck-och-pike-sa-lyfter-du-en-minimalistisk-garderob",
+      "tidlosa-basplagg-ekologisk-bomull"
+    ]
   }
 ];
