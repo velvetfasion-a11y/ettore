@@ -140,6 +140,12 @@ const CATALOG = {
   "siracusa-organic-rib-tank-bone": { price: "price_1UrZL7Pc80AOEZ95iF24HrXM", sizes: ["XS", "S", "M", "L", "XL"] }, // Siracusa Organic Rib Tank 990 kr
   "bologna-organic-jogger-latte": { price: "price_1UrZLAPc80AOEZ95d2yias8l", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bologna Organic Jogger 1790 kr
   "bologna-organic-jogger-natural-raw": { price: "price_1UrZLDPc80AOEZ95w3wl6QtM", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bologna Organic Jogger 1790 kr
+  "perugia-straight-trouser-black": { price: "price_1UrglwPc80AOEZ95MAgsSLWw", sizes: ["28", "30", "32", "34", "36", "38"] }, // Perugia Straight Trouser 2190 kr
+  "perugia-straight-trouser-army": { price: "price_1UrglxPc80AOEZ95C44msyqG", sizes: ["30", "32", "34", "36"] }, // Perugia Straight Trouser 2190 kr
+  "merano-knit-cardigan-black": { price: "price_1UrglzPc80AOEZ95ylOVSWkX", sizes: ["XS", "S", "M", "L", "XL"] }, // Merano Knit Cardigan 2290 kr
+  "merano-knit-cardigan-birch": { price: "price_1Urgm0Pc80AOEZ95lyVLe13U", sizes: ["XS", "S", "M", "L", "XL"] }, // Merano Knit Cardigan 2290 kr
+  "livorno-pique-polo-black": { price: "price_1Urgm2Pc80AOEZ95Ms5GoG3X", sizes: ["S", "M", "L", "XL", "2XL"] }, // Livorno Pique Polo 1490 kr
+  "livorno-pique-polo-white": { price: "price_1Urgm3Pc80AOEZ95PebND9dq", sizes: ["S", "M", "L", "XL", "2XL"] }, // Livorno Pique Polo 1490 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

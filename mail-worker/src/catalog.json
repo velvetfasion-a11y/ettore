@@ -1046,5 +1046,53 @@
   "image": "https://ettorehouse.com/assets/products/studio/bologna-organic-jogger-natural-raw-front-sm.jpg",
   "url": "https://ettorehouse.com/product/bologna-organic-jogger-natural-raw/",
   "fabric": "350 GSM 80% organic combed ring-spun cotton, 20% recycled polyester brushed fleece"
+ },
+ "perugia-straight-trouser-black": {
+  "name": "Perugia Straight Trouser",
+  "colour": "Black",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/perugia-straight-trouser-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/perugia-straight-trouser-black/",
+  "fabric": "Structured heavyweight cotton twill"
+ },
+ "perugia-straight-trouser-army": {
+  "name": "Perugia Straight Trouser",
+  "colour": "Army",
+  "price": 2190,
+  "image": "https://ettorehouse.com/assets/products/studio/perugia-straight-trouser-army-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/perugia-straight-trouser-army/",
+  "fabric": "Structured heavyweight cotton twill"
+ },
+ "merano-knit-cardigan-black": {
+  "name": "Merano Knit Cardigan",
+  "colour": "Black",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/merano-knit-cardigan-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/merano-knit-cardigan-black/",
+  "fabric": "Fine-gauge cotton-blend knit"
+ },
+ "merano-knit-cardigan-birch": {
+  "name": "Merano Knit Cardigan",
+  "colour": "Birch",
+  "price": 2290,
+  "image": "https://ettorehouse.com/assets/products/studio/merano-knit-cardigan-birch-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/merano-knit-cardigan-birch/",
+  "fabric": "Fine-gauge cotton-blend knit"
+ },
+ "livorno-pique-polo-black": {
+  "name": "Livorno Pique Polo",
+  "colour": "Black",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/livorno-pique-polo-black-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/livorno-pique-polo-black/",
+  "fabric": "Preshrunk combed cotton pique"
+ },
+ "livorno-pique-polo-white": {
+  "name": "Livorno Pique Polo",
+  "colour": "White",
+  "price": 1490,
+  "image": "https://ettorehouse.com/assets/products/studio/livorno-pique-polo-white-front-sm.jpg",
+  "url": "https://ettorehouse.com/product/livorno-pique-polo-white/",
+  "fabric": "Preshrunk combed cotton pique"
  }
 }

@@ -178,7 +178,7 @@
     Brown: "#4A3226", Cocoa: "#4A3226", "Desert Dust": "#CABEAE",
     "Natural Raw": "#EFE8D8", Latte: "#D7A97C", "Heritage Brown": "#9A5440", Espresso: "#5A4C49",
     Coffee: "#5B4636", Black: "#1E1B19", "Dark Brown": "#5A3A2C", Ivory: "#F3EBD6", Natural: "#EDE4D0",
-    Sand: "#E6DCC0", Oyster: "#CFC3AA", Navy: "#243246", "Dark Grey": "#5E5C5A", "Faded Black": "#4A4947", "Faded Cream": "#EFE8D2", "Faded Bone": "#DFDCD7", "Creme": "#F5EED2", Cacao: "#6B4E3D", Khaki: "#B5A07D", Army: "#565E3F", "Grey": "#B7B7B7", "Grey Melange": "#B4B2B0", Walnut: "#5E4A38", Bone: "#DDD4C6", "Heather Bone": "#C2A993", "Heather Charcoal": "#4B4D52", "Washed Black": "#4A4743", "Light Heather": "#E4E2DD", "Washed Grey": "#8B8884", "Charcoal": "#4C4F49", "French Navy": "#1B2336", "Cool Heather Grey": "#D5D6D4", "Off White": "#F2F0EB", Taupe: "#816F6D",
+    Sand: "#E6DCC0", Oyster: "#CFC3AA", Navy: "#243246", "Dark Grey": "#5E5C5A", "Faded Black": "#4A4947", "Faded Cream": "#EFE8D2", "Faded Bone": "#DFDCD7", "Creme": "#F5EED2", Cacao: "#6B4E3D", Khaki: "#B5A07D", Army: "#565E3F", Birch: "#E7DFCF", White: "#F9F9F7", "Grey": "#B7B7B7", "Grey Melange": "#B4B2B0", Walnut: "#5E4A38", Bone: "#DDD4C6", "Heather Bone": "#C2A993", "Heather Charcoal": "#4B4D52", "Washed Black": "#4A4743", "Light Heather": "#E4E2DD", "Washed Grey": "#8B8884", "Charcoal": "#4C4F49", "French Navy": "#1B2336", "Cool Heather Grey": "#D5D6D4", "Off White": "#F2F0EB", Taupe: "#816F6D",
   };
   let DATA = null;
 

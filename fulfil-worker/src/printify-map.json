@@ -4501,6 +4501,270 @@
           "cost_cents": 5694
         }
       }
+    },
+    "perugia-straight-trouser-black": {
+      "name": "Perugia Straight Trouser",
+      "colour": "Black",
+      "product_id": "6b328d3f67a290d24f01bd24",
+      "blueprint_id": 10980,
+      "print_provider_id": 217,
+      "sizes": {
+        "28": {
+          "variant_id": 403721,
+          "variant_title": "Black / 28",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "30": {
+          "variant_id": 403722,
+          "variant_title": "Black / 30",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "32": {
+          "variant_id": 403723,
+          "variant_title": "Black / 32",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "34": {
+          "variant_id": 403724,
+          "variant_title": "Black / 34",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "36": {
+          "variant_id": 403725,
+          "variant_title": "Black / 36",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "38": {
+          "variant_id": 403726,
+          "variant_title": "Black / 38",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        }
+      }
+    },
+    "perugia-straight-trouser-army": {
+      "name": "Perugia Straight Trouser",
+      "colour": "Army",
+      "product_id": "6b328d3f67a290d24f01bd24",
+      "blueprint_id": 10980,
+      "print_provider_id": 217,
+      "sizes": {
+        "30": {
+          "variant_id": 403729,
+          "variant_title": "Army / 30",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "32": {
+          "variant_id": 403730,
+          "variant_title": "Army / 32",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "34": {
+          "variant_id": 403731,
+          "variant_title": "Army / 34",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        },
+        "36": {
+          "variant_id": 403732,
+          "variant_title": "Army / 36",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5107
+        }
+      }
+    },
+    "merano-knit-cardigan-black": {
+      "name": "Merano Knit Cardigan",
+      "colour": "Black",
+      "product_id": "6b328d40b549b6123b0f866f",
+      "blueprint_id": 3214,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 184307,
+          "variant_title": "XS / Deep Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "S": {
+          "variant_id": 184316,
+          "variant_title": "S / Deep Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "M": {
+          "variant_id": 184320,
+          "variant_title": "M / Deep Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "L": {
+          "variant_id": 184335,
+          "variant_title": "L / Deep Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "XL": {
+          "variant_id": 184343,
+          "variant_title": "XL / Deep Black",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        }
+      }
+    },
+    "merano-knit-cardigan-birch": {
+      "name": "Merano Knit Cardigan",
+      "colour": "Birch",
+      "product_id": "6b328d40b549b6123b0f866f",
+      "blueprint_id": 3214,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 184305,
+          "variant_title": "XS / Birch",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "S": {
+          "variant_id": 184318,
+          "variant_title": "S / Birch",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "M": {
+          "variant_id": 184322,
+          "variant_title": "M / Birch",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "L": {
+          "variant_id": 184333,
+          "variant_title": "L / Birch",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        },
+        "XL": {
+          "variant_id": 184341,
+          "variant_title": "XL / Birch",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5705
+        }
+      }
+    },
+    "livorno-pique-polo-black": {
+      "name": "Livorno Pique Polo",
+      "colour": "Black",
+      "product_id": "6b328d42e5eb192e2b03c13a",
+      "blueprint_id": 11007,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 404018,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "M": {
+          "variant_id": 404019,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "L": {
+          "variant_id": 404020,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "XL": {
+          "variant_id": 404021,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "2XL": {
+          "variant_id": 404022,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2817
+        }
+      }
+    },
+    "livorno-pique-polo-white": {
+      "name": "Livorno Pique Polo",
+      "colour": "White",
+      "product_id": "6b328d42e5eb192e2b03c13a",
+      "blueprint_id": 11007,
+      "print_provider_id": 99,
+      "sizes": {
+        "S": {
+          "variant_id": 404034,
+          "variant_title": "White / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "M": {
+          "variant_id": 404035,
+          "variant_title": "White / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "L": {
+          "variant_id": 404036,
+          "variant_title": "White / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "XL": {
+          "variant_id": 404037,
+          "variant_title": "White / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2431
+        },
+        "2XL": {
+          "variant_id": 404038,
+          "variant_title": "White / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2817
+        }
+      }
     }
   }
 }

@@ -7139,6 +7139,336 @@
         "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237410/135235/ettore-bologna-organic-jogger.jpg?camera_label=left-hip",
         "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237410/135236/ettore-bologna-organic-jogger.jpg?camera_label=right-hip"
       ]
+    },
+    {
+      "slug": "perugia-straight-trouser-black",
+      "name": "Perugia Straight Trouser",
+      "colour": "Black",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d3f67a290d24f01bd24",
+      "base_garment": "AS Colour Straight Pant (5930)",
+      "decoration": "Embroidered upper left-leg ETTORE logo in cream",
+      "description": "Tailored from structured cotton twill in deep black, the Perugia Straight Trouser brings clean Italian line to everyday dressing. Finished with a structured waistband with belt loops, tonal top button and YKK zip fly, slanted side pockets, two neat back jet pockets, and a discreet cream ETTORE logo embroidered at the upper left leg.",
+      "summary": "Tailored straight-leg cotton twill trouser in black with belt loops, YKK zip fly, back jet pockets, and a small cream ETTORE logo embroidered at the upper left leg.",
+      "images": [
+        "assets/products/studio/perugia-straight-trouser-black-front.jpg?v=1228b",
+        "assets/products/studio/perugia-straight-trouser-black-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/perugia-straight-trouser-black-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/perugia-straight-trouser-black-back-sm.jpg?v=1228b",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "details": [
+        "Structured heavyweight cotton twill with a smooth matte finish",
+        "Classic straight-leg cut from hip to ankle",
+        "Structured waistband with belt loops, tonal button, and YKK zip fly",
+        "Two slanted side hand pockets and two neat back jet pockets",
+        "A discreet cream ETTORE logo, embroidered at the upper left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU3cx3tJ6Of5LJcVP8Zq28",
+      "chart": "asc5930",
+      "fit": "Classic straight fit; true to waist size.",
+      "image_alts": [
+        "Perugia Straight Trouser in Black, front view on white",
+        "Perugia Straight Trouser in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Warm iron if needed, avoiding the embroidery.",
+      "supplier_title": "ETTORE Perugia Straight Trouser",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d3f67a290d24f01bd24/403721/145481/ettore-perugia-straight-trouser.jpg?camera_label=front-left-leg",
+        "https://images-api.printify.com/mockup/6b328d3f67a290d24f01bd24/403721/145484/ettore-perugia-straight-trouser.jpg?camera_label=front-right-leg"
+      ]
+    },
+    {
+      "slug": "perugia-straight-trouser-army",
+      "name": "Perugia Straight Trouser",
+      "colour": "Army",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d3f67a290d24f01bd24",
+      "base_garment": "AS Colour Straight Pant (5930)",
+      "decoration": "Embroidered upper left-leg ETTORE logo in cream",
+      "description": "Tailored from structured cotton twill in muted olive army, the Perugia Straight Trouser brings clean Italian line to everyday dressing. Finished with a structured waistband with belt loops, tonal top button and YKK zip fly, slanted side pockets, two neat back jet pockets, and a discreet cream ETTORE logo embroidered at the upper left leg.",
+      "summary": "Tailored straight-leg cotton twill trouser in olive army with belt loops, YKK zip fly, back jet pockets, and a small cream ETTORE logo embroidered at the upper left leg.",
+      "images": [
+        "assets/products/studio/perugia-straight-trouser-army-front.jpg?v=1228b",
+        "assets/products/studio/perugia-straight-trouser-army-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/perugia-straight-trouser-army-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/perugia-straight-trouser-army-back-sm.jpg?v=1228b",
+      "price": 2190,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "details": [
+        "Structured heavyweight cotton twill with a smooth matte finish",
+        "Classic straight-leg cut from hip to ankle",
+        "Structured waistband with belt loops, tonal button, and YKK zip fly",
+        "Two slanted side hand pockets and two neat back jet pockets",
+        "A discreet cream ETTORE logo, embroidered at the upper left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E9AV7JZ2xZ3DB2hb8Zq29",
+      "chart": "asc5930",
+      "fit": "Classic straight fit; true to waist size.",
+      "image_alts": [
+        "Perugia Straight Trouser in Army, front view on white",
+        "Perugia Straight Trouser in Army, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Warm iron if needed, avoiding the embroidery.",
+      "supplier_title": "ETTORE Perugia Straight Trouser",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d3f67a290d24f01bd24/403729/145481/ettore-perugia-straight-trouser.jpg?camera_label=front-left-leg",
+        "https://images-api.printify.com/mockup/6b328d3f67a290d24f01bd24/403729/145484/ettore-perugia-straight-trouser.jpg?camera_label=front-right-leg"
+      ]
+    },
+    {
+      "slug": "merano-knit-cardigan-black",
+      "name": "Merano Knit Cardigan",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d40b549b6123b0f866f",
+      "base_garment": "Mercer+Mettle Women's Open-Front Cardigan Sweater (MM3023)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Knitted in a refined, shape-holding cotton-blend fine gauge in deep black, the Merano Knit Cardigan is an effortless transitional layer from studio to evening. Designed with a clean open-front ribbed placket, fully-fashioned armholes, two square front patch pockets, a wide ribbed hem and cuffs, and a discreet cream ETTORE logo at the left chest.",
+      "summary": "Women's fine-gauge cotton-blend open-front knit cardigan in black with square front patch pockets, wide ribbed hem, and a small cream ETTORE logo at the left chest.",
+      "images": [
+        "assets/products/studio/merano-knit-cardigan-black-front.jpg?v=1228b",
+        "assets/products/studio/merano-knit-cardigan-black-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/merano-knit-cardigan-black-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/merano-knit-cardigan-black-back-sm.jpg?v=1228b",
+      "price": 2290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "Refined fine-gauge cotton, nylon, and spandex knit that holds its shape",
+        "Clean open-front ribbed placket with fully-fashioned armholes",
+        "Two structured square front patch pockets",
+        "Wide ribbed cuffs and bottom hem for a polished drape",
+        "A discreet cream ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/5kQaEZfcregHeif0938Zq2a",
+      "chart": "mm3023",
+      "fit": "Relaxed tailored women's fit for easy layering; true to size.",
+      "image_alts": [
+        "Merano Knit Cardigan in Black, front view on white",
+        "Merano Knit Cardigan in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold gentle cycle inside out with similar colours. Reshape and dry flat. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Merano Knit Cardigan",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d40b549b6123b0f866f/184335/181054/ettore-merano-knit-cardigan.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b328d40b549b6123b0f866f/184335/143009/ettore-merano-knit-cardigan.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "merano-knit-cardigan-birch",
+      "name": "Merano Knit Cardigan",
+      "colour": "Birch",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d40b549b6123b0f866f",
+      "base_garment": "Mercer+Mettle Women's Open-Front Cardigan Sweater (MM3023)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "Knitted in a refined, shape-holding cotton-blend fine gauge in warm pale birch, the Merano Knit Cardigan is an effortless transitional layer from studio to evening. Designed with a clean open-front ribbed placket, fully-fashioned armholes, two square front patch pockets, a wide ribbed hem and cuffs, and a discreet espresso-brown ETTORE logo at the left chest.",
+      "summary": "Women's fine-gauge cotton-blend open-front knit cardigan in warm birch with square front patch pockets, wide ribbed hem, and a small espresso-brown ETTORE logo at the left chest.",
+      "images": [
+        "assets/products/studio/merano-knit-cardigan-birch-front.jpg?v=1228b",
+        "assets/products/studio/merano-knit-cardigan-birch-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/merano-knit-cardigan-birch-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/merano-knit-cardigan-birch-back-sm.jpg?v=1228b",
+      "price": 2290,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "Refined fine-gauge cotton, nylon, and spandex knit that holds its shape",
+        "Clean open-front ribbed placket with fully-fashioned armholes",
+        "Two structured square front patch pockets",
+        "Wide ribbed cuffs and bottom hem for a polished drape",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/6oU00l2pF6Of0rpf3X8Zq2b",
+      "chart": "mm3023",
+      "fit": "Relaxed tailored women's fit for easy layering; true to size.",
+      "image_alts": [
+        "Merano Knit Cardigan in Birch, front view on white",
+        "Merano Knit Cardigan in Birch, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold gentle cycle inside out with similar colours. Reshape and dry flat. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Merano Knit Cardigan",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d40b549b6123b0f866f/184333/181054/ettore-merano-knit-cardigan.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b328d40b549b6123b0f866f/184333/143009/ettore-merano-knit-cardigan.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "livorno-pique-polo-black",
+      "name": "Livorno Pique Polo",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d42e5eb192e2b03c13a",
+      "base_garment": "AS Colour Pique Polo (5411)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Cut from breathable, preshrunk combed cotton pique in deep black, the Livorno Pique Polo refines a coastal Italian staple. Finished with a structured knit polo collar, a neat two-button placket with tonal buttons, double-needle hems with side splits, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Classic combed cotton pique polo in black with a two-button tonal placket, side splits, and a small cream ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/livorno-pique-polo-black-front.jpg?v=1228b",
+        "assets/products/studio/livorno-pique-polo-black-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/livorno-pique-polo-black-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/livorno-pique-polo-black-back-sm.jpg?v=1228b",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Preshrunk combed cotton pique with crisp breathable texture",
+        "Structured knit collar and neat two-button tonal placket",
+        "Side seams with subtle hem splits for ease of movement",
+        "Clean double-needle stitched sleeve and bottom hems",
+        "A discreet cream ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w14pc0f2xZfmj9JD8Zq2c",
+      "chart": "asc5411",
+      "fit": "Regular tailored fit; true to size.",
+      "image_alts": [
+        "Livorno Pique Polo in Black, front view on white",
+        "Livorno Pique Polo in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Livorno Pique Polo",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d42e5eb192e2b03c13a/404018/147939/ettore-livorno-pique-polo.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b328d42e5eb192e2b03c13a/404018/147945/ettore-livorno-pique-polo.jpg?camera_label=back"
+      ]
+    },
+    {
+      "slug": "livorno-pique-polo-white",
+      "name": "Livorno Pique Polo",
+      "colour": "White",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b328d42e5eb192e2b03c13a",
+      "base_garment": "AS Colour Pique Polo (5411)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "Cut from breathable, preshrunk combed cotton pique in crisp white, the Livorno Pique Polo refines a coastal Italian staple. Finished with a structured knit polo collar, a neat two-button placket with tonal buttons, double-needle hems with side splits, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Classic combed cotton pique polo in crisp white with a two-button tonal placket, side splits, and a small espresso-brown ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/livorno-pique-polo-white-front.jpg?v=1228b",
+        "assets/products/studio/livorno-pique-polo-white-back.jpg?v=1228b"
+      ],
+      "thumb": "assets/products/studio/livorno-pique-polo-white-front-sm.jpg?v=1228b",
+      "thumb2": "assets/products/studio/livorno-pique-polo-white-back-sm.jpg?v=1228b",
+      "price": 1490,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Preshrunk combed cotton pique with crisp breathable texture",
+        "Structured knit collar and neat two-button tonal placket",
+        "Side seams with subtle hem splits for ease of movement",
+        "Clean double-needle stitched sleeve and bottom hems",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/dRmcN7e8na0r7TRbRL8Zq2d",
+      "chart": "asc5411",
+      "fit": "Regular tailored fit; true to size.",
+      "image_alts": [
+        "Livorno Pique Polo in White, front view on white",
+        "Livorno Pique Polo in White, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Livorno Pique Polo",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b328d42e5eb192e2b03c13a/404034/147939/ettore-livorno-pique-polo.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b328d42e5eb192e2b03c13a/404034/147945/ettore-livorno-pique-polo.jpg?camera_label=back"
+      ]
     }
   ],
   "size_charts": {
@@ -8492,28 +8822,28 @@
       ],
       "rows": {
         "S": [
-          56.0,
-          71.0,
+          56,
+          71,
           62.5
         ],
         "M": [
-          59.0,
+          59,
           73.5,
-          64.0
+          64
         ],
         "L": [
-          62.0,
-          76.0,
+          62,
+          76,
           65.5
         ],
         "XL": [
-          65.0,
+          65,
           78.5,
-          67.0
+          67
         ],
         "2XL": [
-          68.0,
-          81.0,
+          68,
+          81,
           68.5
         ]
       }
@@ -8526,23 +8856,23 @@
       "rows": {
         "XS": [
           33.5,
-          55.0
+          55
         ],
         "S": [
-          36.0,
+          36,
           56.5
         ],
         "M": [
           38.5,
-          58.0
+          58
         ],
         "L": [
-          41.0,
+          41,
           59.5
         ],
         "XL": [
           43.5,
-          61.0
+          61
         ]
       }
     },
@@ -8571,6 +8901,113 @@
         "2XL": [
           48.5,
           108.5
+        ]
+      }
+    },
+    "asc5930": {
+      "columns": [
+        "Half waist",
+        "Outseam length",
+        "Inseam"
+      ],
+      "rows": {
+        "28": [
+          37.5,
+          102,
+          76
+        ],
+        "30": [
+          40,
+          103.5,
+          77
+        ],
+        "32": [
+          42.5,
+          105,
+          78
+        ],
+        "34": [
+          45,
+          106.5,
+          79
+        ],
+        "36": [
+          47.5,
+          108,
+          80
+        ],
+        "38": [
+          50,
+          109.5,
+          81
+        ]
+      }
+    },
+    "mm3023": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "XS": [
+          46,
+          72.5,
+          60
+        ],
+        "S": [
+          48.5,
+          74,
+          61
+        ],
+        "M": [
+          51,
+          75.5,
+          62
+        ],
+        "L": [
+          54.5,
+          77,
+          63
+        ],
+        "XL": [
+          58,
+          78.5,
+          64
+        ]
+      }
+    },
+    "asc5411": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          49.5,
+          71,
+          21.5
+        ],
+        "M": [
+          52.5,
+          73.5,
+          22.5
+        ],
+        "L": [
+          56,
+          76,
+          23.5
+        ],
+        "XL": [
+          59.5,
+          78.5,
+          24.5
+        ],
+        "2XL": [
+          63,
+          81,
+          25.5
         ]
       }
     }
