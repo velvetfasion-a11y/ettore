@@ -12355,7 +12355,7 @@
       <g:image_link>https://ettorehouse.com/assets/products/studio/firenze-tote-natural-front.jpg?v=s7</g:image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/firenze-tote-natural-flat-lay.jpg?v=s7</g:additional_image_link>
       <g:price>990.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>signature-tote-natural</g:mpn>
       <g:condition>new</g:condition>
@@ -12412,7 +12412,7 @@
       <g:image_link>https://ettorehouse.com/assets/products/studio/gaeta-tote-black-front.jpg?v=r2a</g:image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/gaeta-tote-black-back.jpg?v=r2a</g:additional_image_link>
       <g:price>990.00 SEK</g:price>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>gaeta-tote-black</g:mpn>
       <g:condition>new</g:condition>
@@ -17991,7 +17991,7 @@
       <g:image_link>https://ettorehouse.com/assets/products/studio/cortona-hoodie-black-front.jpg?v=1223b</g:image_link>
       <g:additional_image_link>https://ettorehouse.com/assets/products/studio/cortona-hoodie-black-back.jpg?v=1223b</g:additional_image_link>
       <g:price>2190.00 SEK</g:price>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:brand>ETTORE</g:brand>
       <g:mpn>cortona-hoodie-black-s</g:mpn>
       <g:condition>new</g:condition>
