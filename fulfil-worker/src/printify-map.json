@@ -4237,6 +4237,270 @@
           "cost_cents": 2298
         }
       }
+    },
+    "padova-chore-jacket-black": {
+      "name": "Padova Chore Jacket",
+      "colour": "Black",
+      "product_id": "6b321d3ce030c49df909feb3",
+      "blueprint_id": 10958,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 403326,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "M": {
+          "variant_id": 403327,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "L": {
+          "variant_id": 403328,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "XL": {
+          "variant_id": 403329,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "2XL": {
+          "variant_id": 403330,
+          "variant_title": "Black / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7787
+        }
+      }
+    },
+    "padova-chore-jacket-army": {
+      "name": "Padova Chore Jacket",
+      "colour": "Army",
+      "product_id": "6b321d3ce030c49df909feb3",
+      "blueprint_id": 10958,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 403319,
+          "variant_title": "Army / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "M": {
+          "variant_id": 403320,
+          "variant_title": "Army / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "L": {
+          "variant_id": 403321,
+          "variant_title": "Army / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "XL": {
+          "variant_id": 403322,
+          "variant_title": "Army / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7402
+        },
+        "2XL": {
+          "variant_id": 403323,
+          "variant_title": "Army / 2XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 7787
+        }
+      }
+    },
+    "siracusa-organic-rib-tank-black": {
+      "name": "Siracusa Organic Rib Tank",
+      "colour": "Black",
+      "product_id": "6b321d419ea285700404d9a2",
+      "blueprint_id": 10752,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 400128,
+          "variant_title": "Black / XS",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "S": {
+          "variant_id": 400129,
+          "variant_title": "Black / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "M": {
+          "variant_id": 400130,
+          "variant_title": "Black / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "L": {
+          "variant_id": 400131,
+          "variant_title": "Black / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "XL": {
+          "variant_id": 400132,
+          "variant_title": "Black / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        }
+      }
+    },
+    "siracusa-organic-rib-tank-bone": {
+      "name": "Siracusa Organic Rib Tank",
+      "colour": "Bone",
+      "product_id": "6b321d419ea285700404d9a2",
+      "blueprint_id": 10752,
+      "print_provider_id": 217,
+      "sizes": {
+        "XS": {
+          "variant_id": 400133,
+          "variant_title": "Bone / XS",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "S": {
+          "variant_id": 400134,
+          "variant_title": "Bone / S",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "M": {
+          "variant_id": 400135,
+          "variant_title": "Bone / M",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "L": {
+          "variant_id": 400136,
+          "variant_title": "Bone / L",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        },
+        "XL": {
+          "variant_id": 400137,
+          "variant_title": "Bone / XL",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 2648
+        }
+      }
+    },
+    "bologna-organic-jogger-latte": {
+      "name": "Bologna Organic Jogger",
+      "colour": "Latte",
+      "product_id": "6b321d46254af608fb00a83b",
+      "blueprint_id": 4628,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 237372,
+          "variant_title": "S / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "M": {
+          "variant_id": 237387,
+          "variant_title": "M / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "L": {
+          "variant_id": 237411,
+          "variant_title": "L / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "XL": {
+          "variant_id": 237422,
+          "variant_title": "XL / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "2XL": {
+          "variant_id": 237446,
+          "variant_title": "2XL / Latte",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5694
+        }
+      }
+    },
+    "bologna-organic-jogger-natural-raw": {
+      "name": "Bologna Organic Jogger",
+      "colour": "Natural Raw",
+      "product_id": "6b321d46254af608fb00a83b",
+      "blueprint_id": 4628,
+      "print_provider_id": 217,
+      "sizes": {
+        "S": {
+          "variant_id": 237376,
+          "variant_title": "S / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "M": {
+          "variant_id": 237384,
+          "variant_title": "M / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "L": {
+          "variant_id": 237410,
+          "variant_title": "L / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "XL": {
+          "variant_id": 237424,
+          "variant_title": "XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5315
+        },
+        "2XL": {
+          "variant_id": 237444,
+          "variant_title": "2XL / Natural Raw",
+          "enabled": true,
+          "available": true,
+          "cost_cents": 5694
+        }
+      }
     }
   }
 }

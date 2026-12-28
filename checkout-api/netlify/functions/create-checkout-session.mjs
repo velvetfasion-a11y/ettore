@@ -134,6 +134,12 @@ const CATALOG = {
   "ravenna-fleece-sweatpant-bone": { price: "price_1UrKLLPc80AOEZ957nu9a0WY", sizes: ["S", "M", "L", "XL", "2XL"] }, // Ravenna Fleece Sweatpant 1690 kr
   "sanremo-corduroy-cap-black": { price: "price_1UrKLOPc80AOEZ95PAPHvdo9", sizes: ["One size"] }, // Sanremo Corduroy Cap 890 kr
   "sanremo-corduroy-cap-khaki": { price: "price_1UrKLRPc80AOEZ95rr00c8Qv", sizes: ["One size"] }, // Sanremo Corduroy Cap 890 kr
+  "padova-chore-jacket-black": { price: "price_1UrZKzPc80AOEZ95hf9kg01p", sizes: ["S", "M", "L", "XL", "2XL"] }, // Padova Chore Jacket 2890 kr
+  "padova-chore-jacket-army": { price: "price_1UrZL2Pc80AOEZ956oJYxinB", sizes: ["S", "M", "L", "XL", "2XL"] }, // Padova Chore Jacket 2890 kr
+  "siracusa-organic-rib-tank-black": { price: "price_1UrZL5Pc80AOEZ95pzFHAbzt", sizes: ["XS", "S", "M", "L", "XL"] }, // Siracusa Organic Rib Tank 990 kr
+  "siracusa-organic-rib-tank-bone": { price: "price_1UrZL7Pc80AOEZ95iF24HrXM", sizes: ["XS", "S", "M", "L", "XL"] }, // Siracusa Organic Rib Tank 990 kr
+  "bologna-organic-jogger-latte": { price: "price_1UrZLAPc80AOEZ95d2yias8l", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bologna Organic Jogger 1790 kr
+  "bologna-organic-jogger-natural-raw": { price: "price_1UrZLDPc80AOEZ95w3wl6QtM", sizes: ["S", "M", "L", "XL", "2XL"] }, // Bologna Organic Jogger 1790 kr
 };
 
 // Retired slugs (older bags and links) resolve to the current slug.

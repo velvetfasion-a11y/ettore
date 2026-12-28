@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "audiences": [
     {
       "id": "all",
@@ -6814,6 +6814,336 @@
         "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245531/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b313c283b38c2db5e06540a/245533/124287/ettore-sanremo-corduroy-cap.jpg?camera_label=front"
       ]
+    },
+    {
+      "slug": "padova-chore-jacket-black",
+      "name": "Padova Chore Jacket",
+      "colour": "Black",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d3ce030c49df909feb3",
+      "base_garment": "AS Colour Chore Jacket (5522)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Cut from heavyweight washed 100% cotton drill, the Padova Chore Jacket pairs workwear structure with quiet Italian tailoring. Finished with a classic shirt collar, four spacious patch pockets, matte natural corozo buttons, and a discreet cream ETTORE logo printed above the left chest pocket.",
+      "summary": "Heavyweight washed cotton drill chore jacket in black with four patch pockets, natural corozo buttons, and a small cream ETTORE logo printed above the left chest pocket.",
+      "images": [
+        "assets/products/studio/padova-chore-jacket-black-front.jpg?v=1228a",
+        "assets/products/studio/padova-chore-jacket-black-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/padova-chore-jacket-black-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/padova-chore-jacket-black-back-sm.jpg?v=1228a",
+      "price": 2890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Heavyweight 100% cotton drill with a soft washed finish",
+        "Classic pointed shirt collar and straight relaxed cuffs",
+        "Four spacious front patch pockets for everyday utility",
+        "Natural corozo button-front closure",
+        "A discreet cream ETTORE logo, printed above the left chest pocket"
+      ],
+      "stripe_link": "https://buy.stripe.com/bJe5kFd4jc8zgqnbRL8Zq22",
+      "chart": "asc5522",
+      "fit": "Structured regular fit with room for layering; true to size.",
+      "image_alts": [
+        "Padova Chore Jacket in Black, front view on white",
+        "Padova Chore Jacket in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Padova Chore Jacket",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d3ce030c49df909feb3/403328/145449/ettore-padova-chore-jacket.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b321d3ce030c49df909feb3/403328/145452/ettore-padova-chore-jacket.jpg?camera_label=right-chest"
+      ]
+    },
+    {
+      "slug": "padova-chore-jacket-army",
+      "name": "Padova Chore Jacket",
+      "colour": "Army",
+      "audience": "all",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d3ce030c49df909feb3",
+      "base_garment": "AS Colour Chore Jacket (5522)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Cut from heavyweight washed 100% cotton drill in a muted army olive shade, the Padova Chore Jacket pairs workwear structure with quiet Italian tailoring. Finished with a classic shirt collar, four spacious patch pockets, matte natural corozo buttons, and a discreet cream ETTORE logo printed above the left chest pocket.",
+      "summary": "Heavyweight washed cotton drill chore jacket in muted army olive with four patch pockets, natural corozo buttons, and a small cream ETTORE logo printed above the left chest pocket.",
+      "images": [
+        "assets/products/studio/padova-chore-jacket-army-front.jpg?v=1228a",
+        "assets/products/studio/padova-chore-jacket-army-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/padova-chore-jacket-army-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/padova-chore-jacket-army-back-sm.jpg?v=1228a",
+      "price": 2890,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "Heavyweight 100% cotton drill with a soft washed finish",
+        "Classic pointed shirt collar and straight relaxed cuffs",
+        "Four spacious front patch pockets for everyday utility",
+        "Natural corozo button-front closure",
+        "A discreet cream ETTORE logo, printed above the left chest pocket"
+      ],
+      "stripe_link": "https://buy.stripe.com/28E5kFfcr7Sjdeb5tn8Zq23",
+      "chart": "asc5522",
+      "fit": "Structured regular fit with room for layering; true to size.",
+      "image_alts": [
+        "Padova Chore Jacket in Army, front view on white",
+        "Padova Chore Jacket in Army, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Hang to dry. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Padova Chore Jacket",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d3ce030c49df909feb3/403321/145449/ettore-padova-chore-jacket.jpg?camera_label=left-chest",
+        "https://images-api.printify.com/mockup/6b321d3ce030c49df909feb3/403321/145452/ettore-padova-chore-jacket.jpg?camera_label=right-chest"
+      ]
+    },
+    {
+      "slug": "siracusa-organic-rib-tank-black",
+      "name": "Siracusa Organic Rib Tank",
+      "colour": "Black",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d419ea285700404d9a2",
+      "base_garment": "AS Colour Women's Organic Rib Tank (4063G)",
+      "decoration": "Printed left-chest ETTORE logo in cream",
+      "description": "Knitted in structured 2x2 ribbed organic cotton, the Siracusa Organic Rib Tank is a refined everyday base layer designed to hold its shape wash after wash. Finished with clean self-fabric wide binding at the neckline and armholes, a double-needle hem, and a discreet cream ETTORE logo printed at the left chest.",
+      "summary": "Women's organic cotton 2x2 ribbed tank in black with self-fabric wide binding and a small cream ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/siracusa-organic-rib-tank-black-front.jpg?v=1228a",
+        "assets/products/studio/siracusa-organic-rib-tank-black-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/siracusa-organic-rib-tank-black-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/siracusa-organic-rib-tank-black-back-sm.jpg?v=1228a",
+      "price": 990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "Structured 2x2 ribbed organic cotton knit",
+        "Self-fabric wide binding at neckline and armholes",
+        "Preshrunk with a clean double-needle bottom hem",
+        "Designed for solo wear or effortless layering under knitwear and jackets",
+        "A discreet cream ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVq9AV1lBegH6PNdZT8Zq24",
+      "chart": "asc4063g",
+      "fit": "Women's structured close fit; true to size.",
+      "image_alts": [
+        "Siracusa Organic Rib Tank in Black, front view on white",
+        "Siracusa Organic Rib Tank in Black, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Siracusa Organic Rib Tank",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d419ea285700404d9a2/400131/146757/ettore-siracusa-organic-rib-tank.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b321d419ea285700404d9a2/400131/146760/ettore-siracusa-organic-rib-tank.jpg?camera_label=left-chest"
+      ]
+    },
+    {
+      "slug": "siracusa-organic-rib-tank-bone",
+      "name": "Siracusa Organic Rib Tank",
+      "colour": "Bone",
+      "audience": "women",
+      "category": "tops",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d419ea285700404d9a2",
+      "base_garment": "AS Colour Women's Organic Rib Tank (4063G)",
+      "decoration": "Printed left-chest ETTORE logo in espresso brown",
+      "description": "Knitted in structured 2x2 ribbed organic cotton in warm bone, the Siracusa Organic Rib Tank is a refined everyday base layer designed to hold its shape wash after wash. Finished with clean self-fabric wide binding at the neckline and armholes, a double-needle hem, and a discreet espresso-brown ETTORE logo printed at the left chest.",
+      "summary": "Women's organic cotton 2x2 ribbed tank in warm bone with self-fabric wide binding and a small espresso-brown ETTORE logo printed at the left chest.",
+      "images": [
+        "assets/products/studio/siracusa-organic-rib-tank-bone-front.jpg?v=1228a",
+        "assets/products/studio/siracusa-organic-rib-tank-bone-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/siracusa-organic-rib-tank-bone-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/siracusa-organic-rib-tank-bone-back-sm.jpg?v=1228a",
+      "price": 990,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "details": [
+        "Structured 2x2 ribbed organic cotton knit",
+        "Self-fabric wide binding at neckline and armholes",
+        "Preshrunk with a clean double-needle bottom hem",
+        "Designed for solo wear or effortless layering under knitwear and jackets",
+        "A discreet espresso-brown ETTORE logo, printed at the left chest"
+      ],
+      "stripe_link": "https://buy.stripe.com/eVq6oJ2pFb4v7TR6xr8Zq25",
+      "chart": "asc4063g",
+      "fit": "Women's structured close fit; true to size.",
+      "image_alts": [
+        "Siracusa Organic Rib Tank in Bone, front view on white",
+        "Siracusa Organic Rib Tank in Bone, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Siracusa Organic Rib Tank",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d419ea285700404d9a2/400136/146757/ettore-siracusa-organic-rib-tank.jpg?camera_label=front",
+        "https://images-api.printify.com/mockup/6b321d419ea285700404d9a2/400136/146760/ettore-siracusa-organic-rib-tank.jpg?camera_label=left-chest"
+      ]
+    },
+    {
+      "slug": "bologna-organic-jogger-latte",
+      "name": "Bologna Organic Jogger",
+      "colour": "Latte",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d46254af608fb00a83b",
+      "base_garment": "Stanley/Stella Flyer Organic Jogger (SXU006)",
+      "decoration": "Printed left-leg ETTORE logo in espresso brown",
+      "description": "Cut from substantial 350 GSM brushed 3-end fleece in 80% organic combed ring-spun cotton and 20% recycled polyester, the Bologna Organic Jogger delivers a smooth cotton face and structured drape in warm latte. Finished with an elasticated self-fabric waistband, dyed-to-match flat drawcords, side-seam pockets, a rear patch pocket, and a discreet espresso-brown ETTORE logo printed at the upper left leg.",
+      "summary": "Heavyweight 350 GSM organic cotton brushed fleece joggers in warm latte with tonal drawcords, ribbed cuffs, and a small espresso-brown ETTORE logo printed at the upper left leg.",
+      "images": [
+        "assets/products/studio/bologna-organic-jogger-latte-front.jpg?v=1228a",
+        "assets/products/studio/bologna-organic-jogger-latte-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/bologna-organic-jogger-latte-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/bologna-organic-jogger-latte-back-sm.jpg?v=1228a",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "350 GSM (10.3 oz) 80% organic combed ring-spun cotton, 20% recycled polyester brushed fleece",
+        "Elasticated self-fabric waistband with dyed-to-match flat drawcords",
+        "Two clean side-seam pockets and one rear right patch pocket",
+        "Tapered leg silhouette with neat ribbed ankle cuffs",
+        "A discreet espresso-brown ETTORE logo, printed at the upper left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/00w6oJe8negH3DB6xr8Zq26",
+      "chart": "ssxu006",
+      "fit": "Tapered relaxed fit with ribbed ankle cuffs; true to size.",
+      "image_alts": [
+        "Bologna Organic Jogger in Latte, front view on white",
+        "Bologna Organic Jogger in Latte, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat or tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Bologna Organic Jogger",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237411/135235/ettore-bologna-organic-jogger.jpg?camera_label=left-hip",
+        "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237411/135236/ettore-bologna-organic-jogger.jpg?camera_label=right-hip"
+      ]
+    },
+    {
+      "slug": "bologna-organic-jogger-natural-raw",
+      "name": "Bologna Organic Jogger",
+      "colour": "Natural Raw",
+      "audience": "all",
+      "category": "bottoms",
+      "supplier": "Printify",
+      "supplier_product_id": "6b321d46254af608fb00a83b",
+      "base_garment": "Stanley/Stella Flyer Organic Jogger (SXU006)",
+      "decoration": "Printed left-leg ETTORE logo in espresso brown",
+      "description": "Cut from substantial 350 GSM brushed 3-end fleece in 80% organic combed ring-spun cotton and 20% recycled polyester, the Bologna Organic Jogger delivers a smooth cotton face and structured drape in undyed natural raw. Finished with an elasticated self-fabric waistband, dyed-to-match flat drawcords, side-seam pockets, a rear patch pocket, and a discreet espresso-brown ETTORE logo printed at the upper left leg.",
+      "summary": "Heavyweight 350 GSM organic cotton brushed fleece joggers in natural raw with tonal drawcords, ribbed cuffs, and a small espresso-brown ETTORE logo printed at the upper left leg.",
+      "images": [
+        "assets/products/studio/bologna-organic-jogger-natural-raw-front.jpg?v=1228a",
+        "assets/products/studio/bologna-organic-jogger-natural-raw-back.jpg?v=1228a"
+      ],
+      "thumb": "assets/products/studio/bologna-organic-jogger-natural-raw-front-sm.jpg?v=1228a",
+      "thumb2": "assets/products/studio/bologna-organic-jogger-natural-raw-back-sm.jpg?v=1228a",
+      "price": 1790,
+      "currency": "SEK",
+      "status": "available",
+      "signature": false,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "details": [
+        "350 GSM (10.3 oz) 80% organic combed ring-spun cotton, 20% recycled polyester brushed fleece",
+        "Elasticated self-fabric waistband with dyed-to-match flat drawcords",
+        "Two clean side-seam pockets and one rear right patch pocket",
+        "Tapered leg silhouette with neat ribbed ankle cuffs",
+        "A discreet espresso-brown ETTORE logo, printed at the upper left leg"
+      ],
+      "stripe_link": "https://buy.stripe.com/14AfZj5BR6Of8XV7Bv8Zq27",
+      "chart": "ssxu006",
+      "fit": "Tapered relaxed fit with ribbed ankle cuffs; true to size.",
+      "image_alts": [
+        "Bologna Organic Jogger in Natural Raw, front view on white",
+        "Bologna Organic Jogger in Natural Raw, back view on white"
+      ],
+      "image_sources": [
+        "studio-ai",
+        "studio-ai"
+      ],
+      "care": "Machine wash cold inside out with similar colours. Do not bleach. Reshape and dry flat or tumble dry low. Do not iron directly over the print.",
+      "supplier_title": "ETTORE Bologna Organic Jogger",
+      "supplier_visible": true,
+      "supplier_images": [
+        "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237410/135235/ettore-bologna-organic-jogger.jpg?camera_label=left-hip",
+        "https://images-api.printify.com/mockup/6b321d46254af608fb00a83b/237410/135236/ettore-bologna-organic-jogger.jpg?camera_label=right-hip"
+      ]
     }
   ],
   "size_charts": {
@@ -8156,6 +8486,96 @@
       "rows": {
         "One size": [
           "54–62 cm (adjustable)"
+        ]
+      }
+    },
+    "asc5522": {
+      "columns": [
+        "Chest width",
+        "Body length",
+        "Sleeve length"
+      ],
+      "rows": {
+        "S": [
+          56.0,
+          71.0,
+          62.5
+        ],
+        "M": [
+          59.0,
+          73.5,
+          64.0
+        ],
+        "L": [
+          62.0,
+          76.0,
+          65.5
+        ],
+        "XL": [
+          65.0,
+          78.5,
+          67.0
+        ],
+        "2XL": [
+          68.0,
+          81.0,
+          68.5
+        ]
+      }
+    },
+    "asc4063g": {
+      "columns": [
+        "Chest width",
+        "Body length"
+      ],
+      "rows": {
+        "XS": [
+          33.5,
+          55.0
+        ],
+        "S": [
+          36.0,
+          56.5
+        ],
+        "M": [
+          38.5,
+          58.0
+        ],
+        "L": [
+          41.0,
+          59.5
+        ],
+        "XL": [
+          43.5,
+          61.0
+        ]
+      }
+    },
+    "ssxu006": {
+      "columns": [
+        "Waist (relaxed)",
+        "Outseam"
+      ],
+      "rows": {
+        "S": [
+          36.5,
+          100.5
+        ],
+        "M": [
+          39.5,
+          102.5
+        ],
+        "L": [
+          42.5,
+          104.5
+        ],
+        "XL": [
+          45.5,
+          106.5
+        ],
+        "2XL": [
+          48.5,
+          108.5
         ]
       }
     }
