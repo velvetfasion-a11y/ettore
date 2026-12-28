@@ -6258,6 +6258,9 @@
       "supplier_images": [
         "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257418/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front",
         "https://images-api.printify.com/mockup/6b30cc656c40b3d72f0d49fe/257400/158809/ettore-viterbo-garment-dyed-cropped-tee.jpg?camera_label=front"
+      ],
+      "sold_out_sizes": [
+        "L"
       ]
     },
     {
