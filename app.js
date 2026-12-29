@@ -611,6 +611,18 @@
       </article>`;
   }
 
+  // Pieces that appear in The ETTORE Archive (/dossier/), the interactive fiction. One quiet line on their product page.
+  const ARCHIVE_FILES = {
+    "milano-hoodie-heritage-brown": "01", "signature-tote-natural": "01", "ischia-bucket-hat-walnut": "01",
+    "merano-knit-cardigan-birch": "02", "merano-knit-cardigan-black": "02",
+    "amalfi-crewneck-natural-raw": "03",
+  };
+  function archiveLink(slug) {
+    const f = ARCHIVE_FILES[slug];
+    if (!f) return "";
+    return `<p class="pdp-archive" style="margin:1.6rem 0 0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;line-height:1.7"><a href="dossier/" style="color:inherit;opacity:.72;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px">Seen in The ETTORE Archive · File ${f}</a></p>`;
+  }
+
   function journalLinks(slug) {
     const list = (window.ETTORE_JOURNAL || []).filter((a) => a.products.includes(slug)).slice(0, 3);
     if (!list.length) return "";
@@ -763,6 +775,7 @@
               </div>
             </div>
           </div>
+          ${archiveLink(p.slug)}
         </div>
       </div>
       ${complete.length ? `
