@@ -207,7 +207,9 @@ const indexHtml = () => "<div class=\"jr\" data-journal=\"index\"><section class
   crumbs([["./", "ETTORE"], [null, "Journal"]]) +
   "<header class=\"jr-head\"><p class=\"eyebrow\">ETTORE</p><h1>The Journal</h1><p class=\"jr-lede\">Guides on how to wear, build and look after a quiet wardrobe.</p></header>" +
   "<ul class=\"jr-list\">" + ARTICLES.map((a) => "<li><a href=\"journal/" + a.slug + "/\"><span class=\"jr-thumb\"><img src=\"" + esc(a.hero.src) + "\" alt=\"" + esc(a.hero.alt) + "\" width=\"" + a.hero.w + "\" height=\"" + a.hero.h + "\" loading=\"lazy\" decoding=\"async\"></span><span class=\"jr-item-title\">" + esc(a.title) + "</span><span class=\"jr-item-desc\">" + esc(a.desc) + "</span><span class=\"jr-item-meta\">" + a.minutes + " " + labelsOf(a).read + "</span></a></li>").join("") + "</ul>" +
-  "<p class=\"jr-shoplink\"><a href=\"collection/\">Shop the collection</a></p></section></div>";
+  "<p class=\"jr-shoplink\"><a href=\"collection/\">Shop the collection</a></p>" +
+  // One quiet link to the interactive fiction at /dossier/ (a hand-built static page, not generated here).
+  "<p class=\"jr-archive\" style=\"text-align:center;margin:1.6rem 0 0;font-size:12px;letter-spacing:.16em;text-transform:uppercase\"><a href=\"dossier/\" style=\"color:inherit;opacity:.72\">The ETTORE Archive · a fiction by ETTORE</a></p></section></div>";
 const orgRef = { "@type": "Organization", name: "ETTORE", url: SITE, logo: { "@type": "ImageObject", url: abs("assets/brand/favicon.png") } };
 add({
   path: "journal/", title: "The Journal · Style and care guides · ETTORE", type: "website",
@@ -313,6 +315,8 @@ for (const r of indexable) {
   sm.push("  <url><loc>" + esc(abs(r.path)) + "</loc><lastmod>" + (r.lastmod || LASTMOD) + "</lastmod>" +
     (r.type === "product" || r.type === "article" ? (r.images || []).map((i) => "<image:image><image:loc>" + esc(abs(i)) + "</image:loc></image:image>").join("") : "") + "</url>");
 }
+// /dossier/: the hand-built interactive fiction (The ETTORE Archive). It lives outside GENERATED_DIRS, so it is never deleted here.
+if (fs.existsSync(path.join(DIR, "dossier", "index.html"))) sm.push("  <url><loc>" + esc(abs("dossier/")) + "</loc><lastmod>2026-12-29</lastmod></url>");
 sm.push("</urlset>", "");
 fs.writeFileSync(path.join(DIR, "sitemap.xml"), sm.join("\n"));
 fs.writeFileSync(path.join(DIR, "robots.txt"), "User-agent: *\nAllow: /\n\nSitemap: " + SITE + "sitemap.xml\n");

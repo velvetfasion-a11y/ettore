@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The ETTORE Archive · Who is Ettore? · A fiction by ETTORE</title>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ettorehouse.com/dossier/">
+<meta name="theme-color" content="#2A1D16">
+<link rel="icon" href="/assets/brand/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ETTORE">
+<meta property="og:url" content="https://ettorehouse.com/dossier/">
+<meta property="og:title" content="Who is Ettore? · The ETTORE Archive">
+<meta property="og:description" content="An unmarked garment bag was left on a café chair in Stockholm. Open the files. An interactive fiction by ETTORE.">
+<meta property="og:image" content="https://ettorehouse.com/dossier/assets/file01-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/cafe-chair-bag.jpg" as="image">
+<meta name="description" content="An unmarked garment bag was left on a café chair in Stockholm. Open the files, solve the passwords and find the real pieces. An interactive fiction by ETTORE.">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(assets/CormorantGaramond-normal-2fed1d.woff2) format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(assets/CormorantGaramond-italic-25e309.woff2) format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/Inter-normal-8143a9.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Folio';src:url(assets/courier-prime.woff) format('woff');font-display:swap}
+@font-face{font-family:'Hand';src:url(assets/caveat.woff) format('woff');font-weight:400 700;font-display:swap}
+:root{--ivory:#FAF7F1;--cream:#F4EFE6;--oat:#EAE1D3;--espresso:#2A1D16;--brown:#5A4232;--gold:#B08D57;--muted:#7A6654;--line:#E2D7C6;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ivory);color:var(--espresso);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.notice{background:var(--espresso);color:#E9DECD;text-align:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:9px 16px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--ivory)}
+.brand{font-family:var(--serif);font-size:22px;letter-spacing:.42em;font-weight:500;text-decoration:none}
+.top small{text-align:right;line-height:1.4;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.hero{position:relative;background:var(--espresso) url(assets/cafe-chair-bag.jpg) center/cover;color:#F7F1E7;min-height:78vh;display:flex;align-items:flex-end}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,18,13,.25) 0%,rgba(26,18,13,.35) 40%,rgba(26,18,13,.92) 100%)}
+.hero .in{position:relative;z-index:1;padding:40px 24px 48px;max-width:760px;margin:0 auto;width:100%}
+.kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#CDB48A}
+.hero h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(48px,12vw,96px);line-height:.98;margin:14px 0 18px}
+.hero p{font-family:var(--serif);font-size:21px;line-height:1.45;max-width:520px;color:#EDE3D3}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,7vw,46px);line-height:1.08;margin:10px 0 18px}
+.lead{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--brown)}
+.label{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.ev figure{background:var(--cream);border:1px solid var(--line)}
+.ev img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.ev figcaption{padding:12px 14px 14px;font-size:12.5px;line-height:1.45;color:var(--brown)}
+.ev figcaption b{display:block;font-weight:500;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.folio-wrap{background:#E6DED1 url(assets/cafe-chair-bag.jpg) center/cover;padding:38px 18px;margin-top:28px;position:relative}
+.folio-wrap::before{content:"";position:absolute;inset:0;background:rgba(232,224,211,.9)}
+.folio{position:relative;max-width:420px;margin:0 auto;background:#FBF8F2;box-shadow:0 18px 40px rgba(42,29,22,.18);padding:34px 26px 40px;font-family:'Folio',ui-monospace,monospace;font-size:14px;line-height:1.55;color:#26201C;transform:rotate(-1.2deg)}
+.folio .redact{height:26px;background:#181412;margin:0 14% 18px}
+.folio .city{font-family:var(--serif);font-size:22px;letter-spacing:.34em;text-align:center;font-weight:500}
+.folio .c{text-align:center;font-size:13px}
+.folio hr{border:0;border-top:1.5px solid #26201C;margin:16px 0}
+.folio .row{display:flex;gap:6px;align-items:baseline;margin:9px 0}
+.folio .row span:nth-child(2){flex:1;border-bottom:1.5px dotted #8a7f74;transform:translateY(-4px)}
+.folio .hand{font-family:'Hand',cursive;font-size:27px;color:#4A2F22;margin-top:22px;line-height:1.2}
+.folio .sig{text-align:right}
+.gate{background:var(--espresso);color:#F3EADD;padding:40px 24px;margin-top:34px}
+.gate h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.15;margin:8px 0 10px}
+.gate p{color:#D9CBB7;font-size:14.5px}
+.gate form{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.gate input{flex:1 1 200px;min-width:0;background:transparent;border:1px solid #8C735A;color:#FAF3E8;font:500 16px var(--sans);letter-spacing:.3em;text-transform:uppercase;padding:15px 16px;border-radius:0;outline:none}
+.gate input:focus{border-color:#CDB48A}
+.gate button{background:#F3EADD;color:var(--espresso);border:0;font:500 11.5px var(--sans);letter-spacing:.24em;text-transform:uppercase;padding:16px 22px;cursor:pointer}
+.gate .msg{min-height:24px;margin-top:14px;font-family:var(--serif);font-style:italic;font-size:19px;color:#E5CFA8}
+details{margin-top:14px;border-top:1px solid #4E3B2F;padding-top:12px}
+summary{cursor:pointer;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#CDB48A;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:8px;font-family:var(--serif);font-size:18px;color:#EADFCB}
+#notes{display:none}
+#notes.open{display:block;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.memo{background:#FBF8F2;border:1px solid var(--line);padding:30px 24px;font-family:'Folio',ui-monospace,monospace;font-size:14px;line-height:1.7;color:#2c241f;margin-top:24px}
+.memo p+p{margin-top:12px}
+.memo .stamp{display:inline-block;border:1.5px solid #8B3A2B;color:#8B3A2B;font-family:var(--sans);font-size:10px;letter-spacing:.26em;padding:4px 8px;transform:rotate(-3deg);margin-bottom:16px}
+.exhibit{display:grid;grid-template-columns:1fr;gap:0;background:var(--cream);border:1px solid var(--line);margin-top:30px;text-decoration:none}
+.exhibit .img{background:#fff;padding:22px}
+.exhibit .img img{width:100%;aspect-ratio:3/4;object-fit:contain}
+.exhibit .txt{padding:24px}
+.exhibit h4{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:.04em;margin:6px 0 4px}
+.exhibit .price{font-size:14px;color:var(--brown)}
+.exhibit ul{list-style:none;margin:14px 0 18px;font-size:13.5px;color:var(--brown)}
+.exhibit li{padding:6px 0;border-top:1px solid var(--line)}
+.btn{display:inline-block;align-self:flex-start;background:var(--espresso);color:#F7F1E7;text-decoration:none;font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:15px 22px}
+.filed{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.filed a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line)}
+.filed img{aspect-ratio:3/4;object-fit:contain;width:100%;padding:14px}
+.filed div{padding:12px 14px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.45}
+.filed b{display:block;font-family:var(--serif);font-size:19px;font-weight:500}
+.locked{margin-top:34px;border:1px dashed #BFAE97;padding:26px 22px;text-align:center;color:var(--muted)}
+.locked h5{font-family:var(--serif);font-weight:400;font-style:italic;font-size:26px;color:var(--espresso);margin:6px 0}
+footer{padding:46px 22px 60px;text-align:center;color:var(--muted);font-size:12px;line-height:1.7}
+footer img{width:34px;margin:0 auto 14px;opacity:.85}
+@media (max-width:420px){.folio{font-size:12.5px;padding:30px 18px 36px}.folio .row{gap:4px}}
+@media (min-width:900px){
+  .ev{grid-template-columns:repeat(4,1fr)}
+  .exhibit{grid-template-columns:1fr 1fr}
+  .exhibit .txt{padding:40px;display:flex;flex-direction:column;justify-content:center}
+  .gate{padding:48px 46px}
+  .wrap{max-width:980px}
+  .hero .in{max-width:980px;padding:60px 46px 70px}
+}
+
+.chapter{border-top:1px solid var(--line)}
+.chapter .chapter-body{display:none}
+.chapter.unlocked .chapter-body{display:block;animation:rise .9s ease both}
+.chapter.unlocked .sealed-teaser{display:none}
+.sealed-teaser{border:1px dashed #BFAE97;padding:26px 22px;text-align:center;color:var(--muted)}
+.sealed-teaser h5{font-family:var(--serif);font-weight:400;font-style:italic;font-size:26px;color:var(--espresso);margin:6px 0}
+.notes{display:none}
+.notes.open{display:block;animation:rise .9s ease both}
+.next-file{margin-top:40px;padding:22px;background:var(--cream);border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.next-file a{font-family:var(--serif);font-size:24px;text-decoration:none}
+.ep{margin-top:26px;background:#1d140f;padding:14px;display:flex;flex-direction:column;align-items:center}
+.ep video{width:100%;max-width:340px;aspect-ratio:9/16;background:#000;display:block}
+.ep-cap{color:#CDB48A;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:10px}
+.circled{border:2px solid #A82C24;border-radius:50%;padding:1px 8px}
+.letter{background:#F6EFE2;border:1px solid var(--line);box-shadow:0 18px 40px rgba(42,29,22,.12);padding:34px 28px;margin-top:30px;font-family:'Hand',cursive;color:#3A2A20;font-size:25px;line-height:1.35;transform:rotate(-.6deg)}
+.letter .big{font-size:36px;margin:8px 0 14px}
+.letter ol{padding-left:28px}
+.letter li{margin:6px 0}
+.letter .ps{margin-top:16px;font-size:22px}
+.letter .sig{text-align:right;margin-top:6px}
+.care{margin-top:28px;background:#fff;border:1px solid var(--line);padding:28px 24px}
+.care h3{font-family:var(--serif);font-weight:400;font-size:32px;margin:6px 0 10px}
+.care ol{padding-left:20px;margin:14px 0;color:var(--brown)}
+.care li{margin:8px 0}
+.care .care-label{font-size:13.5px;color:var(--brown);border-top:1px solid var(--line);padding-top:12px}
+@media (min-width:900px){.ep{flex-direction:row;gap:28px;justify-content:center}.ep-cap{writing-mode:vertical-rl;transform:rotate(180deg)}}
+.brand{white-space:nowrap}
+@media (max-width:380px){.brand{font-size:19px;letter-spacing:.32em}.top small{font-size:9.5px;letter-spacing:.18em}}
+.foot-links{margin-top:10px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;letter-spacing:.18em;text-transform:uppercase;font-size:10.5px}
+.foot-links a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+</style>
+</head>
+<body>
+<div class="notice">A fiction by ETTORE · Every place, guest, letter and note in these files is invented</div>
+<header class="top"><a class="brand" href="https://ettorehouse.com/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak">ETTORE</a><small>The Archive<br>Files 01–03</small></header>
+
+<div class="hero"><div class="in">
+  <div class="kicker">File 01 · The Bag at Table Four</div>
+  <h1>Who is<br>Ettore?</h1>
+  <p>An unmarked garment bag was left on a café chair in Stockholm. No name. No note. We opened it. Now you can.</p>
+</div></div>
+
+<main class="wrap">
+<section>
+  <div class="label">The evidence</div>
+  <h2>Four objects, one initial.</h2>
+  <p class="lead">Inside the bag: one hoodie, brown, ironed. Folded in its pocket: a hotel folio from Positano, a brass room key and a luggage tag with exactly one instruction.</p>
+  <div class="ep"><video controls playsinline preload="none" poster="assets/file01-poster.jpg" src="video/archive-file01.mp4" aria-label="Episode 01: The Bag at Table Four"></video><div class="ep-cap">Episode 01 · 38 s · A fiction by ETTORE</div></div>
+  <div class="ev">
+    <figure><img src="assets/cafe-chair-bag.jpg" alt="An ivory linen garment bag on a café chair beside a window" loading="lazy"><figcaption><b>Evidence 01a</b>The bag. Linen. Left at table four.</figcaption></figure>
+    <figure><img src="assets/espressos.jpg" alt="Eleven empty espresso cups in a row on a marble table" loading="lazy"><figcaption><b>Evidence 01b</b>Eleven espressos. One morning.</figcaption></figure>
+    <figure><img src="assets/plate-key.jpg" alt="A brass hotel key with an oval fob engraved 27" loading="lazy"><figcaption><b>Evidence 01c</b>Room 27. The key was never returned.</figcaption></figure>
+    <figure><img src="assets/plate-tag.jpg" alt="A leather luggage tag with a handwritten card" loading="lazy"><figcaption><b>Evidence 01d</b>“If found, do not return it. Wear it. — E.”</figcaption></figure>
+  </div>
+
+  <div class="folio-wrap" id="folio">
+    <div class="folio" role="img" aria-label="Hotel folio from Positano, hotel name redacted">
+      <div class="redact"></div>
+      <div class="city">POSITANO</div>
+      <div class="c">Conto / Folio n. 0827<br>Camera 27 · Ospite: “E.”<br>14 agosto</div>
+      <hr>
+      <div class="row"><span>Late check-out</span><span></span><span>—</span></div>
+      <div class="row"><span>Ironing, hoodie (brown)</span><span></span><span>9,00</span></div>
+      <div class="row"><span>Newspaper, Swedish, unread</span><span></span><span>3,50</span></div>
+      <div class="row"><span>Espresso x 11</span><span></span><span>33,00</span></div>
+      <div class="row"><span>No questions asked</span><span></span><span>0,00</span></div>
+      <hr>
+      <div class="row"><span>TOTALE EUR</span><span></span><span>45,50</span></div>
+      <div class="c" style="margin-top:10px">Pagato in contanti.<br>Grazie e arrivederci.</div>
+      <div class="hand">do not fold the brown one.</div>
+      <div class="hand sig">— E.</div>
+    </div>
+  </div>
+
+  <div class="gate" id="gate">
+    <div class="kicker">The Archivist’s notes are sealed</div>
+    <h3>The folio keeps a password in plain sight.</h3>
+    <p>Enter it to open File 01. No rush. The bag has waited this long.</p>
+    <form id="f" autocomplete="off">
+      <input id="pw" name="pw" type="text" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="Password" aria-label="Password from the folio">
+      <button type="submit">Open the file</button>
+    </form>
+    <div class="msg" id="msg" aria-live="polite"></div>
+    <details><summary>First hint</summary><p>Read the folio the way a tailor reads a seam: from top to bottom.</p></details>
+    <details><summary>Second hint</summary><p>Ignore the prices. Look only at how each line begins. It is what the bag was made of.</p></details>
+  </div>
+
+  <div id="notes" aria-live="polite">
+    <div class="memo">
+      <span class="stamp">File 01 · Opened</span>
+      <p>ARCHIVIST’S NOTE, 08:40. Stockholm.</p>
+      <p>The café kept the bag for three days before calling us. The barista says it arrived at 07:12, before opening, which is not possible. The chair was warm.</p>
+      <p>The folio is from Positano. The hotel scratched out its own name, which hotels do not do. Someone paid for silence and was charged nothing for it.</p>
+      <p>Eleven espressos. One guest. The hoodie was ironed by the hotel and folded by someone who was told not to fold it.</p>
+      <p>Working theory: E. is not hiding. E. is being precise.</p>
+      <p>Next: the café called again this morning. A second bag. This one has a name on the tag. It is not Ettore.</p>
+    </div>
+
+    <a class="exhibit" href="https://ettorehouse.com/product/milano-hoodie-heritage-brown/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file01_exhibit">
+      <div class="img"><img src="assets/milano-hoodie-heritage-brown-flat-lay.jpg" alt="Milano Hoodie in Heritage Brown, flat lay on white"></div>
+      <div class="txt">
+        <div class="label">Exhibit 01 · Recovered from table four</div>
+        <h4>Milano Hoodie</h4>
+        <div class="price">Heritage Brown · 1 990 kr</div>
+        <ul>
+          <li>100% organic cotton, brushed inside, 350 g/m²</li>
+          <li>Relaxed medium fit, double-layered hood</li>
+          <li>Kangaroo pocket, ribbed cuffs and hem</li>
+          <li>A small gold ETTORE logo at the left chest</li>
+        </ul>
+        <span class="btn">See the real piece</span>
+      </div>
+    </a>
+
+    <div style="margin-top:40px"><div class="label">Filed with this case</div></div>
+    <div class="filed">
+      <a href="https://ettorehouse.com/product/signature-tote-natural/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file01_filed_tote"><img src="assets/firenze-tote-natural-front.jpg" alt="Firenze Tote in Natural on white"><div><b>Firenze Tote</b>Natural · 990 kr<br><span style="color:var(--muted)">For carrying evidence.</span></div></a>
+      <a href="https://ettorehouse.com/product/ischia-bucket-hat-walnut/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file01_filed_hat"><img src="assets/ischia-bucket-hat-walnut-front.jpg" alt="Ischia Bucket Hat in Walnut on white"><div><b>Ischia Bucket Hat</b>Walnut · 890 kr<br><span style="color:var(--muted)">For not being recognised.</span></div></a>
+    </div>
+
+    <div class="next-file"><span class="label">Continue</span><a href="#file02">File 02 · The Name on the Bag ↓</a></div>
+  </div>
+</section>
+
+<!-- ============ FILE 02 ============ -->
+<section class="chapter" id="file02" data-file="2" data-requires="ettore_archive_f01">
+  <div class="sealed-teaser">
+    <div class="label">File 02</div>
+    <h5>The Name on the Bag</h5>
+    <p>Sealed. Open File 01 first: the Archive reads its files in order.</p>
+  </div>
+  <div class="chapter-body">
+    <div class="label">File 02 · The Name on the Bag</div>
+    <h2>Margot, who returns everything.</h2>
+    <p class="lead">The second bag was dark canvas. The tag had a name, and the back of the tag had a list. Inside: one cardigan, a folio from Capri and, later that night, a second key to a room that only has one.</p>
+    <div class="ep"><video controls playsinline preload="none" poster="assets/file02-poster.jpg" src="video/archive-file02.mp4" aria-label="Episode 02: The Name on the Bag"></video><div class="ep-cap">Episode 02 · 31 s · A fiction by ETTORE</div></div>
+    <div class="ev">
+      <figure><img src="assets/file02-tag.jpg" alt="A cream luggage tag reading: For Margot, who returns everything" loading="lazy"><figcaption><b>Evidence 02a</b>“For Margot — who returns everything.”</figcaption></figure>
+      <figure><img src="assets/file02-tagback.jpg" alt="The back of the tag: a list of things Margot returned" loading="lazy"><figcaption><b>Evidence 02b</b>Returned: two umbrellas, a compliment, a chair.</figcaption></figure>
+      <figure><img src="assets/file02-chart.jpg" alt="A sea chart with a pencil line between two coastlines, both ends marked 08:10" loading="lazy"><figcaption><b>Evidence 02c</b>The crossing. Zero minutes, apparently.</figcaption></figure>
+      <figure><img src="assets/file02-keys.jpg" alt="Two identical brass keys, both fobs engraved 27" loading="lazy"><figcaption><b>Evidence 02d</b>One Room 27. Two keys.</figcaption></figure>
+    </div>
+
+    <div class="folio-wrap">
+      <div class="folio" role="img" aria-label="Hotel folio from Capri, hotel name redacted">
+        <div class="redact"></div>
+        <div class="city">CAPRI</div>
+        <div class="c">Conto / Folio n. 0827<br>Camera 27 «Betulla» · Ospite: “E.”<br>14 agosto · <span class="circled">ore 08:10</span></div>
+        <hr>
+        <div class="row"><span>Tè, for a guest who hates tea</span><span></span><span>6,00</span></div>
+        <div class="row"><span>Breakfast, sent back x 3</span><span></span><span>0,00</span></div>
+        <div class="row"><span>Umbrella, returned</span><span></span><span>0,00</span></div>
+        <div class="row"><span>Second key, room 27</span><span></span><span>12,00</span></div>
+        <hr>
+        <div class="row"><span>TOTALE EUR</span><span></span><span>18,00</span></div>
+        <div class="hand">she will send it back. let her.</div>
+        <div class="hand sig">— E.</div>
+      </div>
+    </div>
+
+    <div class="gate" id="gate2">
+      <div class="kicker">File 02 is sealed</div>
+      <h3>In Capri, the rooms have names.</h3>
+      <p>Room 27 is named after a tree. Give the tree’s name in English to open the file.</p>
+      <form class="gform" data-gate="2" autocomplete="off">
+        <input id="pw2" type="text" autocapitalize="characters" spellcheck="false" placeholder="Password" aria-label="Password for File 02">
+        <button type="submit">Open the file</button>
+      </form>
+      <div class="msg" id="msg2" aria-live="polite"></div>
+      <details><summary>First hint</summary><p>Read the folio’s room line. The name is in Italian.</p></details>
+      <details><summary>Second hint</summary><p>Betulla is a pale tree with white bark. It is also a colour in the ETTORE collection.</p></details>
+    </div>
+
+    <div class="notes" id="notes2">
+      <div class="memo">
+        <span class="stamp">File 02 · Opened</span>
+        <p>ARCHIVIST’S NOTE, 23:10. Stockholm.</p>
+        <p>Margot returns everything. Umbrellas. Compliments. Once, a chair she was sitting on. The tag was written by someone who knows her well and forgives her completely.</p>
+        <p>Both folios carry the same number, the same room and the same minute: 14 August, 08:10. Positano printed it so small we missed it in File 01.</p>
+        <p>Tea for someone who hates tea is not an order. It is a message.</p>
+        <p>At 22:40 the café checked the coat cupboard. A second key to Room 27 was on the shelf. The café does not have a Room 27.</p>
+        <p>Working theory: either E. can be in two places at once, or there are two of them.</p>
+      </div>
+      <a class="exhibit" href="https://ettorehouse.com/product/merano-knit-cardigan-birch/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file02_exhibit">
+        <div class="img"><img src="assets/merano-knit-cardigan-birch-front.jpg" alt="Merano Knit Cardigan in Birch, front view on white"></div>
+        <div class="txt">
+          <div class="label">Exhibit 02 · Recovered from bag two</div>
+          <h4>Merano Knit Cardigan</h4>
+          <div class="price">Birch · 2 290 kr</div>
+          <ul>
+            <li>Refined fine-gauge cotton, nylon and spandex knit that holds its shape</li>
+            <li>Clean open-front ribbed placket, two square patch pockets</li>
+            <li>Wide ribbed cuffs and hem for a polished drape</li>
+            <li>A discreet espresso-brown ETTORE logo, printed at the left chest</li>
+          </ul>
+          <span class="btn">See the real piece</span>
+        </div>
+      </a>
+      <div style="margin-top:40px"><div class="label">Filed with this case</div></div>
+      <div class="filed">
+        <a href="https://ettorehouse.com/product/merano-knit-cardigan-black/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file02_filed_black"><img src="assets/merano-knit-cardigan-black-front.jpg" alt="Merano Knit Cardigan in Black on white"><div><b>Merano Knit Cardigan</b>Black · 2 290 kr<br><span style="color:var(--muted)">In case she returns the first one.</span></div></a>
+        <a href="https://ettorehouse.com/product/milano-hoodie-heritage-brown/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file02_filed_hoodie"><img src="assets/milano-hoodie-heritage-brown-flat-lay.jpg" alt="Milano Hoodie in Heritage Brown, flat lay on white"><div><b>Milano Hoodie</b>Heritage Brown · 1 990 kr<br><span style="color:var(--muted)">Exhibit 01. Still not folded.</span></div></a>
+      </div>
+      <div class="next-file"><span class="label">Continue</span><a href="#file03">File 03 · You Are Folding Them Wrong ↓</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FILE 03 ============ -->
+<section class="chapter" id="file03" data-file="3" data-requires="ettore_archive_f02">
+  <div class="sealed-teaser">
+    <div class="label">File 03</div>
+    <h5>You Are Folding Them Wrong</h5>
+    <p>Sealed. Open File 02 first.</p>
+  </div>
+  <div class="chapter-body">
+    <div class="label">File 03 · You Are Folding Them Wrong</div>
+    <h2>The suspect wrote back.</h2>
+    <p class="lead">No stamp, no postmark. A heavy cream envelope on the Archive’s doormat, sealed with the ETTORE logo and addressed to us, which is new.</p>
+    <div class="ep"><video controls playsinline preload="none" poster="assets/file03-poster.jpg" src="video/archive-file03.mp4" aria-label="Episode 03: You Are Folding Them Wrong"></video><div class="ep-cap">Episode 03 · 29 s · A fiction by ETTORE</div></div>
+    <div class="ev">
+      <figure><img src="assets/file03-card.jpg" alt="A handwritten card: To the Archivist, you are folding them wrong" loading="lazy"><figcaption><b>Evidence 03a</b>“You are folding them wrong.”</figcaption></figure>
+      <figure><img src="assets/file03-seal.jpg" alt="A dark brown wax seal pressed with the ETTORE logo" loading="lazy"><figcaption><b>Evidence 03b</b>The seal. Dramatic. Fair.</figcaption></figure>
+      <figure><img src="assets/file03-rule2.jpg" alt="Diagram on the Amalfi Crewneck: fold below the logo, never through it" loading="lazy"><figcaption><b>Evidence 03c</b>Rule 2, illustrated by the Archive.</figcaption></figure>
+      <figure><img src="assets/file03-ticket.jpg" alt="A theatre ticket for Verona, row E, seat 27, on a velvet seat" loading="lazy"><figcaption><b>Evidence 03d</b>Pinned behind the card.</figcaption></figure>
+    </div>
+
+    <div class="letter" role="img" aria-label="E.'s handwritten letter with three folding rules">
+      <p class="to">To the Archivist,</p>
+      <p class="big">You are folding them wrong.</p>
+      <ol>
+        <li>Sleeves behind. Never across the chest.</li>
+        <li>Never fold through the logo.</li>
+        <li>Store in linen. Never plastic. Never.</li>
+      </ol>
+      <p class="ps">P.S. Iron on the reverse. Never over the logo. You know who you are.</p>
+      <p class="sig">— E.</p>
+    </div>
+
+    <div class="gate" id="gate3">
+      <div class="kicker">File 03 is sealed</div>
+      <h3>E. has a favourite word.</h3>
+      <p>It appears in every rule, twice in the last one, and again in the P.S. Enter it to open the file.</p>
+      <form class="gform" data-gate="3" autocomplete="off">
+        <input id="pw3" type="text" autocapitalize="characters" spellcheck="false" placeholder="Password" aria-label="Password for File 03">
+        <button type="submit">Open the file</button>
+      </form>
+      <div class="msg" id="msg3" aria-live="polite"></div>
+      <details><summary>First hint</summary><p>Count the words in the letter. One of them keeps coming back.</p></details>
+      <details><summary>Second hint</summary><p>Five letters. It is the opposite of “always”.</p></details>
+    </div>
+
+    <div class="notes" id="notes3">
+      <div class="memo">
+        <span class="stamp">File 03 · Opened</span>
+        <p>ARCHIVIST’S NOTE, 06:55. Stockholm.</p>
+        <p>We have refolded the entire Archive. Twice. The second time, correctly.</p>
+        <p>The handwriting matches Positano, not Capri. Positano writes like a tailor. Capri writes like a critic. The letter is by the tailor.</p>
+        <p>The ticket is for Verona, Row E, Seat 27. The performance title is blank and the curtain is at 08:10 in the morning. No theatre does that. We checked.</p>
+        <p>Next: someone wants us in Verona.</p>
+      </div>
+
+      <div class="care">
+        <div class="label">From the letter · How E. folds</div>
+        <h3>The care file</h3>
+        <p>E. is fussy, but right. This is how we fold and keep our heavy crewnecks and hoodies.</p>
+        <ol>
+          <li><b>Sleeves behind.</b> Lay the piece face down, fold each sleeve back along the side seam, never across the chest.</li>
+          <li><b>Fold below the logo.</b> Make the horizontal fold under the chest, so the ETTORE logo never sits in a crease.</li>
+          <li><b>Breathable storage.</b> Keep it in a linen or cotton bag, not plastic.</li>
+        </ol>
+        <p class="care-label"><b>Amalfi Crewneck care, from the label:</b> Wash at 30 °C, inside out, with similar colours. Dry flat to keep the shape; do not tumble dry. Iron on the reverse, never directly over the logo.</p>
+      </div>
+
+      <a class="exhibit" href="https://ettorehouse.com/product/amalfi-crewneck-natural-raw/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=file03_exhibit">
+        <div class="img"><img src="assets/amalfi-crewneck-natural-raw-flat-lay.jpg" alt="Amalfi Crewneck in Natural Raw, flat lay on white"></div>
+        <div class="txt">
+          <div class="label">Exhibit 03 · Folded correctly</div>
+          <h4>Amalfi Crewneck</h4>
+          <div class="price">Natural Raw · 1 690 kr</div>
+          <ul>
+            <li>100% organic cotton, brushed inside, 350 g/m²</li>
+            <li>Relaxed medium fit</li>
+            <li>Ribbed neckline, cuffs and hem</li>
+            <li>A small gold ETTORE logo at the left chest</li>
+          </ul>
+          <span class="btn">See the real piece</span>
+        </div>
+      </a>
+
+      <div class="locked">
+        <div class="label">File 04</div>
+        <h5>Row E, Seat 27</h5>
+        <p>Sealed. The password arrives with Episode 04.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/ettore-ee-mark-brown.png" alt="">
+  <p><b>The ETTORE Archive is a work of fiction by ETTORE.</b><br>The hotels, the café, the guests, the letter, the theatre and every note are invented. Any resemblance to real places or people is coincidental. The clothes are real.</p>
+  <p class="foot-links"><a href="https://ettorehouse.com/collection/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=footer_collection">The collection</a><a href="https://ettorehouse.com/journal/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=footer_journal">Journal</a><a href="https://ettorehouse.com/?utm_source=dossier&amp;utm_medium=story&amp;utm_campaign=archive_leak&amp;utm_content=footer_home">ettorehouse.com</a></p>
+  <p style="margin-top:12px;font-size:11px">Visit counts are cookieless and only run if you accepted cookies on ettorehouse.com. <a href="https://ettorehouse.com/legal/privacy/">Privacy</a></p>
+</footer>
+
+<script>
+(function(){
+  function dec(s){return atob(s).split('').reverse().join('');}
+  var G={1:{k:dec('TkVOSUw='),key:'ettore_archive_f01',notes:'notes',msg:'msg',pw:'pw',ok:'Correct. File 01 is open.',wrong:['The Archivist raises an eyebrow. Try again.','Close the menu. Read the folio again.','Not quite. E. would have ordered another espresso.']},
+         2:{k:dec('SENSSUI='),key:'ettore_archive_f02',notes:'notes2',msg:'msg2',pw:'pw2',ok:'Correct. File 02 is open. Margot would approve, then return it.',wrong:['Margot returned that answer.','Not that tree. Read the room line again.','Close. The tree is pale, the bark is white.']},
+         3:{k:dec('UkVWRU4='),key:'ettore_archive_f03',notes:'notes3',msg:'msg3',pw:'pw3',ok:'Correct. File 03 is open. Fold accordingly.',wrong:['E. would never say that.','Count again. One word keeps coming back.','Not quite. Read rule three out loud.']}};
+  var n={1:0,2:0,3:0};
+  function solved(key){try{return localStorage.getItem(key)==='1'}catch(e){return false}}
+  function refresh(){
+    document.querySelectorAll('.chapter').forEach(function(c){ if(solved(c.getAttribute('data-requires'))) c.classList.add('unlocked'); });
+    [1,2,3].forEach(function(i){ if(solved(G[i].key)){ document.getElementById(G[i].notes).classList.add('open'); } });
+  }
+  function open(i){
+    var g=G[i]; try{localStorage.setItem(g.key,'1')}catch(e){}
+    document.getElementById(g.msg).textContent=g.ok; refresh();
+    setTimeout(function(){document.getElementById(g.notes).scrollIntoView({behavior:'smooth',block:'start'})},250);
+  }
+  function check(i,val){
+    var v=(val||'').trim().toUpperCase().replace(/[^A-Z]/g,'');
+    if(v===G[i].k){open(i);} else {document.getElementById(G[i].msg).textContent=G[i].wrong[n[i]++%G[i].wrong.length];}
+  }
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();check(1,document.getElementById('pw').value);});
+  document.querySelectorAll('.gform').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var i=+f.getAttribute('data-gate');check(i,document.getElementById(G[i].pw).value);});});
+  refresh();
+})();
+</script>
+<script>
+/* Cookieless Cloudflare Web Analytics, the same token as ettorehouse.com. It only loads if the visitor already pressed Accept in the store's cookie bar (localStorage "ettore_consent"). */
+(function(){try{var c=JSON.parse(localStorage.getItem('ettore_consent')||'null');if(!(c&&c.v===1&&c.ok))return;var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token":"58231101e31447a6b39f035e22a56629"}');document.head.appendChild(s);}catch(e){}})();
+</script>
+</body>
+</html>
