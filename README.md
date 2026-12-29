@@ -22,7 +22,7 @@ The live site never calls supplier APIs and holds no keys. To sync, add these **
 | `CASPAR_SECRET_KEY` | casparcreate.com/api-settings |
 
 Notes:
-- Printify: product titles, mockup references and (if `sync_prices` is ticked) retail prices are pulled per product.
+- Printify: the sync is **stock only**. It updates `sold_out_sizes` (and retail prices only if `sync_prices` is ticked) and never touches images, `supplier_images`, text, status, hidden pieces or Caspar/Shirtigo products; a guard refuses to write if anything else would change. Test: `node scripts/test-sync-products.mjs`.
 - Caspar Create's public API (`https://casparcreate.com/api`, spec at `/api/openapi.yml`) currently covers **orders only**, so Caspar products are kept by hand in `products.json`; the script just verifies the credentials.
 - Priced pieces use live Stripe Payment Links (`stripe_link` in `products.json`). Pieces without a price stay "Coming soon".
 
