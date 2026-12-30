@@ -33,7 +33,7 @@ Never commit secrets.
 
 ### On-site checkout (Stripe Embedded Checkout)
 
-- **Since 15 Dec 2026 the checkout API runs on the Cloudflare Worker `ettore-checkout`** (`https://ettore-checkout.velvetfasion.workers.dev/api/checkout`, source `checkout-worker/`, which bundles the same `checkout-api/netlify/functions/create-checkout-session.mjs`). Secrets: `STRIPE_SECRET_KEY_ETTORE_LIVE`, `ALERT_TOKEN`; service bindings `FULFIL` (ettore-fulfil, live stock) and `MAIL` (ettore-mail, alerts). The Netlify function below is kept only as the fallback the site uses if the worker fails (Netlify free credits ran out, so it can no longer be redeployed).
+- **Since 15 Dec 2026 the checkout API runs on the Cloudflare Worker `ettore-checkout`** (`https://ettore-checkout.velvetfasion.workers.dev/api/checkout`, source `checkout-worker/`, which bundles the same `checkout-api/netlify/functions/create-checkout-session.mjs`). Secrets: `STRIPE_SECRET_KEY_ETTORE_LIVE`, `ALERT_TOKEN`; service bindings `FULFIL` (ettore-fulfil, live stock) and `MAIL` (ettore-mail, alerts). The Netlify function below is kept only as the fallback the site uses if the worker fails (redeployed on 30 Dec 2026 with the current catalogue, live stock checks and campaign tags; on Netlify it reads live stock over HTTPS from `https://ettore-fulfil.velvetfasion.workers.dev/availability`).
 
 - Buy / Apple Pay on a product page opens `#/checkout/<slug>/<size>`, which mounts Stripe Embedded Checkout
   (`ui_mode: embedded_page`) on the site. Apple Pay, Klarna, Link and cards show inside it
