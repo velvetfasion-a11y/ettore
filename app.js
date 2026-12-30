@@ -9,12 +9,21 @@
   };
   const routeKey = () => routeParts().join("/");
   const go = (route) => { history.pushState(null, "", ROOT + route); render(); };
-  // ---- Campaign tags (The ETTORE Archive and social posts). The five utm_* values from the landing link are kept in
-  // sessionStorage for this tab only: no cookie, no identifier, no personal data, and they are gone when the tab closes.
-  // They are sent with the checkout request so the order can be counted against the campaign in Stripe.
+  // ---- Campaign tags (The ETTORE Archive and social posts). Same consent rule as the /dossier/ visit counter:
+  // saved in sessionStorage and sent with checkout only after the visitor accepted cookies. Before that, or after a
+  // decline, any unsaved tags stay in this page's memory only. No cookie, no identifier, no personal data.
   const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   const UTM_STORE = "ettore_utm";
   const cleanUtm = (v) => String(v || "").trim().replace(/[^A-Za-z0-9._-]/g, "").slice(0, 80);
+  let campaignMemory = null;
+  let campaignConsentOverride = null;
+  function campaignAllowed() {
+    if (campaignConsentOverride !== null) return campaignConsentOverride;
+    try {
+      const c = JSON.parse(localStorage.getItem("ettore_consent") || "null");
+      return !!(c && c.v === 1 && c.ok);
+    } catch (e) { return false; }
+  }
   function readCampaign() {
     try {
       const o = JSON.parse(sessionStorage.getItem(UTM_STORE) || "null");
@@ -24,27 +33,59 @@
       return Object.keys(out).length ? out : null;
     } catch (e) { return null; }
   }
+  function syncCampaign() {
+    try {
+      if (campaignAllowed()) {
+        if (campaignMemory) sessionStorage.setItem(UTM_STORE, JSON.stringify(campaignMemory));
+      } else {
+        // Also removes tags left by the earlier version, which saved them before a cookie choice.
+        sessionStorage.removeItem(UTM_STORE);
+      }
+    } catch (e) { /* storage unavailable; checkout continues either way */ }
+  }
   function captureCampaign() {
     let q;
-    try { q = new URLSearchParams(location.search); } catch (e) { return; }
-    const incoming = {};
-    for (const k of UTM_KEYS) { const v = cleanUtm(q.get(k)); if (v) incoming[k] = v; }
-    if (!Object.keys(incoming).length) return;
-    const prev = readCampaign();
-    let next = incoming;
-    // Links inside the Archive say utm_source=dossier. If the visitor first arrived from a social post, keep that
-    // original source and note the Archive link in utm_content, e.g. file01_exhibit__tiktok.
-    if (prev && incoming.utm_source === "dossier" && prev.utm_source && prev.utm_source !== "dossier") {
-      next = Object.assign({}, prev);
-      if (incoming.utm_campaign) next.utm_campaign = incoming.utm_campaign;
-      const content = incoming.utm_content || "";
-      const tag = "__" + prev.utm_source;
-      if (content) next.utm_content = (content.endsWith(tag) ? content : content + tag).slice(0, 80);
+    let incoming = {};
+    try {
+      q = new URLSearchParams(location.search);
+      for (const k of UTM_KEYS) { const v = cleanUtm(q.get(k)); if (v) incoming[k] = v; }
+    } catch (e) { syncCampaign(); return; }
+    const prev = campaignAllowed() ? readCampaign() : null;
+    campaignMemory = prev;
+    if (Object.keys(incoming).length) {
+      let next = incoming;
+      // Links inside the Archive say utm_source=dossier. If the visitor first arrived from a social post, keep that
+      // original source and note the Archive link in utm_content, e.g. file01_exhibit__tiktok.
+      if (prev && incoming.utm_source === "dossier" && prev.utm_source && prev.utm_source !== "dossier") {
+        next = Object.assign({}, prev);
+        if (incoming.utm_campaign) next.utm_campaign = incoming.utm_campaign;
+        const content = incoming.utm_content || "";
+        const tag = "__" + prev.utm_source;
+        if (content) next.utm_content = (content.endsWith(tag) ? content : content + tag).slice(0, 80);
+      }
+      campaignMemory = next;
     }
-    try { sessionStorage.setItem(UTM_STORE, JSON.stringify(next)); } catch (e) { /* storage unavailable */ }
+    syncCampaign();
   }
   captureCampaign();
-  const campaignPayload = () => { const c = readCampaign(); return c ? { utm: c } : {}; };
+  function campaignConsentChanged(ok) {
+    let saved = false;
+    try { saved = !!localStorage.getItem("ettore_consent"); } catch (e) { /* ignore */ }
+    // The banner saved its choice; only fall back to memory if the browser would not save it.
+    campaignConsentOverride = null;
+    if (!saved || campaignAllowed() !== !!ok) campaignConsentOverride = !!ok;
+    syncCampaign();
+  }
+  window.addEventListener("storage", (e) => {
+    if (e.key === "ettore_consent" || e.key === null) { campaignConsentOverride = null; syncCampaign(); }
+  });
+  window.addEventListener("pageshow", syncCampaign);
+  const campaignPayload = () => {
+    syncCampaign();
+    if (!campaignAllowed()) return {};
+    const c = campaignMemory || readCampaign();
+    return c ? { utm: c } : {};
+  };
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
   // The checkout API runs on Cloudflare Workers (ettore-checkout); the old Netlify function is only a fallback if the worker fails.
   const CHECKOUT_APIS = ["https://ettore-checkout.velvetfasion.workers.dev/api/checkout", "https://ettore-checkout.netlify.app/api/checkout"];
@@ -1435,6 +1476,7 @@
     const was = consented();
     consent = { v: 1, ok: !!ok, at: new Date().toISOString() };
     try { localStorage.setItem(CONSENT_KEY, JSON.stringify(consent)); } catch (e) { /* ignore */ }
+    campaignConsentChanged(!!ok);
     const bar = document.getElementById("cc-bar");
     if (bar) { bar.classList.remove("in"); setTimeout(() => bar.remove(), 400); }
     document.body.classList.remove("cc-open");

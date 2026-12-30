@@ -414,24 +414,33 @@ footer img{width:34px;margin:0 auto 14px;opacity:.85}
 </footer>
 
 <script>
-/* Campaign tags from the link that opened the Archive (e.g. a TikTok or Instagram post). Kept in sessionStorage for this
-   tab only: no cookie, no identifier, no personal data. The store reads them at checkout. Same rules as app.js. */
+/* Campaign tags from the link that opened the Archive (e.g. a TikTok or Instagram post). Saved in sessionStorage for this
+   tab only if the visitor accepted cookies, the same rule as the visit counter below. Otherwise kept in memory only.
+   No cookie, no identifier, no personal data. The store reads saved tags at checkout. Same rules as app.js. */
 (function(){
-  var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"], S="ettore_utm";
+  var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"], S="ettore_utm", mem=null;
   function clean(v){return String(v||"").trim().replace(/[^A-Za-z0-9._-]/g,"").slice(0,80);}
+  function allowed(){try{var c=JSON.parse(localStorage.getItem("ettore_consent")||"null");return !!(c&&c.v===1&&c.ok);}catch(e){return false;}}
   function read(){try{var o=JSON.parse(sessionStorage.getItem(S)||"null");if(!o||typeof o!=="object")return null;var out={};K.forEach(function(k){var v=clean(o[k]);if(v)out[k]=v;});return Object.keys(out).length?out:null;}catch(e){return null;}}
+  function sync(){try{if(allowed()){if(mem)sessionStorage.setItem(S,JSON.stringify(mem));}else{sessionStorage.removeItem(S);}}catch(e){}}
   try{
     var q=new URLSearchParams(location.search), inc={};
     K.forEach(function(k){var v=clean(q.get(k));if(v)inc[k]=v;});
-    if(!Object.keys(inc).length)return;
-    var prev=read(), next=inc;
-    if(prev&&inc.utm_source==="dossier"&&prev.utm_source&&prev.utm_source!=="dossier"){
-      next=prev; if(inc.utm_campaign)next.utm_campaign=inc.utm_campaign;
-      var c=inc.utm_content||"", tag="__"+prev.utm_source;
-      if(c)next.utm_content=(c.length>=tag.length&&c.slice(-tag.length)===tag?c:c+tag).slice(0,80);
+    var prev=allowed()?read():null;
+    mem=prev;
+    if(Object.keys(inc).length){
+      var next=inc;
+      if(prev&&inc.utm_source==="dossier"&&prev.utm_source&&prev.utm_source!=="dossier"){
+        next=Object.assign({},prev); if(inc.utm_campaign)next.utm_campaign=inc.utm_campaign;
+        var c=inc.utm_content||"", tag="__"+prev.utm_source;
+        if(c)next.utm_content=(c.length>=tag.length&&c.slice(-tag.length)===tag?c:c+tag).slice(0,80);
+      }
+      mem=next;
     }
-    sessionStorage.setItem(S,JSON.stringify(next));
   }catch(e){}
+  sync();
+  window.addEventListener("storage",function(e){if(e.key==="ettore_consent"||e.key===null)sync();});
+  window.addEventListener("pageshow",sync);
 })();
 </script>
 <script>
