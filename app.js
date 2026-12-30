@@ -90,18 +90,108 @@
   // The checkout API runs on Cloudflare Workers (ettore-checkout); the old Netlify function is only a fallback if the worker fails.
   const CHECKOUT_APIS = ["https://ettore-checkout.velvetfasion.workers.dev/api/checkout", "https://ettore-checkout.netlify.app/api/checkout"];
   const CHECKOUT_API = CHECKOUT_APIS[0];
-  // fetch against the checkout API: a network error or a 5xx from the worker is retried once on the fallback. 4xx answers are final.
+  // A short GET cannot create another payment session. Retry the main checkout only if it answers again.
+  async function primaryCheckoutRecovered() {
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 2000);
+    try {
+      const r = await fetch(CHECKOUT_APIS[0] + "?health=1", { signal: ctl.signal, cache: "no-store" });
+      if (!r.ok) return false;
+      const d = await r.json();
+      return !!(d && d.ready && d.multi);
+    } catch (e) { return false; }
+    finally { clearTimeout(timer); }
+  }
+  // Our worker reports its own errors as JSON and alerts the owner. Retry only network failures or errors
+  // generated in front of it (for example a temporary gateway error), so a reported failure is not repeated.
+  async function transientCheckoutResponse(r) {
+    if (r.status < 500) return false;
+    try {
+      const d = await r.clone().json();
+      if (d && (d.error === "checkout_unavailable" || d.error === "not_configured")) return false;
+    } catch (e) { /* not a JSON response from the worker */ }
+    return true;
+  }
+  // The legacy Netlify checkout does not check stock. Check it here before sending it a checkout request.
+  async function prepareLegacyCheckout(init) {
+    let body;
+    try { body = JSON.parse(init.body || "{}"); } catch (e) { return { init }; }
+    if (!body || typeof body !== "object" || Array.isArray(body)) return { init };
+    const items = Array.isArray(body.items) ? body.items : [{ slug: body.slug, size: body.size, qty: 1 }];
+    let stock = null;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 2500);
+    try {
+      const r = await fetch(STOCK_API, { signal: ctl.signal, cache: "no-store" });
+      if (r.ok) { const d = await r.json(); if (d && d.products && typeof d.products === "object") stock = d.products; }
+    } catch (e) { /* use the catalogue below */ }
+    finally { clearTimeout(timer); }
+    for (const it of items) {
+      if (!it || typeof it !== "object") continue;
+      const slug = currentSlug(String(it.slug || ""));
+      const requestedSize = !it.size || it.size === "one" ? "One size" : it.size;
+      let sizes = stock && Array.isArray(stock[slug]) ? stock[slug] : null;
+      if (!sizes) {
+        const p = typeof DATA !== "undefined" && DATA && Array.isArray(DATA.products) ? DATA.products.find((x) => x.slug === slug) : null;
+        sizes = p && Array.isArray(p.sold_out_sizes) ? p.sold_out_sizes : [];
+      }
+      if (sizes.includes(requestedSize)) {
+        return { response: new Response(JSON.stringify({ error: "sold_out", slug, size: requestedSize }), { status: 409, headers: { "Content-Type": "application/json" } }) };
+      }
+    }
+    const next = Object.assign({}, body);
+    delete next.utm;
+    if (body.utm) Object.assign(next, campaignPayload());
+    return { init: Object.assign({}, init, { body: JSON.stringify(next) }) };
+  }
+  // fetch against the checkout API: a network error or a 5xx from the worker may use the fallback. 4xx answers are final.
   async function coFetch(suffix, init) {
     let last = null;
-    for (const base of CHECKOUT_APIS) {
+    const checkoutPost = suffix === "" && !!init && String(init.method || "GET").toUpperCase() === "POST";
+    let retrySafe = false;
+    try {
+      const r = await fetch(CHECKOUT_APIS[0] + suffix, init);
+      if (r.status < 500) return r;
+      last = r;
+      retrySafe = checkoutPost && await transientCheckoutResponse(r);
+    } catch (e) {
+      if (e && e.name === "AbortError") throw e;
+      last = e;
+      retrySafe = checkoutPost;
+    }
+    if (checkoutPost && retrySafe && !(init.signal && init.signal.aborted) && await primaryCheckoutRecovered()) {
       try {
-        const r = await fetch(base + suffix, init);
+        let retryInit = init;
+        try {
+          const body = JSON.parse(init.body || "{}");
+          if (body && typeof body === "object" && !Array.isArray(body)) {
+            delete body.utm;
+            if (campaignAllowed()) Object.assign(body, campaignPayload());
+            retryInit = Object.assign({}, init, { body: JSON.stringify(body) });
+          }
+        } catch (e) { /* keep the original request */ }
+        const r = await fetch(CHECKOUT_APIS[0], retryInit);
         if (r.status < 500) return r;
         last = r;
       } catch (e) {
         if (e && e.name === "AbortError") throw e;
         last = e;
       }
+    }
+    try {
+      let fallbackInit = init;
+      if (checkoutPost) {
+        const prepared = await prepareLegacyCheckout(init);
+        if (prepared.response) return prepared.response;
+        fallbackInit = prepared.init;
+      }
+      const r = await fetch(CHECKOUT_APIS[1] + suffix, fallbackInit);
+      if (r.status < 500) return r;
+      last = r;
+    } catch (e) {
+      if (e && e.name === "AbortError") throw e;
+      last = e;
     }
     if (last instanceof Response) return last;
     throw last || new Error("checkout_unreachable");
@@ -1268,6 +1358,17 @@
     const showFallback = (err) => {
       const target = document.getElementById("checkout");
       if (!target) return;
+      // A sold-out piece must not offer another way to pay, such as a payment link.
+      if (err && err.message === "sold_out") {
+        const action = slug === "bag"
+          ? '<button type="button" class="btn btn-dark" data-open-bag>Return to your bag</button>'
+          : '<a class="btn btn-dark" href="product/' + esc(encodeURIComponent(currentSlug(slug))) + '/">See available sizes</a>';
+        const message = slug === "bag"
+          ? "A piece in your bag has just sold out. Update your bag to continue."
+          : "This piece has just sold out in your size. Choose another size or piece.";
+        target.innerHTML = '<div id="checkout-sold-out" role="status"><p class="co-loading">' + message + '</p>' + action + '</div>';
+        return;
+      }
       // The failure is always reported. The "Something went wrong" popup is shown only when no way to pay remains:
       // a single piece with a Stripe payment link still offers "Continue to secure payment" below.
       const where = "Checkout could not load (" + (slug === "bag" ? "bag" : slug + " " + (size || "one size")) + ")";
