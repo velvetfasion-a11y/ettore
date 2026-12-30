@@ -192,17 +192,75 @@ export const setEnv = (e) => { WORKER_ENV = e; };
 const env = () => WORKER_ENV || (globalThis.process && process.env) || {};
 // On Workers, sibling workers are reached through service bindings (FULFIL, MAIL): a workers.dev fetch between them is not allowed.
 const viaService = (binding, url, init) => { const b = env()[binding]; return b && typeof b.fetch === "function" ? b.fetch(url, init) : fetch(url, init); };
-// Sold-out sizes come live from ettore-fulfil (Printify variant availability). If it cannot be reached, the last known list is used.
+// Sold-out sizes come live from ettore-fulfil (Printify variant availability). If it cannot be reached, use the
+// stock sync's data in the live products.json, then this instance's most recent successful result.
 const STOCK_API = "https://ettore-fulfil.velvetfasion.workers.dev/availability";
-const SOLD_OUT_FALLBACK = { "amalfi-crewneck-desert-dust": ["M"] };
-async function soldOutNow() {
+const STOCK_PRODUCTS_URL = "https://ettorehouse.com/products.json";
+// Most recent successful stock result (live or products.json) for this function instance.
+let lastSuccessfulStock = null;
+let stockUnverifiedAlerted = false;
+const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
+async function fetchStockLayer(load, parse, timeoutMs) {
   const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), 2500);
+  let t;
+  const timeout = new Promise((_, reject) => {
+    t = setTimeout(() => { ctl.abort(); reject(new Error("stock_timeout")); }, timeoutMs);
+  });
   try {
-    const r = await viaService("FULFIL", STOCK_API, { signal: ctl.signal });
-    if (r.ok) { const d = await r.json(); if (d && d.products) return d.products; }
-  } catch { /* fall back */ } finally { clearTimeout(t); }
-  return SOLD_OUT_FALLBACK;
+    return await Promise.race([
+      (async () => {
+        const r = await load({ signal: ctl.signal });
+        if (!r || !r.ok) return null;
+        return parse(await r.json());
+      })(),
+      timeout,
+    ]);
+  } catch { return null; } finally { clearTimeout(t); }
+}
+async function soldOutNow(items = []) {
+  const live = await fetchStockLayer(
+    (init) => viaService("FULFIL", STOCK_API, init),
+    (d) => d && isObject(d.products) ? d.products : null,
+    2500,
+  );
+  if (live) {
+    lastSuccessfulStock = live;
+    stockUnverifiedAlerted = false;
+    return live;
+  }
+  const site = await fetchStockLayer(
+    (init) => fetch(STOCK_PRODUCTS_URL, init),
+    (d) => {
+      if (!d || !Array.isArray(d.products) || !d.products.length) return null;
+      const entries = [];
+      for (const p of d.products) {
+        if (!p || typeof p.slug !== "string") return null;
+        const sizes = p.sold_out_sizes ?? [];
+        if (!Array.isArray(sizes) || !sizes.every((s) => typeof s === "string")) return null;
+        entries.push([canonicalSlug(p.slug), sizes]);
+      }
+      return Object.fromEntries(entries);
+    },
+    2000,
+  );
+  if (site) {
+    lastSuccessfulStock = site;
+    stockUnverifiedAlerted = false;
+    return site;
+  }
+  if (lastSuccessfulStock) return lastSuccessfulStock;
+  // Don't block all sales if no stock source is available. Send one alert per outage on this instance.
+  if (!stockUnverifiedAlerted) {
+    stockUnverifiedAlerted = true;
+    try {
+      await alertOwner("checkout stock could not be verified", {
+        Reason: "Live stock and products.json were unavailable, and this function instance has no cached stock result.",
+        Action: "Checkout was allowed without verifying stock.",
+        Bag: JSON.stringify(items),
+      });
+    } catch (e) { console.error("alert failed", e?.message); }
+  }
+  return {};
 }
 // Server failures email the owner through ettore-mail ("ETTORE ORDER FAILURE: ..."). ALERT_TOKEN is a Netlify env secret.
 const ALERT_API = "https://ettore-mail.velvetfasion.workers.dev/api/alert";
@@ -336,7 +394,7 @@ async function handle(req) {
     const bag = cleanItems(raw);
     if (bag.error) return json(400, { error: bag.error });
     bagForAlert = bag.meta;
-    const sold = await soldOutNow();
+    const sold = await soldOutNow(bag.items);
     const gone = bag.items.find((it) => (sold[it.slug] || []).includes(it.size));
     if (gone) return json(409, { error: "sold_out", slug: gone.slug, size: gone.size });
     const items = bag.items;
