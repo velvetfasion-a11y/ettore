@@ -9,6 +9,42 @@
   };
   const routeKey = () => routeParts().join("/");
   const go = (route) => { history.pushState(null, "", ROOT + route); render(); };
+  // ---- Campaign tags (The ETTORE Archive and social posts). The five utm_* values from the landing link are kept in
+  // sessionStorage for this tab only: no cookie, no identifier, no personal data, and they are gone when the tab closes.
+  // They are sent with the checkout request so the order can be counted against the campaign in Stripe.
+  const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  const UTM_STORE = "ettore_utm";
+  const cleanUtm = (v) => String(v || "").trim().replace(/[^A-Za-z0-9._-]/g, "").slice(0, 80);
+  function readCampaign() {
+    try {
+      const o = JSON.parse(sessionStorage.getItem(UTM_STORE) || "null");
+      if (!o || typeof o !== "object") return null;
+      const out = {};
+      for (const k of UTM_KEYS) { const v = cleanUtm(o[k]); if (v) out[k] = v; }
+      return Object.keys(out).length ? out : null;
+    } catch (e) { return null; }
+  }
+  function captureCampaign() {
+    let q;
+    try { q = new URLSearchParams(location.search); } catch (e) { return; }
+    const incoming = {};
+    for (const k of UTM_KEYS) { const v = cleanUtm(q.get(k)); if (v) incoming[k] = v; }
+    if (!Object.keys(incoming).length) return;
+    const prev = readCampaign();
+    let next = incoming;
+    // Links inside the Archive say utm_source=dossier. If the visitor first arrived from a social post, keep that
+    // original source and note the Archive link in utm_content, e.g. file01_exhibit__tiktok.
+    if (prev && incoming.utm_source === "dossier" && prev.utm_source && prev.utm_source !== "dossier") {
+      next = Object.assign({}, prev);
+      if (incoming.utm_campaign) next.utm_campaign = incoming.utm_campaign;
+      const content = incoming.utm_content || "";
+      const tag = "__" + prev.utm_source;
+      if (content) next.utm_content = (content.endsWith(tag) ? content : content + tag).slice(0, 80);
+    }
+    try { sessionStorage.setItem(UTM_STORE, JSON.stringify(next)); } catch (e) { /* storage unavailable */ }
+  }
+  captureCampaign();
+  const campaignPayload = () => { const c = readCampaign(); return c ? { utm: c } : {}; };
   // Public values only: the backend URL and the live publishable key. The secret key lives in the backend's env.
   // The checkout API runs on Cloudflare Workers (ettore-checkout); the old Netlify function is only a fallback if the worker fails.
   const CHECKOUT_APIS = ["https://ettore-checkout.velvetfasion.workers.dev/api/checkout", "https://ettore-checkout.netlify.app/api/checkout"];
@@ -1214,7 +1250,7 @@
           const res = await coFetch("", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {}, checkoutEmail() ? { email: checkoutEmail() } : {})),
+            body: JSON.stringify(Object.assign(slug === "bag" ? { items: bagLines().map((l) => ({ slug: checkoutSlug(l.slug), size: l.size, qty: l.qty })), promo: bagPromo ? bagPromo.code : undefined } : { slug: checkoutSlug(slug), size }, listRef() ? { lref: listRef() } : {}, checkoutEmail() ? { email: checkoutEmail() } : {}, campaignPayload())),
           });
           const data = await res.json().catch(() => ({}));
           if (!res.ok || !data.clientSecret) throw new Error(data.error || "checkout_unavailable");

@@ -346,6 +346,16 @@ async function handle(req) {
     // abandoned-checkout reminder find that signup if this session expires unpaid. It never carries an address.
     const lref = /^[a-f0-9]{32}$/.test(String(body.lref || "")) ? String(body.lref) : null;
     const email = cleanEmail(body.email);
+    // Campaign tags sent by the site (kept by the visitor's tab in sessionStorage): only the five utm_* values, each
+    // reduced to letters, digits, dot, underscore and hyphen, max 80 characters. Anything else is dropped.
+    const campaign = {};
+    if (body.utm && typeof body.utm === "object" && !Array.isArray(body.utm)) {
+      for (const k of ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"]) {
+        const v = typeof body.utm[k] === "string" ? body.utm[k].trim().replace(/[^A-Za-z0-9._-]/g, "").slice(0, 80) : "";
+        if (v) campaign[k] = v;
+      }
+      if (campaign.utm_campaign) campaign.campaign = campaign.utm_campaign;
+    }
     const params = {
       ui_mode: "embedded_page",
       mode: "payment",
@@ -361,11 +371,11 @@ async function handle(req) {
       // Checkout sessions expire after 2 hours (Stripe allows 30 minutes to 24 hours; default 24 hours), so the
       // checkout.session.expired webhook, and the abandoned-checkout email, come sooner.
       expires_at: Math.floor(Date.now() / 1000) + 2 * 60 * 60,
-      metadata: lref ? { ...meta, lref } : meta,
+      metadata: { ...meta, ...(lref ? { lref } : {}), ...campaign },
       // On expiry Stripe adds a recovery link that reopens a copy of this bag (promotion codes allowed). The reminder email
       // (ettore-mail, checkout.session.expired) uses it, and only for a consenting List signup.
       after_expiration: { recovery: { enabled: true, allow_promotion_codes: true } },
-      payment_intent_data: { metadata: meta, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
+      payment_intent_data: { metadata: { ...meta, ...campaign }, description: single ? items[0].slug + " / " + items[0].size : "ETTORE bag: " + items.map((i) => i.qty + "x " + i.slug + " / " + i.size).join(", ").slice(0, 900) },
       return_url: siteFor(origin) + "?session_id={CHECKOUT_SESSION_ID}#/thanks",
     };
     if (email) params.customer_email = email;
