@@ -783,6 +783,7 @@
     "milano-hoodie-heritage-brown": "01", "signature-tote-natural": "01", "ischia-bucket-hat-walnut": "01",
     "merano-knit-cardigan-birch": "02", "merano-knit-cardigan-black": "02",
     "amalfi-crewneck-natural-raw": "03",
+    "verona-zip-jacket-desert-dust": "04", "cortina-beanie": "06",
   };
   function archiveLink(slug) {
     const f = ARCHIVE_FILES[slug];
