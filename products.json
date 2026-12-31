@@ -1,6 +1,6 @@
 {
   "brand": "ETTORE",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "audiences": [
     {
       "id": "all",
@@ -2064,6 +2064,7 @@
       ],
       "sold_out_sizes": [
         "M",
+        "L",
         "XL"
       ]
     },
